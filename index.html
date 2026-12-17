@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN 看视频","url":"https://watch.tvcn.org/","inLanguage":"zh-CN"}</script>
 <link rel="stylesheet" href="./assets/tokens.css">
 <link rel="stylesheet" href="./assets/v5.css">
-<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
 <body class="v5-page v5-standalone v5-site-watch ">
@@ -36,7 +36,7 @@
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/" aria-current="page"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
-      
+      <a class="v5-pill-btn lang-btn" href="https://watch.tvcn.org/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
     </div>
   </div>
@@ -85,42 +85,42 @@
     <a class="v5-chip" href="live/category/news/">📰 新闻综合</a><a class="v5-chip" href="live/category/sports/">🏅 体育</a><a class="v5-chip" href="live/category/finance/">📈 财经</a><a class="v5-chip" href="live/category/tech/">🚀 科技太空</a><a class="v5-chip" href="live/category/nature/">🌿 自然探索</a><a class="v5-chip" href="live/category/culture/">🎭 文化演出</a>
   </div>
   <div class="v5-grid v5-grid-3">
-    <a class="v5-live-card" id="live-cctv13" href="https://tv.cctv.com/live/cctv13/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-13 新闻 中央广播电视总台 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 央视 新闻 24小时 新闻综合">
+    <a class="v5-live-card v5-live-card-static" id="live-cctv13" href="https://tv.cctv.com/live/cctv13/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-13 新闻 cctv-13 新闻 中央广播电视总台 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-13 新闻</h3>
   <p>央视新闻频道官方直播页，24 小时新闻与突发事件直播。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv1" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-1 综合 中央广播电视总台 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 央视 综合 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv1" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-1 综合 cctv-1 综合 中央广播电视总台 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-1 综合</h3>
   <p>央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv4" href="https://tv.cctv.com/live/cctv4/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-4 中文国际 中央广播电视总台 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 央视 国际 中文 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv4" href="https://tv.cctv.com/live/cctv4/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-4 中文国际 cctv-4 中文国际 中央广播电视总台 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 全球 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-4 中文国际</h3>
   <p>央视中文国际频道官方直播页，面向全球华人的新闻与专题。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>全球</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv-live" href="https://tv.cctv.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="央视网直播大厅 中央广播电视总台 央视网官方直播总入口，可切换全部央视频道与央视频直播。 央视 总入口 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv-live" href="https://tv.cctv.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="央视网直播大厅 央视网直播大厅 中央广播电视总台 央视网官方直播总入口，可切换全部央视频道与央视频直播。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>央视网直播大厅</h3>
   <p>央视网官方直播总入口，可切换全部央视频道与央视频直播。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cgtn" href="https://www.cgtn.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cgtn 英语新闻 中央广播电视总台 cgtn 官方英文直播页，国际新闻与专题节目。 央视 english 国际 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cgtn" href="https://www.cgtn.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cgtn 英语新闻 cgtn 英语新闻 中央广播电视总台 cgtn 官方英文直播页，国际新闻与专题节目。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CGTN 英语新闻</h3>
   <p>CGTN 官方英文直播页，国际新闻与专题节目。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-aljazeera" href="https://www.aljazeera.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="al jazeera english al jazeera 半岛电视台英文频道官方直播页，中东与国际新闻见长。 english 国际 中东 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-aljazeera" href="https://www.aljazeera.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="al jazeera english al jazeera english al jazeera 半岛电视台英文频道官方直播页，中东与国际新闻见长。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>Al Jazeera English</h3>
   <p>半岛电视台英文频道官方直播页，中东与国际新闻见长。</p>
@@ -139,7 +139,7 @@
     <a class="v5-chip" href="shorts/category/fantasy/">✦ 奇幻脑洞</a><a class="v5-chip" href="shorts/category/xuanhuan/">⚔ 玄幻仙侠</a><a class="v5-chip" href="shorts/category/guzhuang/">♛ 古装权谋</a><a class="v5-chip" href="shorts/category/romance/">♥ 情感恋爱</a><a class="v5-chip" href="shorts/category/growth/">✿ 女性成长</a><a class="v5-chip" href="shorts/category/family/">⌂ 家庭温情</a><a class="v5-chip" href="shorts/category/era/">☀ 年代奋斗</a><a class="v5-chip" href="shorts/category/career/">↗ 职场逆袭</a><a class="v5-chip" href="shorts/category/action/">◈ 悬疑动作</a><a class="v5-chip" href="shorts/category/sweet/">☺ 甜宠萌宝</a>
   </div>
   <div class="v5-grid v5-grid-3">
-    <article class="v5-short-card" id="short-7717682679008742424" data-cat="fantasy" data-q="公路求生榜一第四季 独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的s级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。 漫剧 奇幻 独孤求败 灶台小王子 奇幻脑洞 漫剧">
+    <article class="v5-short-card" id="short-7717682679008742424" data-cat="fantasy" data-q="公路求生榜一第四季 公路求生榜一第四季 独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的s级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。 漫剧 奇幻 独孤求败 灶台小王子 奇幻脑洞 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
     <span class="v5-short-rank">热播 #1</span>
     <span class="v5-short-type">漫剧</span>
@@ -147,6 +147,7 @@
   </div>
   <div class="v5-short-body">
     <h3>公路求生榜一第四季</h3>
+    
     <div class="v5-short-metrics"><span><b>7436万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 191 集</span></div>
     <p>独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开…</p>
     <div class="v5-short-foot">
@@ -155,7 +156,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7717656028162051134" data-cat="fantasy" data-q="觉醒伪神：神明弃我我自为神10 龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人 漫剧 奇幻 陈昊宇 99号 奇幻脑洞 漫剧">
+<article class="v5-short-card" id="short-7717656028162051134" data-cat="fantasy" data-q="觉醒伪神：神明弃我我自为神10 觉醒伪神：神明弃我我自为神10 龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人 漫剧 奇幻 陈昊宇 99号 奇幻脑洞 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
     <span class="v5-short-rank">热播 #2</span>
     <span class="v5-short-type">漫剧</span>
@@ -163,6 +164,7 @@
   </div>
   <div class="v5-short-body">
     <h3>觉醒伪神：神明弃我我自为神10</h3>
+    
     <div class="v5-short-metrics"><span><b>7118万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 200 集</span></div>
     <p>龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特…</p>
     <div class="v5-short-foot">
@@ -171,7 +173,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-q="五零崽崽：我真是一颗好蛋第6季 顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意 漫剧 家庭 家庭温情 漫剧">
+<article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-q="五零崽崽：我真是一颗好蛋第6季 五零崽崽：我真是一颗好蛋第6季 顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意 漫剧 家庭 家庭温情 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     <span class="v5-short-rank">热播 #3</span>
     <span class="v5-short-type">漫剧</span>
@@ -179,6 +181,7 @@
   </div>
   <div class="v5-short-body">
     <h3>五零崽崽：我真是一颗好蛋第6季</h3>
+    
     <div class="v5-short-metrics"><span><b>6891万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 162 集</span></div>
     <p>顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带…</p>
     <div class="v5-short-foot">
@@ -187,7 +190,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7711686067681758270" data-cat="xuanhuan" data-q="贴地武夫，谁教他练剑起飞的！第一季 武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁难，意外卷入魏国皇室叛乱，搅动多方势力博弈。伴随黑塔、幽冥犬两大助力登场，秦关的身世与师父留下的秘密逐 漫剧 玄幻 秦关 南柔 玄幻仙侠 漫剧">
+<article class="v5-short-card" id="short-7711686067681758270" data-cat="xuanhuan" data-q="贴地武夫，谁教他练剑起飞的！第一季 贴地武夫，谁教他练剑起飞的！第一季 武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁难，意外卷入魏国皇室叛乱，搅动多方势力博弈。伴随黑塔、幽冥犬两大助力登场，秦关的身世与师父留下的秘密逐 漫剧 玄幻 秦关 南柔 玄幻仙侠 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF6B4A, #FF8FB8)">
     <span class="v5-short-rank">热播 #4</span>
     <span class="v5-short-type">漫剧</span>
@@ -195,6 +198,7 @@
   </div>
   <div class="v5-short-body">
     <h3>贴地武夫，谁教他练剑起飞的！第一季</h3>
+    
     <div class="v5-short-metrics"><span><b>6701万</b> 热度</span><span>·</span><span>9 分</span><span>·</span><span>全 655 集</span></div>
     <p>武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各…</p>
     <div class="v5-short-foot">
@@ -203,7 +207,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7715133848593386521" data-cat="guzhuang" data-q="十年藏锋，一朝天下 大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在你爹书房放一封通敌信。两人结盟演戏，他以疯为盾，收谋士谢无咎、聚母妃旧部，戴上银面在雁门关大破北狄， ai剧 古装 苏清鸢 萧景珩 古装权谋 ai剧">
+<article class="v5-short-card" id="short-7715133848593386521" data-cat="guzhuang" data-q="十年藏锋，一朝天下 十年藏锋，一朝天下 大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在你爹书房放一封通敌信。两人结盟演戏，他以疯为盾，收谋士谢无咎、聚母妃旧部，戴上银面在雁门关大破北狄， ai剧 古装 苏清鸢 萧景珩 古装权谋 ai剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #D89B3C, #FF8FB8)">
     <span class="v5-short-rank">热播 #5</span>
     <span class="v5-short-type">AI剧</span>
@@ -211,6 +215,7 @@
   </div>
   <div class="v5-short-body">
     <h3>十年藏锋，一朝天下</h3>
+    
     <div class="v5-short-metrics"><span><b>6670万</b> 热度</span><span>·</span><span>8.1 分</span></div>
     <p>大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙…</p>
     <div class="v5-short-foot">
@@ -219,7 +224,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7716027118269778969" data-cat="romance" data-q="闪婚老公动了心 为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚也逐渐放下偏见，学会尊重、理解与担当。从陌生疏离到真诚相伴，两人在磨合中共同成长，明白婚姻需要平等沟通 真人剧 爱情 张旋 黄云云 情感恋爱 真人剧">
+<article class="v5-short-card" id="short-7716027118269778969" data-cat="romance" data-q="闪婚老公动了心 闪婚老公动了心 为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚也逐渐放下偏见，学会尊重、理解与担当。从陌生疏离到真诚相伴，两人在磨合中共同成长，明白婚姻需要平等沟通 真人剧 爱情 张旋 黄云云 情感恋爱 真人剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF8FB8, #FF8FB8)">
     <span class="v5-short-rank">热播 #6</span>
     <span class="v5-short-type">真人剧</span>
@@ -227,6 +232,7 @@
   </div>
   <div class="v5-short-body">
     <h3>闪婚老公动了心</h3>
+    
     <div class="v5-short-metrics"><span><b>6636万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 84 集</span></div>
     <p>为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立…</p>
     <div class="v5-short-foot">
@@ -235,7 +241,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7714345386122431512" data-cat="romance" data-q="与君朝朝赴明月 乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔韫不仅和祁王相爱，最终成了摄政王妃。 真人剧 爱情 马秋元 沉思 情感恋爱 真人剧">
+<article class="v5-short-card" id="short-7714345386122431512" data-cat="romance" data-q="与君朝朝赴明月 与君朝朝赴明月 乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔韫不仅和祁王相爱，最终成了摄政王妃。 真人剧 爱情 马秋元 沉思 情感恋爱 真人剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF8FB8, #FF8FB8)">
     <span class="v5-short-rank">热播 #7</span>
     <span class="v5-short-type">真人剧</span>
@@ -243,6 +249,7 @@
   </div>
   <div class="v5-short-body">
     <h3>与君朝朝赴明月</h3>
+    
     <div class="v5-short-metrics"><span><b>6559万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 79 集</span></div>
     <p>乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，…</p>
     <div class="v5-short-foot">
@@ -251,7 +258,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7717114600717569048" data-cat="fantasy" data-q="异域新序第二季 在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲 漫剧 奇幻 苏休 敲门鬼 奇幻脑洞 漫剧">
+<article class="v5-short-card" id="short-7717114600717569048" data-cat="fantasy" data-q="异域新序第二季 异域新序第二季 在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲 漫剧 奇幻 苏休 敲门鬼 奇幻脑洞 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
     <span class="v5-short-rank">热播 #8</span>
     <span class="v5-short-type">漫剧</span>
@@ -259,6 +266,7 @@
   </div>
   <div class="v5-short-body">
     <h3>异域新序第二季</h3>
+    
     <div class="v5-short-metrics"><span><b>6502万</b> 热度</span><span>·</span><span>9.2 分</span><span>·</span><span>全 106 集</span></div>
     <p>在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查…</p>
     <div class="v5-short-foot">
@@ -267,7 +275,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7718297401026432062" data-cat="fantasy" data-q="根本没有这种副本第四季 诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。 漫剧 奇幻 奇幻脑洞 漫剧">
+<article class="v5-short-card" id="short-7718297401026432062" data-cat="fantasy" data-q="根本没有这种副本第四季 根本没有这种副本第四季 诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。 漫剧 奇幻 奇幻脑洞 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
     <span class="v5-short-rank">热播 #9</span>
     <span class="v5-short-type">漫剧</span>
@@ -275,6 +283,7 @@
   </div>
   <div class="v5-short-body">
     <h3>根本没有这种副本第四季</h3>
+    
     <div class="v5-short-metrics"><span><b>6256万</b> 热度</span><span>·</span><span>8.8 分</span><span>·</span><span>全 112 集</span></div>
     <p>诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异…</p>
     <div class="v5-short-foot">
@@ -321,7 +330,7 @@
     <span>更新 2026-12-17 · TVCN V5</span>
   </div>
 </footer>
-<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI 做视频"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="./assets/v5.js" defer></script>
 
 </body>

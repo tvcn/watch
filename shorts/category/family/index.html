@@ -22,7 +22,7 @@
 
 <link rel="stylesheet" href="../../../assets/tokens.css">
 <link rel="stylesheet" href="../../../assets/v5.css">
-<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
 <body class="v5-page v5-standalone v5-site-watch ">
@@ -36,7 +36,7 @@
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/" aria-current="page"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
-      
+      <a class="v5-pill-btn lang-btn" href="https://watch.tvcn.org/en/shorts/category/family/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
     </div>
   </div>
@@ -58,7 +58,7 @@
 </section>
 <section class="v5-section" data-filter-root>
   <div class="v5-grid v5-grid-3">
-    <article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-q="五零崽崽：我真是一颗好蛋第6季 顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意 漫剧 家庭 家庭温情 漫剧">
+    <article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-q="五零崽崽：我真是一颗好蛋第6季 五零崽崽：我真是一颗好蛋第6季 顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意 漫剧 家庭 家庭温情 漫剧">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     <span class="v5-short-rank">热播 #3</span>
     <span class="v5-short-type">漫剧</span>
@@ -66,6 +66,7 @@
   </div>
   <div class="v5-short-body">
     <h3>五零崽崽：我真是一颗好蛋第6季</h3>
+    
     <div class="v5-short-metrics"><span><b>6891万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 162 集</span></div>
     <p>顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带…</p>
     <div class="v5-short-foot">
@@ -74,7 +75,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7716508242787978264" data-cat="family" data-q="林玉娘传：携公婆出族致富 夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。 家庭 人生转折 家庭温情 家庭温情 家庭">
+<article class="v5-short-card" id="short-7716508242787978264" data-cat="family" data-q="林玉娘传：携公婆出族致富 林玉娘传：携公婆出族致富 夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。 家庭 人生转折 家庭温情 家庭温情 家庭">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     
     <span class="v5-short-type">家庭</span>
@@ -82,6 +83,7 @@
   </div>
   <div class="v5-short-body">
     <h3>林玉娘传：携公婆出族致富</h3>
+    
     <div class="v5-short-metrics"><span>全 82 集</span></div>
     <p>夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此…</p>
     <div class="v5-short-foot">
@@ -90,7 +92,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7709043707021904921" data-cat="family" data-q="女儿大婚当日，父亲惊艳全场 长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿的选择，也见证女婿成长。高家为争夺集团合同，牵出回扣、劣质钢筋和检测造假。庆典上身份揭晓，父女却因隐瞒与考验产生裂痕。经历分离与坦诚沟通后 家庭 家庭伦理 隐藏实力 家庭温情 家庭">
+<article class="v5-short-card" id="short-7709043707021904921" data-cat="family" data-q="女儿大婚当日，父亲惊艳全场 女儿大婚当日，父亲惊艳全场 长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿的选择，也见证女婿成长。高家为争夺集团合同，牵出回扣、劣质钢筋和检测造假。庆典上身份揭晓，父女却因隐瞒与考验产生裂痕。经历分离与坦诚沟通后 家庭 家庭伦理 隐藏实力 家庭温情 家庭">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     
     <span class="v5-short-type">家庭</span>
@@ -98,6 +100,7 @@
   </div>
   <div class="v5-short-body">
     <h3>女儿大婚当日，父亲惊艳全场</h3>
+    
     <div class="v5-short-metrics"><span>全 81 集</span></div>
     <p>长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿…</p>
     <div class="v5-short-foot">
@@ -106,7 +109,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7714542672223947801" data-cat="family" data-q="三十二块钱，养出个女状元 十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出了攒下的婚纱钱，全力托举李小雨。两个原本一无所有的人托着李小雨不断向上。六年后，小雨不负众望，考中全省状元，拿到了清北录取通知书，和四叔一 家庭 家庭伦理 揭露阴谋 家庭温情 家庭">
+<article class="v5-short-card" id="short-7714542672223947801" data-cat="family" data-q="三十二块钱，养出个女状元 三十二块钱，养出个女状元 十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出了攒下的婚纱钱，全力托举李小雨。两个原本一无所有的人托着李小雨不断向上。六年后，小雨不负众望，考中全省状元，拿到了清北录取通知书，和四叔一 家庭 家庭伦理 揭露阴谋 家庭温情 家庭">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     
     <span class="v5-short-type">家庭</span>
@@ -114,6 +117,7 @@
   </div>
   <div class="v5-short-body">
     <h3>三十二块钱，养出个女状元</h3>
+    
     <div class="v5-short-metrics"><span>全 100 集</span></div>
     <p>十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出…</p>
     <div class="v5-short-foot">
@@ -122,7 +126,7 @@
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7713889777463856153" data-cat="family" data-q="外婆的情书 从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮二孙女返校，治愈小孙女。她暗中取证追回财产房产，揭穿骗局，让恶人自食恶果，最终释怀，带三个孙女安稳生活。 家庭 家庭温情 正反交锋 家庭温情 家庭">
+<article class="v5-short-card" id="short-7713889777463856153" data-cat="family" data-q="外婆的情书 外婆的情书 从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮二孙女返校，治愈小孙女。她暗中取证追回财产房产，揭穿骗局，让恶人自食恶果，最终释怀，带三个孙女安稳生活。 家庭 家庭温情 正反交锋 家庭温情 家庭">
   <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
     
     <span class="v5-short-type">家庭</span>
@@ -130,6 +134,7 @@
   </div>
   <div class="v5-short-body">
     <h3>外婆的情书</h3>
+    
     <div class="v5-short-metrics"><span>全 81 集</span></div>
     <p>从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮…</p>
     <div class="v5-short-foot">
@@ -177,7 +182,7 @@
     <span>更新 2026-12-17 · TVCN V5</span>
   </div>
 </footer>
-<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI 做视频"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../../assets/v5.js" defer></script>
 <script>(function(){var root=document.querySelector('[data-filter-root]');if(!root)return;var cards=[].slice.call(root.querySelectorAll('[data-cat]'));var input=document.querySelector('[data-filter-q]');var count=document.querySelector('[data-filter-count]');var empty=document.querySelector('[data-filter-empty]');function apply(){var q=(input&&input.value||'').trim().toLowerCase();var n=0;cards.forEach(function(c){var on=!q||(c.getAttribute('data-q')||'').indexOf(q)!==-1;c.hidden=!on;if(on)n++;});if(count)count.textContent=n;if(empty)empty.hidden=n!==0;}if(input)input.addEventListener('input',apply);})();</script>
 </body>

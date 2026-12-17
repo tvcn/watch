@@ -22,7 +22,7 @@
 
 <link rel="stylesheet" href="../../../assets/tokens.css">
 <link rel="stylesheet" href="../../../assets/v5.css">
-<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
 <body class="v5-page v5-standalone v5-site-watch ">
@@ -36,7 +36,7 @@
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/" aria-current="page"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
-      
+      <a class="v5-pill-btn lang-btn" href="https://watch.tvcn.org/en/live/category/news/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
     </div>
   </div>
@@ -58,105 +58,105 @@
 </section>
 <section class="v5-section" data-filter-root>
   <div class="v5-grid v5-grid-3">
-    <a class="v5-live-card" id="live-cctv13" href="https://tv.cctv.com/live/cctv13/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-13 新闻 中央广播电视总台 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 央视 新闻 24小时 新闻综合">
+    <a class="v5-live-card v5-live-card-static" id="live-cctv13" href="https://tv.cctv.com/live/cctv13/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-13 新闻 cctv-13 新闻 中央广播电视总台 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-13 新闻</h3>
   <p>央视新闻频道官方直播页，24 小时新闻与突发事件直播。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv1" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-1 综合 中央广播电视总台 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 央视 综合 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv1" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-1 综合 cctv-1 综合 中央广播电视总台 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-1 综合</h3>
   <p>央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv4" href="https://tv.cctv.com/live/cctv4/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-4 中文国际 中央广播电视总台 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 央视 国际 中文 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv4" href="https://tv.cctv.com/live/cctv4/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-4 中文国际 cctv-4 中文国际 中央广播电视总台 央视中文国际频道官方直播页，面向全球华人的新闻与专题。 全球 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CCTV-4 中文国际</h3>
   <p>央视中文国际频道官方直播页，面向全球华人的新闻与专题。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>全球</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cctv-live" href="https://tv.cctv.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="央视网直播大厅 中央广播电视总台 央视网官方直播总入口，可切换全部央视频道与央视频直播。 央视 总入口 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cctv-live" href="https://tv.cctv.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="央视网直播大厅 央视网直播大厅 中央广播电视总台 央视网官方直播总入口，可切换全部央视频道与央视频直播。 中国大陆 中文 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>央视网直播大厅</h3>
   <p>央视网官方直播总入口，可切换全部央视频道与央视频直播。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cgtn" href="https://www.cgtn.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cgtn 英语新闻 中央广播电视总台 cgtn 官方英文直播页，国际新闻与专题节目。 央视 english 国际 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cgtn" href="https://www.cgtn.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cgtn 英语新闻 cgtn 英语新闻 中央广播电视总台 cgtn 官方英文直播页，国际新闻与专题节目。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CGTN 英语新闻</h3>
   <p>CGTN 官方英文直播页，国际新闻与专题节目。</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-aljazeera" href="https://www.aljazeera.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="al jazeera english al jazeera 半岛电视台英文频道官方直播页，中东与国际新闻见长。 english 国际 中东 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-aljazeera" href="https://www.aljazeera.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="al jazeera english al jazeera english al jazeera 半岛电视台英文频道官方直播页，中东与国际新闻见长。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>Al Jazeera English</h3>
   <p>半岛电视台英文频道官方直播页，中东与国际新闻见长。</p>
   <div class="v5-live-meta"><span>Al Jazeera</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-nhkworld" href="https://www3.nhk.or.jp/nhkworld/en/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="nhk world-japan nhk 日本 nhk 国际频道官方英文直播，日本与亚洲新闻、文化节目。 english 日本 亚洲 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-nhkworld" href="https://www3.nhk.or.jp/nhkworld/en/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="nhk world-japan nhk world-japan nhk 日本 nhk 国际频道官方英文直播，日本与亚洲新闻、文化节目。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>NHK WORLD-JAPAN</h3>
   <p>日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。</p>
   <div class="v5-live-meta"><span>NHK</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-skynews" href="https://news.sky.com/watch-live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="sky news sky 英国 sky news 官方直播页，突发新闻与英欧资讯。 english 英国 突发 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-skynews" href="https://news.sky.com/watch-live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="sky news sky news sky 英国 sky news 官方直播页，突发新闻与英欧资讯。 全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>Sky News</h3>
   <p>英国 Sky News 官方直播页，突发新闻与英欧资讯。</p>
   <div class="v5-live-meta"><span>Sky</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-euronews" href="https://www.euronews.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="euronews live euronews 欧洲新闻台官方直播，多语种欧洲与国际新闻。 english 欧洲 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-euronews" href="https://www.euronews.com/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="euronews live euronews live euronews 欧洲新闻台官方直播，多语种欧洲与国际新闻。 欧洲/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>Euronews Live</h3>
   <p>欧洲新闻台官方直播，多语种欧洲与国际新闻。</p>
   <div class="v5-live-meta"><span>Euronews</span><span>·</span><span>欧洲/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cbsnews" href="https://www.cbsnews.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cbs news live cbs news cbs news 官方直播频道，美国与全球新闻直播。 english 美国 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cbsnews" href="https://www.cbsnews.com/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cbs news live cbs news live cbs news cbs news 官方直播频道，美国与全球新闻直播。 美国/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CBS News Live</h3>
   <p>CBS News 官方直播频道，美国与全球新闻直播。</p>
   <div class="v5-live-meta"><span>CBS News</span><span>·</span><span>美国/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-nbcnews" href="https://www.nbcnews.com/now" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="nbc news now nbc news nbc news 官方流媒体直播，滚动新闻与深度报道。 english 美国 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-nbcnews" href="https://www.nbcnews.com/now" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="nbc news now nbc news now nbc news nbc news 官方流媒体直播，滚动新闻与深度报道。 美国/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>NBC News NOW</h3>
   <p>NBC News 官方流媒体直播，滚动新闻与深度报道。</p>
   <div class="v5-live-meta"><span>NBC News</span><span>·</span><span>美国/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cna" href="https://www.channelnewsasia.com/watch" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cna live channel newsasia 新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。 english 东南亚 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cna" href="https://www.channelnewsasia.com/watch" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cna live cna live channel newsasia 新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。 亚洲/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CNA Live</h3>
   <p>新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。</p>
   <div class="v5-live-meta"><span>Channel NewsAsia</span><span>·</span><span>亚洲/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-cbc" href="https://www.cbc.ca/player/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cbc news live cbc 加拿大广播公司 cbc 官方直播播放器，加拿大新闻与民生。 english 加拿大 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-cbc" href="https://www.cbc.ca/player/live" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cbc news live cbc news live cbc 加拿大广播公司 cbc 官方直播播放器，加拿大新闻与民生。 加拿大/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>CBC News Live</h3>
   <p>加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。</p>
   <div class="v5-live-meta"><span>CBC</span><span>·</span><span>加拿大/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-globalnews" href="https://globalnews.ca/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="global news live global news 加拿大 global news 官方直播页，新闻与公共事务。 english 加拿大 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-globalnews" href="https://globalnews.ca/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="global news live global news live global news 加拿大 global news 官方直播页，新闻与公共事务。 加拿大/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>Global News Live</h3>
   <p>加拿大 Global News 官方直播页，新闻与公共事务。</p>
   <div class="v5-live-meta"><span>Global News</span><span>·</span><span>加拿大/全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-abcaus" href="https://www.abc.net.au/news/newschannel/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="abc news australia australian broadcasting corporation 澳大利亚广播公司 abc 新闻频道官方入口，澳洲与亚太新闻。 english 澳大利亚 新闻综合">
+<a class="v5-live-card v5-live-card-static" id="live-abcaus" href="https://www.abc.net.au/news/newschannel/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="abc news australia abc news australia australian broadcasting corporation 澳大利亚广播公司 abc 新闻频道官方入口，澳洲与亚太新闻。 澳大利亚/全球 english 新闻综合">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">📰 新闻综合</span></div>
   <h3>ABC News Australia</h3>
   <p>澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。</p>
@@ -201,7 +201,7 @@
     <span>更新 2026-12-17 · TVCN V5</span>
   </div>
 </footer>
-<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI 做视频"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../../assets/v5.js" defer></script>
 <script>(function(){var root=document.querySelector('[data-filter-root]');if(!root)return;var cards=[].slice.call(root.querySelectorAll('[data-cat]'));var input=document.querySelector('[data-filter-q]');var count=document.querySelector('[data-filter-count]');var empty=document.querySelector('[data-filter-empty]');function apply(){var q=(input&&input.value||'').trim().toLowerCase();var n=0;cards.forEach(function(c){var on=!q||(c.getAttribute('data-q')||'').indexOf(q)!==-1;c.hidden=!on;if(on)n++;});if(count)count.textContent=n;if(empty)empty.hidden=n!==0;}if(input)input.addEventListener('input',apply);})();</script>
 </body>

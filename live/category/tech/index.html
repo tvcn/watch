@@ -22,7 +22,7 @@
 
 <link rel="stylesheet" href="../../../assets/tokens.css">
 <link rel="stylesheet" href="../../../assets/v5.css">
-<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 </head>
 <body class="v5-page v5-standalone v5-site-watch ">
@@ -36,7 +36,7 @@
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/" aria-current="page"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
-      
+      <a class="v5-pill-btn lang-btn" href="https://watch.tvcn.org/en/live/category/tech/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
     </div>
   </div>
@@ -58,21 +58,21 @@
 </section>
 <section class="v5-section" data-filter-root>
   <div class="v5-grid v5-grid-3">
-    <a class="v5-live-card" id="live-nasa" href="https://www.nasa.gov/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="nasa live nasa nasa 官方直播入口，发射任务、太空行走与新闻发布会。 english 航天 nasa 科技太空">
+    <a class="v5-live-card v5-live-card-static" id="live-nasa" href="https://www.nasa.gov/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="nasa live nasa live nasa nasa 官方直播入口，发射任务、太空行走与新闻发布会。 全球 english 科技太空">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">🚀 科技太空</span></div>
   <h3>NASA Live</h3>
   <p>NASA 官方直播入口，发射任务、太空行走与新闻发布会。</p>
   <div class="v5-live-meta"><span>NASA</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-nasaplus" href="https://plus.nasa.gov/" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="nasa+ nasa nasa 官方流媒体平台 nasa+，可看直播与点播纪录片。 english 航天 点播 科技太空">
+<a class="v5-live-card v5-live-card-static" id="live-nasaplus" href="https://plus.nasa.gov/" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="nasa+ nasa+ nasa nasa 官方流媒体平台 nasa+，可看直播与点播纪录片。 全球 english 科技太空">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">🚀 科技太空</span></div>
   <h3>NASA+</h3>
   <p>NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。</p>
   <div class="v5-live-meta"><span>NASA</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
   <span class="v5-live-go">去官方页面看直播 →</span>
 </a>
-<a class="v5-live-card" id="live-esa" href="https://www.esa.int/ESA_Multimedia/ESA_Web_TV" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="esa web tv european space agency 欧洲空间局官方网络电视，发射任务与科学节目。 english 航天 欧洲 科技太空">
+<a class="v5-live-card v5-live-card-static" id="live-esa" href="https://www.esa.int/ESA_Multimedia/ESA_Web_TV" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="esa web tv esa web tv european space agency 欧洲空间局官方网络电视，发射任务与科学节目。 全球 english 科技太空">
   <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">🚀 科技太空</span></div>
   <h3>ESA Web TV</h3>
   <p>欧洲空间局官方网络电视，发射任务与科学节目。</p>
@@ -117,7 +117,7 @@
     <span>更新 2026-12-17 · TVCN V5</span>
   </div>
 </footer>
-<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI 做视频"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../../assets/v5.js" defer></script>
 <script>(function(){var root=document.querySelector('[data-filter-root]');if(!root)return;var cards=[].slice.call(root.querySelectorAll('[data-cat]'));var input=document.querySelector('[data-filter-q]');var count=document.querySelector('[data-filter-count]');var empty=document.querySelector('[data-filter-empty]');function apply(){var q=(input&&input.value||'').trim().toLowerCase();var n=0;cards.forEach(function(c){var on=!q||(c.getAttribute('data-q')||'').indexOf(q)!==-1;c.hidden=!on;if(on)n++;});if(count)count.textContent=n;if(empty)empty.hidden=n!==0;}if(input)input.addEventListener('input',apply);})();</script>
 </body>
