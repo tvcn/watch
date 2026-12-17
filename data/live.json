@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "title": "全球直播导航",
+    "updatedAt": "2026-12-17",
+    "note": "本站不托管、不转播任何直播流，只提供官方公开直播入口的导航。所有频道均跳转至官方页面观看；部分频道可能受地区版权、网络环境或官方页面调整影响，如无法播放请以官方页面提示为准。",
+    "verifiedAt": "2026-12-17",
+    "verificationMethod": "对官方入口做 HTTP HEAD/GET 可达性核验（200 视为可达），并人工核对频道名称与官方域名。",
+    "total": 27
+  },
+  "categories": [
+    {
+      "id": "news",
+      "name": "新闻综合",
+      "symbol": "📰",
+      "color": "#FF6B4A",
+      "desc": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。"
+    },
+    {
+      "id": "sports",
+      "name": "体育",
+      "symbol": "🏅",
+      "color": "#FFC94D",
+      "desc": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。"
+    },
+    {
+      "id": "finance",
+      "name": "财经",
+      "symbol": "📈",
+      "color": "#36C98E",
+      "desc": "财经资讯与市场直播，关注宏观经济与全球市场。"
+    },
+    {
+      "id": "tech",
+      "name": "科技太空",
+      "symbol": "🚀",
+      "color": "#8B6CFF",
+      "desc": "航天机构官方直播与发布会入口，适合看发射与太空行走。"
+    },
+    {
+      "id": "nature",
+      "name": "自然探索",
+      "symbol": "🌿",
+      "color": "#258B82",
+      "desc": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。"
+    },
+    {
+      "id": "culture",
+      "name": "文化演出",
+      "symbol": "🎭",
+      "color": "#FF8FB8",
+      "desc": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。"
+    }
+  ],
+  "items": [
+    {
+      "id": "cctv13",
+      "name": "CCTV-13 新闻",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv13/",
+      "desc": "央视新闻频道官方直播页，24 小时新闻与突发事件直播。",
+      "tags": [
+        "央视",
+        "新闻",
+        "24小时"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv1",
+      "name": "CCTV-1 综合",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv1/",
+      "desc": "央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。",
+      "tags": [
+        "央视",
+        "综合"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv4",
+      "name": "CCTV-4 中文国际",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "全球",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv4/",
+      "desc": "央视中文国际频道官方直播页，面向全球华人的新闻与专题。",
+      "tags": [
+        "央视",
+        "国际",
+        "中文"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv-live",
+      "name": "央视网直播大厅",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/",
+      "desc": "央视网官方直播总入口，可切换全部央视频道与央视频直播。",
+      "tags": [
+        "央视",
+        "总入口"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN 英语新闻",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.cgtn.com/live",
+      "desc": "CGTN 官方英文直播页，国际新闻与专题节目。",
+      "tags": [
+        "央视",
+        "English",
+        "国际"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "org": "Al Jazeera",
+      "category": "news",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.aljazeera.com/live",
+      "desc": "半岛电视台英文频道官方直播页，中东与国际新闻见长。",
+      "tags": [
+        "English",
+        "国际",
+        "中东"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nhkworld",
+      "name": "NHK WORLD-JAPAN",
+      "org": "NHK",
+      "category": "news",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+      "desc": "日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。",
+      "tags": [
+        "English",
+        "日本",
+        "亚洲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "skynews",
+      "name": "Sky News",
+      "org": "Sky",
+      "category": "news",
+      "region": "全球",
+      "language": "English",
+      "url": "https://news.sky.com/watch-live",
+      "desc": "英国 Sky News 官方直播页，突发新闻与英欧资讯。",
+      "tags": [
+        "English",
+        "英国",
+        "突发"
+      ],
+      "verified": true
+    },
+    {
+      "id": "euronews",
+      "name": "Euronews Live",
+      "org": "Euronews",
+      "category": "news",
+      "region": "欧洲/全球",
+      "language": "English",
+      "url": "https://www.euronews.com/live",
+      "desc": "欧洲新闻台官方直播，多语种欧洲与国际新闻。",
+      "tags": [
+        "English",
+        "欧洲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cbsnews",
+      "name": "CBS News Live",
+      "org": "CBS News",
+      "category": "news",
+      "region": "美国/全球",
+      "language": "English",
+      "url": "https://www.cbsnews.com/live/",
+      "desc": "CBS News 官方直播频道，美国与全球新闻直播。",
+      "tags": [
+        "English",
+        "美国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nbcnews",
+      "name": "NBC News NOW",
+      "org": "NBC News",
+      "category": "news",
+      "region": "美国/全球",
+      "language": "English",
+      "url": "https://www.nbcnews.com/now",
+      "desc": "NBC News 官方流媒体直播，滚动新闻与深度报道。",
+      "tags": [
+        "English",
+        "美国"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cna",
+      "name": "CNA Live",
+      "org": "Channel NewsAsia",
+      "category": "news",
+      "region": "亚洲/全球",
+      "language": "English",
+      "url": "https://www.channelnewsasia.com/watch",
+      "desc": "新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。",
+      "tags": [
+        "English",
+        "东南亚"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cbc",
+      "name": "CBC News Live",
+      "org": "CBC",
+      "category": "news",
+      "region": "加拿大/全球",
+      "language": "English",
+      "url": "https://www.cbc.ca/player/live",
+      "desc": "加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。",
+      "tags": [
+        "English",
+        "加拿大"
+      ],
+      "verified": true
+    },
+    {
+      "id": "globalnews",
+      "name": "Global News Live",
+      "org": "Global News",
+      "category": "news",
+      "region": "加拿大/全球",
+      "language": "English",
+      "url": "https://globalnews.ca/live/",
+      "desc": "加拿大 Global News 官方直播页，新闻与公共事务。",
+      "tags": [
+        "English",
+        "加拿大"
+      ],
+      "verified": true
+    },
+    {
+      "id": "abcaus",
+      "name": "ABC News Australia",
+      "org": "Australian Broadcasting Corporation",
+      "category": "news",
+      "region": "澳大利亚/全球",
+      "language": "English",
+      "url": "https://www.abc.net.au/news/newschannel/",
+      "desc": "澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。",
+      "tags": [
+        "English",
+        "澳大利亚"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv5",
+      "name": "CCTV-5 体育",
+      "org": "中央广播电视总台",
+      "category": "sports",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv5/",
+      "desc": "央视体育频道官方直播页，重点赛事与体育新闻。",
+      "tags": [
+        "央视",
+        "体育"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv5plus",
+      "name": "CCTV-5+ 体育赛事",
+      "org": "中央广播电视总台",
+      "category": "sports",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv5plus/",
+      "desc": "央视体育赛事频道官方直播页，补充赛事直播。",
+      "tags": [
+        "央视",
+        "体育",
+        "赛事"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2 财经",
+      "org": "中央广播电视总台",
+      "category": "finance",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv2/",
+      "desc": "央视财经频道官方直播页，财经新闻与市场观察。",
+      "tags": [
+        "央视",
+        "财经"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC Live",
+      "org": "CNBC",
+      "category": "finance",
+      "region": "美国/全球",
+      "language": "English",
+      "url": "https://www.cnbc.com/live-tv/",
+      "desc": "CNBC 官方财经直播，美股与全球市场实时评论。",
+      "tags": [
+        "English",
+        "财经",
+        "美股"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nasa",
+      "name": "NASA Live",
+      "org": "NASA",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.nasa.gov/live/",
+      "desc": "NASA 官方直播入口，发射任务、太空行走与新闻发布会。",
+      "tags": [
+        "English",
+        "航天",
+        "NASA"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nasaplus",
+      "name": "NASA+",
+      "org": "NASA",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://plus.nasa.gov/",
+      "desc": "NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。",
+      "tags": [
+        "English",
+        "航天",
+        "点播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "esa",
+      "name": "ESA Web TV",
+      "org": "European Space Agency",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
+      "desc": "欧洲空间局官方网络电视，发射任务与科学节目。",
+      "tags": [
+        "English",
+        "航天",
+        "欧洲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "explore",
+      "name": "explore.org Live Cams",
+      "org": "Explore.org",
+      "category": "nature",
+      "region": "全球",
+      "language": "English",
+      "url": "https://explore.org/livecams",
+      "desc": "自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。",
+      "tags": [
+        "English",
+        "慢直播",
+        "动物"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mbari",
+      "name": "Monterey Bay Aquarium Live Cams",
+      "org": "Monterey Bay Aquarium",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.montereybayaquarium.org/animals/live-cams",
+      "desc": "蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。",
+      "tags": [
+        "English",
+        "海洋",
+        "慢直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "si-zoo",
+      "name": "Smithsonian National Zoo Webcams",
+      "org": "Smithsonian's National Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://nationalzoo.si.edu/webcams",
+      "desc": "美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。",
+      "tags": [
+        "English",
+        "动物",
+        "慢直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "org": "中央广播电视总台",
+      "category": "culture",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv11/",
+      "desc": "央视戏曲频道官方直播页，京剧、越剧等戏曲节目。",
+      "tags": [
+        "央视",
+        "戏曲",
+        "文化"
+      ],
+      "verified": true
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15 音乐",
+      "org": "中央广播电视总台",
+      "category": "culture",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv15/",
+      "desc": "央视音乐频道官方直播页，音乐节目与演出。",
+      "tags": [
+        "央视",
+        "音乐",
+        "文化"
+      ],
+      "verified": true
+    }
+  ]
+}
