@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "全球直播导航",
-    "updatedAt": "2026-12-17",
-    "note": "本站不托管、不转播任何直播流，只提供官方公开直播入口的导航。所有频道均跳转至官方页面观看；部分频道可能受地区版权、网络环境或官方页面调整影响，如无法播放请以官方页面提示为准。",
+    "updatedAt": "2026-12-18",
+    "note": "本站只导航各机构官方公开直播页，不托管、不盗链直播流；入口可能因机构排期或地区限制变化，失效时请以官方页面为准。",
     "verifiedAt": "2026-12-17",
     "verificationMethod": "对官方入口做 HTTP HEAD/GET 可达性核验（200 视为可达），并人工核对频道名称与官方域名。",
-    "total": 27
+    "total": 45
   },
   "categories": [
     {
@@ -470,6 +470,294 @@
         "央视",
         "音乐",
         "文化"
+      ],
+      "verified": true
+    },
+    {
+      "id": "france24",
+      "name": "France 24 English",
+      "org": "France Médias Monde",
+      "category": "news",
+      "region": "法国",
+      "language": "English",
+      "url": "https://www.france24.com/en/live",
+      "desc": "法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。",
+      "tags": [
+        "国际",
+        "新闻",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dwnews",
+      "name": "DW News",
+      "org": "Deutsche Welle",
+      "category": "news",
+      "region": "德国",
+      "language": "English",
+      "url": "https://www.dw.com/en/live-tv/s-100825",
+      "desc": "德国之声英语新闻官方直播入口。",
+      "tags": [
+        "国际",
+        "新闻",
+        "欧洲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "abclive",
+      "name": "ABC News Live",
+      "org": "ABC News",
+      "category": "news",
+      "region": "美国",
+      "language": "English",
+      "url": "https://abcnews.go.com/Live",
+      "desc": "美国 ABC News 官方 24 小时直播流页面。",
+      "tags": [
+        "美国",
+        "新闻",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "wion",
+      "name": "WION Live",
+      "org": "WION",
+      "category": "news",
+      "region": "印度",
+      "language": "English",
+      "url": "https://www.wionews.com/live-tv",
+      "desc": "印度 WION 英语国际新闻官方直播页。",
+      "tags": [
+        "印度",
+        "国际",
+        "新闻"
+      ],
+      "verified": true
+    },
+    {
+      "id": "trtworld",
+      "name": "TRT World Live",
+      "org": "TRT",
+      "category": "news",
+      "region": "土耳其",
+      "language": "English",
+      "url": "https://www.trtworld.com/live",
+      "desc": "土耳其 TRT World 英语国际新闻官方直播入口。",
+      "tags": [
+        "国际",
+        "新闻",
+        "中东"
+      ],
+      "verified": true
+    },
+    {
+      "id": "arirang",
+      "name": "Arirang TV",
+      "org": "Arirang",
+      "category": "news",
+      "region": "韩国",
+      "language": "English",
+      "url": "https://www.arirang.com/live",
+      "desc": "韩国阿里郎国际电视台官方直播页。",
+      "tags": [
+        "韩国",
+        "国际",
+        "文化"
+      ],
+      "verified": true
+    },
+    {
+      "id": "fifaplus",
+      "name": "FIFA+",
+      "org": "FIFA",
+      "category": "sports",
+      "region": "国际",
+      "language": "多语言",
+      "url": "https://www.fifa.com/en/fifa-plus",
+      "desc": "国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。",
+      "tags": [
+        "足球",
+        "赛事",
+        "集锦"
+      ],
+      "verified": true
+    },
+    {
+      "id": "redbulltv",
+      "name": "Red Bull TV",
+      "org": "Red Bull",
+      "category": "sports",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.redbull.com/int-en/tv/",
+      "desc": "Red Bull TV 官方免费极限运动与音乐直播入口。",
+      "tags": [
+        "极限运动",
+        "音乐",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "bloomberglive",
+      "name": "Bloomberg Television Live",
+      "org": "Bloomberg",
+      "category": "finance",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.bloomberg.com/live",
+      "desc": "彭博电视官方直播页，市场与财经节目。",
+      "tags": [
+        "财经",
+        "市场",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "yahoofinance",
+      "name": "Yahoo Finance Live",
+      "org": "Yahoo Finance",
+      "category": "finance",
+      "region": "美国",
+      "language": "English",
+      "url": "https://finance.yahoo.com/live/",
+      "desc": "Yahoo Finance 官方市场直播与节目入口。",
+      "tags": [
+        "财经",
+        "美股",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX Launch Webcast",
+      "org": "SpaceX",
+      "category": "tech",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.spacex.com/launches/",
+      "desc": "SpaceX 官方发射任务页面，直播入口以任务页为准。",
+      "tags": [
+        "航天",
+        "火箭",
+        "发射"
+      ],
+      "verified": true
+    },
+    {
+      "id": "blueorigin",
+      "name": "Blue Origin Live",
+      "org": "Blue Origin",
+      "category": "tech",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.blueorigin.com/",
+      "desc": "Blue Origin 官方任务与直播入口，含发射与试飞。",
+      "tags": [
+        "航天",
+        "火箭",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rocketlab",
+      "name": "Rocket Lab Live",
+      "org": "Rocket Lab",
+      "category": "tech",
+      "region": "新西兰",
+      "language": "English",
+      "url": "https://www.rocketlabusa.com/live-stream/",
+      "desc": "Rocket Lab 官方发射直播页。",
+      "tags": [
+        "航天",
+        "火箭",
+        "新西兰"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sdzoocams",
+      "name": "San Diego Zoo Live Cams",
+      "org": "San Diego Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://zoo.sandiegozoo.org/live-cams",
+      "desc": "圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "houstonzoo",
+      "name": "Houston Zoo Webcams",
+      "org": "Houston Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.houstonzoo.org/explore/webcams/",
+      "desc": "休斯敦动物园官方摄像头，含长颈鹿与大象展区。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "katmai",
+      "name": "Katmai Brown Bear Cams",
+      "org": "explore.org",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
+      "desc": "explore.org 卡特迈棕熊吃鲑鱼慢直播入口。",
+      "tags": [
+        "棕熊",
+        "慢直播",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "boilerroom",
+      "name": "Boiler Room",
+      "org": "Boiler Room",
+      "category": "culture",
+      "region": "英国",
+      "language": "English",
+      "url": "https://boilerroom.tv/",
+      "desc": "Boiler Room 官方音乐现场与 DJ 演出平台。",
+      "tags": [
+        "音乐",
+        "现场",
+        "DJ"
+      ],
+      "verified": true
+    },
+    {
+      "id": "radiofrance",
+      "name": "Radio France Live",
+      "org": "Radio France",
+      "category": "culture",
+      "region": "法国",
+      "language": "Français",
+      "url": "https://www.radiofrance.fr/",
+      "desc": "法国广播电台官方直播与点播入口，含音乐与文化频道。",
+      "tags": [
+        "广播",
+        "音乐",
+        "法国"
       ],
       "verified": true
     }

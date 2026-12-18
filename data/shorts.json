@@ -1,24 +1,31 @@
 {
   "meta": {
     "title": "热播短剧推荐",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "sourceName": "红果短剧官网公开榜单与分类页",
     "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
-    "note": "本站不托管、不播放任何短剧，只整理官方公开榜单与分类信息，所有观看均跳转至官方来源。封面图链接自官方页面，版权归权利人所有；热度、评分等数据为抓取当日官方页面展示值。",
+    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；封面图链接自官方页面，版权归权利人所有。",
     "license": "榜单事实与链接可自由引用；封面图与剧集内容版权归原平台及权利人。",
-    "total": 50,
+    "total": 80,
     "categoryCounts": {
-      "fantasy": 7,
-      "xuanhuan": 5,
-      "guzhuang": 6,
-      "romance": 6,
-      "growth": 5,
-      "family": 5,
+      "fantasy": 19,
+      "xuanhuan": 8,
+      "guzhuang": 8,
+      "romance": 10,
+      "growth": 7,
+      "family": 10,
       "era": 4,
-      "career": 4,
+      "career": 5,
       "action": 4,
-      "sweet": 4
-    }
+      "sweet": 5
+    },
+    "sourceUrls": [
+      "https://hongguoduanju.com/rank/hot-drama",
+      "https://hongguoduanju.com/category/comic-drama",
+      "https://hongguoduanju.com/category/real-drama",
+      "https://hongguoduanju.com/category/ai-drama"
+    ],
+    "sourceCount": 4
   },
   "categories": [
     {
@@ -27,7 +34,7 @@
       "symbol": "✦",
       "color": "#8B6CFF",
       "desc": "副本、规则怪谈、异能脑洞与高能生存，适合想看“设定新鲜、反转密集”的观众。",
-      "count": 7
+      "count": 19
     },
     {
       "id": "xuanhuan",
@@ -35,7 +42,7 @@
       "symbol": "⚔",
       "color": "#FF6B4A",
       "desc": "修仙、法宝、宗门与逆袭成长，爽点清晰、世界观大。",
-      "count": 5
+      "count": 8
     },
     {
       "id": "guzhuang",
@@ -43,7 +50,7 @@
       "symbol": "♛",
       "color": "#D89B3C",
       "desc": "朝堂博弈、古风传奇与身份反转，适合爱看谋略线的观众。",
-      "count": 6
+      "count": 8
     },
     {
       "id": "romance",
@@ -51,7 +58,7 @@
       "symbol": "♥",
       "color": "#FF8FB8",
       "desc": "闪婚、先婚后爱、重逢与古风爱情，主打情绪拉扯与高糖陪伴。",
-      "count": 6
+      "count": 10
     },
     {
       "id": "growth",
@@ -59,7 +66,7 @@
       "symbol": "✿",
       "color": "#36C98E",
       "desc": "女主自我救赎、事业翻盘与人生重启，看她们如何把牌重新打好。",
-      "count": 5
+      "count": 7
     },
     {
       "id": "family",
@@ -67,7 +74,7 @@
       "symbol": "⌂",
       "color": "#4FA8FF",
       "desc": "亲情、萌娃、婆媳与家常烟火气，轻松下饭也容易共情。",
-      "count": 5
+      "count": 10
     },
     {
       "id": "era",
@@ -83,7 +90,7 @@
       "symbol": "↗",
       "color": "#258B82",
       "desc": "职场反击、创业翻身与小人物做大做强，节奏明快。",
-      "count": 4
+      "count": 5
     },
     {
       "id": "action",
@@ -99,7 +106,7 @@
       "symbol": "☺",
       "color": "#FF9F43",
       "desc": "萌宝助攻、穿书甜宠与高糖日常，适合放松心情。",
-      "count": 4
+      "count": 5
     }
   ],
   "items": [
@@ -125,7 +132,17 @@
       "synopsis": "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717682679008742424"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717682679008742424",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7717656028162051134",
@@ -149,7 +166,17 @@
       "synopsis": "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717656028162051134"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717656028162051134",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7718390600701070398",
@@ -171,7 +198,17 @@
       "synopsis": "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7718390600701070398"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7718390600701070398",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7711686067681758270",
@@ -195,7 +232,17 @@
       "synopsis": "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁难，意外卷入魏国皇室叛乱，搅动多方势力博弈。伴随黑塔、幽冥犬两大助力登场，秦关的身世与师父留下的秘密逐",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711686067681758270"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711686067681758270",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7715133848593386521",
@@ -219,7 +266,17 @@
       "synopsis": "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在你爹书房放一封通敌信。两人结盟演戏，他以疯为盾，收谋士谢无咎、聚母妃旧部，戴上银面在雁门关大破北狄，",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715133848593386521"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715133848593386521",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716027118269778969",
@@ -243,7 +300,17 @@
       "synopsis": "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚也逐渐放下偏见，学会尊重、理解与担当。从陌生疏离到真诚相伴，两人在磨合中共同成长，明白婚姻需要平等沟通",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716027118269778969"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716027118269778969",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714345386122431512",
@@ -267,7 +334,17 @@
       "synopsis": "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔韫不仅和祁王相爱，最终成了摄政王妃。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714345386122431512"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714345386122431512",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7717114600717569048",
@@ -291,7 +368,17 @@
       "synopsis": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717114600717569048"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717114600717569048",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7718297401026432062",
@@ -313,7 +400,17 @@
       "synopsis": "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7718297401026432062"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7718297401026432062",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7703596559572667454",
@@ -337,7 +434,17 @@
       "synopsis": "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想长生，只想当地主娶媳妇。可仙道一入深似海，山贼追他，骗子坑他，人人都当他好欺负。直到有一天，整个修仙界才发现，这个只想种地的凡人，手里的葫芦比谁都硬。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7703596559572667454"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7703596559572667454",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716780478744759358",
@@ -361,7 +468,17 @@
       "synopsis": "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒斩龙阵与红莲业火鏖战不死不灭的魔吼族群，又遭华惊羽偷袭，死战后卷入无尽魔域。仙域中明月挺身抗衡华光圣主布下的截杀之局；魔域里叶秋收服魔灵、炼制神魔丹，于上古遗迹中走向魔神巅峰。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716780478744759358"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716780478744759358",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716102616635149374",
@@ -385,7 +502,17 @@
       "synopsis": "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额悬赏，派遣毒寡妇、黑蝎、蛇王三名潜入省城，妄图抓捕混血妖幼崽。他们放出毒虫夜袭，不料毒虫反倒沦为幼崽的夜宵。他们受挫后改换伪装，借港商捐赠医疗设备混入官方体系，计划借着体检暗中下",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716102616635149374"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716102616635149374",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7706374619741047832",
@@ -409,7 +536,17 @@
       "synopsis": "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇人，碾压所有天才，收萌宠，习医制毒震天下！萌兽们“世上所有想要靠近主人的兽都是绿茶兽！虽萌必诛！”五洲天才们“求你们别喊我天才了，不知道妖女专挑天才揍吗？我不是天才我不配！",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706374619741047832"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706374619741047832",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7717144511784176702",
@@ -433,7 +570,17 @@
       "synopsis": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方神念。第七辅神随即隔离虚空索要神蝶，贺平生被迫交换混天果、九品木剑与传送符；不料老曹竟留下与神帝密谈，神蝶原样归还，神帝还亲手打通回贺家的空间通道。老曹究竟是谁？",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717144511784176702"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717144511784176702",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714261511379618840",
@@ -457,7 +604,17 @@
       "synopsis": "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规整改，焊死围栏封停场地。失去车位的邻居叫苦不迭，王彪又锯开围栏，伙同小林私自收费敛财，到处惹出事端。之后徐晓莉将场地合法租给专业停车公司。王彪、小林因寻衅犯法得到",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714261511379618840"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714261511379618840",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714901876327599128",
@@ -481,7 +638,17 @@
       "synopsis": "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在陆家门外，听见门里那人说我不认这门亲。汤还烫手，她把手收了回来。大院还是那个大院，她只是不再往那扇门里走了。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714901876327599128"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714901876327599128",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7691182205371960345",
@@ -505,7 +672,17 @@
       "synopsis": "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康之耻将至，北宋将亡。从受尽白眼的赘婿起步，他凭千年历史记忆，算人心、破迷局、聚势力，在朝堂权谋的刀锋上游走，于暗处铸就抗金根基。身后是将士，身旁是从“不相宜”到生死相托的妻子相",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7691182205371960345"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7691182205371960345",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7712033187060255768",
@@ -529,7 +706,17 @@
       "synopsis": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712033187060255768"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712033187060255768",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7713964856067492926",
@@ -553,7 +740,17 @@
       "synopsis": "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。南栀得知堂嫂身体抱恙、妹妹满心愧疚，便随同兄妹赶往医院，一路理顺状况。她出手相助帮堂嫂渡过难关，众人方才知晓她身怀本事，她也由此察觉两家之间的福运纠葛暗藏隐情。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713964856067492926"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713964856067492926",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714661157558045720",
@@ -577,7 +774,17 @@
       "synopsis": "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了为什么在含章殿以及自己的身世。长孙皇后听说周易是孤儿，就认他当了外甥，还把自己老爹留下的玉佩送给了他，周易便开始大唐皇外甥的生活。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714661157558045720"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714661157558045720",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7719033944179493950",
@@ -595,12 +802,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 21,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话。而苏晚禾清醒果敢，从容应对。她陪着霍野打理废品，钻研修理旧物件，凭本事踏实营生，把日子过得蒸蒸日上。原本只是被动相伴的霍野，也在朝夕相处中，渐渐被聪慧坚韧的她打动，心生爱慕。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7719033944179493950"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7719033944179493950",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7709066952097926168",
@@ -618,12 +835,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 22,
       "cover": "https://p3-novel.byteimg.com/novel-pic/9455cac16ae918eb1a2cf24509fb5818~tplv-shrink:640:0.image",
       "synopsis": "江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改过自新，从一无所有开始，凭借系统助力和自身努力不断积累财富，改善生活。与此同时，他把更多心思放回家庭，努力弥补亲情、守护孩子、重建家庭关系。在时代机遇下，江浩一步步实现事业与人生的双重翻盘，也在柴米油盐的人间烟火里，走出一条属于自己的",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709066952097926168"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709066952097926168",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7710503618658454553",
@@ -641,12 +868,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 23,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对门邻居的身份，一次次强势闯入她的生活。她原以为这位毒舌老板只是一时兴起，可他在她受委屈时雷厉风行替她撑腰，在她受伤时放下身段细心照料。当温薏渐渐动心、却因身份差距不敢跨越雷池时，",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7710503618658454553"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7710503618658454553",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7715848793123458073",
@@ -664,12 +901,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 24,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却不知她已看清这场离婚背后的算计，准备把房子、钱和体面都握回自己手里。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715848793123458073"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715848793123458073",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7710529905368239166",
@@ -687,12 +934,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 25,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟奕辰竟用了秘书夏若彤的酒杯，沈知意暗生疑窦。又听闻小叔子孟奕伟透露，大哥此举另有隐情，一场商业暗局正悄然浮出水面。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7710529905368239166"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7710529905368239166",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7712731937495845913",
@@ -710,12 +967,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 26,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死北境，他身中奇毒命悬一线，意外携古墓得来的九层紫铜剑塔重生。剑塔自带时间流速，可炼化毒素、修炼绝世武学。人前他是弱不禁风的病少爷，人后已是少年武道宗师。遭遇退婚羞辱、朝堂构陷、各路刺客连环截杀，他步步隐忍。孤身奔赴危机四伏的北境，收拢",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712731937495845913"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712731937495845913",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7712876502823488536",
@@ -733,12 +1000,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 27,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出息，卷走他的十万彩礼，投奔情夫！林浮生一怒之下，追到城里，怒揍奸夫，拿回彩礼。同时，他发誓要做人上人，不要再被瞧不起！在这城里，他凭借自己的勇敢，胆识，很快就逆袭成功，并且迎娶了首富的女儿宁若雪。正所谓，王侯将相，宁有种乎！我林浮生注",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712876502823488536"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712876502823488536",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714194373080009752",
@@ -756,12 +1033,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 28,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第二的叫张浩然，“我最近不打架，只打刀枪炮。”近战法师刘海柱，他没想当大哥，却把排行榜上的打了一遍，全江城唯一一个不混江湖、却专治刀枪炮的人，他不做大哥，成了大侠。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714194373080009752"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714194373080009752",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7707978318166903833",
@@ -779,12 +1066,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 29,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲压机大幅提升产能。借弹药需求暴涨的行情，他做空弹壳垄断原材料、抄底配套物料赚取第一桶金，又意外考取中级机械师认证，注册第五拾荒队，收留少女阿鱼，将小作坊逐步正规化，在危机四伏的底",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7707978318166903833"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7707978318166903833",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714002574868761624",
@@ -802,12 +1099,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 30,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活命，她决定洗心革面、装乖卖怂，伺机跑路。可表面温润、实则偏执的贺珣将她步步紧逼、宠到极致，让她每次跑路都功亏一篑。谎言终有败露的一天，究竟是困局，还是真心救赎？",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714002574868761624"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714002574868761624",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7713949814647426073",
@@ -825,12 +1132,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 31,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化解危机，结识商户之女苏幕遮，两人患难相知。世人皆以为他要争夺储，可他只求游山玩水，不料父皇深知他才德足以担起江山，将天下托付于他！",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713949814647426073"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713949814647426073",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716508242787978264",
@@ -848,12 +1165,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 32,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716508242787978264"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716508242787978264",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7715039361833634878",
@@ -871,12 +1198,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 33,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁掀桌不干了！公司卸磨杀驴，她选择高调反击！而在她果断离场后，公司面对银行催账和风控系统暴雷，这才慌了！陆晚宁冷静收集证据，工作留痕，在公司给自己泼脏水时，选择拿起法律武器，让公司自食恶果！而她则选择自立门户，活出了自己最想要的大女主人",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715039361833634878"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715039361833634878",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714343577165253657",
@@ -894,12 +1231,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 34,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，“博取我关注的小手段罢了，她还怀着我的孩子”，直到他知道孩子流产，曾经高高在上的男人低下了头，但为时已晚，南初静静看着他，他们要怎么重新开始呢？那些过去，又该怎么抹去呢？",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714343577165253657"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714343577165253657",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7709043707021904921",
@@ -917,12 +1264,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 35,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿的选择，也见证女婿成长。高家为争夺集团合同，牵出回扣、劣质钢筋和检测造假。庆典上身份揭晓，父女却因隐瞒与考验产生裂痕。经历分离与坦诚沟通后",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709043707021904921"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709043707021904921",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716845865192672318",
@@ -940,12 +1297,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 36,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。本季她替三个孩子认回亲爹，把登门找事的一家一家顶回去；靠画图纸挣下装修钱，把两家院子一点点收拾出来。他生日那天她领了证，进门叫了爸妈，却始终没叫那声奶奶。可她心里还压着一件事——梦里的自己正躺在病床上，一天天瘦下去。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716845865192672318"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716845865192672318",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7704198280871152664",
@@ -963,12 +1330,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 37,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回工作，手撕重男轻女的二嫂、绿茶女知青与虚荣堂妹，全心守护极其护短的陆家人。在与全村最穷却最能打的糙汉薛彦的相处中，两人双向奔赴。薛彦为娶她拼命搞钱，陆佳佳也逐渐得知自己穿越与金手指的真相。最终，在一场“装瘸”的爆笑误会中，两人感情升温",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704198280871152664"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704198280871152664",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7716492785905306686",
@@ -986,12 +1363,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 38,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明事理的公婆当成了心尖宠，还处处替她家人撑腰。看在公婆的面子上，杨巧本想着跟无爱的丈夫相敬如宾，照顾他一辈子，可谁知那位原本冷漠的阴郁的英雄却突然性情大变，将她宠上了天。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716492785905306686"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716492785905306686",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7706077062456413209",
@@ -1009,12 +1396,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 39,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家；一本复式账救活亏空的天香阁，一瓶香水打进汴京贵女圈，一张香券积累初期资本，也把冷眼旁观的嫡女韩相宜熬成了同谋。他以金人南下与康王赵构立赌，赌赢了。宣和七年十一月，宋兵望风而溃，官家还在圜丘祭天，边报压在坛下；只有他知道，十三个月后城",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706077062456413209"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706077062456413209",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7711953701363010622",
@@ -1032,12 +1429,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 40,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上“防卫过当”；面对张龙的拉拢，他分文不取，只要回父亲的房子。妹妹手术成功，多年前已故旧友，竟在街头撞见一张与他极其相似的脸。小店越做越大，却有人仗着背景处处刁难，查",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711953701363010622"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711953701363010622",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714542672223947801",
@@ -1055,12 +1462,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 41,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出了攒下的婚纱钱，全力托举李小雨。两个原本一无所有的人托着李小雨不断向上。六年后，小雨不负众望，考中全省状元，拿到了清北录取通知书，和四叔一",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714542672223947801"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714542672223947801",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7709512254240066584",
@@ -1078,12 +1495,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 42,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律心动了，准备把自己所有的资产都送给桑榆时，桑榆也攒够了28万8送到傅时律面前。傅时律慌了，抓紧她的手红了眼。“我傅时律的字典里没有离异，只有丧偶！”",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709512254240066584"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7709512254240066584",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7711923910102502425",
@@ -1101,12 +1528,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 43,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只想陪女儿陈珊珊平静生活。一次南洋旅行中，陈珊珊意外被卷入一场针对特殊血型的阴谋，失去音讯。为了救回女儿，沉寂多年的陈龙重新踏上战场，与昔日战友地狱熊一路追查线索，并结识调查员沈白鹭。随着金门会、地下医疗机构和天宫集团相继浮出水面，陈龙",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711923910102502425"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711923910102502425",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7713889777463856153",
@@ -1124,12 +1561,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 44,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮二孙女返校，治愈小孙女。她暗中取证追回财产房产，揭穿骗局，让恶人自食恶果，最终释怀，带三个孙女安稳生活。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713889777463856153"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713889777463856153",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714941179023871038",
@@ -1147,12 +1594,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 45,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出血缘家人的真心，当众揭开身份，惩治作恶对手。风波落定，他化解危机，兼顾生身亲情，最终成功返回东北，陪伴养育自己长大的养父。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714941179023871038"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714941179023871038",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7715003027941248025",
@@ -1170,12 +1627,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 46,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严重受损，暂别赛道，并借机住进许馥家中。朝夕相处间，年下直球的陈闻也逐渐打破许馥对亲密关系的防备，两人感情升温。面对听力障碍、职业危机及暗中操控的情感纠葛，两人相互扶持、共同成长。最终，许馥放下顾虑，勇敢接受爱情，陈闻也也在困境中重新找",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715003027941248025"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715003027941248025",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7706160633519033369",
@@ -1193,12 +1660,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 47,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去新加坡，勇敢表白，许向阳自认为时日无多，决定痛痛快快的和老板谈了一场恋爱。最后，发现了误诊的事实，豁然明白，人要有向死而生的勇气，一切的困难都能迎刃而解。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706160633519033369"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706160633519033369",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7714334117793369112",
@@ -1216,12 +1693,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 48,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎一同入梦，问他有何心愿。林澈正愁找不到工作，两人竟真给了他一份往来两界的差事。回乡帮堂妹脱困后，林澈在县城开起了解厄轩。开张当天，一名男子登门喊冤，却对自己拿走的金钗只字不提。他以为无人知情，林澈却看得清楚，失主就站在他身后。后来，小",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714334117793369112"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714334117793369112",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7712756416481610777",
@@ -1239,12 +1726,22 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 49,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董事长对她日渐生情，两个萌娃更是将她视若亲母。当霍家费尽心思攀附陆寒舟时，才发现曾被他们嫌弃的女人，竟成了高攀不起的陆太太，而沈南乔意外怀上双胎，也揭开了前夫引以为傲的血脉谎言。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712756416481610777"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712756416481610777",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
     },
     {
       "id": "7717219491817475096",
@@ -1262,12 +1759,1132 @@
       "score": "",
       "favorites": "",
       "likes": "",
-      "rank": null,
+      "rank": 50,
       "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
       "synopsis": "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红霞递来一碗热粥；冯姐看着她，像看着从前的自己。可山里的影子追得比想象中快——马德彪的脚步声，正在某条巷子的尽头响起。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717219491817475096"
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717219491817475096",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/real-drama"
+        }
+      ]
+    },
+    {
+      "id": "7697459724635098174",
+      "title": "全球终考第一季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "高能生存"
+      ],
+      "episodes": 784,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 51,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/dbbf3f5c335c38617bc15929b3c36e7f~tplv-shrink:640:0.image",
+      "synopsis": "神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭开古老仙门之谜，他们在一次次考验中突破自身极限。然而，看似独立的考试背后，却隐藏着千丝万缕的联系。随着系统全面升级，地球正式接入银河考试网络，一段属于全人类的未知篇章就此开启。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7697459724635098174",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Global Final Exam Season 1",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7715335778825423896",
+      "title": "天道余途：苍途问道6",
+      "category": "xuanhuan",
+      "categoryName": "玄幻仙侠",
+      "type": "AI短剧",
+      "tags": [
+        "玄幻",
+        "玄幻仙侠",
+        "势力纷争"
+      ],
+      "episodes": 650,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 52,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/5b9a49856bb7535111021f25878e5497~tplv-shrink:640:0.image",
+      "synopsis": "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为岳平峰寻得伪丹重凝之法。尚德秘境中，他连闯八关拜入逍遥仙宗，远赴中州磨炼丹、器、阵、傀儡诸道，最终补成完美金丹。再归东洲，他救下同门、击退李春风，并助十八名伪丹弟子重凝金丹；修至",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715335778825423896",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "The Dao’s Remaining Path: Asking the Way 6",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7715750212689480728",
+      "title": "大乾毒士，千古第三阳谋！十 二",
+      "category": "guzhuang",
+      "categoryName": "古装权谋",
+      "type": "AI短剧",
+      "tags": [
+        "古装",
+        "古装传奇",
+        "朝堂谋略"
+      ],
+      "episodes": 370,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 53,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/14f83be75960609611693f1fd7ed209e~tplv-shrink:640:0.image",
+      "synopsis": "大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、齐三国联手设下毒计，以倾国代价重金邀他出仕，当众羞辱武曌与大乾，匈奴也趁机犯边挑衅。王骁赴庄传信，高阳震怒，当即定下连环毒计，借王骁之手回长安献策。御书房内王骁当众献计惊艳满朝，武曌一眼看穿计策出自高阳，心底波澜翻涌。后高阳创造蜂窝煤",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715750212689480728",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Grand Qian Poison Strategist: The Third Great Plan 12",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7698294694886788121",
+      "title": "和离后我带女儿横扫魔域",
+      "category": "xuanhuan",
+      "categoryName": "玄幻仙侠",
+      "type": "AI短剧",
+      "tags": [
+        "玄幻",
+        "玄幻仙侠",
+        "系统"
+      ],
+      "episodes": 1000,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 54,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/c37eb63db868db08eb95e0d8bacd0129~tplv-shrink:640:0.image",
+      "synopsis": "陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次人生转折，让他带着两个女儿重返魔域，也由此开启一段轻松热闹的新旅程。表面低调随和的他，实际拥有深不可测的实力与丰厚底蕴。面对女儿修行、亲友来访和各方奇遇，他总能从容化解难题，把珍贵功法、神兵与机缘送到家人身边。一路上，父女温情、亲友笑",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7698294694886788121",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "After Divorce, My Daughter and I Sweep the Demon Realm",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7715787143934643262",
+      "title": "变废为宝，我的能力是清洗万物",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "反转",
+        "奇幻脑洞",
+        "命运翻盘"
+      ],
+      "episodes": 215,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 55,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/4a6d0d1e1198df2d813978382cd29361~tplv-shrink:640:0.image",
+      "synopsis": "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧鞋旧包到家电、汽车，他不断拓展生意，结识伙伴，打造自己的事业。面对昔日仇人的算计，林峰以诚信、实力和智慧守住成果，把平凡日子过成蒸蒸日上的新人生。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7715787143934643262",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Turning Waste to Treasure: I Can Clean Anything",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7717711678774709310",
+      "title": "天物觉醒：我能刻印一切魔法",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "时空穿梭"
+      ],
+      "episodes": 1000,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 56,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/7c52d1329908eca3cc76730a380e0fe9~tplv-shrink:640:0.image",
+      "synopsis": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考验中收获成长与珍贵情谊。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717711678774709310",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Awakened Relic: I Can Engrave Every Spell",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7716492726895660094",
+      "title": "从零开始的BOSS生活第二季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "时空穿梭"
+      ],
+      "episodes": 288,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 57,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/31ae1e65a257c1b164d9e2816e18e469~tplv-shrink:640:0.image",
+      "synopsis": "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。可这一次，她玩脱了，跟四星副本BOSS大战后，再睁眼，她成了BOSS。没有系统面板，没有队友，只有一艘破败的帆船和一部不断弹出消息的手机。租赁副本、匹配玩家、设计规则，从被轻视的",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716492726895660094",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Boss Life from Scratch Season 2",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7711747072818416665",
+      "title": "废土黑作坊：从造一级弹开始第二季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "能源危机"
+      ],
+      "episodes": 171,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 58,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/ffa8ac31261de899f02ca171a34d8ed4~tplv-shrink:640:0.image",
+      "synopsis": "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过滤芯等珍稀零件。返程后工坊遭铁脊兽突袭、方舟全面断水，他自制海水过滤器渡过危机。解封后苏默修复打捞器拓展生意工坊生意火爆。陈老四送来一条大头鲵作为谢礼，苏默剖鱼时",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711747072818416665",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Wasteland Backyard Workshop: Starting with Tier-1 Ammo Season 2",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7718287829192690750",
+      "title": "末世度假酒店第三季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "末世灾难"
+      ],
+      "episodes": 147,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 59,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/46d93ccac17609439c35653940659480~tplv-shrink:640:0.image",
+      "synopsis": "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀有物资换取了旅店里的热饭。随后她的同伴也赶来，众人发现，暴徒始终徘徊在旅店门外。旅店迎来第一批客人，而夏言守护这片小小家园的秘密，也随之逐渐揭开。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7718287829192690750",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Post-Apocalyptic Resort Hotel Season 3",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7714630826830351422",
+      "title": "惊悚游戏：我只是身家有点厚·2",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "奇幻",
+        "奇幻脑洞",
+        "诡秘冒险"
+      ],
+      "episodes": 200,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 60,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/4f30e33cbabf2bd849329f589aaede7a~tplv-shrink:640:0.image",
+      "synopsis": "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临，无数入局者困于秘境，依循规则艰难求生。苏辰另寻出路，以智谋破局，一边积攒力量，一边寻找失踪的妹妹。异象四起、险境不断，他迎难而上，逐步揭开诡市背后深藏的秘密。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714630826830351422",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Horror Game: My Wealth Is a Bit Thick 2",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7714355432025754648",
+      "title": "擦干眼泪，我们陪乐乐慢慢长大",
+      "category": "romance",
+      "categoryName": "情感恋爱",
+      "type": "AI短剧",
+      "tags": [
+        "爱情",
+        "都市爱情",
+        "日久生情"
+      ],
+      "episodes": 78,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 61,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/9e1e402c2cacf73bc408a34f1a325402~tplv-shrink:640:0.image",
+      "synopsis": "《擦干眼泪，我们陪乐乐慢慢长大》高清在线观看，领衔主演:邓昕玥,张北淅,黄褚幸沅（小沅宝）,王洁,谭坦,叶又铭,檬檬,易韵晞,剧情:苏桐婚礼当天，警察突至，记恨多年的姐姐车祸离世，留下患白血病的五岁侄女乐乐。她本不愿收养，却心软留下孩子，当场揭穿未婚夫出轨、果断退婚。她不知道，回国寻侄的霍凛舟，身份远比想象更惊人。为筹",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714355432025754648",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Dry Your Tears, We’ll Grow Up with Lele",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7706535329108347929",
+      "title": "逐鸾",
+      "category": "guzhuang",
+      "categoryName": "古装权谋",
+      "type": "AI短剧",
+      "tags": [
+        "古装",
+        "朝堂谋略",
+        "奇幻脑洞"
+      ],
+      "episodes": 72,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 62,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/1a825e339024daf6597d64baa694f614~tplv-shrink:640:0.image",
+      "synopsis": "《逐鸾》高清在线观看，领衔主演:李若洵,叶鑫鑫（六金）,朱墨宸,陈辞,钟世岩,张景纶,周靖翔,胡宸祎,剧情:昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉舟、亲弟太子林烨和楚音音联手背叛，江山易主。她不愿再做被命运摆布的白月光，决心与驸马和离，收回旧势力，舍弃太子。表面与她针锋相对的禁军指挥使",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706535329108347929",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Chasing the Luan",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7717145787175554072",
+      "title": "嫁沉睡秦王，嫡小姐整顿侯府",
+      "category": "romance",
+      "categoryName": "情感恋爱",
+      "type": "AI短剧",
+      "tags": [
+        "爱情",
+        "古风爱情",
+        "先婚后爱"
+      ],
+      "episodes": 89,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 63,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/76a5afa3adf37781c3e763ed97e3ad09~tplv-shrink:640:0.image",
+      "synopsis": "《嫁沉睡秦王，嫡小姐整顿侯府》高清在线观看，领衔主演:陆元,靳旺,小冰,张汘钰,雨墨,陈羽宸,晟铭,蒙檬,剧情:侯府嫡女陆笙笙惨遭未婚夫背叛，不愿委身为妾的她，主动放弃婚约。借着太后许诺的恩典，她抓住机遇求嫁昏迷不醒的秦王李承暻，以冲喜王妃的身份逃离压抑的娘家。嫁入秦王府后，她不但要应对侯府不断的算计，还要磨合与小世子",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717145787175554072",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Married to the Sleeping Qin King: The Heiress Sets the House in Order",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7704577081954274328",
+      "title": "蜜梨传3",
+      "category": "romance",
+      "categoryName": "情感恋爱",
+      "type": "AI短剧",
+      "tags": [
+        "爱情",
+        "古风爱情",
+        "正反交锋"
+      ],
+      "episodes": 71,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 64,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/afa1446f05417de6a09324988a56dd2a~tplv-shrink:640:0.image",
+      "synopsis": "《蜜梨传3》高清在线观看，领衔主演:陈杨婷丹,代高政,戴翎玥（戴戴）,梅凌甄,真希,大勋,曹楠,李珈童,剧情:黛蜜梨被未婚夫退婚，还被他逼着做妾，走投无路之下参加镇北王选妃。萧戡身中奇毒、双腿残疾，自责连累百姓，甚至想提剑自尽。黛蜜梨以命挡剑，救下他后，告诉他百姓需要他，她也需要他。后来，萧戡选她为妃。婚后，黛蜜梨一点",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704577081954274328",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "The Honey Pear Chronicle 3",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7717169493528562750",
+      "title": "后妈养出来的省状元",
+      "category": "family",
+      "categoryName": "家庭温情",
+      "type": "AI短剧",
+      "tags": [
+        "家庭",
+        "家庭温情",
+        "困境突破"
+      ],
+      "episodes": 80,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 65,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/164c1a4b8790012b98ce88f97fd4b2ff~tplv-shrink:640:0.image",
+      "synopsis": "《后妈养出来的省状元》高清在线观看，领衔主演:陈墁柯,李明明,刘月涛,吴蔓林,许嘉袁,剧情:方余五岁时父母分开，此后跟着父亲生活。后妈张秀梅心疼这孩子，把他当亲生的养，吃穿起居都照顾得上心。方余念书也刻苦，成绩一直不错；长大后自己创业，把日子一点点过了起来，也让张秀梅过上了安稳舒坦的生活。母亲林芳听说他有了出息，便找上",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717169493528562750",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "The Top Scorer Raised by Her Stepmother",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7704504409945803801",
+      "title": "姐姐求我带孩子，姐夫要我交伙食费",
+      "category": "growth",
+      "categoryName": "女性成长",
+      "type": "AI短剧",
+      "tags": [
+        "成长",
+        "女性成长",
+        "正反交锋"
+      ],
+      "episodes": 84,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 66,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/c33785f82f84b0cd29ccd2049788b7cb~tplv-shrink:640:0.image",
+      "synopsis": "《姐姐求我带孩子，姐夫要我交伙食费》高清在线观看，领衔主演:秋月,天赐,恩灿,高胜贤,王园鑫,拓米苏,石头,张锦华,剧情:乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐不仅偏袒，还把沈禾当成免费保姆。沈禾心寒之下放弃用500万拆迁款帮扶姐姐的念头，并当场转账结清三千元食宿费，反要求姐夫一家结算保姆劳务费，以此划",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704504409945803801",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/real-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "My Sister Asks Me to Babysit, My Brother-in-Law Wants Board Money",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7716397252754820158",
+      "title": "小满下乡之顽郎亦不负流年第六季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "年代",
+        "年代亲情",
+        "奇幻脑洞"
+      ],
+      "episodes": 121,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 67,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/fedece07e0595bf0a88c53e03c586ecc~tplv-shrink:640:0.image",
+      "synopsis": "上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵挂；大姐郑大霞在京市打拼，克服难题开起包子铺。马小满的太奶奶田桂兰进山求平安时被困深山，马小满瞒着待产的妻子，带着能感知山林的碗碗，冒险进山寻人，也收获了岳父的认可。历经波折，田桂兰平安获救。最后郑小霞顺利生下儿子槐槐，阖家齐聚四合院",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7716397252754820158",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Xiaoman Goes to the Countryside: The Wild Boy Lives Up to the Years Season 6",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7717175195319929918",
+      "title": "减肥系男神，减一斤一份惊喜第四季",
+      "category": "romance",
+      "categoryName": "情感恋爱",
+      "type": "AI短剧",
+      "tags": [
+        "都市",
+        "人生转折",
+        "经营奋斗"
+      ],
+      "episodes": 102,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 68,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/a22034fff9a0c17b4b718b6f71e8d0c5~tplv-shrink:640:0.image",
+      "synopsis": "大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，解锁惊喜！”李航咬着牙迈开脚管住嘴，一点点蜕变。和室友徐浩东、石晓、乔川，四个年轻人凑在一起，完成航天生物的创立，但追梦不停，热血故事还在继续。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717175195319929918",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Diet God: One Pound Lost, One Surprise Season 4",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7712784076955978777",
+      "title": "七零靠山屯，猎户风雪救下知青",
+      "category": "xuanhuan",
+      "categoryName": "玄幻仙侠",
+      "type": "AI短剧",
+      "tags": [
+        "爱情",
+        "年代爱情",
+        "系统"
+      ],
+      "episodes": 138,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 69,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/1adad0f6b60ee8eee9c3dec260187669~tplv-shrink:640:0.image",
+      "synopsis": "重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，两人渐生情愫。陈山不仅张罗自己和红梅的婚事，还撮合父亲陈大根与赵桂兰，父子同日领证，成屯里一段佳话。他进山猎飞龙、抓獾子、捕野猪，用獾子油疗伤，靠猎物换物资；狼群报复袭扰屯里羊圈，他带队下狼夹、对抗狼群。之后陈山成为林场护林员，一边巡",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712784076955978777",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "1970s Backing-Town: The Hunter Saves the Educated Youth",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7713551972216884286",
+      "title": "七零满仓过寒冬，我在林场狂炫肉",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "AI短剧",
+      "tags": [
+        "年代",
+        "年代爱情",
+        "奇幻脑洞"
+      ],
+      "episodes": 163,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 70,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/5ec012c700d6d3446812644aef8fb3c4~tplv-shrink:640:0.image",
+      "synopsis": "林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天哭着喊着想回城。林晚眼里的林场，满山山珍，遍地野味，简直是个不用插电的天然大冰箱，赚工分，争先进，林晚摆摆手，不了不了，我只想关起门来苟着过冬。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7713551972216884286",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "1970s Full Barn in Winter: I Feast at the Forestry Farm",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7712060374287125566",
+      "title": "战总，您太太叫你回家吃饭",
+      "category": "sweet",
+      "categoryName": "甜宠萌宝",
+      "type": "AI短剧",
+      "tags": [
+        "爱情",
+        "都市爱情",
+        "闪婚"
+      ],
+      "episodes": 820,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 71,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/955f40136562c2a60eb4ccbeb71467a9~tplv-shrink:640:0.image",
+      "synopsis": "为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴，姐妹俩绝不妥协，凭智慧硬核反杀，活出女性独立锋芒！冷酷丈夫一路暗中护航，掐灭所有风雨。当真相层层剥开，海彤惊觉，这个同甘共苦的枕边人，竟是只手遮天的他！这场始于契约的闪婚，究竟是蓄谋已久的盛宠，还是终将错过的平行线？",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712060374287125566",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "CEO, Your Wife Says Come Home for Dinner",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7714722959281114136",
+      "title": "一年两箱油，你上什么高速啊",
+      "category": "family",
+      "categoryName": "家庭温情",
+      "type": "AI短剧",
+      "tags": [
+        "都市",
+        "都市日常",
+        "反套路主角"
+      ],
+      "episodes": 60,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 72,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/0cb367598e0d43a251e9597d808a2946~tplv-shrink:640:0.image",
+      "synopsis": "高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈实和张猛也出声提醒，苏晴却始终觉得，自己开得慢一点，后面的人等一等也无妨。直到驶入弯道，红车偏离车道，李军紧急避让，才避免了碰撞。交警处理室里，一段行车录像还原了这次险情，也给每一位驾驶者敲响警钟，方向盘握在自己手中，一念之间的选择，",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714722959281114136",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Two Tanks of Fuel a Year, Why Take the Highway",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7712747464637287448",
+      "title": "七零：西水有佳彦第三季",
+      "category": "family",
+      "categoryName": "家庭温情",
+      "type": "AI短剧",
+      "tags": [
+        "年代",
+        "年代亲情",
+        "年代爱情"
+      ],
+      "episodes": 321,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 73,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/babd33169d51a90a9411beb9b5276ee8~tplv-shrink:640:0.image",
+      "synopsis": "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回村守妻。儿子白团出生的那年，田金花死在关过儿子的黑屋里，陆母一句“明天分家”，把那一家推出了门。三年半后高考恢复，她考成全县第一，他留在村里带孩子——“两个人不能同时走”。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712747464637287448",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "1970s: Fair Yan by West Water Season 3",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7705824595416190014",
+      "title": "八零，我带妻女把日子过的红火",
+      "category": "career",
+      "categoryName": "职场逆袭",
+      "type": "AI短剧",
+      "tags": [
+        "反转",
+        "年 代创业",
+        "日久生情"
+      ],
+      "episodes": 313,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 74,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/11b7b90155d9931815a395489bf2d3d4~tplv-shrink:640:0.image",
+      "synopsis": "现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴、贫困和欺凌的陈芸母女，他决心改变原身的生活方式，承担家庭责任，并凭借现代见识从古董、药材等生意起步，逐渐走上经商致富之路。陈芸从恐惧防备到逐渐信任，两人在共同生活和创业中建立感情，最终带着女儿改善生活、在城市站稳脚跟。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7705824595416190014",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "1980s: I Make Life Prosper for My Wife and Daughter",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7712851756568284185",
+      "title": "半块玉",
+      "category": "family",
+      "categoryName": "家庭温情",
+      "type": "AI短剧",
+      "tags": [
+        "家庭",
+        "家庭伦理",
+        "错位人生"
+      ],
+      "episodes": 67,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 75,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/1819c4ac12edcfad78c504fe92a427e1~tplv-shrink:640:0.image",
+      "synopsis": "青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。五年前被陆家接回家的陆舟，身上也有半块玉。为了把事情弄明白，江渡带着一根缆绳、一碗面走进陆家。首航那天，“归舟号”缓缓离岸，他当众捧出白玉，一家人终于团聚。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712851756568284185",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Half a Piece of Jade",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7699513062054710296",
+      "title": "nova：新星",
+      "category": "growth",
+      "categoryName": "女性成长",
+      "type": "AI短剧",
+      "tags": [
+        "成长",
+        "女性成长",
+        "姐妹情"
+      ],
+      "episodes": 71,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 76,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/4ae231499a5e151b91e93be0a7e95c46~tplv-shrink:640:0.image",
+      "synopsis": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追真相，同时还要应付娱乐圈的明枪暗箭。随着真相一步步揭开，她才发现要做的事情还有更多。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7699513062054710296",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Nova: New Star",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7704199196974255128",
+      "title": "姐妹话事人：我的婆婆我罩着",
+      "category": "family",
+      "categoryName": "家庭温情",
+      "type": "AI短剧",
+      "tags": [
+        "家庭",
+        "家庭伦理",
+        "正反交 锋"
+      ],
+      "episodes": 463,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 77,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/04034f5b8345fa794710b9774a3b0d5f~tplv-shrink:640:0.image",
+      "synopsis": "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断，大姑儿子孟浩嫉妒赵明宇，暗中挑拨离间，经历彩礼纠纷、老家亲戚搅局等重重矛盾，周慧兰逐步觉醒，不再一味忍气吞声；赵明宇扛起小家责任，夫妻二人同心守护小家庭的幸福，坚守做人的底线。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704199196974255128",
+      "sourceType": "官方 AI 短剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/ai-drama-drama",
+      "sources": [
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        },
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        }
+      ],
+      "titleEn": "Sisters in Charge: I’ve Got My Mother-in-Law Covered",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7711301764292561944",
+      "title": "从欺骗神明开始第四季",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "漫剧",
+      "tags": [
+        "悬疑",
+        "奇幻脑洞",
+        "副本闯关"
+      ],
+      "episodes": 119,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 78,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/a9a723ac78880c3035e4fb169e3d3c43~tplv-shrink:640:0.image",
+      "synopsis": "第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借智慧化解真理公司的重重阻碍。返回后，林御获得新能力，与施蒂勒达成合作，也帮助付洛摆脱困境。随后，他以不同身份接触心理学会和秩序，继续探寻江城与论坛背后的秘密。新副本开启后，他在医院场景中结识“野猪”，又遇见熟人“知更”，新的探索就此展",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7711301764292561944",
+      "sourceType": "官方漫剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama",
+      "sources": [
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        },
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        }
+      ],
+      "titleEn": "Starting by Deceiving the Gods Season 4",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7704681967198948414",
+      "title": "轮回日漫剧版",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "漫剧",
+      "tags": [
+        "悬疑",
+        "悬疑推理",
+        "时空逆转"
+      ],
+      "episodes": 68,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 79,
+      "cover": "https://p6-novel.byteimg.com/novel-pic/2a9496db8c8111cfb93776774a1eeea1~tplv-shrink:640:0.image",
+      "synopsis": "2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场人证女总裁魏冰岚拒绝出面作证，死者卢月更是几个月前就开始散播苏铭骚扰的谣言，苏铭辩解明明是对方纠缠自己，却被警方反问，她用自己的命来陷害你不成？！深夜，苏铭在牢房中辗转反侧渐渐睡去，再次醒来时，苏铭震惊的发现自己竟然回到了8月8日清晨",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704681967198948414",
+      "sourceType": "官方漫剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama",
+      "sources": [
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        },
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        }
+      ],
+      "titleEn": "Reincarnation Days: Motion Comic Version",
+      "heatEn": "Category pick"
+    },
+    {
+      "id": "7712873662495329304",
+      "title": "我捞偏门十三年",
+      "category": "fantasy",
+      "categoryName": "奇幻脑洞",
+      "type": "漫剧",
+      "tags": [
+        "悬疑",
+        "悬疑推理",
+        "大男主"
+      ],
+      "episodes": 124,
+      "heat": "分类热播",
+      "score": "—",
+      "favorites": "—",
+      "likes": "—",
+      "rank": 80,
+      "cover": "https://p3-novel.byteimg.com/novel-pic/f9e34a388fb4bdd9ba76ae455e1868a4~tplv-shrink:640:0.image",
+      "synopsis": "十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意外让他背上不属于自己的天命。从乡村到市井，师兄弟二人辗转各处，遭遇一桩桩离奇事件，也见识了难测的人心。十三年捞偏门，有些事远比传闻背后更凶险。",
+      "source": "hongguo",
+      "sourceName": "红果短剧",
+      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7712873662495329304",
+      "sourceType": "官方漫剧分类页",
+      "secondarySourceUrl": "https://hongguoduanju.com/category/comic-drama",
+      "sources": [
+        {
+          "name": "红果短剧分类页",
+          "url": "https://hongguoduanju.com/category/comic-drama"
+        },
+        {
+          "name": "红果短剧热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama"
+        }
+      ],
+      "titleEn": "Thirteen Years in the Shadow Trade",
+      "heatEn": "Category pick"
     }
   ]
 }
