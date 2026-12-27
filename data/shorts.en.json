@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "title": "English short-drama platforms",
+    "updatedAt": "2026-12-27",
+    "verifiedAt": "2026-12-27",
+    "total": 8,
+    "note": "English-language directory of official international short-drama platforms. Platforms are listed alphabetically, not ranked; catalogue size, pricing, app availability and audio/subtitle tracks change frequently and are governed by each platform. Always confirm the audio/subtitle track on a title page before paying.",
+    "verificationMethod": "Each official website was opened with curl (following redirects, browser user agent) on 2026-12-27; all eight returned HTTP 200 and English-language pages. Supplementary platform facts come from the official website metadata and official app-store listings.",
+    "lastCheck": {
+      "checkedAt": "2026-12-27T06:26:53.141Z",
+      "total": 8,
+      "ok": 8,
+      "blocked": 0,
+      "notfound": 0,
+      "unreachable": 0
+    }
+  },
+  "items": [
+    {
+      "id": "dramabox",
+      "name": "DramaBox",
+      "org": "STORYMATRIX",
+      "url": "https://www.dramabox.com/",
+      "domain": "dramabox.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical short-drama service with a broad English web catalogue",
+      "desc": "A vertical-drama platform with an English website and apps. The official catalogue spans romance, fantasy, revenge and suspense, with standalone series and mini-series.",
+      "whatItIs": "DramaBox is a short-drama streaming platform published by STORYMATRIX. Its English website presents a browsable catalogue of vertical series, with genres that include romance, fantasy, revenge and suspense. The official site also highlights popular titles, episode counts and rankings, making it a useful place to compare titles before choosing a series.",
+      "checkBefore": [
+        "Read the title page for total episodes, release status and the audio/subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported or unlocked with coins or a subscription; the mix changes by title and region.",
+        "If you create an account on the website, check whether the same account and purchases work in the mobile app.",
+        "Look for the official support and terms links on the site before entering payment details."
+      ],
+      "languageNote": "The homepage is served in English. DramaBox titles may be advertised with English dubbing or subtitles, but availability is title-specific; confirm on the title page and sample the first episode before paying.",
+      "regionNote": "Catalogue visibility and app availability can differ by country, and payments are handled in local currency where available. Use the official site or store listing for your own region.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription options. Check the renewal and refund terms on the official terms page, and keep receipts.",
+      "safetyNote": "Themes such as revenge, betrayal and family conflict are common. Check ratings and content descriptions on each title page, and set parental controls if children use the device.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Fantasy",
+        "Revenge",
+        "Suspense",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "DramaBox official website",
+          "url": "https://www.dramabox.com/"
+        },
+        {
+          "label": "DramaBox official terms",
+          "url": "https://support.dramaboxdb.com/terms.html?language=en"
+        },
+        {
+          "label": "DramaBox official privacy policy",
+          "url": "https://support.dramaboxdb.com/privacy.html?language=en"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "dramawave",
+      "name": "DramaWave",
+      "org": "DramaWave",
+      "url": "https://mydramawave.com/",
+      "domain": "mydramawave.com",
+      "access": "Official website + mobile apps",
+      "interfaceLanguage": "English",
+      "positioning": "Exclusive vertical TV series and mini-movies",
+      "desc": "An English-language vertical-drama platform whose official homepage describes exclusive HD vertical TV videos, series and movies. The public site is light on detail, so verify titles and billing inside the platform.",
+      "whatItIs": "DramaWave presents itself on its official homepage as a next-generation HD streaming platform for exclusive vertical TV videos, series and movies. It follows the same phone-first vertical-drama model as other services, with serialised episodes and mini-movie formats. Because the public homepage exposes less catalogue detail before sign-in, treat marketing claims about exclusives as a starting point and judge individual titles by their own pages.",
+      "checkBefore": [
+        "Check how much of the catalogue is visible without an account, and whether a sign-in is required just to browse.",
+        "Read the title page for episode count, audio language and subtitle availability before unlocking anything.",
+        "Check the official site or app store listing for the current subscription and coin rules; pricing can differ by region.",
+        "Search for the official app listing rather than installing an APK from a third-party site."
+      ],
+      "languageNote": "The website interface is in English. The homepage does not document per-title audio tracks, so confirm whether a show is in English or subtitled before you pay.",
+      "regionNote": "Payment methods and app distribution may vary by country; the web presence may behave differently on mobile networks. Use the official site or your local store listing for your region.",
+      "paymentNote": "Check the renewal, cancellation and refund terms shown in the official app or website before confirming a purchase or subscription.",
+      "safetyNote": "Short-drama catalogues often include romance, suspense and revenge themes; check ratings and content notes before watching with family.",
+      "tags": [
+        "Vertical TV",
+        "Exclusive series",
+        "Mini-movies",
+        "Romance",
+        "Suspense",
+        "Fantasy"
+      ],
+      "sources": [
+        {
+          "label": "DramaWave official website",
+          "url": "https://mydramawave.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "flareflow",
+      "name": "FlareFlow",
+      "org": "FlareFlow Pte. Ltd.",
+      "url": "https://flareflow.tv/",
+      "domain": "flareflow.tv",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "One-minute vertical dramas across romance, revenge, suspense and fantasy",
+      "desc": "An English short-drama service built around one-minute episodes. Official app listings and its English website describe romance, revenge, suspense and fantasy titles, with a membership tier advertising ad-free 1080p viewing.",
+      "whatItIs": "FlareFlow is a short-drama platform operated by FlareFlow Pte. Ltd. Its official English website and app listings describe “1-minute dramas” across romance, revenge, suspense, fantasy and thrillers, built for swipe-first mobile viewing. The website promotes a membership tier with ad-free 1080p viewing; check the current offer in your own region before paying.",
+      "checkBefore": [
+        "Check whether the membership offer shown on the website applies to your region and app store, and read the renewal terms.",
+        "Open a sample episode to confirm whether the audio is English or dubbed, and whether English subtitles are available.",
+        "Verify episode count and whether the ending is already released before starting a series.",
+        "Check the official app store listing for the current age rating and in-app purchase range."
+      ],
+      "languageNote": "The website interface is in English and the app listings are written for English-speaking users. Individual titles may use dubbing or subtitles; confirm the track on the title page.",
+      "regionNote": "The service advertises a global audience, but storefront availability and payment options can differ by country. Use your local official store listing or the official website.",
+      "paymentNote": "FlareFlow offers in-app purchases and a membership. Check the official terms for billing, cancellation and refunds, and note that website and app-store billing may not be interchangeable.",
+      "safetyNote": "Revenge, suspense and thriller plots are common. Check the age rating and title-level content notes, and use parental controls where appropriate.",
+      "tags": [
+        "1-minute dramas",
+        "Romance",
+        "Revenge",
+        "Suspense",
+        "Fantasy",
+        "Membership"
+      ],
+      "sources": [
+        {
+          "label": "FlareFlow official website",
+          "url": "https://flareflow.tv/"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "goodshort",
+      "name": "GoodShort",
+      "org": "GoodNovel / Singapore New Reading Technology",
+      "url": "https://www.goodshort.com/",
+      "domain": "goodshort.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Short dramas adapted from web novels, with fantasy, historical and contemporary romance",
+      "desc": "An English short-drama service linked to the GoodNovel reading ecosystem. Its official site and apps emphasise original playlets and novel adaptations across myth, historical fantasy, romance and revenge.",
+      "whatItIs": "GoodShort is a short-drama platform from the GoodNovel / Singapore New Reading Technology team. Its official website describes a library of original playlets across genres including myth, historical fantasy and popular romance. Many titles are adapted from web novels, so viewers who already enjoy serialised romance and fantasy fiction are the natural audience.",
+      "checkBefore": [
+        "If you already use GoodNovel, check whether the same account works on GoodShort and whether purchases are shared.",
+        "Confirm whether a title is an original script or a novel adaptation and how many episodes are currently released.",
+        "Open a sample episode to verify the audio and subtitle options before buying coins or a membership.",
+        "Check the official terms and privacy pages for billing, renewal and refund rules."
+      ],
+      "languageNote": "The website interface is English. The catalogue is marketed in English and many titles have English audio or subtitles, but the exact track still needs to be checked on the title page — do not assume every title is dubbed.",
+      "regionNote": "Availability can change by region, especially in the mobile stores. Use the official website or your local App Store / Google Play listing rather than unaffiliated download sites.",
+      "paymentNote": "Coins, episode unlocks and VIP memberships may be offered. Check whether website top-ups and in-app purchases are separate, and review the renewal terms before paying.",
+      "safetyNote": "Romance, family conflict and revenge plots are common; some titles may include mature themes. Check the age rating on the store listing and each title page.",
+      "tags": [
+        "Web-novel adaptations",
+        "Historical fantasy",
+        "Myth",
+        "Romance",
+        "Revenge",
+        "Original playlets"
+      ],
+      "sources": [
+        {
+          "label": "GoodShort official website",
+          "url": "https://www.goodshort.com/"
+        },
+        {
+          "label": "GoodShort official terms of use",
+          "url": "https://www.goodshort.com/term-of-use"
+        },
+        {
+          "label": "GoodShort official privacy policy",
+          "url": "https://www.goodshort.com/privacy-policy"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "kalostv",
+      "name": "Kalos TV",
+      "org": "Storyverse Co., Limited",
+      "url": "https://www.kalostv.com/",
+      "domain": "kalostv.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Original short dramas and reels with multi-language options",
+      "desc": "A short-drama and reels app with an English website. Official app listings describe exclusive original dramas across urban romance, historical fantasy and werewolf stories, with playback speeds up to 2x.",
+      "whatItIs": "Kalos TV is a short-drama and reels service from Storyverse Co., Limited. Its official app listings describe exclusive original dramas spanning urban romance, teen idols, historical fantasy and werewolf war heroes, plus playback speed controls from 0.75x to 2x. The official website is a lightweight English-language entry point; the app store listing carries more of the current catalogue and feature detail.",
+      "checkBefore": [
+        "Check whether the web page opens the full catalogue or only points to the app; install from the official App Store or Google Play listing.",
+        "Pick a title and confirm the audio/subtitle language before unlocking episodes.",
+        "Check subscription and coin prices in your local app store, since storefront prices vary by country.",
+        "Look for the age rating and in-app purchase range in the store listing before letting children use the device."
+      ],
+      "languageNote": "The official website and app listing are in English, and the listing advertises multiple language options including English, Spanish and French. Confirm the actual audio/subtitle track on the title page.",
+      "regionNote": "App availability and in-app purchase prices depend on your storefront country; the web entry point is reachable internationally.",
+      "paymentNote": "The app lists in-app purchases, including coin packs and VIP subscriptions. Review the store’s renewal and refund terms before confirming any purchase.",
+      "safetyNote": "Historical fantasy, werewolf and romance titles can include action or mature themes. Check the 13+ rating shown on the store listing and set parental controls as needed.",
+      "tags": [
+        "Original dramas",
+        "Reels",
+        "Urban romance",
+        "Historical fantasy",
+        "Werewolf",
+        "Multi-language"
+      ],
+      "sources": [
+        {
+          "label": "Kalos TV official website",
+          "url": "https://www.kalostv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "netshort",
+      "name": "NetShort",
+      "org": "NetShort",
+      "url": "https://netshort.com/",
+      "domain": "netshort.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Large, frequently updated catalogue of vertical microdramas",
+      "desc": "A vertical microdrama site with an English homepage and a very large, daily-updated catalogue. The official site emphasises free online viewing, full series and short episodes.",
+      "whatItIs": "NetShort is an English-language short-drama website and app centred on vertical microdramas. Its official homepage advertises a very large catalogue updated daily, with full series available to binge online. The service leans into the fast-moving “microdrama” format: short vertical episodes, cliffhanger-driven plotting and genre shelves such as romance, werewolf, billionaire and revenge stories.",
+      "checkBefore": [
+        "Check whether a series is complete before starting; a “complete” badge on the card is more reliable than the episode count alone.",
+        "Confirm whether the free episodes cover the whole story or stop at a paywall, and compare coin costs with a membership.",
+        "Check the audio and subtitle tracks on the first episode — the English site does not guarantee English dubbing on every title.",
+        "Use the FAQ on the official site for account, billing and technical questions."
+      ],
+      "languageNote": "The official homepage is in English (lang=\"en-US\"). Titles may be dubbed or subtitled; confirm the audio/subtitle track on the title page before investing time or money.",
+      "regionNote": "Some titles and payment options may vary by region. Use the official site or your local app store listing; avoid third-party mirrors that re-upload episodes.",
+      "paymentNote": "The official site promotes free viewing with optional paid unlocks, coins or memberships. Check the current terms in the app or site before paying and review renewal settings.",
+      "safetyNote": "Some microdramas use mature romance, revenge or family-conflict themes. Check the age rating and content notes on each listing and enable parental controls for children.",
+      "tags": [
+        "Microdrama",
+        "Daily updates",
+        "Full series",
+        "Romance",
+        "Werewolf",
+        "Revenge"
+      ],
+      "sources": [
+        {
+          "label": "NetShort official website",
+          "url": "https://netshort.com/"
+        },
+        {
+          "label": "NetShort official FAQ",
+          "url": "https://netshort.com/faq"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "reelshort",
+      "name": "ReelShort",
+      "org": "NewLeaf Publishing",
+      "url": "https://www.reelshort.com/",
+      "domain": "reelshort.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical live-action drama with one-minute episodes",
+      "desc": "One of the best-known English vertical-drama services, with a web catalogue and apps. Its official homepage highlights werewolf and billionaire romances, mafia tales and campus romance.",
+      "whatItIs": "ReelShort is an English-language vertical-drama streaming service operated by NewLeaf Publishing. Its official homepage describes an “online theater for HD short dramas and vertical stories” and groups titles around werewolf and billionaire romance, mafia stories and campus romance. Episodes are designed for phone-first vertical viewing, with short episodes that build a continuing serial rather than a single film cut short.",
+      "checkBefore": [
+        "Open a title page and confirm which audio track and subtitle options are actually offered for your region before unlocking episodes.",
+        "Check the episode count and whether the final episodes are included or require additional unlocks.",
+        "Review the current coin, episode-unlock or subscription rules on the official site or app; pricing and promotions change by region.",
+        "Use the official website or the app listing linked from it — search results and third-party mirrors are not always official."
+      ],
+      "languageNote": "The website interface is in English. Individual titles may offer English audio, dubbing or subtitles; the exact track can vary by title and region, so confirm on the title page before you pay or unlock episodes.",
+      "regionNote": "The official web catalogue is reachable in a normal browser, but app availability, payment methods and some titles vary by country. If an app is not listed in your store, use the official website rather than a third-party APK site.",
+      "paymentNote": "The service uses in-app purchases and episode unlocks. Before paying, check renewal terms, cancellation steps and whether a purchase made on the website also works in the app.",
+      "safetyNote": "Some titles carry mature relationship, revenge or violence themes. Check the age rating and content notes on the official listing, and use platform parental controls where available.",
+      "tags": [
+        "Vertical live-action",
+        "Werewolf",
+        "Billionaire romance",
+        "Mafia",
+        "Campus",
+        "Revenge"
+      ],
+      "sources": [
+        {
+          "label": "ReelShort official website",
+          "url": "https://www.reelshort.com/"
+        },
+        {
+          "label": "ReelShort official web terms",
+          "url": "https://www.reelshort.com/web-terms.html"
+        },
+        {
+          "label": "ReelShort official privacy policy",
+          "url": "https://www.reelshort.com/web-privacy.html"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    },
+    {
+      "id": "shortmax",
+      "name": "ShortMax",
+      "org": "SHORTTV LIMITED",
+      "url": "https://www.shorttv.live/",
+      "domain": "shorttv.live",
+      "access": "Official website + Google Play app",
+      "interfaceLanguage": "English",
+      "positioning": "Large multi-genre short-drama catalogue with multilingual options",
+      "desc": "A high-volume global short-drama platform with an English website and app. Official listings advertise multilingual subtitles and dubbing across genres such as revenge romance, werewolf romance and fantasy thrillers.",
+      "whatItIs": "ShortMax is a short-drama platform operated by SHORTTV LIMITED. Its official website describes “quick-hit drama series” with revenge romances and fantasy thrillers, and the Google Play listing advertises a large library alongside multilingual subtitles and professional dubbing. The catalogue is aimed at viewers who want many short episodes and are comfortable switching between dubbed and subtitled titles.",
+      "checkBefore": [
+        "Decide whether you want English dubbing or English subtitles: the two can be offered title by title, and dubbing quality varies.",
+        "Confirm the episode count and whether the listed ending is complete or still updating.",
+        "Check regional availability for the app and payment methods before subscribing or buying coins.",
+        "Use the official ShortMax site or the Google Play listing linked from it; do not install packages from unofficial download pages."
+      ],
+      "languageNote": "The website and Google Play listing are in English, and the app listing advertises multilingual subtitles and dubbing. That does not mean every title has an English audio track; verify the track on the title page before paying.",
+      "regionNote": "App-store availability, catalogue size and payment options vary by country. The website is reachable internationally, but some titles may be geo-restricted or licensed only in certain markets.",
+      "paymentNote": "The app involves ads and in-app purchases. Check the official store listing for current subscription and coin-pack terms, and review renewal conditions before confirming.",
+      "safetyNote": "Some titles deal with revenge, coercion or fantasy violence. Check age ratings in your app store and use the platform’s parental controls.",
+      "tags": [
+        "Multilingual dubbing",
+        "Subtitles",
+        "Revenge romance",
+        "Werewolf",
+        "Billionaire",
+        "Fantasy thriller"
+      ],
+      "sources": [
+        {
+          "label": "ShortMax official website",
+          "url": "https://www.shorttv.live/"
+        },
+        {
+          "label": "ShortMax official Google Play listing",
+          "url": "https://play.google.com/store/apps/details?id=live.shorttv.apps&hl=en"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+    }
+  ]
+}

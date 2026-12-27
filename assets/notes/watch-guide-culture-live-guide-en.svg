@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">How to watch concerts and performances online: official streams and schedules</title>
+  <desc id="d">Four-step culture stream check: choose a platform, confirm the event time in your zone, check whether it is live or on-demand with a replay window, and watch on the official platform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F1F7F4"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5a4a2a" flood-opacity=".14"/></filter>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b9ad97"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1176" cy="78" r="54" fill="#FFD76A" opacity=".45"/>
+  <circle cx="1222" cy="148" r="26" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="54" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">TVCN / WATCH · ENGLISH VIEWING GUIDE</text>
+  <text x="56" y="96" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#1e2430">How to watch concerts and performances online: official streams and</text>
+  <text x="56" y="130" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#1e2430">schedules</text>
+  <line x1="56" y1="166" x2="1224" y2="166" stroke="#1e2430" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="56" y="214" width="280" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="92" cy="252" r="21" fill="#258B82"/><text x="92" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">1</text>
+  <text x="318" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">START</text>
+  <text x="72" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Choose the platform by format</text>
+  <text x="72" y="332" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Boiler Room suits DJ sets and</text>
+  <text x="72" y="353" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">electronic music; ARTE Concert</text>
+  <text x="72" y="374" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">suits filmed concerts across</text>
+  <text x="72" y="395" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">classical, jazz and popular music.</text>
+  <text x="72" y="416" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Open the official platform page</text>
+  <text x="72" y="437" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">rather than a re-upload.</text>
+  <path d="M338 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="352" y="214" width="280" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="388" cy="252" r="21" fill="#E98A3A"/><text x="388" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">2</text>
+  <text x="614" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">02</text>
+  <text x="368" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Confirm event time in your</text>
+  <text x="368" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">zone</text>
+  <text x="368" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Most concerts are announced in the</text>
+  <text x="368" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">venue’s local time. Convert to your</text>
+  <text x="368" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">zone and check the date carefully —</text>
+  <text x="368" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">a 20:00 show in Berlin is the</text>
+  <text x="368" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">afternoon in New York.</text>
+  <path d="M634 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="648" y="214" width="280" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="684" cy="252" r="21" fill="#5B6CFF"/><text x="684" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">3</text>
+  <text x="910" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">03</text>
+  <text x="664" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Check whether it is live or</text>
+  <text x="664" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">on-demand</text>
+  <text x="664" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Look for “live”, a countdown or a</text>
+  <text x="664" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">replay notice. Many performances</text>
+  <text x="664" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">stay online for days or weeks,</text>
+  <text x="664" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">while others are removed after the</text>
+  <text x="664" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">live broadcast.</text>
+  <path d="M930 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="944" y="214" width="280" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="980" cy="252" r="21" fill="#D6558B"/><text x="980" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">4</text>
+  <text x="1206" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">FINISH</text>
+  <text x="960" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Check region and language</text>
+  <text x="960" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">notes</text>
+  <text x="960" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Some streams are limited to certain</text>
+  <text x="960" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">countries or require a free</text>
+  <text x="960" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">account. Read the notice on the</text>
+  <text x="960" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">official page before the event</text>
+  <text x="960" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">starts.</text>
+
+  <text x="56" y="674" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#6b7280">Check the event time and replay window before planning an evening around a stream.</text>
+  <text x="1224" y="674" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#258B82">TVCN Watch · checked 2026-12-27</text>
+</svg>

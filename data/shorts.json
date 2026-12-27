@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "热播短剧推荐",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-27",
     "sourceName": "红果短剧官网公开榜单与分类页",
     "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
-    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；封面图链接自官方页面，版权归权利人所有。",
+    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检，全部可达。封面图链接自官方页面，版权归权利人所有；封面加载失败时显示自绘占位。",
     "license": "榜单事实与链接可自由引用；封面图与剧集内容版权归原平台及权利人。",
     "total": 80,
     "categoryCounts": {
@@ -25,7 +25,14 @@
       "https://hongguoduanju.com/category/real-drama",
       "https://hongguoduanju.com/category/ai-drama"
     ],
-    "sourceCount": 4
+    "sourceCount": 4,
+    "verifiedAt": "2026-12-27",
+    "chartSnapshotAt": "2026-12-18",
+    "lastCheck": {
+      "checkedAt": "2026-12-27T06:26:53.141Z",
+      "pagesOk": 80,
+      "coversOk": 80
+    }
   },
   "categories": [
     {
@@ -142,7 +149,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A survivalist accepts a strange bail mission inside a deadly S-rank night market, where shifting rules and a sleeping boss turn every step into a trap."
     },
     {
       "id": "7717656028162051134",
@@ -176,7 +190,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a stunning win, young demigod Chen Haoyu bargains with gods and storms a prison to recover the souls of fallen friends."
     },
     {
       "id": "7718390600701070398",
@@ -208,7 +229,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a 1950s village, sharp little Yadan and her warm grandmother keep the family going with wit, schoolwork and everyday kindness."
     },
     {
       "id": "7711686067681758270",
@@ -242,7 +270,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A seemingly powerless son-in-law turns out to be a formidable martial artist, winning secret sword arts and protecting the woman he loves."
     },
     {
       "id": "7715133848593386521",
@@ -276,7 +311,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A prince plays the fool for ten years to survive palace intrigue, until a forced marriage puts a sharp-eyed bride in his path."
     },
     {
       "id": "7716027118269778969",
@@ -310,7 +352,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Two doctors agree to a three-month marriage for family peace, then slowly learn to understand each other through work and crisis."
     },
     {
       "id": "7714345386122431512",
@@ -344,7 +393,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young woman is married off to a dying prince in place of her sister, only to find that both bride and groom are hiding dangerous secrets."
     },
     {
       "id": "7717114600717569048",
@@ -378,7 +434,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a world of evolved powers, Su Xiu loses everything and steps into a conflict that exposes who truly protects ordinary people."
     },
     {
       "id": "7718297401026432062",
@@ -410,7 +473,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "When a horror game runs out of monsters, the last designer on Earth invents fresh Chinese-style scares to keep a nation alive."
     },
     {
       "id": "7703596559572667454",
@@ -444,7 +514,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A poor farmhand finds a magic gourd that heals, waters crops and changes size, and tries to stay out of the immortal world’s way."
     },
     {
       "id": "7716780478744759358",
@@ -478,7 +555,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Scholar Ye Qiu blends Confucian, Buddhist and demonic arts as rival heirs and ancient beasts gather for a dangerous trial."
     },
     {
       "id": "7716102616635149374",
@@ -512,7 +596,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A courtyard of ancient spirits runs a fashion workshop for foreign guests while hidden enemies close in on their magical trade."
     },
     {
       "id": "7706374619741047832",
@@ -546,7 +637,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Betrayed by her sister, a girl is rescued by the monsters of the demon valley and returns to the five continents to settle scores."
     },
     {
       "id": "7717144511784176702",
@@ -580,7 +678,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A humble disciple with a treasure basin climbs from the mortal world to the divine realm, where one insult starts a very public duel."
     },
     {
       "id": "7714261511379618840",
@@ -614,7 +719,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A resident spends her savings to turn an empty lot into a low-cost car park, then faces a neighbour’s complaint and an official fine."
     },
     {
       "id": "7714901876327599128",
@@ -648,7 +760,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In the late 1970s, a young woman stops chasing the man she has loved for ten years and starts building a life on her own terms."
     },
     {
       "id": "7691182205371960345",
@@ -682,7 +801,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A modern history student wakes up as a mocked son-in-law in a fading capital and must use what he knows about the coming crisis."
     },
     {
       "id": "7712033187060255768",
@@ -716,7 +842,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a world of evolved powers, a young man tries to protect his sister after a sudden conflict tears their quiet life apart."
     },
     {
       "id": "7713964856067492926",
@@ -750,7 +883,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Nanzhi, trained in old family arts, senses something wrong in a relative’s house and uses her skills to protect the family she is just getting to know."
     },
     {
       "id": "7714661157558045720",
@@ -784,7 +924,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young man wakes up in the Tang court, discovers he can travel back to the present, and returns with a phone and a bicycle to explain himself."
     },
     {
       "id": "7719033944179493950",
@@ -817,7 +964,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A modern woman wakes up in a 1980s mountain village married to a scrap collector and sets out to build a better life with her wits."
     },
     {
       "id": "7709066952097926168",
@@ -850,7 +1004,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a career setback, Jiang Hao returns to 1985 with a cashback system and a second chance to rebuild his family’s livelihood."
     },
     {
       "id": "7710503618658454553",
@@ -883,7 +1044,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A dutiful young woman falls into an awkward bond with her best friend’s brother and boss, then tries to retrieve the keepsake of an old engagement."
     },
     {
       "id": "7715848793123458073",
@@ -916,7 +1084,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "When her husband hands her divorce papers, Jiang Yumian signs calmly and begins quietly rearranging her assets, work and future."
     },
     {
       "id": "7710529905368239166",
@@ -949,7 +1124,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a celebrated marriage built on an old rescue, a wife spots a small betrayal at a family dinner and starts preparing her way out."
     },
     {
       "id": "7712731937495845913",
@@ -982,7 +1164,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A modern soldier wakes up as the sickly last heir of a fallen general’s house, carrying a mysterious pagoda that can buy him time."
     },
     {
       "id": "7712876502823488536",
@@ -1015,7 +1204,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A mountain boy follows a runaway fiancée to the city, takes back his bride price and vows to become someone no one can look down on."
     },
     {
       "id": "7714194373080009752",
@@ -1048,7 +1244,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In 1980s Jiangcheng, a street fighter known as Liu Haizhu gets pulled into a local code of loyalty when neighbourhood toughs clash."
     },
     {
       "id": "7707978318166903833",
@@ -1081,7 +1284,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Stranded in the bottom of a floating wasteland ark, a poor newcomer discovers a talent for reloading ammo and starts a tiny workshop."
     },
     {
       "id": "7714002574868761624",
@@ -1114,7 +1324,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A woman who wakes up as a novel’s villainess tries to behave and escape, but her supposedly cold husband keeps pulling her closer."
     },
     {
       "id": "7713949814647426073",
@@ -1147,7 +1364,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A relaxed crown prince faces a returning war hero and court scheming, while a merchant’s daughter becomes an unexpected ally."
     },
     {
       "id": "7716508242787978264",
@@ -1180,7 +1404,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After her soldier husband is reported dead, a young mother supports her family; when he returns with another wife, her in-laws choose her side."
     },
     {
       "id": "7715039361833634878",
@@ -1213,7 +1444,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A top finance director quits after being humiliated by a new executive, and the company quickly discovers how much it depended on her."
     },
     {
       "id": "7714343577165253657",
@@ -1246,7 +1484,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a car crash and a painful betrayal, a brilliant researcher decides to sign divorce papers, resign and return to her own life."
     },
     {
       "id": "7709043707021904921",
@@ -1279,7 +1524,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A wealthy father arrives at his daughter’s wedding dressed as a poor worker and is mocked by the groom’s family—until the truth starts to surface."
     },
     {
       "id": "7716845865192672318",
@@ -1312,7 +1564,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A hardworking young mother with a secret space and clever hands wins over a flight base while standing up to relatives who want to take advantage."
     },
     {
       "id": "7704198280871152664",
@@ -1345,7 +1604,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a 1970s village, Lu Jiajia refuses a bad match, protects her family and starts over with the poorest but most capable man around."
     },
     {
       "id": "7716492785905306686",
@@ -1378,7 +1644,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A country girl marries a disabled veteran to protect her family and finds her new in-laws firmly in her corner."
     },
     {
       "id": "7706077062456413209",
@@ -1411,7 +1684,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A history student in an ancient capital fights for his footing in a merchant household, using modern accounting and new ideas to turn a failing business around."
     },
     {
       "id": "7711953701363010622",
@@ -1444,7 +1724,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a security guard’s quiet life is disrupted by a gang eyeing an old family house, he uncovers their network and fights to protect the shop."
     },
     {
       "id": "7714542672223947801",
@@ -1477,7 +1764,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "An uncle with only thirty-two yuan takes in his orphaned niece and sells his motorbike to help her chase an education against the odds."
     },
     {
       "id": "7709512254240066584",
@@ -1510,7 +1804,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young woman agrees to a flash marriage with a man ten years older to escape her family, planning to repay him and leave—until he falls for her."
     },
     {
       "id": "7711923910102502425",
@@ -1543,7 +1844,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A former elite agent hides as a market butcher to raise his daughter; when she vanishes on a trip, he takes off the apron and goes to find her."
     },
     {
       "id": "7713889777463856153",
@@ -1576,7 +1884,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A retiring truck driver loses her daughter and steps in to rescue three granddaughters from a neglectful household, armed with old letters and stubborn love."
     },
     {
       "id": "7714941179023871038",
@@ -1609,7 +1924,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young man raised in the countryside is brought back by a city family and watches their schemes and snobbery unravel as his real identity comes out."
     },
     {
       "id": "7715003027941248025",
@@ -1642,7 +1964,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young doctor reconnects with a childhood neighbour, now a racing driver recovering from an accident, who moves in and patiently breaks down her guard."
     },
     {
       "id": "7706160633519033369",
@@ -1675,7 +2004,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a mistaken diagnosis convinces her life is short, an overworked employee quits to live for herself—and discovers her aloof boss has long loved her."
     },
     {
       "id": "7714334117793369112",
@@ -1708,7 +2044,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "An unemployed young man leaves an apple at an old shrine, and two underworld officers reward him with a strange job that crosses between worlds."
     },
     {
       "id": "7712756416481610777",
@@ -1741,7 +2084,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After five years of supporting her husband, a betrayed wife divorces him and enters a practical second marriage that slowly turns real."
     },
     {
       "id": "7717219491817475096",
@@ -1774,7 +2124,14 @@
           "name": "红果短剧分类页",
           "url": "https://hongguoduanju.com/category/real-drama"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Leaving a painful home at eighteen, a young woman crosses the mountain with little money and builds a new life through breakfast stalls and unexpected kindness."
     },
     {
       "id": "7697459724635098174",
@@ -1811,7 +2168,14 @@
         }
       ],
       "titleEn": "Global Final Exam Season 1",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A mysterious exam drops a group of friends into strange bases and ancient gates, where every test hides a larger pattern."
     },
     {
       "id": "7715335778825423896",
@@ -1848,7 +2212,14 @@
         }
       ],
       "titleEn": "The Dao’s Remaining Path: Asking the Way 6",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A village boy enters the immortal path, survives a sabotaged breakthrough and leaves his sect to find a way to rebuild his foundation."
     },
     {
       "id": "7715750212689480728",
@@ -1885,7 +2256,14 @@
         }
       ],
       "titleEn": "Grand Qian Poison Strategist: The Third Great Plan 12",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A cunning strategist retires to a quiet village, only to be courted and provoked by rival kingdoms, an empress and a border crisis."
     },
     {
       "id": "7698294694886788121",
@@ -1922,7 +2300,14 @@
         }
       ],
       "titleEn": "After Divorce, My Daughter and I Sweep the Demon Realm",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A retired demon emperor returns to the demon realm with his two daughters for a loud, warm and unconventional new adventure."
     },
     {
       "id": "7715787143934643262",
@@ -1959,7 +2344,14 @@
         }
       ],
       "titleEn": "Turning Waste to Treasure: I Can Clean Anything",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After losing everything to a partner’s betrayal, Lin Feng restarts from a recycling yard and discovers a gift for restoring abandoned things."
     },
     {
       "id": "7717711678774709310",
@@ -1996,7 +2388,14 @@
         }
       ],
       "titleEn": "Awakened Relic: I Can Engrave Every Spell",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A boy with a rare talent enters a top academy, where rivals, secret realms and hidden powers test what he is willing to protect."
     },
     {
       "id": "7716492726895660094",
@@ -2033,7 +2432,14 @@
         }
       ],
       "titleEn": "Boss Life from Scratch Season 2",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A disgraced director enters a survival game world and relies on a ridiculous ad-watching revival gift to keep pushing through player challenges."
     },
     {
       "id": "7711747072818416665",
@@ -2070,7 +2476,14 @@
         }
       ],
       "titleEn": "Wasteland Backyard Workshop: Starting with Tier-1 Ammo Season 2",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After his basic rounds fail against mutated creatures, an ark workshop mechanic scrambles to build better ammunition and fix a dangerous leak."
     },
     {
       "id": "7718287829192690750",
@@ -2107,7 +2520,14 @@
         }
       ],
       "titleEn": "Post-Apocalyptic Resort Hotel Season 3",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a damaged city, a woman runs a small refuge hotel that finally finds guests when a desperate traveller trades a rare supply for a hot meal."
     },
     {
       "id": "7714630826830351422",
@@ -2144,7 +2564,14 @@
         }
       ],
       "titleEn": "Horror Game: My Wealth Is a Bit Thick 2",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In a strange city of ghosts and auctions, Su Chen bargains with dangerous powers, gathers allies and prepares for a rising crisis in the real world."
     },
     {
       "id": "7714355432025754648",
@@ -2164,7 +2591,7 @@
       "likes": "—",
       "rank": 61,
       "cover": "https://p6-novel.byteimg.com/novel-pic/9e1e402c2cacf73bc408a34f1a325402~tplv-shrink:640:0.image",
-      "synopsis": "《擦干眼泪，我们陪乐乐慢慢长大》高清在线观看，领衔主演:邓昕玥,张北淅,黄褚幸沅（小沅宝）,王洁,谭坦,叶又铭,檬檬,易韵晞,剧情:苏桐婚礼当天，警察突至，记恨多年的姐姐车祸离世，留下患白血病的五岁侄女乐乐。她本不愿收养，却心软留下孩子，当场揭穿未婚夫出轨、果断退婚。她不知道，回国寻侄的霍凛舟，身份远比想象更惊人。为筹",
+      "synopsis": "苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪孩子慢慢长大。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7714355432025754648",
@@ -2181,7 +2608,14 @@
         }
       ],
       "titleEn": "Dry Your Tears, We’ll Grow Up with Lele",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A wedding day is shattered by police and a sister’s death, leaving a family to dry their tears and raise a child together."
     },
     {
       "id": "7706535329108347929",
@@ -2201,7 +2635,7 @@
       "likes": "—",
       "rank": 62,
       "cover": "https://p3-novel.byteimg.com/novel-pic/1a825e339024daf6597d64baa694f614~tplv-shrink:640:0.image",
-      "synopsis": "《逐鸾》高清在线观看，领衔主演:李若洵,叶鑫鑫（六金）,朱墨宸,陈辞,钟世岩,张景纶,周靖翔,胡宸祎,剧情:昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉舟、亲弟太子林烨和楚音音联手背叛，江山易主。她不愿再做被命运摆布的白月光，决心与驸马和离，收回旧势力，舍弃太子。表面与她针锋相对的禁军指挥使",
+      "synopsis": "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写命运。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7706535329108347929",
@@ -2218,7 +2652,14 @@
         }
       ],
       "titleEn": "Chasing the Luan",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A princess returns home and begins seeing comments only she can see, warning her that her perfect fiancé is not what he seems."
     },
     {
       "id": "7717145787175554072",
@@ -2238,7 +2679,7 @@
       "likes": "—",
       "rank": 63,
       "cover": "https://p3-novel.byteimg.com/novel-pic/76a5afa3adf37781c3e763ed97e3ad09~tplv-shrink:640:0.image",
-      "synopsis": "《嫁沉睡秦王，嫡小姐整顿侯府》高清在线观看，领衔主演:陆元,靳旺,小冰,张汘钰,雨墨,陈羽宸,晟铭,蒙檬,剧情:侯府嫡女陆笙笙惨遭未婚夫背叛，不愿委身为妾的她，主动放弃婚约。借着太后许诺的恩典，她抓住机遇求嫁昏迷不醒的秦王李承暻，以冲喜王妃的身份逃离压抑的娘家。嫁入秦王府后，她不但要应对侯府不断的算计，还要磨合与小世子",
+      "synopsis": "侯府嫡女陆笙笙遭未婚夫背叛，不愿委身为妾，主动放弃婚约，借机嫁入王府并整顿侯府。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717145787175554072",
@@ -2255,7 +2696,14 @@
         }
       ],
       "titleEn": "Married to the Sleeping Qin King: The Heiress Sets the House in Order",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "After a betrayal, a marquis’s daughter abandons her engagement and takes charge of a troubled household with a sleeping prince at its centre."
     },
     {
       "id": "7704577081954274328",
@@ -2275,7 +2723,7 @@
       "likes": "—",
       "rank": 64,
       "cover": "https://p3-novel.byteimg.com/novel-pic/afa1446f05417de6a09324988a56dd2a~tplv-shrink:640:0.image",
-      "synopsis": "《蜜梨传3》高清在线观看，领衔主演:陈杨婷丹,代高政,戴翎玥（戴戴）,梅凌甄,真希,大勋,曹楠,李珈童,剧情:黛蜜梨被未婚夫退婚，还被他逼着做妾，走投无路之下参加镇北王选妃。萧戡身中奇毒、双腿残疾，自责连累百姓，甚至想提剑自尽。黛蜜梨以命挡剑，救下他后，告诉他百姓需要他，她也需要他。后来，萧戡选她为妃。婚后，黛蜜梨一点",
+      "synopsis": "黛蜜梨被未婚夫退婚，还被逼做妾，走投无路之下参加镇北王选妃，命运由此转向。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704577081954274328",
@@ -2292,7 +2740,14 @@
         }
       ],
       "titleEn": "The Honey Pear Chronicle 3",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "Cast aside by her fiancé, a determined young woman enters a prince’s selection and finds a new path and an unexpected partner."
     },
     {
       "id": "7717169493528562750",
@@ -2312,7 +2767,7 @@
       "likes": "—",
       "rank": 65,
       "cover": "https://p6-novel.byteimg.com/novel-pic/164c1a4b8790012b98ce88f97fd4b2ff~tplv-shrink:640:0.image",
-      "synopsis": "《后妈养出来的省状元》高清在线观看，领衔主演:陈墁柯,李明明,刘月涛,吴蔓林,许嘉袁,剧情:方余五岁时父母分开，此后跟着父亲生活。后妈张秀梅心疼这孩子，把他当亲生的养，吃穿起居都照顾得上心。方余念书也刻苦，成绩一直不错；长大后自己创业，把日子一点点过了起来，也让张秀梅过上了安稳舒坦的生活。母亲林芳听说他有了出息，便找上",
+      "synopsis": "方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出个省状元。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7717169493528562750",
@@ -2329,7 +2784,14 @@
         }
       ],
       "titleEn": "The Top Scorer Raised by Her Stepmother",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A boy raised by a kind stepmother faces school and family pressures as she pushes him toward a future neither expected."
     },
     {
       "id": "7704504409945803801",
@@ -2349,7 +2811,7 @@
       "likes": "—",
       "rank": 66,
       "cover": "https://p6-novel.byteimg.com/novel-pic/c33785f82f84b0cd29ccd2049788b7cb~tplv-shrink:640:0.image",
-      "synopsis": "《姐姐求我带孩子，姐夫要我交伙食费》高清在线观看，领衔主演:秋月,天赐,恩灿,高胜贤,王园鑫,拓米苏,石头,张锦华,剧情:乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐不仅偏袒，还把沈禾当成免费保姆。沈禾心寒之下放弃用500万拆迁款帮扶姐姐的念头，并当场转账结清三千元食宿费，反要求姐夫一家结算保姆劳务费，以此划",
+      "synopsis": "乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐的沉默让她决定为自己争一口气。",
       "source": "hongguo",
       "sourceName": "红果短剧",
       "sourceUrl": "https://hongguoduanju.com/detail?series_id=7704504409945803801",
@@ -2366,7 +2828,14 @@
         }
       ],
       "titleEn": "My Sister Asks Me to Babysit, My Brother-in-Law Wants Board Money",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A country girl helps her sister with childcare, then pushes back when her brother-in-law starts charging her for meals—and her sister stays silent."
     },
     {
       "id": "7716397252754820158",
@@ -2403,7 +2872,14 @@
         }
       ],
       "titleEn": "Xiaoman Goes to the Countryside: The Wild Boy Lives Up to the Years Season 6",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In an early-1980s village and city, two families juggle births, small businesses and a missing grandmother during a harsh winter."
     },
     {
       "id": "7717175195319929918",
@@ -2440,7 +2916,14 @@
         }
       ],
       "titleEn": "Diet God: One Pound Lost, One Surprise Season 4",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A university freshman is teased for his weight, then receives a system that unlocks rewards for every pound he loses and starts a campus transformation."
     },
     {
       "id": "7712784076955978777",
@@ -2477,7 +2960,14 @@
         }
       ],
       "titleEn": "1970s Backing-Town: The Hunter Saves the Educated Youth",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A hunter in 1970s northeast China saves a young sent-down student in a blizzard, and the two families slowly build a life together."
     },
     {
       "id": "7713551972216884286",
@@ -2514,7 +3004,14 @@
         }
       ],
       "titleEn": "1970s Full Barn in Winter: I Feast at the Forestry Farm",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A modern woman wakes up in a freezing 1970s forest farm with a stockpile space, determined to eat well and keep her new friends warm."
     },
     {
       "id": "7712060374287125566",
@@ -2551,7 +3048,14 @@
         }
       ],
       "titleEn": "CEO, Your Wife Says Come Home for Dinner",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "To help her sister escape an abusive marriage, a strong-willed woman marries a “plain office worker” who turns out to be far more than he seems."
     },
     {
       "id": "7714722959281114136",
@@ -2588,7 +3092,14 @@
         }
       ],
       "titleEn": "Two Tanks of Fuel a Year, Why Take the Highway",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A highway driver refuses to make room for a reckless car, setting off a tense chain of driving choices that ends in a sharp lesson."
     },
     {
       "id": "7712747464637287448",
@@ -2625,7 +3136,14 @@
         }
       ],
       "titleEn": "1970s: Fair Yan by West Water Season 3",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "In 1974, a new bicycle bought with a bride’s savings sets a village talking as a young couple faces gossip and a growing family."
     },
     {
       "id": "7705824595416190014",
@@ -2635,7 +3153,7 @@
       "type": "AI短剧",
       "tags": [
         "反转",
-        "年 代创业",
+        "年代创业",
         "日久生情"
       ],
       "episodes": 313,
@@ -2662,7 +3180,14 @@
         }
       ],
       "titleEn": "1980s: I Make Life Prosper for My Wife and Daughter",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A modern businessman wakes up in the 1980s as a village scoundrel and sets out to protect his wife and daughter and build a real livelihood."
     },
     {
       "id": "7712851756568284185",
@@ -2699,7 +3224,14 @@
         }
       ],
       "titleEn": "Half a Piece of Jade",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A young man rescues a stranger and notices a piece of white jade that matches a pendant in a wealthy household—alongside another son who carries its twin."
     },
     {
       "id": "7699513062054710296",
@@ -2736,7 +3268,14 @@
         }
       ],
       "titleEn": "Nova: New Star",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A star producer is betrayed by her best friend and returns in a new identity to form a girl group and take back the stage."
     },
     {
       "id": "7704199196974255128",
@@ -2747,7 +3286,7 @@
       "tags": [
         "家庭",
         "家庭伦理",
-        "正反交 锋"
+        "正反交锋"
       ],
       "episodes": 463,
       "heat": "分类热播",
@@ -2773,7 +3312,14 @@
         }
       ],
       "titleEn": "Sisters in Charge: I’ve Got My Mother-in-Law Covered",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A woman stands up for her long-suffering mother-in-law and helps her husband learn to set boundaries with his relatives."
     },
     {
       "id": "7711301764292561944",
@@ -2810,7 +3356,14 @@
         }
       ],
       "titleEn": "Starting by Deceiving the Gods Season 4",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A team uses an old notebook to return eight years into the past and untangle a mysterious research incident while dodging a powerful company."
     },
     {
       "id": "7704681967198948414",
@@ -2847,7 +3400,14 @@
         }
       ],
       "titleEn": "Reincarnation Days: Motion Comic Version",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "A clerk framed for murder relives the same day, searching for the one witness who can clear him and the truth behind a spreading rumour."
     },
     {
       "id": "7712873662495329304",
@@ -2884,7 +3444,15 @@
         }
       ],
       "titleEn": "Thirteen Years in the Shadow Trade",
-      "heatEn": "Category pick"
+      "heatEn": "Category pick",
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "coverStatus": "ok",
+      "coverStatusCode": 206,
+      "chartSnapshotAt": "2026-12-18",
+      "synopsisEn": "At eighteen, Mo Shisan enters a folk trade of settling strange cases with his teacher, then finds himself carrying a destiny he never asked for."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27"
 }

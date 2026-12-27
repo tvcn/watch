@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "title": "English live TV guide",
+    "updatedAt": "2026-12-27",
+    "note": "English-language official live streams only. Every card points to the broadcaster or organisation’s official page; we do not host, mirror or rebroadcast any stream. Schedules, regional rights and sign-in requirements follow the official page.",
+    "verifiedAt": "2026-12-27",
+    "verificationMethod": "Scripted HTTP check (curl following redirects through a local proxy, browser user agent) of all 42 official entries on 2026-12-27; 2xx/3xx counted ok, 401/403/429 counted blocked (site reachable, script blocked, verify in a browser).",
+    "total": 42,
+    "lastCheck": {
+      "checkedAt": "2026-12-27T06:26:53.141Z",
+      "total": 42,
+      "ok": 36,
+      "blocked": 6,
+      "notfound": 0,
+      "unreachable": 0
+    }
+  },
+  "categories": [
+    {
+      "id": "news",
+      "name": "News & Current Affairs",
+      "symbol": "📰",
+      "color": "#FF6B4A",
+      "desc": "English-language rolling news from public broadcasters and international newsrooms — compare how stories are framed across regions.",
+      "count": 17
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Esports",
+      "symbol": "🏅",
+      "color": "#FFC94D",
+      "desc": "Official leagues, free sports channels and esports streams; schedules, regional rights and blackout rules vary by event.",
+      "count": 4
+    },
+    {
+      "id": "finance",
+      "name": "Business & Markets",
+      "symbol": "📈",
+      "color": "#36C98E",
+      "desc": "Live market coverage from CNBC, Bloomberg and Yahoo Finance — trading hours, sign-in rules and regional availability vary.",
+      "count": 3
+    },
+    {
+      "id": "tech",
+      "name": "Science & Space",
+      "symbol": "🚀",
+      "color": "#8B6CFF",
+      "desc": "Space agencies and launch providers — launches, spacewalks, mission briefings and science events, usually with official countdowns.",
+      "count": 8
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Wildlife",
+      "symbol": "🌿",
+      "color": "#258B82",
+      "desc": "Official animal cams and park webcams — calm, always-on viewing for a desk backdrop or a quiet break. Wildlife is never guaranteed.",
+      "count": 7
+    },
+    {
+      "id": "culture",
+      "name": "Music & Performance",
+      "symbol": "🎭",
+      "color": "#FF8FB8",
+      "desc": "Live music, DJ sets and concert streams from official culture platforms; schedules and regional availability follow the official page.",
+      "count": 2
+    },
+    {
+      "id": "kids",
+      "name": "Kids & Family",
+      "symbol": "🧸",
+      "color": "#FF8FB8",
+      "desc": "Official children’s programming — check region, parental controls and account requirements before watching with children.",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "cgtn",
+      "name": "CGTN English News",
+      "org": "China Media Group",
+      "category": "news",
+      "region": "International",
+      "language": "English",
+      "url": "https://www.cgtn.com/live",
+      "desc": "Official CGTN English live page — international news, business and features from a Chinese perspective.",
+      "tags": [
+        "English",
+        "news",
+        "CGTN English News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "org": "Al Jazeera",
+      "category": "news",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.aljazeera.com/live",
+      "desc": "Official Al Jazeera English live page — Middle East and international news, analysis and documentaries.",
+      "tags": [
+        "English",
+        "news",
+        "Al Jazeera English"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.aljazeera.com/video/live"
+    },
+    {
+      "id": "nhkworld",
+      "name": "NHK WORLD-JAPAN",
+      "org": "NHK",
+      "category": "news",
+      "region": "Asia / Global",
+      "language": "English",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+      "desc": "Official NHK WORLD-JAPAN English live — Japan and Asia news, culture and travel.",
+      "tags": [
+        "English",
+        "news",
+        "NHK WORLD-JAPAN"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "skynews",
+      "name": "Sky News",
+      "org": "Sky",
+      "category": "news",
+      "region": "United Kingdom",
+      "language": "English",
+      "url": "https://news.sky.com/watch-live",
+      "desc": "Official Sky News live page — breaking news from the UK, Europe and beyond.",
+      "tags": [
+        "English",
+        "news",
+        "Sky News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "euronews",
+      "name": "Euronews Live",
+      "org": "Euronews",
+      "category": "news",
+      "region": "Europe / Global",
+      "language": "English",
+      "url": "https://www.euronews.com/live",
+      "desc": "Official Euronews live stream — European and international news with multilingual coverage.",
+      "tags": [
+        "English",
+        "news",
+        "Euronews"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "cbsnews",
+      "name": "CBS News Live",
+      "org": "CBS News",
+      "category": "news",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.cbsnews.com/live/",
+      "desc": "Official CBS News live channel — US and global news, plus 24/7 streaming coverage.",
+      "tags": [
+        "English",
+        "news",
+        "CBS News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "nbcnews",
+      "name": "NBC News NOW",
+      "org": "NBC News",
+      "category": "news",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.nbcnews.com/now",
+      "desc": "Official NBC News NOW streaming channel — rolling news, live events and in-depth reports.",
+      "tags": [
+        "English",
+        "news",
+        "NBC News NOW"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.nbcnews.com/watch"
+    },
+    {
+      "id": "cna",
+      "name": "CNA Live",
+      "org": "Mediacorp",
+      "category": "news",
+      "region": "Asia / Global",
+      "language": "English",
+      "url": "https://www.channelnewsasia.com/watch",
+      "desc": "Official CNA live — Southeast Asian perspective on Asia and the world.",
+      "tags": [
+        "English",
+        "news",
+        "CNA"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "cbc",
+      "name": "CBC News Live",
+      "org": "CBC",
+      "category": "news",
+      "region": "Canada / Global",
+      "language": "English",
+      "url": "https://www.cbc.ca/player/live",
+      "desc": "Official CBC News live player — Canada and world news.",
+      "tags": [
+        "English",
+        "news",
+        "CBC News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "globalnews",
+      "name": "Global News Live",
+      "org": "Global News",
+      "category": "news",
+      "region": "Canada / Global",
+      "language": "English",
+      "url": "https://globalnews.ca/live/",
+      "desc": "Official Global News live page — news and public affairs from Canada.",
+      "tags": [
+        "English",
+        "news",
+        "Global News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://globalnews.ca//live/national/"
+    },
+    {
+      "id": "abcaus",
+      "name": "ABC News Australia",
+      "org": "ABC Australia",
+      "category": "news",
+      "region": "Australia / Global",
+      "language": "English",
+      "url": "https://www.abc.net.au/news/newschannel/",
+      "desc": "Official ABC News Australia live — Australia and Asia-Pacific news.",
+      "tags": [
+        "English",
+        "news",
+        "ABC News Australia"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.abc.net.au/news/newschannel"
+    },
+    {
+      "id": "france24",
+      "name": "France 24 English",
+      "org": "France Médias Monde",
+      "category": "news",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.france24.com/en/live",
+      "desc": "Official France 24 English live page — 24-hour international news and features.",
+      "tags": [
+        "English",
+        "news",
+        "France 24 English"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+    },
+    {
+      "id": "dwnews",
+      "name": "DW News",
+      "org": "Deutsche Welle",
+      "category": "news",
+      "region": "Europe / Global",
+      "language": "English",
+      "url": "https://www.dw.com/en/live-tv/channel-english",
+      "desc": "Official Deutsche Welle English news live stream — Europe and the world.",
+      "tags": [
+        "English",
+        "news",
+        "DW News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "abclive",
+      "name": "ABC News Live",
+      "org": "ABC News",
+      "category": "news",
+      "region": "United States",
+      "language": "English",
+      "url": "https://abcnews.go.com/Live",
+      "desc": "Official ABC News live stream page — US and global news, plus breaking-event coverage.",
+      "tags": [
+        "English",
+        "news",
+        "ABC News"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://abcnews.com/Live"
+    },
+    {
+      "id": "wion",
+      "name": "WION Live",
+      "org": "WION",
+      "category": "news",
+      "region": "India",
+      "language": "English",
+      "url": "https://www.wionews.com/live-tv",
+      "desc": "Official WION English international news live page from India.",
+      "tags": [
+        "English",
+        "news",
+        "WION"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+    },
+    {
+      "id": "trtworld",
+      "name": "TRT World Live",
+      "org": "TRT",
+      "category": "news",
+      "region": "Türkiye",
+      "language": "English",
+      "url": "https://www.trtworld.com/live",
+      "desc": "Official TRT World English international news live stream.",
+      "tags": [
+        "English",
+        "news",
+        "TRT World"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.trtworld.com/"
+    },
+    {
+      "id": "arirang",
+      "name": "Arirang TV",
+      "org": "Arirang",
+      "category": "news",
+      "region": "South Korea",
+      "language": "English",
+      "url": "https://www.arirang.com/live",
+      "desc": "Official Arirang TV live page — Korea and international culture and news.",
+      "tags": [
+        "English",
+        "news",
+        "Arirang TV"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "fifaplus",
+      "name": "FIFA+",
+      "org": "FIFA",
+      "category": "sports",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.fifa.com/en/fifa-plus",
+      "desc": "FIFA’s official free platform — match highlights, documentaries and selected live events per official schedule.",
+      "tags": [
+        "English",
+        "sports",
+        "FIFA+"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "redbulltv",
+      "name": "Red Bull TV",
+      "org": "Red Bull",
+      "category": "sports",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.redbull.com/int-en/tv/",
+      "desc": "Official Red Bull TV live channel — action sports, music and adventure; selected events only.",
+      "tags": [
+        "English",
+        "sports",
+        "Red Bull TV"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+    },
+    {
+      "id": "twitch-esl",
+      "name": "ESL on Twitch",
+      "org": "ESL",
+      "category": "sports",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.twitch.tv/esl_csgo",
+      "desc": "Official ESL Twitch channel — Counter-Strike and other esports tournaments per schedule.",
+      "tags": [
+        "English",
+        "sports",
+        "ESL on Twitch"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.twitch.tv/eslcs"
+    },
+    {
+      "id": "twitch-blast",
+      "name": "BLAST on Twitch",
+      "org": "BLAST",
+      "category": "sports",
+      "region": "Global",
+      "language": "English",
+      "url": "https://www.twitch.tv/blast",
+      "desc": "Official BLAST Twitch channel — CS2, Dota 2 and other esports events per schedule.",
+      "tags": [
+        "English",
+        "sports",
+        "BLAST on Twitch"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC Live",
+      "org": "CNBC",
+      "category": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.cnbc.com/live-tv/",
+      "desc": "Official CNBC live — US stocks, global markets and business news; some streams may require a TV provider sign-in.",
+      "tags": [
+        "English",
+        "finance",
+        "CNBC"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "bloomberglive",
+      "name": "Bloomberg Television Live",
+      "org": "Bloomberg",
+      "category": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.bloomberg.com/live",
+      "desc": "Official Bloomberg Television live page — markets, business and economics programmes.",
+      "tags": [
+        "English",
+        "finance",
+        "Bloomberg Television"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+    },
+    {
+      "id": "yahoofinance",
+      "name": "Yahoo Finance Live",
+      "org": "Yahoo Finance",
+      "category": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://finance.yahoo.com/live/",
+      "desc": "Official Yahoo Finance live shows and market coverage.",
+      "tags": [
+        "English",
+        "finance",
+        "Yahoo Finance"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://finance.yahoo.com/videos/"
+    },
+    {
+      "id": "nasa",
+      "name": "NASA Live",
+      "org": "NASA",
+      "category": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.nasa.gov/live/",
+      "desc": "Official NASA live — launches, spacewalks, press briefings and mission coverage.",
+      "tags": [
+        "English",
+        "tech",
+        "NASA"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "nasaplus",
+      "name": "NASA+",
+      "org": "NASA",
+      "category": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://plus.nasa.gov/",
+      "desc": "NASA+ official streaming platform — live events and on-demand documentaries and series.",
+      "tags": [
+        "English",
+        "tech",
+        "NASA+"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "esa",
+      "name": "ESA Web TV",
+      "org": "European Space Agency",
+      "category": "tech",
+      "region": "Europe / Global",
+      "language": "English",
+      "url": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
+      "desc": "Official ESA Web TV — launches, science missions and space-exploration programming.",
+      "tags": [
+        "English",
+        "tech",
+        "ESA Web TV"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://watch.esa.int/"
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX Launch Webcast",
+      "org": "SpaceX",
+      "category": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.spacex.com/launches/",
+      "desc": "Official SpaceX launch page — webcast links appear when a mission is scheduled.",
+      "tags": [
+        "English",
+        "tech",
+        "SpaceX Launch Webcast"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+    },
+    {
+      "id": "blueorigin",
+      "name": "Blue Origin Live",
+      "org": "Blue Origin",
+      "category": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.blueorigin.com/",
+      "desc": "Official Blue Origin mission and webcast page — launches and flight updates.",
+      "tags": [
+        "English",
+        "tech",
+        "Blue Origin"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "blocked",
+      "lastStatusCode": 429,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 429); open in a real browser to confirm"
+    },
+    {
+      "id": "rocketlab",
+      "name": "Rocket Lab Live",
+      "org": "Rocket Lab",
+      "category": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "url": "https://www.rocketlabusa.com/live-stream/",
+      "desc": "Official Rocket Lab launch webcast page — launches and mission updates.",
+      "tags": [
+        "English",
+        "tech",
+        "Rocket Lab"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://rocketlabcorp.com/live-stream/"
+    },
+    {
+      "id": "isro-live",
+      "name": "ISRO Live",
+      "org": "ISRO",
+      "category": "tech",
+      "region": "India",
+      "language": "English",
+      "url": "https://www.isro.gov.in/",
+      "desc": "Official ISRO live channel — launches and mission updates.",
+      "tags": [
+        "English",
+        "tech",
+        "ISRO"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "arianespace-live",
+      "name": "Arianespace Live",
+      "org": "Arianespace",
+      "category": "tech",
+      "region": "Europe / Global",
+      "language": "English",
+      "url": "https://www.youtube.com/@arianespace/streams",
+      "desc": "Official Arianespace live channel — Ariane rocket launches and mission coverage.",
+      "tags": [
+        "English",
+        "tech",
+        "Arianespace"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "explore",
+      "name": "explore.org Live Cams",
+      "org": "Explore.org",
+      "category": "nature",
+      "region": "Global",
+      "language": "English",
+      "url": "https://explore.org/livecams",
+      "desc": "Live nature and wildlife cams from Explore.org — bears, whales, nests and more.",
+      "tags": [
+        "English",
+        "nature",
+        "explore.org Live"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "mbari",
+      "name": "Monterey Bay Aquarium Live Cams",
+      "org": "Monterey Bay Aquarium",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.montereybayaquarium.org/animals/live-cams",
+      "desc": "Official Monterey Bay Aquarium cams — sea otters, jellyfish and deep-sea exhibits.",
+      "tags": [
+        "English",
+        "nature",
+        "Monterey Bay Aquarium Live"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://www.montereybayaquarium.org/cams-videos/live-cams"
+    },
+    {
+      "id": "si-zoo",
+      "name": "Smithsonian National Zoo Webcams",
+      "org": "Smithsonian’s National Zoo",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://nationalzoo.si.edu/webcams",
+      "desc": "Official Smithsonian’s National Zoo webcams — elephants, lions, pandas and more.",
+      "tags": [
+        "English",
+        "nature",
+        "Smithsonian National Zoo"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "sdzoocams",
+      "name": "San Diego Zoo Live Cams",
+      "org": "San Diego Zoo",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://zoo.sandiegozoo.org/live-cams",
+      "desc": "Official San Diego Zoo webcams — penguins, giraffes, elephants and habitat views.",
+      "tags": [
+        "English",
+        "nature",
+        "San Diego Zoo Live"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "redirectedTo": "https://zoo.sandiegozoo.org/live-cameras"
+    },
+    {
+      "id": "houstonzoo",
+      "name": "Houston Zoo Webcams",
+      "org": "Houston Zoo",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.houstonzoo.org/explore/webcams/",
+      "desc": "Official Houston Zoo webcams — elephants, giraffes and habitat views.",
+      "tags": [
+        "English",
+        "nature",
+        "Houston Zoo"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "katmai",
+      "name": "Katmai Brown Bear Cams",
+      "org": "Explore.org",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
+      "desc": "Explore.org live brown bear and salmon cams at Katmai National Park, Alaska.",
+      "tags": [
+        "English",
+        "nature",
+        "Katmai Brown Bear"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "nps-yellowstone",
+      "name": "Yellowstone National Park Webcams",
+      "org": "US National Park Service",
+      "category": "nature",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm",
+      "desc": "Official US National Park Service webcams — geysers, landscapes and wildlife.",
+      "tags": [
+        "English",
+        "nature",
+        "Yellowstone National Park"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "boilerroom",
+      "name": "Boiler Room",
+      "org": "Boiler Room",
+      "category": "culture",
+      "region": "Global",
+      "language": "English",
+      "url": "https://boilerroom.tv/",
+      "desc": "Official Boiler Room live music and DJ performance platform — sets, festivals and archival streams.",
+      "tags": [
+        "English",
+        "culture",
+        "Boiler Room"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "arte-concert",
+      "name": "ARTE Concert",
+      "org": "ARTE",
+      "category": "culture",
+      "region": "Europe",
+      "language": "English",
+      "url": "https://www.arte.tv/en/arte-concert/",
+      "desc": "Official ARTE concerts channel — classical, jazz, rock and pop performances per schedule.",
+      "tags": [
+        "English",
+        "culture",
+        "ARTE Concert"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    },
+    {
+      "id": "cbeebies",
+      "name": "CBeebies Live",
+      "org": "BBC",
+      "category": "kids",
+      "region": "United Kingdom",
+      "language": "English",
+      "url": "https://www.bbc.co.uk/iplayer/live/cbeebies",
+      "desc": "Official BBC CBeebies live page — preschool shows; UK region and a free BBC account are required.",
+      "tags": [
+        "English",
+        "kids",
+        "CBeebies"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-27",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+    }
+  ]
+}

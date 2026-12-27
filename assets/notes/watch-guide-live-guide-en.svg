@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">How to watch English live TV: official entries, time zones and geo-blocks</title>
+  <desc id="d">Six steps for watching English live TV: pick a category, confirm the official domain, convert the schedule to your time zone, check the official countdown or guide, handle a geo-block on official channels, and report a dead entry.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F1F7F4"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5a4a2a" flood-opacity=".14"/></filter>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b9ad97"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1176" cy="78" r="54" fill="#FFD76A" opacity=".45"/>
+  <circle cx="1222" cy="148" r="26" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="54" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">TVCN / WATCH · ENGLISH VIEWING GUIDE</text>
+  <text x="56" y="96" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#1e2430">How to watch English live TV: official entries, time zones and</text>
+  <text x="56" y="130" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#1e2430">geo-blocks</text>
+  <line x1="56" y1="166" x2="1224" y2="166" stroke="#1e2430" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="56" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="92" cy="252" r="21" fill="#258B82"/><text x="92" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">1</text>
+  <text x="219" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">START</text>
+  <text x="72" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Pick a category</text>
+  <text x="72" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">first</text>
+  <text x="72" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Open the live page</text>
+  <text x="72" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">and choose one of the</text>
+  <text x="72" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">seven categories, or</text>
+  <text x="72" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">tap a category chip</text>
+  <text x="72" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">on the home page.</text>
+  <text x="72" y="459" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Each category page</text>
+  <text x="72" y="480" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">explains what the</text>
+  <text x="72" y="501" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">entries are for and</text>
+  <text x="72" y="522" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">what tends to vary.</text>
+  <path d="M239 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="253" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="289" cy="252" r="21" fill="#E98A3A"/><text x="289" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">2</text>
+  <text x="416" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">02</text>
+  <text x="269" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Confirm the</text>
+  <text x="269" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">official domain</text>
+  <text x="269" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Each card names the</text>
+  <text x="269" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">broadcaster or</text>
+  <text x="269" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">organisation, region</text>
+  <text x="269" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">and language. Check</text>
+  <text x="269" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">that the link goes to</text>
+  <text x="269" y="459" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">that organisation’s</text>
+  <text x="269" y="480" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">own domain — for</text>
+  <text x="269" y="501" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">example nasa.gov,</text>
+  <text x="269" y="522" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">nhk.or.jp, dw.com or</text>
+  <text x="269" y="543" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">bbc.co.uk — not a</text>
+  <text x="269" y="564" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">third-party restream.</text>
+  <path d="M436 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="450" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="486" cy="252" r="21" fill="#5B6CFF"/><text x="486" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">3</text>
+  <text x="613" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">03</text>
+  <text x="466" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Convert the</text>
+  <text x="466" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">schedule to your</text>
+  <text x="466" y="336" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">time zone</text>
+  <text x="466" y="376" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Broadcasters publish</text>
+  <text x="466" y="397" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">schedules in their</text>
+  <text x="466" y="418" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">local time. Convert</text>
+  <text x="466" y="439" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">to your own zone</text>
+  <text x="466" y="460" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">before setting a</text>
+  <text x="466" y="481" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">reminder, and</text>
+  <text x="466" y="502" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">remember that</text>
+  <text x="466" y="523" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">daylight saving can</text>
+  <text x="466" y="544" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">move the difference</text>
+  <text x="466" y="565" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">by an hour.</text>
+  <path d="M633 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="647" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="683" cy="252" r="21" fill="#D6558B"/><text x="683" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">4</text>
+  <text x="810" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">04</text>
+  <text x="663" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Check the official</text>
+  <text x="663" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">countdown or</text>
+  <text x="663" y="336" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">programme guide</text>
+  <text x="663" y="376" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Launch times slip,</text>
+  <text x="663" y="397" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">sports rights move</text>
+  <text x="663" y="418" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">and news specials</text>
+  <text x="663" y="439" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">pre-empt regular</text>
+  <text x="663" y="460" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">shows. Trust the</text>
+  <text x="663" y="481" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">countdown or schedule</text>
+  <text x="663" y="502" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">on the official page,</text>
+  <text x="663" y="523" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">not a screenshot or</text>
+  <text x="663" y="544" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">social post.</text>
+  <path d="M830 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="844" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="880" cy="252" r="21" fill="#3B82C4"/><text x="880" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">5</text>
+  <text x="1007" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">05</text>
+  <text x="860" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">If a stream is</text>
+  <text x="860" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">geo-blocked</text>
+  <text x="860" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Read the notice on</text>
+  <text x="860" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">the official page.</text>
+  <text x="860" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Try another official</text>
+  <text x="860" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">entry from the</text>
+  <text x="860" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">category, an official</text>
+  <text x="860" y="459" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">app in your region,</text>
+  <text x="860" y="480" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">or come back later.</text>
+  <text x="860" y="501" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">Do not switch to an</text>
+  <text x="860" y="522" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">unofficial mirror or</text>
+  <text x="860" y="543" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">restream.</text>
+  <path d="M1027 408 h12" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="1041" y="214" width="181" height="388" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="1077" cy="252" r="21" fill="#8B6CFF"/><text x="1077" y="260" text-anchor="middle" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fff">6</text>
+  <text x="1204" y="258" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a39a87">FINISH</text>
+  <text x="1057" y="292" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">Report a dead</text>
+  <text x="1057" y="314" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1e2430">entry</text>
+  <text x="1057" y="354" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">If a link returns an</text>
+  <text x="1057" y="375" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">error or lands on an</text>
+  <text x="1057" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">unrelated page, note</text>
+  <text x="1057" y="417" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">the channel name,</text>
+  <text x="1057" y="438" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">date and what you saw</text>
+  <text x="1057" y="459" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">via the repository</text>
+  <text x="1057" y="480" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">issues page so the</text>
+  <text x="1057" y="501" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">entry can be</text>
+  <text x="1057" y="522" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">corrected to a new</text>
+  <text x="1057" y="543" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13.5" fill="#4a5260">official address.</text>
+
+  <text x="56" y="674" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#6b7280">Start with a category and an official domain; convert times to your own zone before setting a reminder.</text>
+  <text x="1224" y="674" text-anchor="end" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#258B82">TVCN Watch · checked 2026-12-27</text>
+</svg>

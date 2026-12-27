@@ -1,0 +1,1462 @@
+{
+  "updatedAt": "2026-12-27",
+  "guides": [
+    {
+      "slug": "live-guide",
+      "title": "How to watch English live TV: official entries, time zones and geo-blocks",
+      "eyebrow": "VIEWING GUIDE · ENGLISH LIVE TV",
+      "summary": "42 English-language official live entries are organised into seven categories: news, sports and esports, business and markets, science and space, nature and wildlife, music and performance, and kids and family. This guide explains how to confirm an official page, convert schedules into your own time zone, handle a geo-block, and why the only safe fallback is another official channel.",
+      "forWho": "Viewers who want English-language live streams from official sources",
+      "spec": "42 official entries · 7 categories",
+      "readTime": "About 6 minutes to read",
+      "level": "All levels",
+      "diagram": {
+        "file": "watch-guide-live-guide-en.svg",
+        "alt": "Six steps for watching English live TV: pick a category, confirm the official domain, convert the schedule to your time zone, check the official countdown or guide, handle a geo-block on official channels, and report a dead entry.",
+        "caption": "Start with a category and an official domain; convert times to your own zone before setting a reminder."
+      },
+      "table": {
+        "title": "Seven live categories at a glance",
+        "columns": [
+          "Category",
+          "Example official entries",
+          "Best time to open",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "News & Current Affairs",
+            "CGTN, Al Jazeera English, NHK WORLD-JAPAN, Sky News, France 24 English, DW News",
+            "Breaking news, morning and evening briefings",
+            "Live stream or replay? Regional block? Account required?"
+          ],
+          [
+            "Sports & Esports",
+            "FIFA+, Red Bull TV, ESL on Twitch, BLAST on Twitch",
+            "Before a scheduled match or tournament",
+            "Official rights holder, event schedule, blackout rules"
+          ],
+          [
+            "Business & Markets",
+            "CNBC, Bloomberg Television, Yahoo Finance",
+            "Around market open and close in New York",
+            "US trading hours, DST shifts, TV-provider sign-in"
+          ],
+          [
+            "Science & Space",
+            "NASA Live, NASA+, ESA Web TV, SpaceX, Rocket Lab, ISRO",
+            "15–20 minutes before a launch window",
+            "Official countdown; launch times slip frequently"
+          ],
+          [
+            "Nature & Wildlife",
+            "explore.org, Monterey Bay Aquarium, Smithsonian National Zoo, Katmai, Yellowstone",
+            "Anytime — good as a desk backdrop",
+            "Daylight, season and camera status; wildlife is not guaranteed"
+          ],
+          [
+            "Music & Performance",
+            "Boiler Room, ARTE Concert",
+            "Before a listed concert or DJ set",
+            "Programme schedule, replay window, region availability"
+          ],
+          [
+            "Kids & Family",
+            "CBeebies Live",
+            "When watching with a child",
+            "UK region requirement, free BBC account, parental controls"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Pick a category first",
+          "desc": "Open the live page and choose one of the seven categories, or tap a category chip on the home page. Each category page explains what the entries are for and what tends to vary."
+        },
+        {
+          "title": "Confirm the official domain",
+          "desc": "Each card names the broadcaster or organisation, region and language. Check that the link goes to that organisation’s own domain — for example nasa.gov, nhk.or.jp, dw.com or bbc.co.uk — not a third-party restream."
+        },
+        {
+          "title": "Convert the schedule to your time zone",
+          "desc": "Broadcasters publish schedules in their local time. Convert to your own zone before setting a reminder, and remember that daylight saving can move the difference by an hour."
+        },
+        {
+          "title": "Check the official countdown or programme guide",
+          "desc": "Launch times slip, sports rights move and news specials pre-empt regular shows. Trust the countdown or schedule on the official page, not a screenshot or social post."
+        },
+        {
+          "title": "If a stream is geo-blocked",
+          "desc": "Read the notice on the official page. Try another official entry from the category, an official app in your region, or come back later. Do not switch to an unofficial mirror or restream."
+        },
+        {
+          "title": "Report a dead entry",
+          "desc": "If a link returns an error or lands on an unrelated page, note the channel name, date and what you saw via the repository issues page so the entry can be corrected to a new official address."
+        }
+      ],
+      "avoid": [
+        "Do not replace an official page with a third-party aggregation site, restream or unofficial mirror.",
+        "Do not assume “24-hour live” means new programmes every minute; many channels show replays or loops between live shows.",
+        "Do not record and redistribute a live stream — copyright belongs to the broadcaster or rights holder.",
+        "Do not treat a geo-block notice as an invitation to use unofficial bypass services."
+      ],
+      "checklist": [
+        "I can name the organisation that owns the domain I am about to open.",
+        "The schedule or countdown has been converted to my own time zone.",
+        "I checked the official schedule page for last-minute changes.",
+        "If blocked, I only tried official pages, official apps or a later retry.",
+        "Any dead entry has been noted with its channel name and symptom."
+      ],
+      "links": [
+        {
+          "label": "Watch: all 42 English-language live entries",
+          "href": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "label": "News & Current Affairs live category",
+          "href": "https://watch.tvcn.org/en/live/category/news/"
+        },
+        {
+          "label": "How to follow world news live across regions",
+          "href": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        },
+        {
+          "label": "How to watch sports live legally",
+          "href": "https://watch.tvcn.org/en/guides/sports-live-guide/"
+        }
+      ],
+      "related": [
+        "world-news-live-guide",
+        "sports-live-guide",
+        "culture-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "NASA Live official page",
+          "url": "https://www.nasa.gov/live/",
+          "note": "Official live and launch schedule entry."
+        },
+        {
+          "label": "NHK WORLD-JAPAN Live official page",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "note": "Official English live stream and programme schedule."
+        },
+        {
+          "label": "DW English official live page",
+          "url": "https://www.dw.com/en/live-tv/channel-english",
+          "note": "Deutsche Welle English live entry and regional availability notes."
+        },
+        {
+          "label": "France 24 English official live page",
+          "url": "https://www.france24.com/en/live",
+          "note": "France 24 English live entry and schedule."
+        },
+        {
+          "label": "BBC iPlayer Help",
+          "url": "https://www.bbc.co.uk/iplayer/help",
+          "note": "Official help on accounts, UK availability and devices."
+        },
+        {
+          "label": "CBeebies Live official page",
+          "url": "https://www.bbc.co.uk/iplayer/live/cbeebies",
+          "note": "BBC children’s live page; UK region and account may apply."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Time zones, daylight saving and “is it live?”",
+          "paragraphs": [
+            "Most live-TV mistakes are scheduling mistakes. A page that says “19:00” may mean local time, UTC or the broadcaster’s home time; the UK, Germany and France move between standard time and daylight saving around March and October, so their offset from New York or Tokyo changes by an hour. Convert from the official time zone shown on the page, write the UTC start time in your own note, and reopen the official schedule ten minutes before the programme begins to catch last-minute changes.",
+            "Also separate a continuous channel stream from a scheduled show. A 24-hour news feed can be stable worldwide while a flagship bulletin, sports event or children’s block is replaced or geo-blocked outside the home market. Some public broadcasters split domestic and international feeds, with different login or licence requirements. “Live” on a web page can also mean an autoplay loop rather than a current broadcast — look for a clock, a programme title, or the official schedule around the player."
+          ]
+        },
+        {
+          "title": "Verify the official player and stay inside region/account rules",
+          "paragraphs": [
+            "To check an English live link, verify the domain belongs to the broadcaster, the page includes the channel name and schedule, and the same URL appears in the broadcaster’s own navigation or verified account. Search-result badges such as “HD free” and third-party aggregator pages prove nothing; many aggregators mix lawful-looking feeds with gambling ads, redirects or permission-hungry plugins. A legitimate broadcaster may show ads or ask for a free account, but it will not ask for your TV-provider password on a lookalike domain.",
+            "Geo-blocks usually come from rights agreements, not website bugs. Whether using a VPN breaches platform terms depends on the service and jurisdiction, and it is not the official viewing route; cross-region accounts, shared passwords and third-party top-ups also risk suspension and payment problems. Sign in only on official sites, never enter credentials on an unknown “source” page, and avoid browser extensions or APKs that request unrelated permissions. Watching TV should not require contacts, SMS codes or card security numbers."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: a launch broadcast across time zones",
+      "case": "Suppose NASA’s official page says coverage starts at 14:00 EST. A viewer in London or Singapore should first convert from the time zone the page names, check whether US Eastern time is on EST (UTC−5) or EDT (UTC−4) that week, and reopen NASA Live ten minutes early for a countdown page or delay notice. The counterexample is an aggregator promising “20:00 HD with free commentary” that first asks you to install a player extension and then redirects to a betting site. The test is not whether video plays; it is whether the entry, schedule and rights notice trace back to the official broadcaster.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "world-news-live-guide",
+      "title": "How to follow world news live across regions and time zones",
+      "eyebrow": "VIEWING GUIDE · WORLD NEWS",
+      "summary": "Seventeen English-language news streams are listed in the English edition, from public broadcasters to international newsrooms across North America, Europe, the Middle East and Asia-Pacific. Instead of looking for one “neutral” channel, watch two or three from different regions, check timestamps, and separate live reporting from repeated bulletins.",
+      "forWho": "Viewers who want to compare how different regions report the same story",
+      "spec": "17 English news streams · global",
+      "readTime": "About 5 minutes to read",
+      "level": "All levels",
+      "diagram": {
+        "file": "watch-guide-world-news-live-guide-en.svg",
+        "alt": "Four-step news check: pick three regions, confirm the stream is live with a current timestamp, compare the same story across broadcasters, and verify claims with primary sources.",
+        "caption": "Cross-check a story across regions and separate live coverage from repeated bulletins."
+      },
+      "table": {
+        "title": "News regions and stream styles",
+        "columns": [
+          "Region",
+          "Official English entries",
+          "Typical focus",
+          "Time-zone note"
+        ],
+        "rows": [
+          [
+            "United States",
+            "CBS News Live, NBC News NOW, ABC News Live",
+            "US politics, courts, economy and breaking events",
+            "Washington and New York time; US daylight saving"
+          ],
+          [
+            "United Kingdom / Europe",
+            "Sky News, Euronews, France 24 English, DW News",
+            "UK and European politics, Ukraine, EU affairs",
+            "London, Paris and Berlin time; European DST"
+          ],
+          [
+            "Middle East / Türkiye",
+            "Al Jazeera English, TRT World Live",
+            "Middle East affairs, diplomacy and global South stories",
+            "Doha / Istanbul time; little DST change"
+          ],
+          [
+            "Asia-Pacific",
+            "NHK WORLD-JAPAN, CNA Live, ABC News Australia, Arirang TV, WION",
+            "Japan, Southeast Asia, Australia, Korea and India",
+            "Tokyo, Singapore, Sydney and Delhi time"
+          ],
+          [
+            "Canada",
+            "CBC News Live, Global News Live",
+            "Canadian politics, North American and world news",
+            "Toronto and Vancouver time; Canadian DST"
+          ],
+          [
+            "China / international",
+            "CGTN English News",
+            "China’s perspective on global news and business",
+            "Beijing time; no daylight saving"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Choose three regions, not one",
+          "desc": "Pick at least one broadcaster from your own region and two from other regions. A story that appears in all three is worth following closely; a claim that appears in only one deserves extra checking."
+        },
+        {
+          "title": "Check whether the stream is live",
+          "desc": "Look for a LIVE badge, a current clock or a programme title that matches the official schedule. Many news channels repeat overnight bulletins; a loop is not live reporting."
+        },
+        {
+          "title": "Note timestamps and live locations",
+          "desc": "When a reporter says “this morning” or “in the last hour”, convert to your own time. Record the timestamp of any clip you might quote or share."
+        },
+        {
+          "title": "Compare the same event",
+          "desc": "Listen for what each report attributes to officials, witnesses or documents. Note what is confirmed, what is claimed and what is still unknown."
+        },
+        {
+          "title": "Verify with primary sources",
+          "desc": "Use the broadcaster’s own website article, an official statement or a public record to check names, numbers and quotes before repeating them."
+        }
+      ],
+      "avoid": [
+        "Do not treat a single channel or a translated clip as the whole story.",
+        "Do not share a breaking-news screenshot without checking its timestamp and original source.",
+        "Do not treat auto-generated captions as verbatim quotes; they can mishear names and numbers.",
+        "Do not assume every stream labelled “live” is currently showing new reporting rather than a repeated bulletin."
+      ],
+      "checklist": [
+        "I checked at least two regions and identified each broadcaster.",
+        "I confirmed whether the page is live, a replay or a repeated bulletin.",
+        "I recorded the time in my own time zone for any clip or quote.",
+        "I separated confirmed facts from claims and unknowns.",
+        "I checked names and numbers against an official article or statement."
+      ],
+      "links": [
+        {
+          "label": "News & Current Affairs live category",
+          "href": "https://watch.tvcn.org/en/live/category/news/"
+        },
+        {
+          "label": "How to watch English live TV: official entries and time zones",
+          "href": "https://watch.tvcn.org/en/guides/live-guide/"
+        },
+        {
+          "label": "How to watch sports live legally",
+          "href": "https://watch.tvcn.org/en/guides/sports-live-guide/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "sports-live-guide",
+        "culture-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Al Jazeera English official live page",
+          "url": "https://www.aljazeera.com/live",
+          "note": "Doha-based English news stream."
+        },
+        {
+          "label": "CBC News Live official page",
+          "url": "https://www.cbc.ca/player/live",
+          "note": "Canadian public broadcaster live player."
+        },
+        {
+          "label": "ABC News Australia official live page",
+          "url": "https://www.abc.net.au/news/newschannel/",
+          "note": "Australia and Asia-Pacific news channel."
+        },
+        {
+          "label": "France 24 English official live page",
+          "url": "https://www.france24.com/en/live",
+          "note": "24-hour English news stream."
+        },
+        {
+          "label": "DW English official live page",
+          "url": "https://www.dw.com/en/live-tv/channel-english",
+          "note": "Germany’s international broadcaster in English."
+        },
+        {
+          "label": "NHK WORLD-JAPAN Live official page",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "note": "Japan and Asia-Pacific news in English."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Why one event looks different on different broadcasters",
+          "paragraphs": [
+            "There is no single global version of world news. For the same event, Al Jazeera, France 24, DW, NHK WORLD, CBC and ABC Australia may lead with different facts, interviews, maps and diplomatic context because their audiences and regional perspectives differ. That does not automatically mean one is false; it means you should compare at least two official feeds or written reports from different regions, and distinguish live pictures, reporter attribution, expert opinion and your own inference. A 15-second clip without a timestamp or source is not a substitute for a newscast.",
+            "Language and region also affect access. International public channels such as NHK WORLD, DW English and France 24 English are often free internationally, but individual shows can be replaced for sports or film rights; domestic channels and branded streamers may need a local account or subscription. Check whether the page is a live newscast or a 24/7 loop, convert schedule times from the official time zone, and watch for daylight-saving changes that move a programme by an hour."
+          ]
+        },
+        {
+          "title": "Breaking-news checks: from live feed to primary documents",
+          "paragraphs": [
+            "Live coverage is fast and provisional. Reporters may not yet have confirmation, captions can misspell a place or number, and a guest’s claim can sound like a fact. When you hear a casualty figure, cause, named suspect or policy detail, note the exact time and wording on air, then check the official statement, police/fire/government notice, international organisation document or wire copy. If the only attribution is “local media reports” with no link, label it as unverified rather than reposting it as settled.",
+            "Sharing rules matter too. Do not crop off a broadcaster’s logo, add an inflammatory caption or reuse old disaster footage as if it were today’s. Quote a live clip briefly with the source name and time, or use text only. Do not amplify private details of injured people, minors or identity documents even if they appear on screen. Press freedom does not license rebroadcasting paid signals or invading personal privacy."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: the first ten minutes after an earthquake",
+      "case": "Suppose one broadcaster quotes “local media” saying a tsunami has arrived, while another says authorities are still monitoring a warning. A careful viewer notes both timestamps, opens the national meteorological or ocean agency’s official warning page, checks the affected zones, and until then writes “multiple outlets are reporting; official warning status pending”. The counterexample is posting a ten-second caption clip of the first claim without time, source or official check. Even if it is corrected hours later, the screenshot keeps circulating.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "sports-live-guide",
+      "title": "How to watch sports live legally: official rights, blackouts and schedules",
+      "eyebrow": "VIEWING GUIDE · SPORTS & ESPORTS",
+      "summary": "Sports is the category where official links matter most: rights are sold country by country, matches are blacked out in some markets, and unofficial restreams are both illegal and unreliable. The English edition lists four official sports and esports entries; this guide explains how to check who holds the rights where you are and how to read a schedule without getting burned.",
+      "forWho": "Viewers looking for official sports and esports live streams",
+      "spec": "4 official sports & esports entries",
+      "readTime": "About 5 minutes to read",
+      "level": "All levels",
+      "diagram": {
+        "file": "watch-guide-sports-live-guide-en.svg",
+        "alt": "Five-step sports check: identify your country, find the official rights holder, check the official schedule, confirm sign-in or blackout rules, and watch on the official source.",
+        "caption": "Find the official rights holder for your country before looking for a stream."
+      },
+      "table": {
+        "title": "Sports and esports entries in the English edition",
+        "columns": [
+          "Entry",
+          "What it is",
+          "How to verify the schedule",
+          "Rights note"
+        ],
+        "rows": [
+          [
+            "FIFA+",
+            "FIFA’s official platform — highlights, documentaries and selected live events",
+            "Open the official schedule inside FIFA+ or fifa.com",
+            "Only selected events are live; World Cup and qualifiers vary by market"
+          ],
+          [
+            "Red Bull TV",
+            "Official Red Bull channel — action sports, music and adventure",
+            "Check the Red Bull TV live schedule on redbull.com",
+            "Free events on the official channel; availability can vary by region"
+          ],
+          [
+            "ESL on Twitch",
+            "Official ESL esports channel",
+            "Check the ESL schedule and the Twitch channel live status",
+            "Tournament rights can split between Twitch, YouTube and regional broadcasters"
+          ],
+          [
+            "BLAST on Twitch",
+            "Official BLAST esports channel",
+            "Check BLAST’s official schedule and channel status",
+            "Some events are geo-restricted or sublicensed to other platforms"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Identify your country first",
+          "desc": "Broadcasting rights are territorial. Decide where you are watching from, then look for the official rights holder for that country — not a stream that happens to work."
+        },
+        {
+          "title": "Find the official rights holder",
+          "desc": "Start with the governing body or league site (for example FIFA for FIFA events, ESL or BLAST for their tournaments). They publish the official broadcasters for each region."
+        },
+        {
+          "title": "Check the official schedule",
+          "desc": "Convert the listed start time to your time zone and check whether the page says “live”, “replay” or “highlights”. Pre-match studio shows often start earlier than the event."
+        },
+        {
+          "title": "Confirm sign-in or blackout rules",
+          "desc": "Some official streams need a free account, a TV-provider login or a local subscription. A blackout message on the official page is a rights rule, not a technical bug."
+        },
+        {
+          "title": "Watch only on the official source",
+          "desc": "Use the official website or the official Twitch channel linked from the tournament page. Avoid IPTV bundles and social-media restreams."
+        }
+      ],
+      "avoid": [
+        "Do not assume “free” means every match; most free channels carry selected events only.",
+        "Do not buy “lifetime IPTV” packages or pay a stranger for a login — they are unauthorised and often fail.",
+        "Do not rely on a social-media repost for kick-off time; check the official schedule.",
+        "Do not try to bypass a blackout with an unofficial restream."
+      ],
+      "checklist": [
+        "I know which country’s rights apply to me.",
+        "The official league or organiser page names the broadcaster for that country.",
+        "I converted the start time to my own time zone and checked for studio pre-shows.",
+        "I know whether the official stream needs an account, subscription or TV-provider login.",
+        "I am using the official site or official channel, not a restream."
+      ],
+      "links": [
+        {
+          "label": "Sports & Esports live category",
+          "href": "https://watch.tvcn.org/en/live/category/sports/"
+        },
+        {
+          "label": "How to watch English live TV: official entries and time zones",
+          "href": "https://watch.tvcn.org/en/guides/live-guide/"
+        },
+        {
+          "label": "How to follow world news live across regions",
+          "href": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "world-news-live-guide",
+        "culture-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "FIFA+ official platform",
+          "url": "https://www.fifa.com/en/fifa-plus",
+          "note": "FIFA’s official free platform, event schedule and regional notes."
+        },
+        {
+          "label": "Red Bull TV official page",
+          "url": "https://www.redbull.com/int-en/tv/",
+          "note": "Official Red Bull TV live channel and action-sports events."
+        },
+        {
+          "label": "Olympics official site",
+          "url": "https://www.olympics.com/",
+          "note": "Official hub for Olympic schedules and broadcaster guidance."
+        },
+        {
+          "label": "ESL official Twitch channel",
+          "url": "https://www.twitch.tv/esl_csgo",
+          "note": "Official ESL esports channel."
+        },
+        {
+          "label": "BLAST official Twitch channel",
+          "url": "https://www.twitch.tv/blast",
+          "note": "Official BLAST esports channel."
+        },
+        {
+          "label": "Twitch Terms of Service",
+          "url": "https://www.twitch.tv/p/en/legal/terms-of-service/",
+          "note": "Rules for watching, embedding and redistributing Twitch content."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Rights, blackouts and the right broadcaster for your country",
+          "paragraphs": [
+            "Sports live rights are sold as packages, not one global stream. A federation may stream selected matches, qualifiers or niche events free on its own platform while domestic broadcasters hold exclusive rights to bigger competitions, with regional limits and blackout rules. The same match can be free-to-air in one country, on a premium sports channel in another and on a subscription streamer elsewhere. Seeing a picture on a foreign website does not make it authorised in your region, and “free” on social media often means a pirated re-stream.",
+            "Start with the official federation or league site and look for Broadcasters, Where to watch or TV listings, then open the official broadcaster for your country to confirm fixtures, local kick-off time and subscription. If an official channel says not available in your region, follow its lawful alternative rather than a betting site’s embedded player. Free portals such as FIFA+, Red Bull TV and official Twitch channels also vary by event and territory; check the official schedule and regional note at the time of watching."
+          ]
+        },
+        {
+          "title": "Schedule conversion and safe streaming habits",
+          "paragraphs": [
+            "Cross-continent fixtures cause more missed games than broken links. Write the UTC kick-off time first, then convert to your own city and note whether a match is already next day there; European evening games can start after midnight in East Asia, while North American afternoon games can be before dawn in Europe. For knockout rounds, weather delays or postponements, trust the official fixture page and verified league accounts rather than an aggregator countdown.",
+            "Only sign in through an official app downloaded from the provider’s site or app store. Never enter TV-provider credentials, email passwords or card details on a “free HD sports” site; official free portals may ask you to register and show ads, which is normal, but they will not ask you to disable antivirus, install unknown certificates or share a stranger’s subscription. If you watch an official channel on Twitch, follow its terms and do not re-stream it to your own channel."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: converting a European kick-off",
+      "case": "If an official fixture page lists “20:00 CET”, that is 19:00 UTC; in winter it is 03:00 next day in Beijing and in summer 02:00 next day. Converting from the named zone avoids the classic mistake of assuming “8 pm” is local time. The counterexample is a social post promising “8 pm free live” that links to a betting site asking for registration and deposit. Even if a match picture appears, it proves neither rights nor safety, and the site collects account and payment data.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "culture-live-guide",
+      "title": "How to watch concerts and performances online: official streams and schedules",
+      "eyebrow": "VIEWING GUIDE · MUSIC & PERFORMANCE",
+      "summary": "Live music and performance streams are often one-off events with a short replay window rather than a 24-hour channel. The English edition lists Boiler Room and ARTE Concert as official culture entries; this guide explains how to check schedules, time zones and whether a performance stays online.",
+      "forWho": "Viewers who want official concert, DJ-set and performance streams",
+      "spec": "2 official culture entries · global & Europe",
+      "readTime": "About 4 minutes to read",
+      "level": "All levels",
+      "diagram": {
+        "file": "watch-guide-culture-live-guide-en.svg",
+        "alt": "Four-step culture stream check: choose a platform, confirm the event time in your zone, check whether it is live or on-demand with a replay window, and watch on the official platform.",
+        "caption": "Check the event time and replay window before planning an evening around a stream."
+      },
+      "table": {
+        "title": "Culture entries and what to expect",
+        "columns": [
+          "Entry",
+          "What it is",
+          "Schedule style",
+          "Before you open it"
+        ],
+        "rows": [
+          [
+            "Boiler Room",
+            "Official live music and DJ performance platform — sets, festivals and archive streams",
+            "Event-driven premieres and archive sets",
+            "Check the event page for start time in your zone and whether it is live or a replay"
+          ],
+          [
+            "ARTE Concert",
+            "Official ARTE concerts channel — classical, jazz, rock and pop performances",
+            "Scheduled concert broadcasts and on-demand replays",
+            "Check the ARTE page for availability window and language options"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Choose the platform by format",
+          "desc": "Boiler Room suits DJ sets and electronic music; ARTE Concert suits filmed concerts across classical, jazz and popular music. Open the official platform page rather than a re-upload."
+        },
+        {
+          "title": "Confirm event time in your zone",
+          "desc": "Most concerts are announced in the venue’s local time. Convert to your zone and check the date carefully — a 20:00 show in Berlin is the afternoon in New York."
+        },
+        {
+          "title": "Check whether it is live or on-demand",
+          "desc": "Look for “live”, a countdown or a replay notice. Many performances stay online for days or weeks, while others are removed after the live broadcast."
+        },
+        {
+          "title": "Check region and language notes",
+          "desc": "Some streams are limited to certain countries or require a free account. Read the notice on the official page before the event starts."
+        }
+      ],
+      "avoid": [
+        "Do not assume a performance stays online forever; replay windows can be short.",
+        "Do not use a re-upload of a concert when the official platform still hosts it.",
+        "Do not confuse a trailer or highlight clip with the full performance.",
+        "Do not record and redistribute a paid or ticketed stream."
+      ],
+      "checklist": [
+        "I am on the official platform or its official channel.",
+        "I converted the event start time to my own time zone.",
+        "I checked whether it is live or a replay and whether a replay window is stated.",
+        "I know whether a free account or region applies.",
+        "I have an alternative official stream if the event is cancelled or blocked."
+      ],
+      "links": [
+        {
+          "label": "Music & Performance live category",
+          "href": "https://watch.tvcn.org/en/live/category/culture/"
+        },
+        {
+          "label": "How to watch English live TV: official entries and time zones",
+          "href": "https://watch.tvcn.org/en/guides/live-guide/"
+        },
+        {
+          "label": "How to follow world news live across regions",
+          "href": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "world-news-live-guide",
+        "sports-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Boiler Room official website",
+          "url": "https://boilerroom.tv/",
+          "note": "Official DJ and live music platform."
+        },
+        {
+          "label": "ARTE Concert official page",
+          "url": "https://www.arte.tv/en/arte-concert/",
+          "note": "Official ARTE concert live and on-demand schedule."
+        },
+        {
+          "label": "The Metropolitan Museum of Art official site",
+          "url": "https://www.metmuseum.org/",
+          "note": "Official museum events, online programmes and opening hours."
+        },
+        {
+          "label": "Louvre official online tours",
+          "url": "https://www.louvre.fr/en/online-tours",
+          "note": "Official museum online tour resources and access notes."
+        },
+        {
+          "label": "BBC iPlayer Help",
+          "url": "https://www.bbc.co.uk/iplayer/help",
+          "note": "Official help on UK availability, accounts and devices."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Three meanings of “free”: live, limited replay and paid on-demand",
+          "paragraphs": [
+            "When a concert or performance page says free, separate three models: a live stream at a fixed time that disappears afterwards; a limited replay window (often 7, 30 or 90 days, sometimes region-limited); or free preview clips with the full performance behind a subscription, ticket or rental. A “livestream ticket” is usually a per-show or per-account digital ticket and does not include the right to screen-record and repost. Check time zone, running time, registration requirements and whether the stream is limited to a country or network.",
+            "Museums and theatres layer access in a similar way: CC0 open-collection images, official 360° virtual tours, free live lectures and paid online guided tours are different resources. A free virtual tour does not license downloading 3D models or using collection images in advertising, and a speaker’s talk may carry separate rights from the artworks shown. Follow the licence and credit note on the official page; “public lecture” or “open day” does not automatically mean public domain."
+          ]
+        },
+        {
+          "title": "Ticketing, regions and recording a live show",
+          "paragraphs": [
+            "Common online-performance scams include “cheap internal tickets”, shared-account logins and cracked stream downloads. Buy only from the organiser, venue or official ticketing platform, and check the domain, refund terms, replay expiry and account binding. Never transfer money by private message or let a stranger log into your streaming account. If a performance is geo-blocked, the official page usually lists available regions; a local cinema screening or official cinema partner is safer than a pirate stream.",
+            "Recording rules vary by venue and production: some allow phone photos but ban professional cameras, flash or full recording; many plays, musicals, children’s shows and comedy sets prohibit recording entirely. Even where short clips are tolerated, uploading a full song or full set can infringe music, performer and production rights. Likewise, do not screen-record a paid replay or members-only stream and upload it publicly. Check the venue’s signs and the ticket terms before you press record."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: a festival’s “free worldwide live”",
+      "case": "Suppose an official festival page says “Live Saturday 20:00 CET, worldwide for 48 hours, free with account registration”. That means: convert CET to your zone, expect a 48-hour replay window only, and register on the official site. The counterexample is a page advertising “free permanent HD replay” that opens a stream-downloader installer or paid membership; an official-looking logo in the video proves nothing about distribution rights. Also note that a live cover song may be cleared for the stage but not for online replay, so setlists can change at short notice — trust the official notice.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-guide",
+      "title": "What are vertical short dramas? A spoiler-free guide for English viewers",
+      "eyebrow": "VIEWING GUIDE · SHORT DRAMA 101",
+      "summary": "Vertical short dramas are serialised, phone-first stories told in very short episodes — usually one to two minutes each, with a hook in the first episode and a cliffhanger at the end of most others. They are a distinct format, not a feature film cut into pieces. This guide explains how the format works, how to sample a title for free, and what to check before you spend money.",
+      "forWho": "English-speaking viewers new to vertical short dramas",
+      "spec": "Format guide · 8 official platforms",
+      "readTime": "About 6 minutes to read",
+      "level": "Beginner-friendly",
+      "diagram": {
+        "file": "watch-guide-short-drama-guide-en.svg",
+        "alt": "Five steps for new short-drama viewers: understand the short-episode format, pick an official platform, sample free episodes, confirm audio and subtitle tracks, then set a spending limit.",
+        "caption": "Start with free episodes and confirm the audio track before unlocking anything."
+      },
+      "table": {
+        "title": "Vertical short drama compared with other formats",
+        "columns": [
+          "Format",
+          "Typical episode length",
+          "Total time",
+          "How the story is built",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Vertical short drama",
+            "1–2 minutes",
+            "Roughly 60–120 minutes across a series",
+            "Hook in episode 1; cliffhanger or reversal at the end of most episodes",
+            "Official short-drama platforms and apps"
+          ],
+          [
+            "Mini-series",
+            "5–15 minutes",
+            "A few hours",
+            "Longer scenes and fuller subplots than vertical drama",
+            "Streaming services and short-drama platforms"
+          ],
+          [
+            "Feature film",
+            "—",
+            "90–150 minutes",
+            "Three-act story with a single viewing",
+            "Cinemas and streaming services"
+          ],
+          [
+            "Episodic TV",
+            "22–60 minutes",
+            "Many hours over seasons",
+            "Case-of-the-week or long arcs",
+            "Broadcasters and streaming services"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Understand the format before choosing a title",
+          "desc": "Each episode is built to end on a small question or reversal. The first three episodes usually establish the premise, the main conflict and the tone; they are the fairest sample."
+        },
+        {
+          "title": "Pick one official platform to start",
+          "desc": "Open the English short-drama directory and choose one platform. All eight listed platforms have an English official website and are listed alphabetically — the order is not a ranking."
+        },
+        {
+          "title": "Sample before you pay",
+          "desc": "Browse without signing in if the site allows it. Watch the free opening episodes and check whether the story and production style are for you before unlocking later episodes."
+        },
+        {
+          "title": "Confirm audio and subtitles on the title page",
+          "desc": "An English interface does not guarantee English audio. Check whether the title is in English, dubbed or subtitled before you buy coins or a membership."
+        },
+        {
+          "title": "Set a spending limit",
+          "desc": "Coin packs and episode unlocks add up across a 60–80 episode series. Decide on a monthly cap and check renewal terms before subscribing."
+        }
+      ],
+      "avoid": [
+        "Do not pay for episodes before confirming the audio and subtitle track.",
+        "Do not assume every title on an English-language platform is spoken in English.",
+        "Do not treat a platform’s home-page ranking as a quality rating.",
+        "Do not install APK files from unofficial sites or share accounts."
+      ],
+      "checklist": [
+        "I know the difference between vertical short drama and a mini-series.",
+        "I have chosen an official platform from the English directory.",
+        "I watched at least two or three free episodes before paying.",
+        "I confirmed the audio and subtitle options on the title page.",
+        "I checked the price and renewal terms and set a spending limit."
+      ],
+      "links": [
+        {
+          "label": "English short-drama platforms directory",
+          "href": "https://watch.tvcn.org/en/shorts/"
+        },
+        {
+          "label": "Short-drama genres explained",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-genres-guide/"
+        },
+        {
+          "label": "Short-drama glossary",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-glossary/"
+        },
+        {
+          "label": "Where to watch English short dramas: 8 platforms compared",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-platform-guide/"
+        }
+      ],
+      "related": [
+        "short-drama-genres-guide",
+        "short-drama-glossary",
+        "short-drama-platform-guide"
+      ],
+      "sources": [
+        {
+          "label": "ReelShort official website",
+          "url": "https://www.reelshort.com/",
+          "note": "Official English vertical-drama platform."
+        },
+        {
+          "label": "DramaBox official website",
+          "url": "https://www.dramabox.com/",
+          "note": "Official English short-drama platform."
+        },
+        {
+          "label": "ShortMax official website",
+          "url": "https://www.shorttv.live/",
+          "note": "Official short-drama platform with multilingual options."
+        },
+        {
+          "label": "GoodShort official website",
+          "url": "https://www.goodshort.com/",
+          "note": "Official English short-drama platform."
+        },
+        {
+          "label": "FlareFlow official website",
+          "url": "https://flareflow.tv/",
+          "note": "Official one-minute drama platform."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "How English vertical dramas are actually released",
+          "paragraphs": [
+            "English-language vertical dramas are usually released as apps or web catalogues with a handful of free episodes, then episode-by-episode unlocks using coins, ads or a subscription. A “season” may be 50–100 short episodes of one to two minutes, often cut into free previews and a paid bundle; some platforms also run dubbed or subtitled versions of shows originally made in another language. Because catalogues rotate by country and app-store region, a title seen in one app may be absent or priced differently in another.",
+            "Treat the platform page as the product page, not an independent review. It tells you genre, synopsis, episode count and price mechanism; it does not tell you whether the payoff is satisfying. Start with the free episodes and one or two reviews outside the app, check whether the ending is already available (some serials are released in parts), and confirm that subtitles match the spoken language. If a trailer shows a scene not in the first episodes, it may be from a later paywalled arc."
+          ]
+        },
+        {
+          "title": "Choosing without overspending or spoiling the turn",
+          "paragraphs": [
+            "Before unlocking, check three things: the episode list and whether the final episode exists, the coin/subscription price in your local currency, and the cancellation route for any recurring plan. A “free trial” can convert into weekly billing through the app store, so cancel or set a reminder immediately if you only want one show. Avoid screenshots of unlock codes, “cheap coin” sellers in comments and shared accounts — they often lead to account bans or payment fraud.",
+            "On story, give a serial 2–3 episodes to establish its promise: is the conflict clear, does the lead make choices, and does each cliffhanger add information rather than just interrupting? If you dislike the first three episodes, later twists rarely fix the basic premise. Avoid spoilers by reading only the synopsis and platform tags until you finish; community posts often reveal endings in titles. If you watch with younger viewers, check the platform’s age rating and parental controls, especially for revenge, violence or romance content."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: one title, two app-store regions",
+      "case": "A viewer sees a vertical drama advertised on social media and searches for it in two official apps. In region A it is listed with 60 episodes and a per-episode coin price; in region B the app shows no such title. That does not mean the show is fake or free elsewhere — catalogues and prices are region-bound. The counterexample is installing a third-party “unlock everything” APK from a comments link, which asks for contacts and payment permissions. Safe path: check the official platform site and app-store listing for your region, read the in-app price, and skip the title if it is not officially offered there.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-genres-guide",
+      "title": "Vertical short-drama genres explained: romance, revenge, werewolf and more",
+      "eyebrow": "VIEWING GUIDE · GENRES & TROPES",
+      "summary": "English-language short-drama platforms organise their shelves around recurring tropes: billionaire or CEO romance, werewolf and alpha romance, revenge and comeback, hidden identity, contract marriage, mafia romance, secret heirs, time travel or reincarnation, campus romance and historical fantasy. This guide explains what each label promises, why it works in a short format, and what to check before clicking.",
+      "forWho": "Viewers who want to decode platform shelf labels and pick a genre that suits them",
+      "spec": "10 genre families · spoiler-light",
+      "readTime": "About 7 minutes to read",
+      "level": "Beginner-friendly",
+      "diagram": {
+        "file": "watch-guide-short-drama-genres-guide-en.svg",
+        "alt": "Five steps for choosing a short-drama genre: read the official genre label, check the synopsis for the central conflict, sample two or three free episodes, check content notes, and compare a second title in the same genre.",
+        "caption": "Genres are shelf labels, not quality ratings — sample first, then decide."
+      },
+      "table": {
+        "title": "Ten short-drama genre labels and what they usually mean",
+        "columns": [
+          "Genre label you see",
+          "Common setup",
+          "Why viewers click",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Billionaire / CEO romance",
+            "A powerful or secretly wealthy love interest; contract marriage or workplace proximity",
+            "Status gap, wish fulfilment and fast reversals",
+            "Check whether the power imbalance is played for wish fulfilment or tension; check content notes"
+          ],
+          [
+            "Werewolf / Alpha romance",
+            "Pack hierarchy, fated mates and rival packs",
+            "High-stakes romance with a fantasy world in a few episodes",
+            "Fictional werewolf lore, not animal content; confirm audio track"
+          ],
+          [
+            "Revenge & comeback",
+            "A wronged lead returns stronger or wealthier to settle scores",
+            "Clear goals and satisfying payback twists",
+            "Revenge can include humiliation or violence; check ratings"
+          ],
+          [
+            "Hidden identity",
+            "A maid, heir or ordinary worker is secretly a billionaire or prodigy",
+            "Double life and reveal scenes",
+            "Reveals often arrive near the end; check whether the ending is released"
+          ],
+          [
+            "Contract / flash marriage",
+            "Two strangers marry for convenience and fall in love",
+            "Fast setup and forced proximity",
+            "Check episode count before paying; many series are 60+ episodes"
+          ],
+          [
+            "Family & secret heir",
+            "A child or relative is kept secret, then the truth surfaces",
+            "Family reunions and custody stakes",
+            "Children’s welfare is often a plot device; check age rating"
+          ],
+          [
+            "Mafia romance",
+            "A crime boss or rival gang becomes the romantic lead",
+            "Danger, protection and forbidden attraction",
+            "Violence and coercive relationships may appear; check content notes"
+          ],
+          [
+            "Time travel / reincarnation",
+            "A character restarts their life or wakes in another era",
+            "Second chances and changed decisions",
+            "Look for how the time rules are established in episode 1–2"
+          ],
+          [
+            "Campus / youth romance",
+            "School or university, first love and misunderstandings",
+            "Light tone and nostalgic settings",
+            "Some titles target teens; check the age rating"
+          ],
+          [
+            "Historical / costume fantasy",
+            "Imperial courts, martial arts or mythical kingdoms",
+            "World-building and faction intrigue",
+            "Subtitles and dubbing matter more when names are unfamiliar; check the track"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Read the official genre label and synopsis",
+          "desc": "Shelf labels are a starting point. Read the title description to see which trope sits at the centre — a “billionaire romance” can be a comedy, a revenge story or a family drama."
+        },
+        {
+          "title": "Identify the central conflict",
+          "desc": "Ask what the lead wants and who stands in the way. A clear conflict usually means a focused series; several unrelated twists often mean a looser one."
+        },
+        {
+          "title": "Sample two or three free episodes",
+          "desc": "Episode one sets the hook; episode three shows whether the series can sustain it. If the acting, pacing or subtitles do not work for you by episode three, move on."
+        },
+        {
+          "title": "Check content notes and language",
+          "desc": "Look at the age rating and content description, and confirm whether the title is in English, dubbed or subtitled before unlocking episodes."
+        },
+        {
+          "title": "Compare a second title",
+          "desc": "Do not judge a whole genre by one show. Try another title or platform in the same shelf — the tone and production quality can differ sharply."
+        }
+      ],
+      "avoid": [
+        "Do not assume a genre label guarantees quality; it is a shelf marker.",
+        "Do not pay for a series before checking whether the ending is already released.",
+        "Do not confuse “completed” on a card with “the whole story is free” — those are different labels.",
+        "Do not confuse fictional werewolf or mafia plots with real-world advice or behaviour."
+      ],
+      "checklist": [
+        "I can name the central conflict in the synopsis.",
+        "I sampled at least two free episodes before paying.",
+        "I confirmed the audio and subtitle track.",
+        "I checked the age rating and content notes.",
+        "I know whether the series is complete or still updating."
+      ],
+      "links": [
+        {
+          "label": "English short-drama platforms directory",
+          "href": "https://watch.tvcn.org/en/shorts/"
+        },
+        {
+          "label": "What are vertical short dramas?",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-guide/"
+        },
+        {
+          "label": "Short-drama glossary",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-glossary/"
+        },
+        {
+          "label": "Where to watch English short dramas: 8 platforms compared",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-platform-guide/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-glossary",
+        "short-drama-platform-guide"
+      ],
+      "sources": [
+        {
+          "label": "ReelShort official website",
+          "url": "https://www.reelshort.com/",
+          "note": "Official catalogue labels include werewolf, billionaire, mafia and campus romance."
+        },
+        {
+          "label": "DramaBox official website",
+          "url": "https://www.dramabox.com/",
+          "note": "Official English catalogue with romance, fantasy and revenge shelves."
+        },
+        {
+          "label": "ShortMax official website",
+          "url": "https://www.shorttv.live/",
+          "note": "Official catalogue featuring revenge romance and fantasy thrillers."
+        },
+        {
+          "label": "NetShort official website",
+          "url": "https://netshort.com/",
+          "note": "Official microdrama catalogue."
+        },
+        {
+          "label": "GoodShort official website",
+          "url": "https://www.goodshort.com/",
+          "note": "Official catalogue with myth, historical and romance playlets."
+        },
+        {
+          "label": "FlareFlow official website",
+          "url": "https://flareflow.tv/",
+          "note": "Official one-minute drama platform."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "How English shelves package the same few emotional engines",
+          "paragraphs": [
+            "English short-drama shelves mix romance with a high-concept hook: werewolf mate bonds, billionaire contracts, mafia protection, campus enemies-to-lovers, secret heirs, revenge returns and time loops. The label tells you the promised pleasure — recognition, power reversal, forbidden romance, justice — rather than literary genre. A “werewolf” title is usually a romance with pack hierarchy and a fated-partner mystery; a “revenge” title is a justice fantasy where the lead returns with leverage. Two titles with the same label can feel very different depending on tone: playful, melodramatic or dark.",
+            "Watch for tag inflation. A poster may say “mafia romance” while the first free episodes are a generic office romance; “billionaire” may mean one rich side character rather than the plot engine. Read the official synopsis first and check whether the lead’s goal, obstacle and relationship match the label. If a platform offers a short trailer, look for the promised trope in the actual scenes rather than only in captions."
+          ]
+        },
+        {
+          "title": "Pick by mood, pacing and what you can tolerate",
+          "paragraphs": [
+            "Use mood as your first filter: comfort and warmth (family, small-town, sweet romance), tension and payback (revenge, betrayal, hidden identity), fantasy escape (werewolf, vampire, time loop) or suspense (secret child, crime, survival). Then check pacing: one-minute episodes with a cliffhanger every episode suit phone breaks; 20–30 minute compilations suit a longer sit. Finally check content you do not want: revenge plots can include assault or humiliation, mafia plots violence, and some romance tropes rely on jealousy or control. Drop a title that crosses your line instead of waiting for it to improve.",
+            "A practical comparison method is to line up three titles from the same shelf and read only their official synopsis, episode count and price model. Choose the one whose conflict you can state in one sentence and whose content warnings fit your mood. If a title hides its synopsis behind an app login, that is a reason to slow down, not to pay immediately; check the official website or another official listing first."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: “werewolf” that is really a family comedy",
+      "case": "A viewer opens a title tagged “werewolf romance” expecting pack politics, but the official synopsis describes a single dad hiding a puppy at home with his daughter. The label may be technically present because a werewolf character appears, but the emotional engine is family comedy. The counterexample is buying a full-season bundle from the poster alone. Better: read the synopsis, check 2–3 free episodes, and decide whether you want pack drama or family warmth — both can be good, but the mismatch is what makes viewers feel tricked.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-glossary",
+      "title": "Short-drama glossary: 26 terms English viewers actually see",
+      "eyebrow": "VIEWING GUIDE · GLOSSARY",
+      "summary": "Short-drama sites and apps use a compact vocabulary of their own: microdrama, vertical drama, episode unlock, coins, VIP, dub, subtitle, cliffhanger, complete, ongoing and more. This glossary explains 26 terms plainly so you can tell what is free, what is dubbed and what you are buying.",
+      "forWho": "English-speaking viewers using short-drama platforms for the first time",
+      "spec": "26 terms · plain-English definitions",
+      "readTime": "About 6 minutes to read",
+      "level": "Beginner-friendly",
+      "diagram": {
+        "file": "watch-guide-short-drama-glossary-en.svg",
+        "alt": "Four groups of short-drama terms: format words, money words, language words and story words, with a reminder to check the title page before paying.",
+        "caption": "Learn the money and language terms first; they decide what you actually get."
+      },
+      "table": {
+        "title": "26 short-drama terms defined",
+        "columns": [
+          "Term",
+          "What it means",
+          "Where you see it"
+        ],
+        "rows": [
+          [
+            "Vertical drama",
+            "A series filmed in 9:16 portrait format for phones",
+            "Home page, app store description"
+          ],
+          [
+            "Short drama / microdrama",
+            "A serialised drama with very short episodes, usually 1–2 minutes",
+            "Platform names and genre menus"
+          ],
+          [
+            "Mini-series",
+            "A short serial with longer episodes than a microdrama",
+            "Platform catalogues"
+          ],
+          [
+            "Episode",
+            "One instalment of a serial; often ends on a cliffhanger",
+            "Title page and player"
+          ],
+          [
+            "Cliffhanger",
+            "An unresolved moment at the end of an episode",
+            "Episode endings, synopses"
+          ],
+          [
+            "Hook",
+            "The opening scene or twist that pulls you into episode 1",
+            "Synopses and reviews"
+          ],
+          [
+            "Season",
+            "A grouped batch of episodes; some titles have multiple seasons",
+            "Title page"
+          ],
+          [
+            "Complete",
+            "All planned episodes are released",
+            "Title card or detail page"
+          ],
+          [
+            "Ongoing / updating",
+            "New episodes are still being released",
+            "Title card or detail page"
+          ],
+          [
+            "Free episode",
+            "An episode you can watch without paying or spending coins",
+            "Player and episode list"
+          ],
+          [
+            "Paywall",
+            "The point where remaining episodes require payment or coins",
+            "Player after the free episodes"
+          ],
+          [
+            "Coin",
+            "Virtual currency used to unlock individual episodes",
+            "Wallet and episode unlock screen"
+          ],
+          [
+            "Episode unlock",
+            "Spending coins or money to open one episode",
+            "Episode list"
+          ],
+          [
+            "VIP / membership",
+            "A paid plan that may unlock episodes or remove ads",
+            "Account and subscription page"
+          ],
+          [
+            "Subscription / renewal",
+            "A recurring payment that renews automatically unless cancelled",
+            "Checkout and store settings"
+          ],
+          [
+            "Coin pack",
+            "A one-time purchase of coins, often with bonus tiers",
+            "Wallet or store"
+          ],
+          [
+            "Dub / dubbing",
+            "The dialogue is re-recorded in another language",
+            "Audio options on the title page"
+          ],
+          [
+            "Subtitle",
+            "On-screen translation of the dialogue",
+            "Player settings"
+          ],
+          [
+            "Original audio",
+            "The language the cast originally performed in",
+            "Audio options"
+          ],
+          [
+            "Interface language",
+            "The language of menus and buttons — not necessarily the audio",
+            "Site or app settings"
+          ],
+          [
+            "Trope",
+            "A familiar story pattern such as contract marriage or secret heir",
+            "Genre labels and recommendations"
+          ],
+          [
+            "Billionaire / CEO romance",
+            "A romance centred on a very wealthy or powerful love interest",
+            "Genre shelf"
+          ],
+          [
+            "Werewolf / Alpha romance",
+            "A fantasy romance set in a pack hierarchy with fated mates",
+            "Genre shelf"
+          ],
+          [
+            "Revenge / comeback",
+            "A wronged lead returns to turn the tables",
+            "Genre shelf"
+          ],
+          [
+            "Hidden identity",
+            "A character’s true status or identity is kept secret",
+            "Synopsis and tags"
+          ],
+          [
+            "Cliffhanger ending",
+            "A final-episode twist that may set up a sequel rather than resolve the story",
+            "Final episode and comments"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Learn the money words first",
+          "desc": "Before tapping anything in a player, know the difference between free episodes, coins, episode unlock and a VIP membership. Check which episodes are free and what happens after they run out."
+        },
+        {
+          "title": "Check audio words on the title page",
+          "desc": "Distinguish interface language from audio language. “Dub” means spoken dialogue in another language; “subtitle” means original audio with translated text."
+        },
+        {
+          "title": "Check release status",
+          "desc": "“Complete” means all planned episodes are out. “Ongoing” means more episodes are coming and the current ending may be a cliffhanger."
+        },
+        {
+          "title": "Use genre words to set expectations",
+          "desc": "Terms such as billionaire romance, werewolf, hidden identity and revenge describe a story pattern, not a quality rating. Read the synopsis for the actual conflict."
+        },
+        {
+          "title": "Treat app-store labels with care",
+          "desc": "“Free” in an app store means free to download, not necessarily free to finish a series. Check in-app purchase details before installing."
+        }
+      ],
+      "avoid": [
+        "Do not assume “VIP” unlocks every title on a platform.",
+        "Do not confuse “free to download” with “all episodes free”.",
+        "Do not assume an English interface means English audio.",
+        "Do not rely on machine-translated titles or synopses for plot details; open the title page."
+      ],
+      "checklist": [
+        "I know whether the series is complete or ongoing.",
+        "I know which episodes are free and what the next step costs.",
+        "I checked whether the audio is English, dubbed or subtitled.",
+        "I understand whether I am buying coins or starting a recurring subscription.",
+        "I checked how to cancel a subscription in the store or account settings if needed."
+      ],
+      "links": [
+        {
+          "label": "English short-drama platforms directory",
+          "href": "https://watch.tvcn.org/en/shorts/"
+        },
+        {
+          "label": "What are vertical short dramas?",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-guide/"
+        },
+        {
+          "label": "Vertical short-drama genres explained",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-genres-guide/"
+        },
+        {
+          "label": "Where to watch English short dramas: 8 platforms compared",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-platform-guide/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-genres-guide",
+        "short-drama-platform-guide"
+      ],
+      "sources": [
+        {
+          "label": "ReelShort official website",
+          "url": "https://www.reelshort.com/",
+          "note": "Official platform and app listing terminology."
+        },
+        {
+          "label": "DramaBox official website",
+          "url": "https://www.dramabox.com/",
+          "note": "Official platform with coin and episode-unlock terminology."
+        },
+        {
+          "label": "ShortMax official website",
+          "url": "https://www.shorttv.live/",
+          "note": "Official platform listing multilingual dubbing and subtitles."
+        },
+        {
+          "label": "NetShort official website",
+          "url": "https://netshort.com/",
+          "note": "Official microdrama catalogue and FAQ."
+        },
+        {
+          "label": "GoodShort official website",
+          "url": "https://www.goodshort.com/",
+          "note": "Official English short-drama catalogue."
+        },
+        {
+          "label": "FlareFlow official website",
+          "url": "https://flareflow.tv/",
+          "note": "Official one-minute drama platform."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Where English short-drama terms come from",
+          "paragraphs": [
+            "Short-drama vocabulary has no single official dictionary, and English terms mix three sources: app-interface words (episodes, unlock, coins, free trial, trending), Chinese industry terms translated into English (hook, pay point, cliff beat, traffic buying/media buying, completion rate) and viewer slang (HE/BE, booktok-style tropes, “red flag”, “green flag”, “spicy”). A glossary should label the source: an app button is not the same as an industry buying metric, and a fan ending label is not an official rating.",
+            "Some terms look similar but are not interchangeable. A “hook” is the opening promise of a story; a “cliffhanger” is an end-of-episode interruption. “Unlock” can mean paying with coins, watching an ad or waiting 24 hours; “VIP” can mean ad-free or all-access. “Free” may mean first 10 episodes free, daily free episodes or a limited promotion. When a platform changes its coin rules, the exact price and terms on the checkout screen matter more than any guide."
+          ]
+        },
+        {
+          "title": "Key terms decoded: HE/BE, cliff beat, pay point, dub vs sub",
+          "paragraphs": [
+            "HE (happy ending) and BE (bad ending) are fan labels, not platform ratings; many serials reveal the ending only in the finale and a title with “BE warning” may be a spoiler edit. “Cliff beat” (from the Chinese term kǎdiǎn (cutting at a timed beat)) is an end-of-episode emotional or suspense peak; dense cliff beats can feel addictive but also mechanical if every episode ends with someone suddenly arriving. “Pay point” is the episode where payment or unlock starts; an early pay point is not automatically bad if the free section earns trust.",
+            "“Dub” and “sub” describe audio and text versions: a dubbed version replaces the voice track, a subbed version keeps original audio with captions. A platform may offer multiple languages with different subtitle quality and edit cuts; check whether the synopsis matches the audio you are watching. “AI drama” and “motion comic” describe production form, not quality tier; “vertical” describes aspect ratio and viewing habit. If a term is not defined on the official page, treat it as community shorthand rather than a guarantee."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: mistaking a fan “BE warning” for an official tag",
+      "case": "A viewer avoids a romance because a social post says “BE warning” in the title. Checking the official page shows only the synopsis and episode count — no ending label. The fan post may be based on a spoiler, another season or a different title. The counterexample is adding “BE” to a comparison table as if it were official metadata. Keep fan labels separate from platform facts, and if ending matters to you, read the official finale availability or episode count rather than a reposted claim.",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-platform-guide",
+      "title": "Where to watch English short dramas: 8 official platforms compared",
+      "eyebrow": "VIEWING GUIDE · PLATFORMS",
+      "summary": "The English edition lists eight official international short-drama platforms: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort and ShortMax. They are listed alphabetically, not ranked by traffic or quality. This guide compares what each one is known for and the four checks to make before paying on any of them.",
+      "forWho": "English-speaking viewers choosing which short-drama platform to try first",
+      "spec": "8 official platforms · alphabetical, not ranked",
+      "readTime": "About 7 minutes to read",
+      "level": "All levels",
+      "diagram": {
+        "file": "watch-guide-short-drama-platform-guide-en.svg",
+        "alt": "Five steps for choosing a short-drama platform: shortlist two official platforms, browse titles without an account, sample a free episode, compare audio tracks and price, then pay only on the official site or app.",
+        "caption": "Shortlist two platforms, browse first and pay only on the official site or app."
+      },
+      "table": {
+        "title": "Eight official platforms compared",
+        "columns": [
+          "Platform",
+          "Official website",
+          "Access",
+          "What the official listing emphasises",
+          "Check first"
+        ],
+        "rows": [
+          [
+            "DramaBox",
+            "dramabox.com",
+            "Website + iOS/Android apps",
+            "Broad English catalogue across romance, fantasy, revenge and suspense",
+            "Total episodes, release status and billing terms"
+          ],
+          [
+            "DramaWave",
+            "mydramawave.com",
+            "Website + mobile apps",
+            "Exclusive vertical TV series and mini-movies",
+            "Catalogue visibility and terms before signing in"
+          ],
+          [
+            "FlareFlow",
+            "flareflow.tv",
+            "Website + iOS/Android apps",
+            "One-minute dramas; website promotes an ad-free 1080p membership",
+            "Regional membership terms and audio track"
+          ],
+          [
+            "GoodShort",
+            "goodshort.com",
+            "Website + iOS/Android apps",
+            "Original playlets and web-novel adaptations across myth, historical and romance",
+            "Whether novel adaptation and audio track are clear"
+          ],
+          [
+            "Kalos TV",
+            "kalostv.com",
+            "Website + iOS/Android apps",
+            "Original short dramas and reels; listing advertises multi-language options and 2x speed",
+            "Store price, age rating and audio track"
+          ],
+          [
+            "NetShort",
+            "netshort.com",
+            "Website + iOS/Android apps",
+            "Large daily-updated microdrama catalogue with full-series browsing",
+            "Complete badge, paywall point and audio track"
+          ],
+          [
+            "ReelShort",
+            "reelshort.com",
+            "Website + iOS/Android apps",
+            "Vertical live-action dramas; werewolf, billionaire, mafia and campus romance",
+            "Audio/subtitle track and episode-unlock cost"
+          ],
+          [
+            "ShortMax",
+            "shorttv.live",
+            "Website + Google Play app",
+            "Large multi-genre library; listing advertises multilingual subtitles and dubbing",
+            "Dub versus subtitle; regional app and payment options"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Shortlist two platforms",
+          "desc": "Pick one familiar romance-led platform and one with a large catalogue. Two platforms are enough to compare without spreading attention across all eight."
+        },
+        {
+          "title": "Browse without committing",
+          "desc": "Open the official homepage and browse titles before creating an account or installing an app. Check whether the catalogue is visible without sign-in."
+        },
+        {
+          "title": "Sample a free episode on each",
+          "desc": "Watch the opening episodes and check picture quality, acting, pacing and subtitle readability. The first three episodes are a fair sample."
+        },
+        {
+          "title": "Compare audio and price",
+          "desc": "Confirm whether the show is in English, dubbed or subtitled, then compare the cost per series between coins and a membership. Check renewal terms before paying."
+        },
+        {
+          "title": "Pay and watch only on official channels",
+          "desc": "Buy through the official website or official app store listing. Avoid third-party APK sites, shared logins and mirrors that re-upload episodes."
+        }
+      ],
+      "avoid": [
+        "Do not read the alphabetical order as a ranking or endorsement.",
+        "Do not enter card details before confirming renewal and cancellation terms.",
+        "Do not install APK files from unofficial download sites.",
+        "Do not assume an English interface guarantees English audio on every title."
+      ],
+      "checklist": [
+        "I am using the official website or official app store listing.",
+        "I browsed titles and sampled free episodes before paying.",
+        "I confirmed the audio and subtitle track for the title I chose.",
+        "I compared coin and membership costs and checked renewal terms.",
+        "I know how to cancel or manage the subscription in the store or account settings."
+      ],
+      "links": [
+        {
+          "label": "English short-drama platforms directory",
+          "href": "https://watch.tvcn.org/en/shorts/"
+        },
+        {
+          "label": "What are vertical short dramas?",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-guide/"
+        },
+        {
+          "label": "Short-drama genres explained",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-genres-guide/"
+        },
+        {
+          "label": "Short-drama glossary",
+          "href": "https://watch.tvcn.org/en/guides/short-drama-glossary/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-genres-guide",
+        "short-drama-glossary"
+      ],
+      "sources": [
+        {
+          "label": "ReelShort official website",
+          "url": "https://www.reelshort.com/",
+          "note": "Official English vertical-drama platform."
+        },
+        {
+          "label": "DramaBox official website",
+          "url": "https://www.dramabox.com/",
+          "note": "Official English short-drama platform."
+        },
+        {
+          "label": "ShortMax official website",
+          "url": "https://www.shorttv.live/",
+          "note": "Official short-drama platform; Google Play listing linked from the site."
+        },
+        {
+          "label": "GoodShort official website",
+          "url": "https://www.goodshort.com/",
+          "note": "Official English short-drama platform."
+        },
+        {
+          "label": "NetShort official website",
+          "url": "https://netshort.com/",
+          "note": "Official microdrama platform."
+        },
+        {
+          "label": "DramaWave official website",
+          "url": "https://mydramawave.com/",
+          "note": "Official vertical series platform."
+        },
+        {
+          "label": "Kalos TV official website",
+          "url": "https://www.kalostv.com/",
+          "note": "Official short-drama and reels platform."
+        },
+        {
+          "label": "FlareFlow official website",
+          "url": "https://flareflow.tv/",
+          "note": "Official one-minute drama platform."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "How to verify an English short-drama platform before paying",
+          "paragraphs": [
+            "Start with the official website and app-store listing: check the developer name, privacy policy, in-app purchase terms, age rating and the latest update date. A platform can be legitimate without being large; what matters is whether the catalogue, synopsis and checkout are on its own domain and whether support/refund information is reachable. Be cautious with lookalike domains in ads, APKs downloaded from file hosts, and “unlimited coins” mods that request contacts or payment permissions.",
+            "Pricing models differ widely: per-episode coins, ad-unlock, subscription with a daily coin allowance, season bundles and limited-time free episodes. Read the checkout currency and renewal period before tapping buy; a “free trial” may convert to a weekly subscription through the app store. Check how to cancel and whether coins expire. If a site asks you to share a streaming account or pay a stranger for “cheap top-up”, stop — those are common fraud routes, not discounts."
+          ]
+        },
+        {
+          "title": "Region, language and privacy boundaries",
+          "paragraphs": [
+            "Catalogue availability, subtitles, dubbing and pricing are usually tied to app-store region and account. A title shown on a platform’s US page may not be licensed in another country, and switching store regions or sideloading may breach store/platform terms and break refunds. Use the official store for your region and the platform’s official support page; do not use “region bypass” accounts or shared logins. If a platform only lists a title in one region, that is a licensing boundary, not a challenge to work around.",
+            "For privacy, a drama app needs an account and payment details when you buy, but not your contacts, SMS history or unrelated photos. Review app permissions and deny anything unrelated to playback; use app-store billing when possible so you can view and cancel subscriptions in one place. If a page asks for a verification code in a DM or “fan group”, it is a scam. Report suspicious listings to the official platform and app store, and keep screenshots of the page and payment terms if something goes wrong."
+          ]
+        }
+      ],
+      "caseTitle": "Case and counterexample: a “free coins” offer in a fan group",
+      "case": "A viewer joins a fan group where someone offers “cheap coins, just send your login code”. The viewer instead opens the app’s official help and sees that top-ups are sold only in-app, and that account sharing can get the account suspended. The counterexample is sending the SMS code: the stranger logs in, spends saved coins or changes the payment method. Safe path: buy only through the official in-app store page, check the price in local currency, and keep the app-store receipt.",
+      "updated": "2026-12-27"
+    }
+  ]
+}

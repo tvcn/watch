@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">短剧十类题材怎么看：套路、看点与避雷</title>
+  <desc id="d">先选情绪 → 看前 3 集钩子 → 注意集数与季数 → 避开剧透与搬运</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F1F7F4"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5a4a2a" flood-opacity=".14"/></filter>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b9ad97"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1180" cy="80" r="54" fill="#FFD76A" opacity=".45"/>
+  <circle cx="1220" cy="150" r="26" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">TVCN / 看视频 · 观看指南</text>
+  <text x="56" y="110" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#1e2430">短剧十类题材怎么看：套路、看点与避雷</text>
+  <line x1="56" y1="140" x2="1224" y2="140" stroke="#1e2430" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="56" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="90" cy="234" r="20" fill="#258B82"/><text x="90" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">1</text>
+  <text x="72" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">先选情绪</text>
+  <text x="72" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">想放松选甜宠/家庭，想爽选</text>
+  <text x="72" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">玄幻/成长，想烧脑选奇幻脑</text>
+  <text x="72" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">洞/权谋。</text>
+  <path d="M279 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="292" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="326" cy="234" r="20" fill="#E98A3A"/><text x="326" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">2</text>
+  <text x="308" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">看前 3 集钩子</text>
+  <text x="308" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">短剧节奏快，前 3 集没建</text>
+  <text x="308" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">立目标与冲突就可以换。</text>
+  <path d="M515 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="528" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="562" cy="234" r="20" fill="#5B6CFF"/><text x="562" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">3</text>
+  <text x="544" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">注意集数与季数</text>
+  <text x="544" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">同名不同季要看清季数，避免</text>
+  <text x="544" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">把续季当第一季。</text>
+  <path d="M751 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="764" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="798" cy="234" r="20" fill="#D6558B"/><text x="798" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">4</text>
+  <text x="780" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">避开剧透与搬运</text>
+  <text x="780" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">看官方简介与官方正片，剧情</text>
+  <text x="780" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">判断以正片为准。</text>
+  <rect x="56" y="622" width="1168" height="58" rx="16" fill="#ffffff" stroke="#e3d9c6"/>
+  <text x="80" y="646" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">把站内 10 类短剧拆成“看点—常见套路—适合谁—避雷”：奇幻脑洞、玄幻仙侠、古装权谋、情感、女性成长、家庭、年</text>
+  <text x="80" y="668" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">代、职场、动作、甜宠。</text>
+  <text x="1224" y="700" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="12" fill="#8a8f98">watch.tvcn.org · 2026-12-27</text>
+</svg>

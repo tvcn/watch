@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">全球直播怎么看：入口、时区与排期指南</title>
+  <desc id="d">先选类别 → 认准官方入口 → 换算时区 → 查官方节目单 → 打不开时走官方渠道</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F1F7F4"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5a4a2a" flood-opacity=".14"/></filter>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b9ad97"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1180" cy="80" r="54" fill="#FFD76A" opacity=".45"/>
+  <circle cx="1220" cy="150" r="26" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">TVCN / 看视频 · 观看指南</text>
+  <text x="56" y="110" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#1e2430">全球直播怎么看：入口、时区与排期指南</text>
+  <line x1="56" y1="140" x2="1224" y2="140" stroke="#1e2430" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="56" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="90" cy="234" r="20" fill="#258B82"/><text x="90" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">1</text>
+  <text x="72" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">先选类别</text>
+  <text x="72" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">新闻、体育、财经、科技太空、</text>
+  <text x="72" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">自然探索、文化演出六类，在</text>
+  <text x="72" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">直播页顶部按类别筛选，或直</text>
+  <text x="72" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">接点首页的分类卡。</text>
+  <path d="M279 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="292" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="326" cy="234" r="20" fill="#E98A3A"/><text x="326" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">2</text>
+  <text x="308" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">认准官方入口</text>
+  <text x="308" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">每张卡片都写了机构、地区与</text>
+  <text x="308" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">语言；点开前看域名是否属于</text>
+  <text x="308" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">该机构（如 nasa.gov、dw.com、c</text>
+  <text x="308" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">ctv.com）。</text>
+  <path d="M515 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="528" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="562" cy="234" r="20" fill="#5B6CFF"/><text x="562" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">3</text>
+  <text x="544" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">换算时区</text>
+  <text x="544" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">海外频道排期多为当地时间，</text>
+  <text x="544" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">换算到北京时间再定闹钟；欧</text>
+  <text x="544" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">美夏令时期间会差 1 小时。</text>
+  <path d="M751 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="764" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="798" cy="234" r="20" fill="#D6558B"/><text x="798" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">4</text>
+  <text x="780" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">查官方节目单</text>
+  <text x="780" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">体育与演出以官方节目单为准；</text>
+  <text x="780" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">发射直播看官方倒计时与直播</text>
+  <text x="780" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">页公告。</text>
+  <path d="M987 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="1000" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="1034" cy="234" r="20" fill="#3E9B57"/><text x="1034" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">5</text>
+  <text x="1016" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">打不开时走官方渠道</text>
+  <text x="1016" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">可能是地区限制、网络环境或</text>
+  <text x="1016" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">官方页面调整：换官方 App、</text>
+  <text x="1016" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">官方 YouTube 频道</text>
+  <text x="1016" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">或稍后重试，不找盗播镜像。</text>
+  <rect x="56" y="622" width="1168" height="58" rx="16" fill="#ffffff" stroke="#e3d9c6"/>
+  <text x="80" y="646" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">65 个官方直播入口按新闻、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子八类整理。这一页讲清怎么</text>
+  <text x="80" y="668" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">确认官方入口、怎么换算时区与查排期、地区受限时怎么办，以及一条底线：只在官方页面看。</text>
+  <text x="1224" y="700" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="12" fill="#8a8f98">watch.tvcn.org · 2026-12-27</text>
+</svg>

@@ -1,0 +1,2066 @@
+{
+  "updatedAt": "2026-12-27",
+  "guides": [
+    {
+      "slug": "live-guide",
+      "kind": "guide",
+      "title": "全球直播怎么看：入口、时区与排期指南",
+      "titleEn": "How to watch global live TV: official entries, time zones and schedules",
+      "eyebrow": "观看指南 · 全球直播",
+      "eyebrowEn": "VIEWING GUIDE · GLOBAL LIVE TV",
+      "summary": "64 个官方直播入口按新闻、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子八类整理。这一页讲清怎么确认官方入口、怎么换算时区与查排期、地区受限时怎么办，以及一条底线：只在官方页面看。",
+      "summaryEn": "64 official live entries across news, sports, finance, science & space, nature, culture, documentary & education and kids. This page explains how to confirm an official entry, convert time zones, find schedules, what to do when a region blocks a stream, and the one rule: watch on the official page only.",
+      "forZh": "想找可靠直播入口的观众",
+      "forEn": "Viewers who want reliable official live entries",
+      "spec": "64 个官方入口 · 8 类",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-live-guide.svg",
+        "en": "watch-guide-live-guide-en.svg",
+        "altZh": "看直播五步：选类别、认官方、对时区、查排期、打不开走官方渠道。",
+        "altEn": "Five steps for watching live TV: pick a category, confirm official, convert time zone, check schedule, fall back to official channels.",
+        "capZh": "先看类别与官方域名，再换算时区；打不开时不找镜像。",
+        "capEn": "Start with category and official domain, then convert the time zone; never fall back to mirrors."
+      },
+      "table": {
+        "titleZh": "八类入口速查",
+        "titleEn": "Eight categories at a glance",
+        "columnsZh": [
+          "类别",
+          "代表入口",
+          "适合什么时候看",
+          "注意"
+        ],
+        "columnsEn": [
+          "Category",
+          "Example entries",
+          "When to watch",
+          "Watch out"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "新闻综合",
+              "CCTV-13、CGTN、NHK WORLD、Sky News、France 24、DW",
+              "突发新闻、早晚各刷一次",
+              "部分频道有地区限制，以官方页面提示为准"
+            ],
+            "en": [
+              "News",
+              "CCTV-13, CGTN, NHK WORLD, Sky News, France 24, DW",
+              "Breaking news, morning and evening",
+              "Some channels are region-restricted; follow the official notice"
+            ]
+          },
+          {
+            "zh": [
+              "体育",
+              "CCTV-5、CCTV-5+、FIFA+、Red Bull TV",
+              "赛事时段前查官方节目单",
+              "大赛版权按地区拆开卖，非赛事时段多为回放"
+            ],
+            "en": [
+              "Sports",
+              "CCTV-5, CCTV-5+, FIFA+, Red Bull TV",
+              "Check the official schedule before events",
+              "Rights differ by region; off-hours often show replays"
+            ]
+          },
+          {
+            "zh": [
+              "财经",
+              "CCTV-2、CNBC、Bloomberg、Yahoo Finance",
+              "美股开盘前后",
+              "交易时段与北京时间错位，注意夏令时"
+            ],
+            "en": [
+              "Finance",
+              "CCTV-2, CNBC, Bloomberg, Yahoo Finance",
+              "Around US market open and close",
+              "Trading hours differ from Beijing time; mind daylight saving"
+            ]
+          },
+          {
+            "zh": [
+              "科技太空",
+              "NASA、NASA+、ESA、SpaceX、Blue Origin、Rocket Lab",
+              "发射窗口前 15 分钟进入",
+              "发射时间常改，以官方倒计时为准"
+            ],
+            "en": [
+              "Science & space",
+              "NASA, NASA+, ESA, SpaceX, Blue Origin, Rocket Lab",
+              "Join 15 minutes before a launch window",
+              "Launch times slip; trust the official countdown"
+            ]
+          },
+          {
+            "zh": [
+              "自然探索",
+              "explore.org、Monterey Bay Aquarium、Smithsonian Zoo、Katmai",
+              "随时可看，适合当桌面或写作背景",
+              "动物是否出镜取决于当地时间与季节"
+            ],
+            "en": [
+              "Nature",
+              "explore.org, Monterey Bay Aquarium, Smithsonian Zoo, Katmai",
+              "Anytime — good as a desk or writing backdrop",
+              "Whether animals appear depends on local time and season"
+            ]
+          },
+          {
+            "zh": [
+              "文化演出",
+              "CCTV-11、CCTV-15、Boiler Room、Radio France",
+              "晚间或周末",
+              "演出排期以官方节目单与频道页为准"
+            ],
+            "en": [
+              "Culture",
+              "CCTV-11, CCTV-15, Boiler Room, Radio France",
+              "Evenings and weekends",
+              "Schedules follow the official guide"
+            ]
+          },
+          {
+            "zh": [
+              "纪录与科教",
+              "CCTV-9、CCTV-10",
+              "想系统看纪录片或当作学习背景",
+              "官方纪录片也有版权窗口，回放以页面为准"
+            ],
+            "en": [
+              "Documentary & education",
+              "CCTV-9, CCTV-10",
+              "For long-form documentaries or study background",
+              "Documentary rights windows vary; follow the page"
+            ]
+          },
+          {
+            "zh": [
+              "少儿与亲子",
+              "CCTV-14、CBeebies",
+              "家长陪同下的动画与益智节目",
+              "CBeebies 需英国地区与免费账号；按年龄选择"
+            ],
+            "en": [
+              "Kids & family",
+              "CCTV-14, CBeebies",
+              "Animation and learning shows with a parent",
+              "CBeebies needs a UK region and free account; pick by age"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先选类别",
+          "titleEn": "Pick a category",
+          "descZh": "新闻、体育、财经、科技太空、自然探索、文化演出六类，在直播页顶部按类别筛选，或直接点首页的分类卡。",
+          "descEn": "Six categories — news, sports, finance, science & space, nature, culture. Filter at the top of the live page or tap a category card on the home page."
+        },
+        {
+          "titleZh": "认准官方入口",
+          "titleEn": "Confirm the official entry",
+          "descZh": "每张卡片都写了机构、地区与语言；点开前看域名是否属于该机构（如 nasa.gov、dw.com、cctv.com）。",
+          "descEn": "Each card lists organisation, region and language; check the domain belongs to that organisation (nasa.gov, dw.com, cctv.com)."
+        },
+        {
+          "titleZh": "换算时区",
+          "titleEn": "Convert the time zone",
+          "descZh": "海外频道排期多为当地时间，换算到北京时间再定闹钟；欧美夏令时期间会差 1 小时。",
+          "descEn": "Overseas schedules are local time; convert to Beijing time before setting an alarm — daylight saving shifts it by an hour."
+        },
+        {
+          "titleZh": "查官方节目单",
+          "titleEn": "Check the official schedule",
+          "descZh": "体育与演出以官方节目单为准；发射直播看官方倒计时与直播页公告。",
+          "descEn": "Sports and performances follow the official guide; launches follow the official countdown and announcements."
+        },
+        {
+          "titleZh": "打不开时走官方渠道",
+          "titleEn": "When it will not open",
+          "descZh": "可能是地区限制、网络环境或官方页面调整：换官方 App、官方 YouTube 频道或稍后重试，不找盗播镜像。",
+          "descEn": "It may be a regional limit, network issue or page change: try the official app, official YouTube channel or retry later — never a pirated mirror."
+        }
+      ],
+      "avoidZh": [
+        "不要用第三方聚合站、盗播源替代官方入口。",
+        "不要把“24 小时直播”理解成每时每刻都有新节目，很多频道时段外是轮播或回放。",
+        "不要把直播流录下来二次分发，版权归原频道所有。"
+      ],
+      "avoidEn": [
+        "Do not replace official entries with third-party aggregators or pirated sources.",
+        "Do not assume “24-hour live” means new programmes all day; many channels loop or replay off-hours.",
+        "Do not record and redistribute live streams; rights stay with the channel."
+      ],
+      "checklistZh": [
+        "入口域名属于该频道或机构。",
+        "排期已换算成自己所在时区。",
+        "赛事、演出或发射已核对官方节目单/倒计时。",
+        "打不开时只尝试官方 App、官方频道或稍后重试。",
+        "发现入口失效，记录频道名与现象反馈给本站。"
+      ],
+      "checklistEn": [
+        "The entry domain belongs to that channel or organisation.",
+        "Schedule converted to your own time zone.",
+        "Matches, shows or launches checked against the official guide/countdown.",
+        "When blocked, only try official apps, official channels or retry later.",
+        "Dead entries reported with channel name and symptom."
+      ],
+      "links": [
+        {
+          "labelZh": "看视频：全部 64 个直播入口",
+          "labelEn": "Watch: all 64 live entries",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "labelZh": "看视频：热播短剧怎么看",
+          "labelEn": "Watch: how to pick trending short dramas",
+          "hrefZh": "https://watch.tvcn.org/guides/short-drama-guide/",
+          "hrefEn": "https://watch.tvcn.org/en/guides/short-drama-guide/"
+        }
+      ],
+      "related": [
+        "short-drama-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "CCTV-13 新闻频道官方直播页",
+          "labelEn": "CCTV-13 official live page",
+          "url": "https://tv.cctv.com/live/cctv13/",
+          "noteZh": "核对央视新闻频道官方入口与当日节目单。",
+          "noteEn": "CCTV-13 official live entry and daily schedule."
+        },
+        {
+          "labelZh": "NASA Live 官方页",
+          "labelEn": "NASA Live official page",
+          "url": "https://www.nasa.gov/live/",
+          "noteZh": "核对 NASA 官方直播、发射与活动日程。",
+          "noteEn": "NASA official live, launch and event schedule."
+        },
+        {
+          "labelZh": "NHK WORLD-JAPAN Live 官方页",
+          "labelEn": "NHK WORLD-JAPAN Live official page",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "noteZh": "核对 NHK 国际频道英文直播与节目表。",
+          "noteEn": "NHK international English live stream and schedule."
+        },
+        {
+          "labelZh": "DW English 官方直播页",
+          "labelEn": "DW English official live page",
+          "url": "https://www.dw.com/en/live-tv/channel-english/",
+          "noteZh": "核对德国之声英文直播入口与地区可用性提示。",
+          "noteEn": "DW English live entry and availability notes."
+        },
+        {
+          "labelZh": "France 24 English 官方直播页",
+          "labelEn": "France 24 English official live page",
+          "url": "https://www.france24.com/en/live",
+          "noteZh": "核对 France 24 英文直播入口与节目表。",
+          "noteEn": "France 24 English live entry and schedule."
+        },
+        {
+          "labelZh": "BBC iPlayer Help",
+          "labelEn": "BBC iPlayer Help",
+          "url": "https://www.bbc.co.uk/iplayer/help",
+          "noteZh": "核对 BBC iPlayer 的账号、地区与设备可用性官方说明。",
+          "noteEn": "Official BBC iPlayer account, region and device availability help."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "时区、排期与“现在到底播不播”",
+          "titleEn": "Time zones, schedules and whether it is live now",
+          "paragraphsZh": [
+            "全球直播最容易误判的不是链接，而是时间。页面写着“19:00 直播”，要同时确认三件事：它用的是哪个时区（当地、UTC 还是北京时间）、是否正在实行夏令时、以及节目是“首播”还是“重播”。英国、德国和法国在 3 月与 10 月前后切换夏令时，和北京时间、东京时间的时差会变一小时；美国各州还可能出现不同步切换。稳妥做法是先记下官方页标注的时区，再换算成北京时间，并在开播前 10 分钟重新打开官方节目表确认。",
+            "另一个常见误区是把“频道 24 小时直播”当成“所有节目都能在任何地区看”。新闻频道的常驻流通常相对稳定，但体育、电影、版权节目只对特定地区或订阅账号开放；同一机构也可能把主频道与国际频道分成不同入口，例如本国频道需要当地网络或电视服务商账号，国际频道则面向海外免费或有限免费。遇到提示不可用时，先读官方页面说明，不要反复刷新或寻找镜像站。"
+          ],
+          "paragraphsEn": [
+            "Global live TV fails more often on time than on links. When a page says “19:00 live”, confirm three things: which time zone it uses (local, UTC or Beijing time), whether daylight saving is in effect, and whether the programme is a first run or a repeat. The UK, Germany and France switch clocks around March and October, shifting their offset from Beijing and Tokyo by an hour; US states can also switch on different dates. Note the official time zone, convert to Beijing time, and reopen the official schedule ten minutes before the start.",
+            "Another common error is treating a “24-hour channel” as watchable everywhere. Rolling news streams are usually stable, but sport, films and licensed shows are tied to regions or subscriptions. The same broadcaster may split domestic and international streams: a domestic feed can require a local network or TV-provider login, while an international feed may be free or partly free abroad. If a notice says unavailable, read the official explanation rather than refreshing repeatedly or hunting for mirrors."
+          ]
+        },
+        {
+          "titleZh": "官方入口核验与地区/隐私边界",
+          "titleEn": "Verify official entries and respect region/privacy limits",
+          "paragraphsZh": [
+            "核验一个直播入口是否官方，按“域名—页面主体—官方导航—外部引用”四步走：先看域名是否为频道/机构主域名或其备案官方子域名；再看页面是否有频道名称、节目表、版权信息和官方账号入口；第三从机构官网导航或官方社交账号找到同一链接；最后才参考新闻稿或维基百科等外部来源。不要只看搜索结果标题或第三方聚合页的“HD 免费”标签。聚合站即使画面来源合法，也可能夹杂广告、恶意跳转或重新压缩流。",
+            "地区限制与账号隐私是两条边界。地区限制通常由版权方与播出机构协议决定，使用 VPN 绕过是否违反平台条款因平台与法域而异，普通观众不应把“翻墙能看”当成官方观看方式；跨区账号、共享密码和代充也常触发封号或支付风险。隐私上，尽量只在官方站点登录，不向第三方“直播源”页面输入账号密码，不安装要求开启未知权限的插件或 APK。看直播不需要交出手机通讯录、短信验证码或银行卡 CVV。"
+          ],
+          "paragraphsEn": [
+            "To verify a live entry, run four checks: the domain belongs to the broadcaster or organisation; the page shows the channel name, schedule, copyright notice and official account links; the same URL is reachable from the official site navigation or verified social account; only then cross-check press or Wikipedia. Do not trust a search title or an aggregator’s “HD free” badge. Even an aggregator that carries lawful feeds can mix in ads, redirects or recompressed streams.",
+            "Geo-blocks and privacy are separate limits. Regional blocks come from rights agreements between broadcasters and rights holders; whether a VPN circumvention breaches terms depends on the platform and jurisdiction, so ordinary viewers should not treat it as the official way to watch. Cross-region accounts, shared passwords and third-party top-ups also risk suspension or payment loss. For privacy, sign in only on official sites, never enter credentials on a “live source” page, and avoid plugins or APKs demanding unknown permissions. Watching TV should never require contacts, SMS codes or card CVV."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：一场跨时区的发布会直播",
+      "caseZh": "假设 NASA 官方页写“launch coverage starts 14:00 EST”，北京观众要先把 EST（UTC-5）换算为北京时间 03:00，再确认当日是否仍处夏令时（EDT 则相差 12 小时）；开播前 10 分钟进入 NASA Live 官方页看是否改为倒计时页或延期说明。反例是某聚合站写“北京时间 20:00 高清中文解说”，点进去却先要求安装播放器插件，再跳到博彩广告；这种页面既不能证明官方授权，也不应在其中输入任何账号信息。判断标准不是“能不能播放”，而是入口、节目表、版权说明能否回到官方页面。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-guide",
+      "kind": "guide",
+      "title": "热播短剧怎么看：榜单口径、十类题材与选剧方法",
+      "titleEn": "How to pick trending short dramas: chart rules, ten genres and a choosing method",
+      "eyebrow": "观看指南 · 热播短剧",
+      "eyebrowEn": "VIEWING GUIDE · SHORT DRAMAS",
+      "summary": "80 部短剧整理自红果短剧官方 2026-12-18 公开热播榜与分类页，按 10 类题材归档。本页说明榜单口径、各题材怎么看、封面与版权边界，以及每周链接巡检机制。",
+      "summaryEn": "80 short dramas curated from public Hongguo charts and genre pages on 2026-12-18 and grouped into ten genres. This page explains the chart rules, what each genre offers, cover and copyright boundaries, and the weekly link check.",
+      "forZh": "想按题材挑短剧的观众",
+      "forEn": "Viewers who pick short dramas by genre",
+      "spec": "80 部 · 10 类题材",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-short-drama-guide.svg",
+        "en": "watch-guide-short-drama-guide-en.svg",
+        "altZh": "短剧十类题材与部数对照表",
+        "altEn": "Ten short-drama genres and their title counts",
+        "capZh": "先按情绪选题材，再看热度、评分与集数，最后读官方简介。",
+        "capEn": "Pick a genre by mood, check heat, score and episodes, then read the official synopsis."
+      },
+      "table": {
+        "titleZh": "十类题材速查（共 80 部）",
+        "titleEn": "Ten genres at a glance (80 titles)",
+        "columnsZh": [
+          "题材",
+          "部数",
+          "一句话看点",
+          "适合谁"
+        ],
+        "columnsEn": [
+          "Genre",
+          "Titles",
+          "In one line",
+          "Best for"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "奇幻脑洞",
+              "19",
+              "副本、规则怪谈、异能脑洞与高能生存，设定新鲜反转密集",
+              "爱看设定与反转的观众"
+            ],
+            "en": [
+              "Fantasy & High Concept",
+              "19",
+              "Dungeons, rule horror, superpowers and survival with dense twists",
+              "Viewers who love fresh premises and twists"
+            ]
+          },
+          {
+            "zh": [
+              "玄幻仙侠",
+              "8",
+              "修仙、法宝、宗门与逆袭成长，爽点清晰、世界观大",
+              "爱看成长线的观众"
+            ],
+            "en": [
+              "Xianxia & Cultivation",
+              "8",
+              "Cultivation, artifacts, sects and rise-from-nothing growth",
+              "Viewers who enjoy progression arcs"
+            ]
+          },
+          {
+            "zh": [
+              "古装权谋",
+              "8",
+              "朝堂博弈、古风传奇与身份反转",
+              "爱看谋略线的观众"
+            ],
+            "en": [
+              "Costume & Court Intrigue",
+              "8",
+              "Court games, historical legends and identity twists",
+              "Viewers who like strategy"
+            ]
+          },
+          {
+            "zh": [
+              "情感恋爱",
+              "10",
+              "闪婚、先婚后爱、重逢与古风爱情，情绪拉扯",
+              "想放松磕糖的观众"
+            ],
+            "en": [
+              "Romance",
+              "10",
+              "Flash marriage, marriage-first-love-later and reunions",
+              "Viewers winding down"
+            ]
+          },
+          {
+            "zh": [
+              "女性成长",
+              "7",
+              "女主自我救赎、事业翻盘与人生重启",
+              "爱看翻盘线的观众"
+            ],
+            "en": [
+              "Women’s Growth",
+              "7",
+              "Heroines saving themselves and rebuilding careers",
+              "Viewers who like comeback arcs"
+            ]
+          },
+          {
+            "zh": [
+              "家庭温情",
+              "10",
+              "亲情、萌娃、婆媳与家常烟火气",
+              "想轻松下饭的观众"
+            ],
+            "en": [
+              "Family & Warmth",
+              "10",
+              "Family ties, cute kids and everyday warmth",
+              "Easy evening watching"
+            ]
+          },
+          {
+            "zh": [
+              "年代奋斗",
+              "4",
+              "70–80 年代创业、持家与时代转折，怀旧感强",
+              "喜欢年代质感的观众"
+            ],
+            "en": [
+              "Period Struggles",
+              "4",
+              "1970s–80s entrepreneurship, homemaking and turning points",
+              "Viewers who like period texture"
+            ]
+          },
+          {
+            "zh": [
+              "职场逆袭",
+              "5",
+              "职场翻盘、创业逆风与普通人逆袭",
+              "爱看职场线的观众"
+            ],
+            "en": [
+              "Workplace Comebacks",
+              "5",
+              "Workplace comebacks and ordinary people making it big",
+              "Viewers who like office arcs"
+            ]
+          },
+          {
+            "zh": [
+              "悬疑动作",
+              "4",
+              "刑侦、守护、末世生存与超自然悬疑，冲突强",
+              "爱看强冲突的观众"
+            ],
+            "en": [
+              "Suspense & Action",
+              "4",
+              "Crime, protection stories, post-apocalyptic survival and mystery",
+              "Viewers who want strong conflict"
+            ]
+          },
+          {
+            "zh": [
+              "甜宠萌娃",
+              "5",
+              "萌娃助攻、穿越恋爱与高糖日常",
+              "纯放松的观众"
+            ],
+            "en": [
+              "Sweet Romance & Kids",
+              "5",
+              "Cute-kid matchmakers, transmigrated romance and sweet daily life",
+              "Pure relaxation"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先按情绪选题材",
+          "titleEn": "Pick a genre by mood",
+          "descZh": "想放松选情感恋爱、家庭温情、甜宠萌娃；想刺激选奇幻脑洞、悬疑动作；想看成长选玄幻仙侠、女性成长。",
+          "descEn": "To unwind: romance, family, sweet romance. For thrills: fantasy, suspense. For growth: xianxia, women’s growth."
+        },
+        {
+          "titleZh": "再看三列数据",
+          "titleEn": "Read the three metrics",
+          "descZh": "热度看当下讨论度，评分看口碑，集数看要投入多少时间；三项同时记录在卡片上，来源均为官方榜单。",
+          "descEn": "Heat shows current buzz, score shows reception, episodes show the time commitment — all recorded from the official chart on each card."
+        },
+        {
+          "titleZh": "读官方简介再决定",
+          "titleEn": "Read the official synopsis",
+          "descZh": "卡片简介取自官方剧情简介（过长会截断），完整简介请看官方详情页。",
+          "descEn": "Card synopses come from the official description (truncated when long); read the full one on the official page."
+        },
+        {
+          "titleZh": "去官方详情页看正片",
+          "titleEn": "Watch on the official page",
+          "descZh": "点击“去红果看正片”跳到官方详情页，播放与账号行为都发生在官方平台。",
+          "descEn": "Tap “Watch on Hongguo” to open the official page; playback and accounts stay on the official platform."
+        },
+        {
+          "titleZh": "发现变动就反馈",
+          "titleEn": "Report changes",
+          "descZh": "榜单每周变化；如遇剧名、集数或入口错误，可通过本站问题反馈渠道告知，我们核对官方页后更正。",
+          "descEn": "Charts change weekly; report wrong titles, episode counts or links and we will correct them against the official page."
+        }
+      ],
+      "avoidZh": [
+        "不要去非官方“全集资源”站点找正片，盗版链接常有恶意跳转。",
+        "不要把官方封面图当自有素材二次使用，版权归原平台与权利人。",
+        "不要把榜单排名当质量保证，它只反映某一时点的热度。"
+      ],
+      "avoidEn": [
+        "Do not hunt for “full series” on unofficial sites; pirated links often redirect maliciously.",
+        "Do not reuse official covers as your own assets; rights stay with the platform and rights holders.",
+        "Do not treat chart rank as a quality guarantee; it reflects one moment’s heat."
+      ],
+      "checklistZh": [
+        "已按情绪选定 1–2 个题材。",
+        "看过热度、评分与集数三项，再读简介。",
+        "只在官方详情页观看，不点陌生“全集”链接。",
+        "需要引用封面或数据时，注明来源为红果短剧官方榜单。",
+        "发现失效或错误条目已记录并反馈。"
+      ],
+      "checklistEn": [
+        "One or two genres chosen by mood.",
+        "Heat, score and episode count checked before the synopsis.",
+        "Watch only on the official page; no unknown “full series” links.",
+        "Citing a cover or figure credits the official Hongguo chart.",
+        "Dead or wrong entries logged and reported."
+      ],
+      "links": [
+        {
+          "labelZh": "看视频：全部 80 部热播短剧",
+          "labelEn": "Watch: all 80 trending short dramas",
+          "hrefZh": "https://watch.tvcn.org/shorts/",
+          "hrefEn": "https://watch.tvcn.org/en/shorts/"
+        },
+        {
+          "labelZh": "素材站：AI 生成素材许可指南",
+          "labelEn": "Resources: AI-generated assets licence guide",
+          "hrefZh": "https://res.tvcn.org/guides/ai-generated-assets/",
+          "hrefEn": "https://res.tvcn.org/en/guides/ai-generated-assets/"
+        }
+      ],
+      "related": [
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "红果短剧 · 官方站点",
+          "labelEn": "Hongguo official site",
+          "url": "https://hongguoduanju.com/",
+          "noteZh": "核对官方栏目、榜单与入口。",
+          "noteEn": "Official sections, charts and entry points."
+        },
+        {
+          "labelZh": "红果短剧 · 热播榜",
+          "labelEn": "Hongguo hot drama chart",
+          "url": "https://hongguoduanju.com/rank/hot-drama",
+          "noteZh": "榜单快照来源；排名与热度随日期变化。",
+          "noteEn": "Chart snapshot source; rank and heat change by date."
+        },
+        {
+          "labelZh": "红果短剧 · 漫剧分类页",
+          "labelEn": "Hongguo comic-drama category",
+          "url": "https://hongguoduanju.com/category/comic-drama",
+          "noteZh": "奇幻脑洞、玄幻仙侠等题材归档来源之一。",
+          "noteEn": "One of the category sources for fantasy and xianxia."
+        },
+        {
+          "labelZh": "红果短剧 · 真人剧分类页",
+          "labelEn": "Hongguo live-action category",
+          "url": "https://hongguoduanju.com/category/real-drama",
+          "noteZh": "情感恋爱、家庭温情、古装权谋等题材归档来源之一。",
+          "noteEn": "One of the category sources for romance, family and costume tales."
+        },
+        {
+          "labelZh": "红果短剧 · AI 短剧分类页",
+          "labelEn": "Hongguo AI-drama category",
+          "url": "https://hongguoduanju.com/category/ai-drama",
+          "noteZh": "AI 短剧题材归档来源。",
+          "noteEn": "Category source for AI-made short dramas."
+        },
+        {
+          "labelZh": "国家广播电视总局：《微短剧发展管理办法》（2026 年 9 月 1 日施行）",
+          "labelEn": "NRTA: Measures for the Development and Administration of Micro-dramas (effective 1 Sept 2026)",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "noteZh": "核对微短剧定义、备案审核、平台责任与播出规范；具体条款以现行原文为准。",
+          "noteEn": "Check the definition, filing review, platform duties and broadcast rules; follow the current official text."
+        },
+        {
+          "labelZh": "国家广播电视总局：关于进一步统筹发展和安全促进网络微短剧行业健康繁荣发展的通知",
+          "labelEn": "NRTA: Notice on coordinating development and safety in the online micro-drama industry",
+          "url": "https://www.nrta.gov.cn/art/2025/2/5/art_113_70148.html",
+          "noteZh": "核对分类分层审核、“白名单”与平台内容管理责任。",
+          "noteEn": "Check tiered review, the whitelist system and platform content-management duties."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "榜单口径：排名、热度与评分不是同一回事",
+          "titleEn": "Chart rules: rank, heat and score are different things",
+          "paragraphsZh": [
+            "热播榜是一个按平台规则动态计算的排序，不等于“质量排行榜”。同一部剧在不同日期、不同榜单（热播、新剧、分类）可能出现不同名次；有的条目只有热度没有评分，有的有评分但不在榜上。看榜时先把四个字段分开：排名告诉你平台此刻的推荐顺序；热度是平台展示的播放/关注度指标；评分是用户评价；收藏、点赞是公开互动数。它们各自有统计口径和展示门槛，缺失不等于零。",
+            "本站整理的是 2026-12-18 的公开快照，并在 2026-12-27 复核详情页与封面可达性。快照能帮你对照“当时平台展示了什么”，不能证明今天的榜单或付费状态。看剧前以官方详情页为准：若热播榜名次变化、集数增加、评分更新或条目下架，官方页优先；本站不补算影响力指数，也不把缺失的评分写成“暂无评分”来暗示低分。"
+          ],
+          "paragraphsEn": [
+            "A trending chart is a platform ranking computed by platform rules, not a quality score. One title can sit at different places on different days and on different shelves (trending, new, genre), and some entries show heat but no score. Keep four fields separate: rank is current recommendation order; heat is a platform display metric; score is user rating; favourites and likes are public interactions. Each has its own calculation and display threshold, and missing is not zero.",
+            "This site stores a public snapshot from 2026-12-18 and re-checked detail pages and covers on 2026-12-27. A snapshot shows what the platform displayed then; it does not prove today’s chart or paywall. Trust the official detail page for current rank, episode additions, score changes or removal; we do not compute an influence index or turn a missing score into an implied low rating."
+          ]
+        },
+        {
+          "titleZh": "选剧四维与“不推荐”的情况",
+          "titleEn": "Four selection dimensions and when not to recommend",
+          "paragraphsZh": [
+            "选短剧先看四个维度：题材与标签（你想看的爽点/情绪）、体量（集数与单集时长）、入口与付费（免费集数、解锁方式、账号要求）、可核对性（官方简介是否完整、榜单是否标注日期）。只有“剧名好听”或“封面好看”时，很容易点进标题党或高付费墙。宁可先在同题材分类页比较 3 部，看看简介里反复出现的关键词是否一致。",
+            "以下情况不建议直接入坑：只有第三方搬运站能播、官方页打不开或要求下载未知 APK；简介与标签完全无关、标题靠夸张数字拼接；评价、热度、收藏全部缺失且没有任何官方来源；选集页要求提前授权通讯录/短信。遇到这些情况，不点、不装、不付款，换同分类里有官方详情页和完整字段的条目。对未成年人或高付费敏感场景，优先选择有家长/消费提示的官方渠道，别在评论区找“低价代充”。"
+          ],
+          "paragraphsEn": [
+            "Choose along four dimensions: genre and tags (the emotion you want), length (episodes and runtime), access and cost (free episodes, unlock method, account), and verifiability (complete official synopsis and dated chart). A catchy title or poster alone often leads to bait or a steep paywall; compare three titles in the genre shelf and check whether the synopsis matches the tags.",
+            "Skip a title when only third-party mirrors play it, the official page is unreachable or asks for an unknown APK, the synopsis has nothing to do with the tags, or all metrics are missing with no official source. Never install or pay when episode pages request contacts or SMS permissions. For minors or high-spend situations, use official channels with visible spending/parental notes and avoid “cheap top-up” offers in comments."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：两部“奇幻脑洞”怎么对比",
+      "caseZh": "同名单快照里，A 剧排第 1、191 集、9.4 分、热度 7436 万；B 剧同为奇幻脑洞但没有评分、170 集、热度显示为“官方未展示”。稳妥对比不是直接说 A 完胜，而是先把可比较和不可比较分开：排名与评分支持 A 在当前更受关注，B 的缺失字段只说明官方页未展示；再比简介与标签是否对应你的口味，最后看自己能否接受 191 集体量。反例是把 B 的“未展示”写成“口碑差”，或把 A 的 9.4 分当成所有观众都会喜欢的保证。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "sports-live-guide",
+      "kind": "guide",
+      "title": "体育直播怎么找官方入口：时区、排期与版权边界",
+      "titleEn": "How to find official sports live streams: time zones, schedules and rights",
+      "eyebrow": "观看指南 · 体育直播",
+      "eyebrowEn": "VIEWING GUIDE · SPORTS LIVE",
+      "summary": "网球、足球、奥运与电竞的官方直播分散在不同平台和时区；这一页给查官方入口、换算时区、读赛事排期和不踩盗播坑的顺序。",
+      "summaryEn": "Official sports streams live on different platforms and time zones; this guide shows how to find official entries, convert kick-off times, read schedules and avoid pirated feeds.",
+      "forZh": "体育迷、需要按赛事查时区的观众",
+      "forEn": "Sports fans who check schedules across time zones",
+      "spec": "时区 / 排期 / 版权 · Time zones, schedules, rights",
+      "durationZh": "阅读约 7 分钟",
+      "durationEn": "About 7 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-sports-live-guide.svg",
+        "en": "watch-guide-sports-live-guide-en.svg",
+        "altZh": "体育直播怎么找官方入口：时区、排期与版权边界的流程示意",
+        "altEn": "Process diagram for How to find official sports live streams: time zones, schedules and rights",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "按赛事类型找入口",
+        "titleEn": "Find the entry by sport",
+        "columnsZh": [
+          "赛事/项目",
+          "先看哪里",
+          "常见限制"
+        ],
+        "columnsEn": [
+          "Sport or event",
+          "Where to look first",
+          "Common limits"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "足球/世界杯",
+              "FIFA+ 与各国足协官方频道",
+              "大赛直播按地区拆卖，免费页多为集锦/排期"
+            ],
+            "en": [
+              "Football / World Cup",
+              "FIFA+ and national association channels",
+              "Live rights split by region; free pages often highlights/schedules"
+            ]
+          },
+          {
+            "zh": [
+              "奥运/综合赛事",
+              "Olympics 官方 Live 页与转播商",
+              "部分地区仅转播商有直播；官方页给赛程与结果"
+            ],
+            "en": [
+              "Olympics / multi-sport",
+              "Olympics official Live page and broadcasters",
+              "Some regions only via rights holders; official page gives schedule and results"
+            ]
+          },
+          {
+            "zh": [
+              "电竞",
+              "ESL/BLAST 官方 Twitch 频道",
+              "直播时间跨时区，回放保留时间有限"
+            ],
+            "en": [
+              "Esports",
+              "ESL/BLAST official Twitch channels",
+              "Times cross zones; replays may expire"
+            ]
+          },
+          {
+            "zh": [
+              "综合体育/极限",
+              "CCTV-5/5+、Red Bull TV、FIFA+",
+              "节目单优先于“常设直播”描述"
+            ],
+            "en": [
+              "General / action sports",
+              "CCTV-5/5+, Red Bull TV, FIFA+",
+              "Programme guide beats “always live” descriptions"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先找赛事官方页",
+          "titleEn": "Start at the event’s official page",
+          "descZh": "从赛事官网/官方社媒找到“Where to watch”或“Broadcasters”，不要从搜索广告或聚合站进。",
+          "descEn": "Use the event’s official site or social account to find “Where to watch” or “Broadcasters”, not search ads or aggregators."
+        },
+        {
+          "titleZh": "按地区确认转播商",
+          "titleEn": "Check the broadcaster for your region",
+          "descZh": "同一场比赛在不同国家由不同平台持有版权；免费官方直播只覆盖部分地区。",
+          "descEn": "Rights differ by country; free official streams may cover only some regions."
+        },
+        {
+          "titleZh": "换算时区与夏令时",
+          "titleEn": "Convert time zones and daylight saving",
+          "descZh": "先记赛事当地时间，再用可靠时区工具换算；欧美赛事注意夏令时切换。",
+          "descEn": "Note local event time first, then convert with a reliable tool; watch daylight-saving changes."
+        },
+        {
+          "titleZh": "开赛前 15 分钟核对",
+          "titleEn": "Re-check 15 minutes before start",
+          "descZh": "节目单可能改期；官方页会写“Live”“Upcoming”或显示倒计时。",
+          "descEn": "Schedules slip; the official page shows “Live”, “Upcoming” or a countdown."
+        },
+        {
+          "titleZh": "只在官方页观看",
+          "titleEn": "Watch on the official page only",
+          "descZh": "找不到免费官方流就等官方集锦或换官方转播商，不点“免费高清直播”的陌生站。",
+          "descEn": "If no free official stream exists, wait for official highlights or use a rights holder; avoid unknown “free HD” sites."
+        }
+      ],
+      "avoidZh": [
+        "把聚合站/盗播站当官方入口",
+        "忽略地区版权直接找“免费直播”",
+        "不查时区与夏令时错过开赛",
+        "在陌生站输入账号密码"
+      ],
+      "avoidEn": [
+        "Treating aggregators or pirate sites as official",
+        "Ignoring regional rights",
+        "Missing kick-off by not checking time zones",
+        "Entering passwords on unknown sites"
+      ],
+      "checklistZh": [
+        "能说出赛事官方“Where to watch”页面",
+        "已确认本地区是否有免费官方流",
+        "已换算到本地时间并设提醒",
+        "只在官方或授权转播商页面观看"
+      ],
+      "checklistEn": [
+        "Can name the event’s official “Where to watch” page",
+        "Checked whether a free official stream exists for your region",
+        "Converted to local time and set a reminder",
+        "Watch only on official or licensed broadcaster pages"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "culture-live-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "FIFA+ 官方平台",
+          "labelEn": "FIFA+ official platform",
+          "url": "https://www.fifa.com/en/fifa-plus",
+          "noteZh": "核对 FIFA 官方免费/直播赛事与地区说明。",
+          "noteEn": "FIFA official free/live events and regional notes."
+        },
+        {
+          "labelZh": "Olympics 官方站",
+          "labelEn": "Olympics official site",
+          "url": "https://www.olympics.com/",
+          "noteZh": "从官方站进入赛事排期与官方转播商指引，不使用来路不明的“直播源”。",
+          "noteEn": "Official hub for schedules and broadcaster guidance; avoid unofficial streams."
+        },
+        {
+          "labelZh": "Red Bull TV 官方页",
+          "labelEn": "Red Bull TV official page",
+          "url": "https://www.redbull.com/int-en/tv/",
+          "noteZh": "核对官方极限运动/赛事直播与回放。",
+          "noteEn": "Official action-sports live streams and replays."
+        },
+        {
+          "labelZh": "Twitch 服务条款",
+          "labelEn": "Twitch Terms of Service",
+          "url": "https://www.twitch.tv/p/en/legal/terms-of-service/",
+          "noteZh": "核对在 Twitch 观看/嵌入/再分发内容时的账号与使用规则。",
+          "noteEn": "Account and usage rules for watching, embedding or redistributing Twitch content."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "版权、黑屏与官方转播商：先查协议再找流",
+          "titleEn": "Rights, blackouts and official broadcasters: check the map first",
+          "paragraphsZh": [
+            "体育直播不是“谁有流谁官方”，而是按赛事权利包拆分的：国际组织可能只提供部分赛事在自有平台的免费直播与集锦，其余场次由各国持权转播商（电视台、流媒体、付费频道）播出，并受地区限制与“黑屏（blackout）”规则约束。同一场比赛在不同国家可能分别属于免费公共频道、付费体育台或流媒体平台；即使你能在境外网站看到画面，也不代表你所在地区的公开传播或观看方式获得授权。",
+            "稳妥的找法是先到赛事/联盟官网查“Broadcasters / Where to watch / TV listings”，再转到你所在地区的官方转播商页面核对场次、时区和订阅要求。频道官网或官方 App 若写“本地区不可用”，就按官方提示换合法渠道，不要改找转播竞猜/博彩站内嵌流。FIFA+、Red Bull TV、官方 Twitch 频道这类免费入口也有地区与赛事范围限制，具体以官方页当时的排期与地区说明为准。"
+          ],
+          "paragraphsEn": [
+            "Sports live rights are sold as a package, not a single global stream. A federation may offer selected matches, highlights or niche events for free on its own platform, while the rest is licensed to domestic broadcasters (TV, streaming, pay channels) with regional limits and blackout rules. The same match can be on free-to-air TV in one country, a premium sports channel in another, or a streaming subscription elsewhere; seeing a picture on a foreign site does not make it authorised for your region.",
+            "Find the event first on the official federation/league site under Broadcasters, Where to watch or TV listings, then follow the official broadcaster for your country to confirm fixtures, local time and subscription. If an official channel says not available in your region, follow its lawful alternative rather than embedded streams on betting or pirate sites. Free portals such as FIFA+, Red Bull TV and official Twitch channels also vary by territory and event package; check the official schedule and regional note at the time."
+          ]
+        },
+        {
+          "titleZh": "时区排期与观赛安全清单",
+          "titleEn": "Time-zone schedules and a safe viewing routine",
+          "paragraphsZh": [
+            "跨洲赛事最常出错的是把“当地日期”当成“北京时间日期”。例如欧洲晚间开球可能已是北京时间次日凌晨，北美周末下午赛事则可能落在北京时间清晨。写观赛计划时先记“UTC 开球时间”，再换算北京时间与你的作息；涉及淘汰赛、加时或天气延期，以官方赛程页和官方社交账号的最新更新为准，不要在转播聚合站看倒计时。",
+            "账号与支付安全上，只在官方或应用商店下载的 App 内登录，别在“免费高清体育”网站输入电视服务商账号、邮箱密码或银行卡。官方免费入口可能要求注册（邮箱/生日/地区）并显示广告，这是正常边界；要求关闭杀毒、安装未知证书或“共享会员”的，一律退出。若使用 Twitch 等平台观看官方频道，遵循其服务条款与社区规范，不搬运到自己的频道再分发。"
+          ],
+          "paragraphsEn": [
+            "The most common cross-continent mistake is mixing local match date with Beijing date. European evening kick-offs can already be after midnight in Beijing, while North American afternoon games can land before dawn there. Write the UTC kick-off time first, then convert to your local clock; for knockouts, extra time, weather or postponements, trust the official fixture page and verified social updates, not an aggregator countdown.",
+            "For account and payment safety, sign in only in an official app downloaded from the official site or app store; never enter TV-provider credentials, email passwords or card details on “free HD sports” sites. Official free portals may ask for registration (email, birthday, region) and show ads — that is normal. Anything asking you to disable antivirus, install unknown certificates or share subscriptions should be closed. On Twitch, follow its terms and community rules and do not re-stream an official channel on your own."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：一场欧洲足球赛的开球时间",
+      "caseZh": "公开赛程若写“20:00 CET（中欧时间）”，对应的北京时间在冬令时为次日 03:00、夏令时为次日 02:00；只看“晚上 8 点”会漏掉时差。官方路径应是：赛事官网 → Broadcasters/Where to watch → 你所在地区的持权转播商节目表。反例是某短视频账号写“今晚 8 点免费直播”，点进去连到博彩网站并要求注册充值；即使视频里出现比赛画面，也不能证明其拥有转播权，且此类网站常收集账号与支付信息。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "world-news-live-guide",
+      "kind": "guide",
+      "title": "全球新闻直播怎么按地区与语言找",
+      "titleEn": "How to find world news live by region and language",
+      "eyebrow": "观看指南 · 新闻直播",
+      "eyebrowEn": "VIEWING GUIDE · WORLD NEWS",
+      "summary": "按地区与语言找官方新闻直播：中文、英语、法语、西语、阿语、日语等入口的适用场景、地区限制与核验方法。",
+      "summaryEn": "Find official news live streams by region and language—Chinese, English, French, Spanish, Arabic and Japanese—with use cases, regional limits and verification.",
+      "forZh": "想跟踪国际新闻、练听力或查多语报道的观众",
+      "forEn": "Viewers following world news, practising languages or comparing coverage",
+      "spec": "语言 / 地区 / 官方入口 · Language, region, official entries",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-world-news-live-guide.svg",
+        "en": "watch-guide-world-news-live-guide-en.svg",
+        "altZh": "全球新闻直播怎么按地区与语言找的流程示意",
+        "altEn": "Process diagram for How to find world news live by region and language",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "按语言选入口",
+        "titleEn": "Pick an entry by language",
+        "columnsZh": [
+          "语言",
+          "代表入口",
+          "适合"
+        ],
+        "columnsEn": [
+          "Language",
+          "Example entries",
+          "Best for"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "中文",
+              "CCTV-13、CCTV-4、CGTN 中文",
+              "国内与中文国际新闻"
+            ],
+            "en": [
+              "Chinese",
+              "CCTV-13, CCTV-4, CGTN Chinese",
+              "Domestic and Chinese-language world news"
+            ]
+          },
+          {
+            "zh": [
+              "English",
+              "CGTN、NHK WORLD、Al Jazeera、Sky News、CNA",
+              "多视角国际新闻与英语听力"
+            ],
+            "en": [
+              "English",
+              "CGTN, NHK WORLD, Al Jazeera, Sky News, CNA",
+              "Multiple perspectives and English listening"
+            ]
+          },
+          {
+            "zh": [
+              "Français / Español",
+              "CGTN Français、DW Español、France 24",
+              "法语/西语新闻与地区报道"
+            ],
+            "en": [
+              "French / Spanish",
+              "CGTN Français, DW Español, France 24",
+              "French/Spanish news and regional coverage"
+            ]
+          },
+          {
+            "zh": [
+              "日本語 / العربية",
+              "NHK ニュースライブ、Al Jazeera 阿语",
+              "本地语言突发与地区视角"
+            ],
+            "en": [
+              "Japanese / Arabic",
+              "NHK News Live, Al Jazeera Arabic",
+              "Local-language breaking news and regional views"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先定要看什么",
+          "titleEn": "Decide what you need",
+          "descZh": "突发跟踪、地区视角、语言练习还是多源对照，决定选哪类频道。",
+          "descEn": "Breaking news, regional view, language practice or cross-checking decides the channel type."
+        },
+        {
+          "titleZh": "认官方域名与频道页",
+          "titleEn": "Confirm official domain and channel page",
+          "descZh": "从频道官网进入直播页，核对域名、频道名与官方标识。",
+          "descEn": "Enter the live page from the broadcaster’s official site and check domain, channel name and branding."
+        },
+        {
+          "titleZh": "多源对照",
+          "titleEn": "Cross-check sources",
+          "descZh": "同一事件至少看 2 个不同地区的官方频道，区分报道与评论。",
+          "descEn": "Check at least 2 official channels from different regions and separate reporting from comment."
+        },
+        {
+          "titleZh": "遇到地区限制",
+          "titleEn": "When a region blocks you",
+          "descZh": "以官方页面提示为准，换该地区的官方转播商或看官方回放，不用盗播源绕过。",
+          "descEn": "Follow the official notice, switch to a local rights holder or official replay; do not bypass with pirate feeds."
+        }
+      ],
+      "avoidZh": [
+        "把自媒体剪辑当直播新闻",
+        "只看单一来源就下结论",
+        "用盗播源“解锁地区限制”"
+      ],
+      "avoidEn": [
+        "Treating creator clips as live news",
+        "Concluding from one source",
+        "Using pirate feeds to “unlock” regional limits"
+      ],
+      "checklistZh": [
+        "知道 4 种语言的代表官方入口",
+        "能说出至少 2 个不同地区来源",
+        "遇到限制只走官方替代",
+        "能区分报道与评论"
+      ],
+      "checklistEn": [
+        "Knows representative official entries in 4 languages",
+        "Can name 2 sources from different regions",
+        "Uses only official alternatives when blocked",
+        "Separates reporting from comment"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "sports-live-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "NHK WORLD-JAPAN Live 官方页",
+          "labelEn": "NHK WORLD-JAPAN Live official page",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "noteZh": "核对日本与亚洲新闻官方英文直播。",
+          "noteEn": "Official Japan/Asia news live in English."
+        },
+        {
+          "labelZh": "France 24 English 官方直播页",
+          "labelEn": "France 24 English official live page",
+          "url": "https://www.france24.com/en/live",
+          "noteZh": "核对法国/全球新闻官方英文直播。",
+          "noteEn": "France/global news official English live."
+        },
+        {
+          "labelZh": "Al Jazeera English 官方直播页",
+          "labelEn": "Al Jazeera English official live page",
+          "url": "https://www.aljazeera.com/live",
+          "noteZh": "核对中东与全球新闻官方英文直播。",
+          "noteEn": "Middle East/global news official English live."
+        },
+        {
+          "labelZh": "DW English 官方直播页",
+          "labelEn": "DW English official live page",
+          "url": "https://www.dw.com/en/live-tv/channel-english/",
+          "noteZh": "核对德国之声英文直播与地区可用性。",
+          "noteEn": "DW English live and regional availability."
+        },
+        {
+          "labelZh": "CBC News Live 官方页",
+          "labelEn": "CBC News Live official page",
+          "url": "https://www.cbc.ca/player/live",
+          "noteZh": "核对加拿大公共广播新闻直播。",
+          "noteEn": "Canadian public broadcaster news live."
+        },
+        {
+          "labelZh": "ABC News Australia 官方页",
+          "labelEn": "ABC News Australia official page",
+          "url": "https://www.abc.net.au/news/newschannel/",
+          "noteZh": "核对澳大利亚与亚太新闻直播。",
+          "noteEn": "Australia/Asia-Pacific news channel live."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "同一事件为什么需要多语言/多地区信源",
+          "titleEn": "Why one event needs multiple language and regional sources",
+          "paragraphsZh": [
+            "国际新闻直播没有“一个全球统一版本”。同一事件，半岛电视台、法国 24、德国之声、NHK WORLD、CBC 与 ABC Australia 的选题顺序、现场连线、字幕翻译与评论框架可能不同；这不一定是谁“造假”，而是受众、地区利益和编辑立场差异。看突发新闻时，至少对照两个不同地区的官方直播或文字报道，分清“现场画面”“记者转述”“专家评论”与“平台推断”，不要只看一个切片的 15 秒短视频下结论。",
+            "地区与语言也决定可访问性。公共广播的国际频道（如 NHK WORLD、France 24 English、DW English）通常面向海外免费，但个别节目因体育/影视版权临时替换；本国频道或带收费品牌的流媒体可能要求当地账号或订阅。页面写“Live”时还要确认是“正在直播”还是“24 小时循环播放/自动播放列表”；节目表上的时间也要换算时区并留意夏令时。"
+          ],
+          "paragraphsEn": [
+            "International news live has no single global version. For one event, Al Jazeera, France 24, DW, NHK WORLD, CBC and ABC Australia can order stories, live shots, translation and commentary differently. That is not automatically fabrication; audiences, regional interests and editorial stances differ. During breaking news, compare at least two official live feeds or written reports from different regions, and separate live pictures, reporter attribution, expert comment and platform inference instead of concluding from one 15-second clip.",
+            "Region and language also shape access. International public broadcasters such as NHK WORLD, France 24 English and DW English are usually free internationally, but individual shows may be replaced temporarily for sports or film rights; domestic channels or branded streamers may require a local account or subscription. When a page says Live, check whether it is a live newscast or a 24-hour loop/playlist; convert schedule times and watch for daylight saving."
+          ]
+        },
+        {
+          "titleZh": "突发新闻核验：从官方直播到一手文件",
+          "titleEn": "Breaking-news checks: from live feed to primary documents",
+          "paragraphsZh": [
+            "直播的价值是“实时”，局限也是“实时”：记者可能尚未核实细节，字幕可能把地名、数字或身份写错，嘉宾观点会被当成事实引用。看到关键数字、伤亡、责任人、政策条款时，先记下直播给出的时间与措辞，再去官方机构公告、消防/警方/政府通报、国际组织文件或主流通讯社的文字稿核对；如果只有“据当地媒体”而没有链接，先标“待核实”。",
+            "转发与截图也要守边界：不要把直播画面裁掉台标、配煽动性字幕再传播；不要用旧灾难视频冒充新事件；引用他人直播片段做评论时，说明来源、时间并控制长度，必要时只做文字引用。对隐私敏感内容（伤者、未成年人、身份信息），即使直播里出现，也不应二次扩散。新闻自由不等于可以随意转播受版权保护的付费信号或侵犯个人隐私。"
+          ],
+          "paragraphsEn": [
+            "Live TV is valuable for immediacy and limited by it: reporters may lack confirmation, captions can misspell places or numbers, and guest opinion can sound like fact. When a key figure, casualty number, responsibility claim or policy term appears, note the time and wording on air, then check official statements, fire/police/government notices, international documents or wire copy. If a claim only says “local media” without a link, mark it unverified.",
+            "Sharing also has limits: do not crop off a broadcaster logo, add inflammatory captions or reuse old disaster footage as new. When quoting a live clip for comment, name the source and time, keep it brief, and use text-only quotation when possible. Do not amplify private details such as injured people, minors or identity documents even when they appear on air. Press freedom does not include rebroadcasting paid signals or invading personal privacy."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：突发地震后的十分钟",
+      "caseZh": "假设某地发生地震，A 国直播先援引“当地媒体”称“海啸已抵达”，B 国公共广播同时只确认“正在监测海啸预警”。稳妥做法是记下两边的发布时间，去该国气象/海洋机构官网查预警原文与生效区域，再决定是否转发；在这之前只写“多家媒体正在报道，官方预警仍待确认”。反例是截取 A 国直播中“海啸已抵达”的 10 秒字幕转发，不提来源时间，也不查官方预警；几小时后即使被更正，截图仍在传播。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "culture-live-guide",
+      "kind": "guide",
+      "title": "演出与博物馆直播怎么看：官方排期、票务与免费边界",
+      "titleEn": "How to watch concerts and museum streams online: official schedules and free limits",
+      "eyebrow": "观看指南 · 文化艺术",
+      "eyebrowEn": "VIEWING GUIDE · CULTURE",
+      "summary": "音乐会、戏曲、博物馆与演出直播的官方入口：怎么查排期、哪些免费、哪些需购票/地区限制，以及版权边界。",
+      "summaryEn": "Official entries for concerts, opera, museums and performance streams: how to check schedules, what is free, ticketing/region limits and copyright.",
+      "forZh": "喜欢演出、戏曲、古典音乐与博物馆的观众",
+      "forEn": "Viewers who enjoy performances, opera, classical music and museums",
+      "spec": "排期 / 免费 / 版权 · Schedules, free access, rights",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-culture-live-guide.svg",
+        "en": "watch-guide-culture-live-guide-en.svg",
+        "altZh": "演出与 museum 直播怎么看：官方排期与免费边界的流程示意",
+        "altEn": "Process diagram for How to watch performances and museum streams: schedules and free limits",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "按内容找入口",
+        "titleEn": "Find entries by content",
+        "columnsZh": [
+          "内容",
+          "官方入口方向",
+          "注意"
+        ],
+        "columnsEn": [
+          "Content",
+          "Official route",
+          "Watch out"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "戏曲/音乐频道",
+              "CCTV-11、CCTV-15 官方直播页",
+              "节目单按央视当日排期"
+            ],
+            "en": [
+              "Opera / music channels",
+              "CCTV-11, CCTV-15 official live pages",
+              "Follow CCTV’s daily schedule"
+            ]
+          },
+          {
+            "zh": [
+              "古典与现场音乐会",
+              "ARTE Concert、Radio France",
+              "部分演出有地区/版权窗口期"
+            ],
+            "en": [
+              "Classical and live concerts",
+              "ARTE Concert, Radio France",
+              "Some performances have regional or rights windows"
+            ]
+          },
+          {
+            "zh": [
+              "独立音乐/DJ",
+              "Boiler Room 官方平台",
+              "直播与回放按官方公告"
+            ],
+            "en": [
+              "Independent music / DJ",
+              "Boiler Room official platform",
+              "Live and replays follow official announcements"
+            ]
+          },
+          {
+            "zh": [
+              "博物馆/剧院",
+              "机构官网的 Live/Events 页",
+              "免费直播少，多为购票或限时回放"
+            ],
+            "en": [
+              "Museums / theatres",
+              "Institution official Live/Events pages",
+              "Few free streams; often ticketed or limited replays"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "从机构官网进",
+          "titleEn": "Start from the institution’s site",
+          "descZh": "剧院/音乐厅/博物馆官网的“Live”“Watch”“Events”栏目最可靠。",
+          "descEn": "The “Live”, “Watch” or “Events” section on the venue or museum site is most reliable."
+        },
+        {
+          "titleZh": "确认免费还是购票",
+          "titleEn": "Check free versus ticketed",
+          "descZh": "不要把付费演出当免费直播，也不要点“免费票”广告。",
+          "descEn": "Do not mistake ticketed shows for free streams or click “free ticket” ads."
+        },
+        {
+          "titleZh": "查时区与回放期限",
+          "titleEn": "Check time zone and replay window",
+          "descZh": "欧洲演出常按当地时间直播，回放可能只保留 7–30 天。",
+          "descEn": "European performances run on local time; replays may stay only 7–30 days."
+        },
+        {
+          "titleZh": "尊重版权与录制边界",
+          "titleEn": "Respect rights and recording limits",
+          "descZh": "直播页通常禁止录屏/二次传播；不要搬运整场演出。",
+          "descEn": "Live pages usually ban recording and re-upload; do not repost whole performances."
+        }
+      ],
+      "avoidZh": [
+        "把付费演出当免费直播",
+        "录屏搬运整场演出",
+        "忽略地区版权限制"
+      ],
+      "avoidEn": [
+        "Treating ticketed shows as free streams",
+        "Recording and reposting whole performances",
+        "Ignoring regional rights"
+      ],
+      "checklistZh": [
+        "已找到机构官方 Live/Events 页",
+        "已确认免费/购票/地区限制",
+        "已换算当地时间",
+        "不录屏、不搬运整场"
+      ],
+      "checklistEn": [
+        "Found the official Live/Events page",
+        "Checked free/ticketed/region limits",
+        "Converted local time",
+        "No screen recording or full re-upload"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "sports-live-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "ARTE Concert 官方页",
+          "labelEn": "ARTE Concert official page",
+          "url": "https://www.arte.tv/en/concerts/",
+          "noteZh": "核对欧洲音乐会与演出官方点播/直播排期。",
+          "noteEn": "European concert and performance official live/on-demand schedule."
+        },
+        {
+          "labelZh": "Boiler Room 官方平台",
+          "labelEn": "Boiler Room official platform",
+          "url": "https://boilerroom.tv/",
+          "noteZh": "核对官方 DJ/现场演出与回放入口。",
+          "noteEn": "Official DJ and live performance streams and replays."
+        },
+        {
+          "labelZh": "The Metropolitan Museum of Art 官方站",
+          "labelEn": "The Met official site",
+          "url": "https://www.metmuseum.org/",
+          "noteZh": "核对博物馆官方活动、线上项目与开放时间。",
+          "noteEn": "Official museum events, online programmes and hours."
+        },
+        {
+          "labelZh": "Louvre 官方线上游览页",
+          "labelEn": "Louvre official online tours",
+          "url": "https://www.louvre.fr/en/online-tours",
+          "noteZh": "核对博物馆官方线上参观资源与访问条件。",
+          "noteEn": "Official museum online tour resources and access notes."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "演出直播的三种“免费”：直播、限时回放与付费点播",
+          "titleEn": "Three kinds of “free”: live, limited replay and paid on-demand",
+          "paragraphsZh": [
+            "演出与音乐会页面写“免费”时要拆开看：第一类是官方在特定时间段的同步直播，过了时间就下架；第二类是限时回放（常见 7/30/90 天或地区限定），下架后只能看预告；第三类是平台提供免费试看片段，完整版需要订阅、买票或单独租赁。票务页的“livestream ticket”通常是按场次/账号售卖的数字门票，不等于可以录屏再分发。看之前先核对时区、演出时长、是否需注册、是否仅限本地网络。",
+            "博物馆与剧院内容也有不同层次：开放馆藏的 CC0 图片、官方 360° 虚拟展厅、官方 YouTube 直播讲座、付费线上导览是不同资源。虚拟展厅可免费浏览不等于可以下载模型或把藏品图用于广告；讲座直播中的主讲人观点与馆藏图片也可能各有权利。用官方页面写的许可与署名说明为准，别把“公开课”当成“公共领域”。"
+          ],
+          "paragraphsEn": [
+            "When a performance page says free, separate three cases: a live stream at a specific time that disappears afterwards; a limited replay window (often 7, 30 or 90 days, sometimes region-limited); or free preview clips with the full show behind a subscription, ticket or rental. A “livestream ticket” is a per-show or per-account digital ticket and does not allow recording and redistribution. Check time zone, running time, registration and local-network limits first.",
+            "Museums and theatres also layer access: CC0 open-collection images, official 360° virtual tours, free live lectures and paid online guided tours are different resources. A free virtual tour does not license downloading 3D models or using collection images in ads; a speaker’s talk and the artworks shown can carry separate rights. Follow the licence and credit notes on the official page, and do not treat “public lecture” as public domain."
+          ]
+        },
+        {
+          "titleZh": "票务、地区与现场录音的版权边界",
+          "titleEn": "Ticketing, regions and the limits of recording a show",
+          "paragraphsZh": [
+            "线上演出常见骗局是“低价内部票”“代登录共享账号”和“直播源下载”。正规线上票通常只在主办方、剧院或官方票务平台售卖，确认域名、退款条款、回放期限与是否绑定账号；不要在社交私信里转账，也不要共享自己的流媒体账号给对方登录。地区限制导致无法观看时，官方通常会写明可用地区，改买当地影院转播（如部分歌剧/芭蕾的影院放映）比找盗播安全。",
+            "现场拍摄规则因场地与演出而异：有些允许手机拍照但禁止专业设备/闪光灯/全程录制，有些演出（尤其儿童剧、版权音乐剧、脱口秀）完全禁止录音录像。即使场地允许拍片段，公开上传完整曲目也可能违反音乐版权与表演者权；官方通常只允许短片段用于个人分享。看直播时同样不要录屏再传到公开平台，尤其是付费点播或仅限会员的回放。"
+          ],
+          "paragraphsEn": [
+            "Common online-show scams include “cheap internal tickets”, shared-account logins and cracked stream downloads. Buy online tickets only from the organiser, venue or official ticketing platform, and check domain, refund terms, replay window and account binding; never transfer money by private message or let a stranger log into your streaming account. If a region block applies, the official page usually names available regions; a local cinema screening (for some opera or ballet) is safer than a pirate stream.",
+            "Recording rules vary by venue and show: some allow phone photos but ban professional gear, flash or full recording; others (especially children’s theatre, licensed musicals and comedy) ban all recording. Even where clips are allowed, publishing a full song can infringe music and performer rights; usually only short personal-sharing clips are tolerated. Likewise, do not screen-record a live or paid replay and upload it publicly."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：一场欧洲音乐节的“免费直播”",
+      "caseZh": "官方页写明“Live on Saturday 20:00 CET, available worldwide for 48 hours, free with account registration”，这意味着：北京时间需按冬/夏令时换算，回放只有 48 小时，注册账号是官方条件；想看完整回放应在窗口期内看完，而不是找“永久回放”搬运。反例是某页面声称“全程免费高清永久回放”，实际点开是直播源下载器和付费会员；即使画面上有官方台标，也不能证明它被允许传播。另注意：音乐节里翻唱曲目可能只获现场演出权，未获线上回放权，遇到曲目单临时删减以官方说明为准。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-genres-guide",
+      "kind": "guide",
+      "title": "短剧十类题材怎么看：套路、看点与避雷",
+      "titleEn": "Ten short-drama genres: tropes, appeal and what to skip",
+      "eyebrow": "观看指南 · 短剧题材",
+      "eyebrowEn": "VIEWING GUIDE · SHORT-DRAMA GENRES",
+      "summary": "把站内 10 类短剧拆成“看点—常见套路—适合谁—避雷”：奇幻脑洞、玄幻仙侠、古装权谋、情感、女性成长、家庭、年代、职场、动作、甜宠。",
+      "summaryEn": "The site’s 10 short-drama genres broken down by appeal, common tropes, who will like them and what to skip: fantasy, xianxia, costume, romance, growth, family, period, career, action and sweet.",
+      "forZh": "想按口味选短剧、避免踩雷的观众",
+      "forEn": "Viewers choosing short dramas by taste and avoiding bad picks",
+      "spec": "10 类 / 选剧 · 10 genres, choosing",
+      "durationZh": "阅读约 8 分钟",
+      "durationEn": "About 8 minutes to read",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "diagram": {
+        "zh": "watch-guide-short-drama-genres-guide.svg",
+        "en": "watch-guide-short-drama-genres-guide-en.svg",
+        "altZh": "短剧十类题材怎么看：套路、看点与避雷的流程示意",
+        "altEn": "Process diagram for Ten short-drama genres: tropes, appeal and what to skip",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "十类速查",
+        "titleEn": "Ten genres at a glance",
+        "columnsZh": [
+          "题材",
+          "核心看点",
+          "容易劝退的点"
+        ],
+        "columnsEn": [
+          "Genre",
+          "Core appeal",
+          "What may put you off"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "奇幻脑洞",
+              "规则副本、反套路设定、脑洞反转",
+              "设定太密、前几集信息过载"
+            ],
+            "en": [
+              "Fantasy",
+              "Rule-based dungeons, fresh premises, twists",
+              "Dense rules and info overload early on"
+            ]
+          },
+          {
+            "zh": [
+              "玄幻仙侠",
+              "升级、宗门、法宝、逆袭爽点",
+              "集数长、战力体系重复"
+            ],
+            "en": [
+              "Xianxia",
+              "Levelling, sects, artifacts, payback",
+              "Long runs and repetitive power scaling"
+            ]
+          },
+          {
+            "zh": [
+              "古装权谋",
+              "朝堂博弈、身份反转、情感拉扯",
+              "权谋降智、节奏拖"
+            ],
+            "en": [
+              "Costume intrigue",
+              "Court strategy, identity twists, tension",
+              "Dumbed-down plotting or slow pacing"
+            ]
+          },
+          {
+            "zh": [
+              "女性成长",
+              "离婚/离职后重启人生、事业线",
+              "说教、反派工具化"
+            ],
+            "en": [
+              "Women’s growth",
+              "Restarting after divorce or quitting, career arcs",
+              "Preachy tone or cartoon villains"
+            ]
+          },
+          {
+            "zh": [
+              "家庭/年代",
+              "亲情、邻里、时代变迁、烟火气",
+              "苦情过度、矛盾重复"
+            ],
+            "en": [
+              "Family / period",
+              "Kinship, neighbours, social change, everyday warmth",
+              "Melodrama or repeated conflicts"
+            ]
+          },
+          {
+            "zh": [
+              "甜宠/动作",
+              "高糖日常或强冲突守护",
+              "套路固定、反派单一"
+            ],
+            "en": [
+              "Sweet / action",
+              "High-sugar romance or protective conflict",
+              "Formula plots or one-note villains"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先选情绪",
+          "titleEn": "Pick the emotion first",
+          "descZh": "想放松选甜宠/家庭，想爽选玄幻/成长，想烧脑选奇幻脑洞/权谋。",
+          "descEn": "For comfort choose sweet/family; for payback choose xianxia/growth; for puzzle choose fantasy/intrigue."
+        },
+        {
+          "titleZh": "看前 3 集钩子",
+          "titleEn": "Check the first-3-episode hook",
+          "descZh": "短剧节奏快，前 3 集没建立目标与冲突就可以换。",
+          "descEn": "Short dramas move fast; if the goal and conflict are not set in 3 episodes, switch."
+        },
+        {
+          "titleZh": "注意集数与季数",
+          "titleEn": "Check episode and season count",
+          "descZh": "同名不同季要看清季数，避免把续季当第一季。",
+          "descEn": "Same title, different seasons—read the season label before starting."
+        },
+        {
+          "titleZh": "避开剧透与搬运",
+          "titleEn": "Avoid spoilers and re-uploads",
+          "descZh": "看官方简介与官方正片，剧情判断以正片为准。",
+          "descEn": "Use official synopsis and episodes; judge the story by the official cut."
+        }
+      ],
+      "avoidZh": [
+        "只看标题就判断整部剧",
+        "把同名续季当第一季",
+        "在搬运站看残缺剪辑"
+      ],
+      "avoidEn": [
+        "Judging a whole show by its title",
+        "Mistaking a sequel for season one",
+        "Watching chopped re-uploads"
+      ],
+      "checklistZh": [
+        "已确定想看的情绪/题材",
+        "能说出该类常见套路与避雷点",
+        "已核对季数与集数",
+        "只在官方入口观看"
+      ],
+      "checklistEn": [
+        "Picked the mood or genre",
+        "Can name common tropes and turn-offs",
+        "Checked season and episode count",
+        "Watch only on official entries"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-glossary",
+        "short-drama-platform-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "红果短剧 · 官方站点",
+          "labelEn": "Hongguo official site",
+          "url": "https://hongguoduanju.com/",
+          "noteZh": "核对官方栏目与入口。",
+          "noteEn": "Official sections and entry points."
+        },
+        {
+          "labelZh": "红果短剧 · 热播榜",
+          "labelEn": "Hongguo hot drama chart",
+          "url": "https://hongguoduanju.com/rank/hot-drama",
+          "noteZh": "核对热播榜与题材样本。",
+          "noteEn": "Hot chart and genre sample."
+        },
+        {
+          "labelZh": "红果短剧 · 漫剧分类页",
+          "labelEn": "Hongguo comic-drama category",
+          "url": "https://hongguoduanju.com/category/comic-drama",
+          "noteZh": "核对奇幻脑洞、玄幻仙侠等漫剧分类。",
+          "noteEn": "Comic-drama shelves including fantasy and xianxia."
+        },
+        {
+          "labelZh": "红果短剧 · 真人剧分类页",
+          "labelEn": "Hongguo live-action category",
+          "url": "https://hongguoduanju.com/category/real-drama",
+          "noteZh": "核对情感、家庭、古装等真人剧分类。",
+          "noteEn": "Live-action shelves for romance, family and costume."
+        },
+        {
+          "labelZh": "红果短剧 · AI 短剧分类页",
+          "labelEn": "Hongguo AI-drama category",
+          "url": "https://hongguoduanju.com/category/ai-drama",
+          "noteZh": "核对 AI 短剧分类。",
+          "noteEn": "AI short-drama shelf."
+        },
+        {
+          "labelZh": "国家广播电视总局：《微短剧发展管理办法》（2026 年 9 月 1 日施行）",
+          "labelEn": "NRTA: Measures for the Development and Administration of Micro-dramas (effective 1 Sept 2026)",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "noteZh": "核对微短剧定义、备案审核、平台责任与播出规范；具体条款以现行原文为准。",
+          "noteEn": "Check the definition, filing review, platform duties and broadcast rules; follow the current official text."
+        },
+        {
+          "labelZh": "国家广播电视总局：关于进一步统筹发展和安全促进网络微短剧行业健康繁荣发展的通知",
+          "labelEn": "NRTA: Notice on coordinating development and safety in the online micro-drama industry",
+          "url": "https://www.nrta.gov.cn/art/2025/2/5/art_113_70148.html",
+          "noteZh": "核对分类分层审核、“白名单”与平台内容管理责任。",
+          "noteEn": "Check tiered review, the whitelist system and platform content-management duties."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "十类题材的“爽点结构”与预期管理",
+          "titleEn": "How ten genre shelves structure payoff and expectations",
+          "paragraphsZh": [
+            "短剧题材不是严格电影类型，而是平台按“情绪承诺 + 设定钩子”做的内容标签：奇幻脑洞卖规则/副本/设定反转；玄幻仙侠卖升级、法宝与宗门逆袭；古装权谋卖身份隐藏与朝堂博弈；情感恋爱卖闪婚、重逢与拉扯；女性成长卖自我救赎与事业翻盘；家庭温情卖亲情与烟火气；年代奋斗卖时代变迁中的持家创业；职场逆袭卖打脸与翻身；悬疑动作卖追查、守护与生存；甜宠萌宝卖高糖与萌娃助攻。标签告诉你“它承诺什么”，不等于它执行得好。",
+            "看每一类都可以先问三个问题：前几集是否兑现了标签承诺？主角的困境是否靠行动解决，而不是只靠巧合/新角色救场？反转是否改变了人物关系或信息差，还是只换个坏人？如果连续几集只靠误会拖时长、或每集结尾都用同一招悬念，弃剧并不丢人。反过来，想尝鲜时也不必被“套路”劝退：类型片的价值就在于可预期的情绪节奏，关键是执行是否干净。"
+          ],
+          "paragraphsEn": [
+            "Short-drama genres are not strict film genres; they are shelf labels built on an emotional promise plus a setup hook. Fantasy brain-holes sell rules, instances and twists; xianxia sells levelling, artifacts and sect revenge; costume intrigue sells hidden identity and court strategy; romance sells flash marriage, reunion and push-pull; women’s growth sells self-rescue and career comeback; family sells kinship and everyday warmth; period struggle sells making a living through changing times; workplace sells face-slapping and turnaround; suspense/action sells pursuit, protection and survival; sweet pet/child sells sugar and matchmaking kids. A tag states a promise, not delivery quality.",
+            "For any shelf, ask three questions: do the first episodes deliver the tagged promise? Does the protagonist solve problems through action rather than coincidence or a new rescuer? Does a twist change relationships or information, or merely swap the villain? If several episodes stretch a misunderstanding or reuse one cliffhanger, dropping it is fine. Conversely, do not reject a genre for being formulaic: genre pleasure lies in predictable emotional rhythm; execution is what matters."
+          ]
+        },
+        {
+          "titleZh": "避雷：标签错配、标题党与付费墙",
+          "titleEn": "Red flags: mismatched tags, bait titles and paywalls",
+          "paragraphsZh": [
+            "常见避雷信号包括：标题用“全网第一/99% 的人都哭了”等绝对化词；题材标“家庭温情”但简介全是霸总复仇；角色名/演员名被当成题材标签堆砌；前 10 集免费但每集 1 分钟、总集数 200+，后期解锁成本高；或者官方详情页没有简介、只有封面和标题。标签错配不一定违规，但会浪费你试看时间。",
+            "对“追更”要有预算意识：不同平台按集解锁、看广告解锁、会员/金币模式不同，价格与有效期以应用内官方页面为准；不要在评论区买“低价金币/代充”，不向陌生人提供验证码。对暴力、医疗、法律、投资等涉及现实决策的情节，只当虚构娱乐，不照做；涉及未成年人的内容注意平台年龄提示与家长控制。"
+          ],
+          "paragraphsEn": [
+            "Common red flags: titles with absolute claims such as “No.1” or “99% cried”; a “family warmth” tag with a synopsis full of billionaire revenge; character or actor names stacked as if they were genres; 10 free episodes of one minute inside a 200-episode serial with expensive unlocks; or an official detail page with a poster and title but no synopsis. Tag mismatch is not always a rule violation, but it wastes your trial time.",
+            "Set a budget for serials: unlock-per-episode, ad unlock, membership and coin schemes differ by platform, and prices/validity follow the in-app official page. Never buy “cheap coins/top-ups” in comments or give verification codes to strangers. For plots involving violence, health, law or investment, treat them as fiction rather than real-life guidance; for titles aimed at minors, watch age labels and parental controls."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：同是“古装”，权谋与甜宠怎么区分",
+      "caseZh": "打开古装分类页，先看标签而不是只看服装：若标签是“朝堂谋略、身份反转、权谋”，简介围绕储位/家族/情报博弈，更接近古装权谋；若标签是“古风爱情、先婚后爱、高糖”，简介重点是婚约与情感拉扯，更接近甜宠。反例是把所有古装都按“权谋”期待点开，结果前几集全是恋爱误会，于是得出“古装剧都不好看”的结论——问题在标签预期错配。先读简介首段和官方标签，再决定是否试看。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-glossary",
+      "kind": "guide",
+      "title": "竖屏短剧术语表：钩子、反转、投流、HE/BE",
+      "titleEn": "Vertical short-drama glossary: hook, twist, ad spend, HE/BE",
+      "eyebrow": "观看指南 · 短剧术语",
+      "eyebrowEn": "VIEWING GUIDE · SHORT-DRAMA GLOSSARY",
+      "summary": "看短剧常遇到的行业词：投流、卡点、钩子、反转、爽点、虐点、HE/BE、漫剧/AI 剧、季播。口径为行业常用说法，不是平台官方定义。",
+      "summaryEn": "Common short-drama terms—ad spend, beat, hook, twist, payoff, tearjerker, HE/BE, motion comic/AI drama, seasons—explained as common industry usage, not official platform definitions.",
+      "forZh": "想看懂短剧榜单与行业文章的观众",
+      "forEn": "Viewers reading short-drama charts and industry coverage",
+      "spec": "术语 / 口径 · Terms and usage",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "diagram": {
+        "zh": "watch-guide-short-drama-glossary.svg",
+        "en": "watch-guide-short-drama-glossary-en.svg",
+        "altZh": "竖屏短剧术语表：钩子、反转、投流、HE/BE的流程示意",
+        "altEn": "Process diagram for Vertical short-drama glossary: hook, twist, ad spend, HE/BE",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "常用术语",
+        "titleEn": "Common terms",
+        "columnsZh": [
+          "术语",
+          "通俗解释",
+          "注意"
+        ],
+        "columnsEn": [
+          "Term",
+          "Plain meaning",
+          "Note"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "钩子 Hook",
+              "前几秒/前几集抓人的问题或冲突",
+              "不等于夸张标题党"
+            ],
+            "en": [
+              "Hook",
+              "The question or conflict that grabs viewers in the first seconds/episodes",
+              "Not the same as clickbait"
+            ]
+          },
+          {
+            "zh": [
+              "反转 Twist",
+              "剧情推翻前面认知的转折",
+              "要看是否铺垫，不是越多越好"
+            ],
+            "en": [
+              "Twist",
+              "A turn that overturns what viewers believed",
+              "Needs setup; more is not always better"
+            ]
+          },
+          {
+            "zh": [
+              "投流 Ad spend",
+              "为短剧买信息流广告引流",
+              "不是剧情词，常出现在行业报道"
+            ],
+            "en": [
+              "Ad spend",
+              "Paid feed ads that drive viewers to a drama",
+              "Industry term, not story language"
+            ]
+          },
+          {
+            "zh": [
+              "HE / BE",
+              "Happy Ending / Bad Ending",
+              "观众常用简称，非平台分类"
+            ],
+            "en": [
+              "HE / BE",
+              "Happy Ending / Bad Ending",
+              "Fan shorthand, not a platform category"
+            ]
+          },
+          {
+            "zh": [
+              "漫剧 / AI 剧",
+              "漫画/动态漫或 AI 生成的短剧形态",
+              "制作方式标签，不等于质量高低"
+            ],
+            "en": [
+              "Motion comic / AI drama",
+              "Comic-style or AI-generated short drama formats",
+              "Production labels, not quality grades"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "看到术语先问口径",
+          "titleEn": "Ask what the term measures",
+          "descZh": "“热度/播放/投流”都不是同一指标，先看页面是否注明来源与日期。",
+          "descEn": "Heat, views and ad spend are different metrics—check source and date first."
+        },
+        {
+          "titleZh": "区分剧情词与行业词",
+          "titleEn": "Separate story terms from industry terms",
+          "descZh": "钩子/反转讲内容，投流/ROI 讲买量。",
+          "descEn": "Hook and twist describe story; ad spend and ROI describe marketing."
+        },
+        {
+          "titleZh": "不把简称当官方分类",
+          "titleEn": "Do not treat shorthand as official genres",
+          "descZh": "HE/BE、爽剧/虐剧是观众说法，选剧仍看官方简介与标签。",
+          "descEn": "HE/BE or “feel-good” are viewer terms; use official synopsis and tags."
+        }
+      ],
+      "avoidZh": [
+        "把“热度”当播放量",
+        "把行业术语当剧情评价",
+        "用未注明来源的数据比较短剧"
+      ],
+      "avoidEn": [
+        "Treating heat as views",
+        "Using industry terms as story reviews",
+        "Comparing dramas with unsourced figures"
+      ],
+      "checklistZh": [
+        "能区分剧情词/行业词/指标词",
+        "知道术语口径可能不同",
+        "引用数据会看来源与日期",
+        "不把粉丝简称当官方分类"
+      ],
+      "checklistEn": [
+        "Can separate story, industry and metric terms",
+        "Knows usage can vary",
+        "Checks source and date for figures",
+        "Does not treat fan shorthand as official categories"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-genres-guide",
+        "short-drama-platform-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "红果短剧 · 官方站点",
+          "labelEn": "Hongguo official site",
+          "url": "https://hongguoduanju.com/",
+          "noteZh": "核对官方栏目与简介常用口径。",
+          "noteEn": "Official sections and synopsis wording."
+        },
+        {
+          "labelZh": "红果短剧 · 热播榜",
+          "labelEn": "Hongguo hot drama chart",
+          "url": "https://hongguoduanju.com/rank/hot-drama",
+          "noteZh": "核对热播榜、分类与热门条目。",
+          "noteEn": "Hot chart, genres and trending entries."
+        },
+        {
+          "labelZh": "红果短剧 · 漫剧分类页",
+          "labelEn": "Hongguo comic-drama category",
+          "url": "https://hongguoduanju.com/category/comic-drama",
+          "noteZh": "核对漫剧/题材标签的实际用法。",
+          "noteEn": "How comic-drama and genre labels are used."
+        },
+        {
+          "labelZh": "红果短剧 · 真人剧分类页",
+          "labelEn": "Hongguo live-action category",
+          "url": "https://hongguoduanju.com/category/real-drama",
+          "noteZh": "核对真人剧分类与题材标签。",
+          "noteEn": "Live-action shelves and genre labels."
+        },
+        {
+          "labelZh": "国家广播电视总局：《微短剧发展管理办法》（2026 年 9 月 1 日施行）",
+          "labelEn": "NRTA: Measures for the Development and Administration of Micro-dramas (effective 1 Sept 2026)",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "noteZh": "核对微短剧定义、备案审核、平台责任与播出规范；具体条款以现行原文为准。",
+          "noteEn": "Check the definition, filing review, platform duties and broadcast rules; follow the current official text."
+        },
+        {
+          "labelZh": "国家广播电视总局：关于进一步统筹发展和安全促进网络微短剧行业健康繁荣发展的通知",
+          "labelEn": "NRTA: Notice on coordinating development and safety in the online micro-drama industry",
+          "url": "https://www.nrta.gov.cn/art/2025/2/5/art_113_70148.html",
+          "noteZh": "核对分类分层审核、“白名单”与平台内容管理责任。",
+          "noteEn": "Check tiered review, the whitelist system and platform content-management duties."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "术语从哪来：平台标签、行业行话与观众口语",
+          "titleEn": "Where the terms come from: labels, industry jargon and fan slang",
+          "paragraphsZh": [
+            "短剧术语没有一部官方统一词典。大致分三层：平台界面词（如热播榜、漫剧、AI 剧、真人剧、选集、解锁）由平台定义，最接近“官方口径”；制作/投流行话（钩子、付费点、卡点、投流、ROI、完播）来自从业者；观众口语（HE/BE、下头、上头、电子榨菜）来自社区。写术语表时必须标明来源层，不能把“投流”写成红果官方功能名，也不能把观众说的“HE”当作所有剧都适用。",
+            "同一个词在不同语境意思不同。例如“反转”在悬疑里是信息重排，在甜宠里可能只是身份揭晓；“投流”是广告投放买量，不是“推荐流量”的同义词；“钩子”在长视频指前 30 秒注意力设计，在短剧里常每集结尾都留一个悬念；“免费”可能指前几集免费、带广告免费或限时活动免费。看到术语先问“谁定义的、用在哪一层”，就能少踩很多标题党。"
+          ],
+          "paragraphsEn": [
+            "Short-drama vocabulary has no single official dictionary. It has three layers: platform UI terms (trending chart, comic drama, AI drama, live-action, episode picker, unlock) defined by the app; production/ad-buying jargon (hook, pay point, beat, media buying, ROI, completion rate) used by creators; and fan slang (HE/BE, cringe, addictive, comfort watch). A glossary should label the layer: do not call media buying an official Hongguo feature or assume every title follows a viewer’s HE/BE label.",
+            "The same word shifts with context. Twist means reordering information in suspense but may only be an identity reveal in romance; media buying means paid ad acquisition, not recommendation traffic; hook is the first-30-seconds attention device in long video, while in vertical drama it can be an end-of-episode cliffhanger; free can mean first episodes free, ad-supported free or a limited promotion. Ask who defined the term and where it applies, and you avoid much of the clickbait."
+          ]
+        },
+        {
+          "titleZh": "重点词条补注：HE/BE、投流、付费点、卡点",
+          "titleEn": "Key entries explained: HE/BE, media buying, pay point, cliff beat",
+          "paragraphsZh": [
+            "HE（Happy Ending）与 BE（Bad Ending）是观众对结局的简称，不是平台内容分级；很多短剧在最后一集才揭晓是否 HE，标题里写“BE 预警”可能是剧透号或二创。看官方简介若没写结局，不要把它当承诺。投流指通过信息流广告买曝光，常见于短剧发行；观众不需要懂投放，但看到“投流爆款”应知道它只说明买量强，不等于你个人会喜欢。",
+            "付费点指剧集设置在哪里开始收费/解锁；卡点指每集结尾用悬念或情绪峰值留人。两者的质量判断不同：付费点靠前不一定坑，要看免费段是否让人信服；卡点密集也不等于剧情好，如果每集只靠“突然有人推门”结尾，很快会疲劳。AI 剧/漫剧/真人剧是制作形态标签，不是质量等级；漫剧可能用动态漫画/配音，AI 剧指生成或大量 AI 辅助制作，最终仍要看内容与事实核验。"
+          ],
+          "paragraphsEn": [
+            "HE (happy ending) and BE (bad ending) are fan labels, not platform ratings; many serials reveal the ending only in the finale, and a title saying “BE warning” may be a spoiler or fan edit. If the official synopsis does not state an ending, do not treat it as a promise. Media buying means paid feed-advertising exposure, common in short-drama distribution; viewers need not understand buying, but should know a “media-buying hit” reflects ad scale, not your taste.",
+            "Pay point is where episodes begin to require payment/unlock; cliff beat is an end-of-episode suspense or emotional peak designed to keep viewers. Judge them differently: an early pay point is not automatically a trap if the free section earns trust; dense cliffhangers do not make a good plot — if every episode ends with someone suddenly opening the door, fatigue sets in. AI drama, comic drama and live-action describe production form, not quality tier; comic drama can use motion comics and voice work, AI drama uses generation or heavy AI assistance, and content and fact-checking still decide."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：把“投流”当“官方推荐”",
+      "caseZh": "某剧在短视频平台铺了大量信息流广告，评论区有人说“投流这么猛肯定是官方第一”。核对时应分清：“投流”是发行方买广告曝光，属于行业行话；“热播榜第 1 名”才是平台公开榜单字段；两者可能同时发生，但逻辑不同。反例是把广告投放量大写成“平台认证神剧”，或者把观众说的“BE”写进数据卡当成官方标签。术语解释要注明来源层，数据卡只放可核字段。",
+      "updated": "2026-12-27"
+    },
+    {
+      "slug": "short-drama-platform-guide",
+      "kind": "guide",
+      "title": "短剧官方平台怎么选：应用、网页与观看边界",
+      "titleEn": "How to choose official short-drama platforms: apps, web and viewing limits",
+      "eyebrow": "观看指南 · 平台选择",
+      "eyebrowEn": "VIEWING GUIDE · PLATFORMS",
+      "summary": "只选官方平台：红果短剧等官方应用/网页的入口、账号与地区提示、付费/免费边界，以及为什么不去搬运站和“合集站”。",
+      "summaryEn": "Official platforms only: how to enter Hongguo and other official apps/sites, account and region notes, free/paid boundaries, and why to avoid re-upload and “collection” sites.",
+      "forZh": "准备安装短剧应用或找到官方网页的观众",
+      "forEn": "Viewers installing a short-drama app or finding the official site",
+      "spec": "平台 / 官方入口 · Platforms, official entries",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes to read",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "diagram": {
+        "zh": "watch-guide-short-drama-platform-guide.svg",
+        "en": "watch-guide-short-drama-platform-guide-en.svg",
+        "altZh": "短剧官方平台怎么选：应用、网页与观看边界的流程示意",
+        "altEn": "Process diagram for How to choose official short-drama platforms: apps, web and viewing limits",
+        "capZh": "按步骤检查官方入口、时区与观看边界。",
+        "capEn": "Check official entry, time zone and viewing limits step by step."
+      },
+      "table": {
+        "titleZh": "先分清入口",
+        "titleEn": "Know the entry types first",
+        "columnsZh": [
+          "入口",
+          "怎么确认",
+          "边界"
+        ],
+        "columnsEn": [
+          "Entry",
+          "How to confirm",
+          "Boundary"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "官方网页/榜单页",
+              "域名与官方标识、官方简介",
+              "榜单是快照，不代表实时排名"
+            ],
+            "en": [
+              "Official web/chart page",
+              "Domain, official branding, official synopsis",
+              "Charts are snapshots, not live rankings"
+            ]
+          },
+          {
+            "zh": [
+              "官方应用",
+              "应用商店开发者名称与官网跳转",
+              "注意年龄分级与应用内付费"
+            ],
+            "en": [
+              "Official app",
+              "Store developer name and official site link",
+              "Check age rating and in-app purchases"
+            ]
+          },
+          {
+            "zh": [
+              "官方社交账号",
+              "认证标识与官网链接",
+              "账号内容不等于官方正片"
+            ],
+            "en": [
+              "Official social account",
+              "Verification badge and official link",
+              "Posts are not the official full episodes"
+            ]
+          },
+          {
+            "zh": [
+              "搬运/合集站",
+              "无官方域名、资源打包、弹窗多",
+              "不点击、不下载、不输入账号"
+            ],
+            "en": [
+              "Re-upload / collection sites",
+              "No official domain, bundled files, pop-ups",
+              "Do not click, download or log in"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "从官方域名/应用商店进",
+          "titleEn": "Enter from official domain or app store",
+          "descZh": "不要从短链、二维码广告或“免费全集”搜索广告进。",
+          "descEn": "Avoid short links, QR ads or “free full series” search ads."
+        },
+        {
+          "titleZh": "核对开发者与隐私说明",
+          "titleEn": "Check developer and privacy notes",
+          "descZh": "安装前看开发者名称、权限与隐私政策，少儿使用开青少年模式。",
+          "descEn": "Before installing, check developer, permissions and privacy policy; enable teen mode for minors."
+        },
+        {
+          "titleZh": "看清免费/付费与广告",
+          "titleEn": "Check free, paid and ads",
+          "descZh": "官方应用内可能有会员/解锁；不要相信站外“低价代充”。",
+          "descEn": "Official apps may have memberships or unlocks; avoid off-site “cheap top-up” offers."
+        },
+        {
+          "titleZh": "只在官方平台观看与反馈",
+          "titleEn": "Watch and report only via official channels",
+          "descZh": "遇到问题走应用内客服或官网，不向搬运站提供手机号/验证码。",
+          "descEn": "Use in-app support or official site; never give phone numbers or codes to re-upload sites."
+        }
+      ],
+      "avoidZh": [
+        "下载“破解版/去广告版”",
+        "用站外低价代充",
+        "在搬运站输入手机号和验证码"
+      ],
+      "avoidEn": [
+        "Downloading cracked or ad-free mods",
+        "Using off-site cheap top-ups",
+        "Entering phone numbers or codes on re-upload sites"
+      ],
+      "checklistZh": [
+        "只从官方域名/应用商店进入",
+        "已核对开发者与隐私说明",
+        "清楚免费/付费边界",
+        "不向非官方站提供账号信息"
+      ],
+      "checklistEn": [
+        "Entered only via official domain or app store",
+        "Checked developer and privacy notes",
+        "Knows free/paid boundary",
+        "No account details given to unofficial sites"
+      ],
+      "links": [
+        {
+          "labelZh": "全球直播导航",
+          "labelEn": "Global live TV guide",
+          "hrefZh": "../../live/",
+          "hrefEn": "../../../live/"
+        },
+        {
+          "labelZh": "热播短剧推荐",
+          "labelEn": "Trending short dramas",
+          "hrefZh": "../../shorts/",
+          "hrefEn": "../../../shorts/"
+        },
+        {
+          "labelZh": "使用与版权说明",
+          "labelEn": "How it works & copyright",
+          "hrefZh": "../../method/",
+          "hrefEn": "../../../method/"
+        }
+      ],
+      "related": [
+        "short-drama-guide",
+        "short-drama-genres-guide",
+        "short-drama-glossary"
+      ],
+      "sources": [
+        {
+          "labelZh": "红果短剧 · 官方站点",
+          "labelEn": "Hongguo official site",
+          "url": "https://hongguoduanju.com/",
+          "noteZh": "核对官方入口、栏目与页面说明。",
+          "noteEn": "Official entry, sections and notices."
+        },
+        {
+          "labelZh": "红果短剧 · 热播榜",
+          "labelEn": "Hongguo hot drama chart",
+          "url": "https://hongguoduanju.com/rank/hot-drama",
+          "noteZh": "核对官方榜单与条目。",
+          "noteEn": "Official chart and listings."
+        },
+        {
+          "labelZh": "红果短剧 · 漫剧分类页",
+          "labelEn": "Hongguo comic-drama category",
+          "url": "https://hongguoduanju.com/category/comic-drama",
+          "noteZh": "核对官方分类页与跳转详情页。",
+          "noteEn": "Official category pages linking to detail pages."
+        },
+        {
+          "labelZh": "红果短剧 · 真人剧分类页",
+          "labelEn": "Hongguo live-action category",
+          "url": "https://hongguoduanju.com/category/real-drama",
+          "noteZh": "核对真人剧分类与官方详情页。",
+          "noteEn": "Live-action category and official detail links."
+        },
+        {
+          "labelZh": "国家广播电视总局：《微短剧发展管理办法》（2026 年 9 月 1 日施行）",
+          "labelEn": "NRTA: Measures for the Development and Administration of Micro-dramas (effective 1 Sept 2026)",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "noteZh": "核对微短剧定义、备案审核、平台责任与播出规范；具体条款以现行原文为准。",
+          "noteEn": "Check the definition, filing review, platform duties and broadcast rules; follow the current official text."
+        },
+        {
+          "labelZh": "国家广播电视总局：关于进一步统筹发展和安全促进网络微短剧行业健康繁荣发展的通知",
+          "labelEn": "NRTA: Notice on coordinating development and safety in the online micro-drama industry",
+          "url": "https://www.nrta.gov.cn/art/2025/2/5/art_113_70148.html",
+          "noteZh": "核对分类分层审核、“白名单”与平台内容管理责任。",
+          "noteEn": "Check tiered review, the whitelist system and platform content-management duties."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "官方 App、官网与小程序：先核对主体再下载",
+          "titleEn": "Official app, site and mini-program: verify the publisher first",
+          "paragraphsZh": [
+            "选短剧平台的第一步不是比较剧多不多，而是确认“这一个入口是不是平台官方”。从官网的下载/打开入口进入，或从手机官方应用商店核对开发者名称、隐私政策、权限与版本更新；不要在搜索广告、网盘、评论区找“无广告破解版/无限金币版”。网页端若要求安装未知 APK、跳转第三方支付或索要通讯录/短信权限，立即关闭。官方网页也可能因地区限制只展示部分栏目，这是正常边界。",
+            "账号与付费方面，先看三件事：是否需要手机号/实名、是否有青少年模式与消费限制、取消自动续费路径是否清楚。代充、共享账号、低价会员常伴随盗刷、封号与隐私泄露；不要在非官方页面输入验证码或支付密码。免费与付费边界也要分清：前几集免费、广告解锁、每日限免、会员免广告与单剧买断不是同一回事，具体以应用内结算页为准。"
+          ],
+          "paragraphsEn": [
+            "Choosing a short-drama platform starts with verifying the entry point, not counting titles. Enter through the official website’s open/download link, or check the developer name, privacy policy, permissions and update date in the official app store; never install “ad-free cracked” or “unlimited coins” builds from search ads, cloud drives or comments. If a web page asks you to install an unknown APK, jump to third-party payment or grant contacts/SMS permissions, close it. Official sites may also show only some sections in your region; that is a normal limit.",
+            "For accounts and payment, check three things: phone/real-name requirements, minor mode and spending limits, and how to cancel auto-renewal. Third-party top-ups, shared accounts and cheap memberships often bring card fraud, suspension and privacy leaks; never enter verification codes or payment passwords off-platform. Separate free and paid modes too: first episodes free, ad unlock, daily free episodes, ad-free membership and single-title purchase are different, and the in-app checkout page prevails."
+          ]
+        },
+        {
+          "titleZh": "地区、年龄与隐私：观看边界的实操判断",
+          "titleEn": "Region, age and privacy: practical boundaries",
+          "paragraphsZh": [
+            "不同平台的上架地区、语言、字幕与内容分级不同。海外英文短剧平台多按应用商店地区/账号提供内容与付费，价格常用当地货币或应用内代币；国内平台则可能要求手机号登录和实名认证。跨区下载/改区可能违反应用商店或平台条款，也可能导致无法退款或账号异常。到哪个地区就用哪个地区的官方商店与官方支持页，遇到地区限制按官方提示处理，不找“代过验证”。",
+            "年龄与内容提示不是摆设：短剧常含暴力、复仇、亲子冲突或消费诱导，未成年人应在家长控制/青少年模式下使用。隐私上，不需要给“追剧助手”“剧集合集”小程序授权微信头像/手机号；不要加入要求发验证码的“剧粉群”。如果平台要求麦克风/相册等与看剧无关的权限，先拒绝并检查是否影响基本播放。发现可疑页面，保留截图与链接，通过官方客服或应用商店举报。"
+          ],
+          "paragraphsEn": [
+            "Platforms differ by store region, language, subtitles and rating. International English short-drama apps usually serve catalogue and pricing by app-store region/account, often in local currency or in-app coins, while mainland platforms may require a phone number and real-name sign-in. Switching regions or sideloading can breach store or platform terms and complicate refunds or account access. Use the official store and support page for your region and follow official notices instead of “verification bypass” services.",
+            "Age and content labels matter: short dramas often feature violence, revenge, family conflict or spending prompts, so minors should use parental controls/minor mode. For privacy, do not grant avatar/phone permissions to “drama helper” mini-apps or join fan groups asking for verification codes. If a platform requests microphone or photo access unrelated to playback, deny first and check whether basic viewing still works. Save screenshots and URLs of suspicious pages and report through official support or the app store."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例与反例：搜索“短剧免费看”下载到山寨 App",
+      "caseZh": "假设你在搜索引擎看到“某短剧官方免费版下载”，点进去是网盘 APK，安装时要求通讯录、短信和“允许未知来源”，打开后先弹充值广告。正确路径是：从已知官方站点找应用商店链接，核对开发者名称与隐私政策，在商店内安装；如果不确定某入口是否官方，宁可在浏览器打开官方网页版先核对剧名与栏目。反例是安装后输入手机号和验证码，结果收到扣费与骚扰电话。记住：看剧不需要短信读取权限，也不需要你关闭手机安全设置。",
+      "updated": "2026-12-27"
+    }
+  ]
+}

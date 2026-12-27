@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">热播短剧怎么看：榜单口径、十类题材与选剧方法</title>
+  <desc id="d">先按情绪选题材 → 再看三列数据 → 读官方简介再决定 → 去官方详情页看正片 → 发现变动就反馈</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F1F7F4"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5a4a2a" flood-opacity=".14"/></filter>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b9ad97"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1180" cy="80" r="54" fill="#FFD76A" opacity=".45"/>
+  <circle cx="1220" cy="150" r="26" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">TVCN / 看视频 · 观看指南</text>
+  <text x="56" y="110" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#1e2430">热播短剧怎么看：榜单口径、十类题材与选剧方法</text>
+  <line x1="56" y1="140" x2="1224" y2="140" stroke="#1e2430" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="56" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="90" cy="234" r="20" fill="#258B82"/><text x="90" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">1</text>
+  <text x="72" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">先按情绪选题材</text>
+  <text x="72" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">想放松选情感恋爱、家庭温情、</text>
+  <text x="72" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">甜宠萌娃；想刺激选奇幻脑洞、</text>
+  <text x="72" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">悬疑动作；想看成长选玄幻仙</text>
+  <text x="72" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">侠、女性成长。</text>
+  <path d="M279 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="292" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="326" cy="234" r="20" fill="#E98A3A"/><text x="326" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">2</text>
+  <text x="308" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">再看三列数据</text>
+  <text x="308" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">热度看当下讨论度，评分看口</text>
+  <text x="308" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">碑，集数看要投入多少时间；</text>
+  <text x="308" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">三项同时记录在卡片上，来源</text>
+  <text x="308" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">均为官方榜单。</text>
+  <path d="M515 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="528" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="562" cy="234" r="20" fill="#5B6CFF"/><text x="562" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">3</text>
+  <text x="544" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">读官方简介再决定</text>
+  <text x="544" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">卡片简介取自官方剧情简介（</text>
+  <text x="544" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">过长会截断），完整简介请看</text>
+  <text x="544" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">官方详情页。</text>
+  <path d="M751 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="764" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="798" cy="234" r="20" fill="#D6558B"/><text x="798" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">4</text>
+  <text x="780" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">去官方详情页看正片</text>
+  <text x="780" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">点击“去红果看正片”跳到官</text>
+  <text x="780" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">方详情页，播放与账号行为都</text>
+  <text x="780" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">发生在官方平台。</text>
+  <path d="M987 376 h10" stroke="#b9ad97" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="1000" y="196" width="222" height="396" rx="20" fill="#fff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="1034" cy="234" r="20" fill="#3E9B57"/><text x="1034" y="241" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">5</text>
+  <text x="1016" y="288" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="19" font-weight="700" fill="#1e2430">发现变动就反馈</text>
+  <text x="1016" y="328" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">榜单每周变化；如遇剧名、集</text>
+  <text x="1016" y="352" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">数或入口错误，可通过本站问</text>
+  <text x="1016" y="376" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">题反馈渠道告知，我们核对官</text>
+  <text x="1016" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="14" fill="#4a5260">方页后更正。</text>
+  <rect x="56" y="622" width="1168" height="58" rx="16" fill="#ffffff" stroke="#e3d9c6"/>
+  <text x="80" y="646" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">80 部短剧整理自红果短剧官方 2026-12-18 公开热播榜与分类页，按 10 类题材归档。本页说明榜单口径、</text>
+  <text x="80" y="668" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="15" fill="#4a5260">各题材怎么看、封面与版权边界，以及每周链接巡检机制。</text>
+  <text x="1224" y="700" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Arial,sans-serif" font-size="12" fill="#8a8f98">watch.tvcn.org · 2026-12-27</text>
+</svg>
