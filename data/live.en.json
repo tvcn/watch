@@ -89,10 +89,10 @@
         "CGTN English News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "aljazeera",
@@ -109,10 +109,10 @@
         "Al Jazeera English"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)",
       "redirectedTo": "https://www.aljazeera.com/video/live"
     },
     {
@@ -130,10 +130,10 @@
         "NHK WORLD-JAPAN"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "skynews",
@@ -150,10 +150,10 @@
         "Sky News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "euronews",
@@ -170,10 +170,10 @@
         "Euronews"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "cbsnews",
@@ -190,10 +190,10 @@
         "CBS News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "nbcnews",
@@ -210,10 +210,10 @@
         "NBC News NOW"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)",
       "redirectedTo": "https://www.nbcnews.com/watch"
     },
     {
@@ -231,10 +231,10 @@
         "CNA"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "cbc",
@@ -251,10 +251,10 @@
         "CBC News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "globalnews",
@@ -271,10 +271,10 @@
         "Global News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)",
       "redirectedTo": "https://globalnews.ca//live/national/"
     },
     {
@@ -292,10 +292,10 @@
         "ABC News Australia"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)",
       "redirectedTo": "https://www.abc.net.au/news/newschannel"
     },
     {
@@ -313,10 +313,10 @@
         "France 24 English"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "dwnews",
@@ -333,10 +333,10 @@
         "DW News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "abclive",
@@ -353,10 +353,10 @@
         "ABC News"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)",
       "redirectedTo": "https://abcnews.com/Live"
     },
     {
@@ -374,10 +374,10 @@
         "WION"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "trtworld",
@@ -394,10 +394,10 @@
         "TRT World"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)",
       "redirectedTo": "https://www.trtworld.com/"
     },
     {
@@ -415,10 +415,10 @@
         "Arirang TV"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "fifaplus",
@@ -435,10 +435,10 @@
         "FIFA+"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "redbulltv",
@@ -455,10 +455,10 @@
         "Red Bull TV"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "twitch-esl",
@@ -475,10 +475,10 @@
         "ESL on Twitch"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)",
       "redirectedTo": "https://www.twitch.tv/eslcs"
     },
     {
@@ -496,10 +496,10 @@
         "BLAST on Twitch"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "cnbc",
@@ -516,10 +516,10 @@
         "CNBC"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "bloomberglive",
@@ -536,10 +536,10 @@
         "Bloomberg Television"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "yahoofinance",
@@ -556,10 +556,10 @@
         "Yahoo Finance"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)",
       "redirectedTo": "https://finance.yahoo.com/videos/"
     },
     {
@@ -577,10 +577,10 @@
         "NASA"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "nasaplus",
@@ -597,10 +597,10 @@
         "NASA+"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "esa",
@@ -617,10 +617,10 @@
         "ESA Web TV"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)",
       "redirectedTo": "https://watch.esa.int/"
     },
     {
@@ -638,10 +638,10 @@
         "SpaceX Launch Webcast"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "blocked",
       "lastStatusCode": 403,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); open in a real browser to confirm"
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "blueorigin",
@@ -658,10 +658,10 @@
         "Blue Origin"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "blocked",
       "lastStatusCode": 429,
-      "lastCheckNote": "Site is up but blocks scripts (HTTP 429); open in a real browser to confirm"
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 429); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "rocketlab",
@@ -678,10 +678,10 @@
         "Rocket Lab"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)",
       "redirectedTo": "https://rocketlabcorp.com/live-stream/"
     },
     {
@@ -699,10 +699,10 @@
         "ISRO"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "arianespace-live",
@@ -719,10 +719,10 @@
         "Arianespace"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "explore",
@@ -739,10 +739,10 @@
         "explore.org Live"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "mbari",
@@ -759,10 +759,10 @@
         "Monterey Bay Aquarium Live"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)",
       "redirectedTo": "https://www.montereybayaquarium.org/cams-videos/live-cams"
     },
     {
@@ -780,10 +780,10 @@
         "Smithsonian National Zoo"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "sdzoocams",
@@ -800,10 +800,10 @@
         "San Diego Zoo Live"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)",
       "redirectedTo": "https://zoo.sandiegozoo.org/live-cameras"
     },
     {
@@ -821,10 +821,10 @@
         "Houston Zoo"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "katmai",
@@ -841,10 +841,10 @@
         "Katmai Brown Bear"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "nps-yellowstone",
@@ -861,10 +861,10 @@
         "Yellowstone National Park"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "boilerroom",
@@ -881,10 +881,10 @@
         "Boiler Room"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "arte-concert",
@@ -901,10 +901,10 @@
         "ARTE Concert"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "cbeebies",
@@ -921,10 +921,10 @@
         "CBeebies"
       ],
       "verified": false,
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "Official stream reachable by script check (2026-12-27)"
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     }
   ]
 }

@@ -32,7 +32,9 @@
       "checkedAt": "2026-12-27T06:26:53.141Z",
       "pagesOk": 80,
       "coversOk": 80
-    }
+    },
+    "platformEntriesUpdatedAt": "2026-12-28",
+    "platformEntriesNote": "除红果 80 部榜单外，另收其他平台的官方入口（首页/官方频道，不抓取、不转存、不嵌入剧集）；具体短剧分区以各平台站内导航为准。"
   },
   "categories": [
     {
@@ -3455,5 +3457,289 @@
       "synopsisEn": "At eighteen, Mo Shisan enters a folk trade of settling strange cases with his teacher, then finds himself carrying a destiny he never asked for."
     }
   ],
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-27",
+  "platformEntries": [
+    {
+      "id": "bilibili",
+      "source": "bilibili",
+      "platformZh": "哔哩哔哩",
+      "platformEn": "Bilibili",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.bilibili.com/",
+      "officialDomain": "bilibili.com",
+      "typesZh": [
+        "综合视频",
+        "国创动画"
+      ],
+      "typesEn": [
+        "General video",
+        "Animation"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "综合视频平台：国创动画、纪录片与创作者短剧内容活跃；短剧分区以站内导航为准。",
+      "descEn": "General video platform with animation, documentary and creator short dramas; use the official site navigation for short-drama sections.",
+      "tagsZh": [
+        "综合",
+        "国创",
+        "弹幕"
+      ],
+      "tagsEn": [
+        "General",
+        "Animation",
+        "Community"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "mgtv",
+      "source": "mgtv",
+      "platformZh": "芒果TV",
+      "platformEn": "Mango TV",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.mgtv.com/",
+      "officialDomain": "mgtv.com",
+      "typesZh": [
+        "长视频",
+        "综艺"
+      ],
+      "typesEn": [
+        "Streaming",
+        "Variety"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "湖南广电长视频平台：剧集、综艺与短剧内容，部分内容需会员。",
+      "descEn": "Hunan TV’s streaming platform for drama, variety and short drama; some titles require membership.",
+      "tagsZh": [
+        "综艺",
+        "剧集"
+      ],
+      "tagsEn": [
+        "Variety",
+        "Drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "vqq",
+      "source": "vqq",
+      "platformZh": "腾讯视频",
+      "platformEn": "Tencent Video",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://v.qq.com/",
+      "officialDomain": "v.qq.com",
+      "typesZh": [
+        "长视频",
+        "剧集"
+      ],
+      "typesEn": [
+        "Streaming",
+        "Series"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "腾讯长视频平台：剧集、电影、综艺与短剧，部分内容需会员。",
+      "descEn": "Tencent’s streaming platform for series, film, variety and short drama; some titles require membership.",
+      "tagsZh": [
+        "剧集",
+        "电影"
+      ],
+      "tagsEn": [
+        "Series",
+        "Film"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "iqiyi",
+      "source": "iqiyi",
+      "platformZh": "爱奇艺",
+      "platformEn": "iQIYI",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.iqiyi.com/",
+      "officialDomain": "iqiyi.com",
+      "typesZh": [
+        "长视频",
+        "剧集"
+      ],
+      "typesEn": [
+        "Streaming",
+        "Series"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "长视频平台：剧集、综艺、电影与短剧；海外可看国际版 iQ.com。",
+      "descEn": "Streaming platform for series, variety, film and short drama; international viewers can use iQ.com.",
+      "tagsZh": [
+        "剧集",
+        "综艺"
+      ],
+      "tagsEn": [
+        "Series",
+        "Variety"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "youku",
+      "source": "youku",
+      "platformZh": "优酷",
+      "platformEn": "Youku",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.youku.com/",
+      "officialDomain": "youku.com",
+      "typesZh": [
+        "长视频",
+        "剧集"
+      ],
+      "typesEn": [
+        "Streaming",
+        "Series"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "阿里旗下长视频平台：剧集、综艺、电影与短剧。",
+      "descEn": "Alibaba’s streaming platform for series, variety, film and short drama.",
+      "tagsZh": [
+        "剧集",
+        "综艺"
+      ],
+      "tagsEn": [
+        "Series",
+        "Variety"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "douyin",
+      "source": "douyin",
+      "platformZh": "抖音",
+      "platformEn": "Douyin",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.douyin.com/",
+      "officialDomain": "douyin.com",
+      "typesZh": [
+        "短视频",
+        "直播"
+      ],
+      "typesEn": [
+        "Short video",
+        "Live"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "短视频与直播平台，也是竖屏短剧的重要分发入口。",
+      "descEn": "Short-video and live platform and a major distribution channel for vertical short drama.",
+      "tagsZh": [
+        "短视频",
+        "竖屏"
+      ],
+      "tagsEn": [
+        "Short video",
+        "Vertical"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "kuaishou",
+      "source": "kuaishou",
+      "platformZh": "快手",
+      "platformEn": "Kuaishou",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.kuaishou.com/",
+      "officialDomain": "kuaishou.com",
+      "typesZh": [
+        "短视频",
+        "直播"
+      ],
+      "typesEn": [
+        "Short video",
+        "Live"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "短视频与直播平台，短剧与直播内容活跃。",
+      "descEn": "Short-video and live platform with active short-drama and livestream content.",
+      "tagsZh": [
+        "短视频",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Short video",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "xigua",
+      "source": "xigua",
+      "platformZh": "西瓜视频",
+      "platformEn": "Xigua Video",
+      "channelZh": "官方首页",
+      "channelEn": "Official home",
+      "url": "https://www.ixigua.com/",
+      "officialDomain": "ixigua.com",
+      "typesZh": [
+        "综合视频",
+        "中长视频"
+      ],
+      "typesEn": [
+        "General video",
+        "Long-form"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "综合视频平台，含影视、纪录片、知识中长视频与短剧内容。",
+      "descEn": "General video platform with film, documentary, knowledge videos and short dramas.",
+      "tagsZh": [
+        "中长视频",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Long-form",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+    }
+  ]
 }

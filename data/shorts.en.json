@@ -59,10 +59,11 @@
           "url": "https://support.dramaboxdb.com/privacy.html?language=en"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "dramawave",
@@ -99,10 +100,11 @@
           "url": "https://mydramawave.com/"
         }
       ],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "flareflow",
@@ -139,10 +141,11 @@
           "url": "https://flareflow.tv/"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     },
     {
       "id": "goodshort",
@@ -187,10 +190,11 @@
           "url": "https://www.goodshort.com/privacy-policy"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "kalostv",
@@ -227,10 +231,11 @@
           "url": "https://www.kalostv.com/"
         }
       ],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
       "id": "netshort",
@@ -271,10 +276,11 @@
           "url": "https://netshort.com/faq"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "reelshort",
@@ -319,10 +325,11 @@
           "url": "https://www.reelshort.com/web-privacy.html"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
       "id": "shortmax",
@@ -363,10 +370,11 @@
           "url": "https://play.google.com/store/apps/details?id=live.shorttv.apps&hl=en"
         }
       ],
-      "verifiedAt": "2026-12-27",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check."
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
+      "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
     }
   ]
 }

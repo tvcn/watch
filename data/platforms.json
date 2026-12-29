@@ -1,0 +1,1623 @@
+{
+  "meta": {
+    "title": "平台直达",
+    "updatedAt": "2026-12-28",
+    "note": "只收录平台与机构的官方入口，不收录短链、聚合站或未授权转播源。地区与登录限制以官方页面为准；自动检测受限的入口会如实标注，不承诺可播。",
+    "checkMethod": "对每个官方入口做 HTTP 实测（跟随跳转）：200–399 记为 ok；401/403/429 记为 blocked（站点可达但拦截脚本）；本机网络无法连通的记为 limited（自动检测受限，请在浏览器确认）。"
+  },
+  "types": [
+    {
+      "id": "live",
+      "zh": "直播",
+      "en": "Live"
+    },
+    {
+      "id": "video",
+      "zh": "长短视频",
+      "en": "Video"
+    },
+    {
+      "id": "film",
+      "zh": "电影",
+      "en": "Film"
+    },
+    {
+      "id": "series",
+      "zh": "剧集",
+      "en": "Series"
+    },
+    {
+      "id": "drama",
+      "zh": "电视剧",
+      "en": "Drama"
+    },
+    {
+      "id": "variety",
+      "zh": "综艺",
+      "en": "Variety"
+    },
+    {
+      "id": "short-drama",
+      "zh": "短剧",
+      "en": "Short drama"
+    },
+    {
+      "id": "documentary",
+      "zh": "纪录片",
+      "en": "Documentary"
+    },
+    {
+      "id": "learning",
+      "zh": "教程",
+      "en": "Learning"
+    },
+    {
+      "id": "talk",
+      "zh": "演讲",
+      "en": "Talks"
+    },
+    {
+      "id": "culture",
+      "zh": "文化演出",
+      "en": "Performing arts"
+    },
+    {
+      "id": "music",
+      "zh": "音乐",
+      "en": "Music"
+    },
+    {
+      "id": "nature",
+      "zh": "自然",
+      "en": "Nature"
+    },
+    {
+      "id": "kids",
+      "zh": "少儿",
+      "en": "Kids"
+    },
+    {
+      "id": "news",
+      "zh": "新闻",
+      "en": "News"
+    },
+    {
+      "id": "sports",
+      "zh": "体育",
+      "en": "Sports"
+    },
+    {
+      "id": "gaming",
+      "zh": "游戏电竞",
+      "en": "Gaming"
+    },
+    {
+      "id": "archive",
+      "zh": "档案",
+      "en": "Archive"
+    }
+  ],
+  "regions": [
+    {
+      "id": "cn",
+      "zh": "中国大陆",
+      "en": "Mainland China"
+    },
+    {
+      "id": "global",
+      "zh": "全球/多地区",
+      "en": "Global / multi-region"
+    },
+    {
+      "id": "us",
+      "zh": "美国",
+      "en": "United States"
+    },
+    {
+      "id": "uk",
+      "zh": "英国",
+      "en": "United Kingdom"
+    },
+    {
+      "id": "europe",
+      "zh": "欧洲",
+      "en": "Europe"
+    }
+  ],
+  "items": [
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "nameEn": "Bilibili",
+      "url": "https://www.bilibili.com/",
+      "officialDomain": "bilibili.com",
+      "types": [
+        "video",
+        "live",
+        "learning"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "综合视频与直播平台：创作向内容、教程、纪录片、国创动画与直播都在这里，适合作品参照与学习。",
+      "descEn": "Video and live platform strong for creator content, tutorials, documentary, animation and livestreams — a good reference bench.",
+      "tagsZh": [
+        "综合",
+        "学习",
+        "直播",
+        "创作"
+      ],
+      "tagsEn": [
+        "General",
+        "Learning",
+        "Live",
+        "Creator"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "nameEn": "Douyin",
+      "url": "https://www.douyin.com/",
+      "officialDomain": "douyin.com",
+      "types": [
+        "video",
+        "live",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览公开内容。",
+      "descEn": "Short-video and live platform and a major distribution channel for vertical micro-dramas; public content is browsable on the official web.",
+      "tagsZh": [
+        "短视频",
+        "直播",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Short video",
+        "Live",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "xigua",
+      "name": "西瓜视频",
+      "nameEn": "Xigua Video",
+      "url": "https://www.ixigua.com/",
+      "officialDomain": "ixigua.com",
+      "types": [
+        "video",
+        "film",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。",
+      "descEn": "General video platform with films, documentary, knowledge videos and short dramas.",
+      "tagsZh": [
+        "综合",
+        "中长视频",
+        "短剧"
+      ],
+      "tagsEn": [
+        "General",
+        "Long-form",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "yangshipin",
+      "name": "央视频",
+      "nameEn": "Yangshipin",
+      "url": "https://www.yangshipin.cn/",
+      "officialDomain": "yangshipin.cn",
+      "types": [
+        "live",
+        "video",
+        "news"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。",
+      "descEn": "China Media Group’s official video platform: live CCTV channels, news and on-demand programmes.",
+      "tagsZh": [
+        "央视",
+        "直播",
+        "新闻"
+      ],
+      "tagsEn": [
+        "CCTV",
+        "Live",
+        "News"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "mgtv",
+      "name": "芒果TV",
+      "nameEn": "Mango TV",
+      "url": "https://www.mgtv.com/",
+      "officialDomain": "mgtv.com",
+      "types": [
+        "video",
+        "live",
+        "variety",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。",
+      "descEn": "Hunan Broadcasting’s streaming platform: variety shows, drama and short dramas; some titles need membership.",
+      "tagsZh": [
+        "综艺",
+        "剧集",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Variety",
+        "Drama",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "vqq",
+      "name": "腾讯视频",
+      "nameEn": "Tencent Video",
+      "url": "https://v.qq.com/",
+      "officialDomain": "v.qq.com",
+      "types": [
+        "video",
+        "series",
+        "variety",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。",
+      "descEn": "Tencent’s streaming platform: series, films, variety and short dramas, with public charts on the web.",
+      "tagsZh": [
+        "剧集",
+        "电影",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Series",
+        "Film",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "iqiyi",
+      "name": "爱奇艺",
+      "nameEn": "iQIYI",
+      "url": "https://www.iqiyi.com/",
+      "officialDomain": "iqiyi.com",
+      "types": [
+        "video",
+        "series",
+        "variety",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iQ.com。",
+      "descEn": "Streaming platform for series, variety, film and short drama; international viewers can use iQ.com.",
+      "tagsZh": [
+        "剧集",
+        "综艺",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Series",
+        "Variety",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "iq",
+      "name": "爱奇艺国际版",
+      "nameEn": "iQIYI International",
+      "url": "https://www.iq.com/",
+      "officialDomain": "iq.com",
+      "types": [
+        "video",
+        "drama",
+        "series"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "zh",
+        "en",
+        "multi"
+      ],
+      "access": "mixed",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "iQIYI 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。",
+      "descEn": "iQIYI’s international service: Asian drama and variety with multilingual subtitles; some titles need sign-in or membership.",
+      "tagsZh": [
+        "亚洲剧集",
+        "多语字幕"
+      ],
+      "tagsEn": [
+        "Asian drama",
+        "Multilingual subtitles"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "youku",
+      "name": "优酷",
+      "nameEn": "Youku",
+      "url": "https://www.youku.com/",
+      "officialDomain": "youku.com",
+      "types": [
+        "video",
+        "series",
+        "variety",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。",
+      "descEn": "Alibaba’s streaming platform: series, variety, film, animation and short drama.",
+      "tagsZh": [
+        "剧集",
+        "综艺",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Series",
+        "Variety",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "migu",
+      "name": "咪咕视频",
+      "nameEn": "Migu Video",
+      "url": "https://www.miguvideo.com/",
+      "officialDomain": "miguvideo.com",
+      "types": [
+        "video",
+        "live",
+        "sports"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "中国移动旗下视频平台，体育赛事直播与影视内容并重。",
+      "descEn": "China Mobile’s video platform, strong on live sports as well as film and TV.",
+      "tagsZh": [
+        "体育",
+        "直播",
+        "影视"
+      ],
+      "tagsEn": [
+        "Sports",
+        "Live",
+        "Film & TV"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "sohu",
+      "name": "搜狐视频",
+      "nameEn": "Sohu Video",
+      "url": "https://tv.sohu.com/",
+      "officialDomain": "tv.sohu.com",
+      "types": [
+        "video",
+        "series"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。",
+      "descEn": "Sohu’s video platform: series, variety, documentary and in-house shows.",
+      "tagsZh": [
+        "剧集",
+        "自制"
+      ],
+      "tagsEn": [
+        "Series",
+        "Originals"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "hongguo",
+      "name": "红果短剧",
+      "nameEn": "Hongguo Short Drama",
+      "url": "https://hongguoduanju.com/",
+      "officialDomain": "hongguoduanju.com",
+      "types": [
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 App 均可看。",
+      "descEn": "Official short-drama platform and the source of our short-drama chart snapshot; watchable on web and app.",
+      "tagsZh": [
+        "短剧",
+        "榜单"
+      ],
+      "tagsEn": [
+        "Short drama",
+        "Charts"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "kuaishou",
+      "name": "快手",
+      "nameEn": "Kuaishou",
+      "url": "https://www.kuaishou.com/",
+      "officialDomain": "kuaishou.com",
+      "types": [
+        "video",
+        "live",
+        "short-drama"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "短视频与直播平台，短剧与直播内容活跃。",
+      "descEn": "Short-video and live platform with active short-drama and livestream content.",
+      "tagsZh": [
+        "短视频",
+        "直播",
+        "短剧"
+      ],
+      "tagsEn": [
+        "Short video",
+        "Live",
+        "Short drama"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "nameEn": "YouTube",
+      "url": "https://www.youtube.com/",
+      "officialDomain": "youtube.com",
+      "types": [
+        "video",
+        "live",
+        "learning"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。",
+      "descEn": "The largest video platform: official live streams, creator shorts and tutorials; availability varies by region.",
+      "tagsZh": [
+        "全球",
+        "直播",
+        "教程"
+      ],
+      "tagsEn": [
+        "Global",
+        "Live",
+        "Learning"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "nameEn": "Vimeo",
+      "url": "https://vimeo.com/",
+      "officialDomain": "vimeo.com",
+      "types": [
+        "video",
+        "film",
+        "learning"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。",
+      "descEn": "Creator-focused video platform strong on short films, animation, behind-the-scenes and experimental work.",
+      "tagsZh": [
+        "短片",
+        "创作者",
+        "动画"
+      ],
+      "tagsEn": [
+        "Short film",
+        "Creators",
+        "Animation"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "nameEn": "Netflix",
+      "url": "https://www.netflix.com/",
+      "officialDomain": "netflix.com",
+      "types": [
+        "video",
+        "film",
+        "series",
+        "documentary"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "member",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。",
+      "descEn": "Subscription streaming for series, films and documentary; official entry only, availability varies by region.",
+      "tagsZh": [
+        "剧集",
+        "电影",
+        "纪录片"
+      ],
+      "tagsEn": [
+        "Series",
+        "Film",
+        "Documentary"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "checkNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）",
+      "status": "blocked"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "nameEn": "Twitch",
+      "url": "https://www.twitch.tv/",
+      "officialDomain": "twitch.tv",
+      "types": [
+        "live",
+        "gaming"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": true,
+      "hasMember": false,
+      "descZh": "游戏与电竞赛事直播平台：官方联赛频道常驻直播。",
+      "descEn": "Live streaming for gaming and esports, with official league channels streaming regularly.",
+      "tagsZh": [
+        "游戏",
+        "电竞",
+        "直播"
+      ],
+      "tagsEn": [
+        "Gaming",
+        "Esports",
+        "Live"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "ted",
+      "name": "TED",
+      "nameEn": "TED",
+      "url": "https://www.ted.com/",
+      "officialDomain": "ted.com",
+      "types": [
+        "video",
+        "talk",
+        "learning"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "en",
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "演讲与知识视频平台：看表达结构、幻灯片节奏与 18 分钟叙事，也能对照 AI 议题的公开演讲。",
+      "descEn": "Talks and knowledge video: study structure, slide rhythm and the 18-minute narrative — and public talks on AI.",
+      "tagsZh": [
+        "演讲",
+        "知识",
+        "表达"
+      ],
+      "tagsEn": [
+        "Talks",
+        "Knowledge",
+        "Presentation"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "archive",
+      "name": "互联网档案馆影视库",
+      "nameEn": "Internet Archive · Movies",
+      "url": "https://archive.org/details/movies",
+      "officialDomain": "archive.org",
+      "types": [
+        "video",
+        "archive"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "非营利数字图书馆的影片馆藏：公版电影、纪录片与历史影像，可下载与引用（逐条核对授权）。",
+      "descEn": "The non-profit library’s moving-image collection: public-domain films, documentary and historical footage to borrow or cite (check each item).",
+      "tagsZh": [
+        "公版",
+        "档案",
+        "历史影像"
+      ],
+      "tagsEn": [
+        "Public domain",
+        "Archive",
+        "Historical footage"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "pluto",
+      "name": "Pluto TV",
+      "nameEn": "Pluto TV",
+      "url": "https://pluto.tv/",
+      "officialDomain": "pluto.tv",
+      "types": [
+        "live",
+        "video"
+      ],
+      "region": [
+        "us",
+        "europe"
+      ],
+      "language": [
+        "en",
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "免费广告支持的线性电视频道流媒体，部分地区可用，无需订阅。",
+      "descEn": "Free ad-supported linear TV streaming, available in selected regions with no subscription.",
+      "tagsZh": [
+        "免费",
+        "线性频道",
+        "直播"
+      ],
+      "tagsEn": [
+        "Free",
+        "Linear TV",
+        "Live"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "tubi",
+      "name": "Tubi",
+      "nameEn": "Tubi",
+      "url": "https://tubitv.com/",
+      "officialDomain": "tubitv.com",
+      "types": [
+        "video",
+        "film"
+      ],
+      "region": [
+        "us"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。",
+      "descEn": "Free ad-supported film and TV platform, primarily for the US, with ads.",
+      "tagsZh": [
+        "免费",
+        "电影",
+        "剧集"
+      ],
+      "tagsEn": [
+        "Free",
+        "Film",
+        "Series"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "viki",
+      "name": "Rakuten Viki",
+      "nameEn": "Rakuten Viki",
+      "url": "https://www.viki.com/",
+      "officialDomain": "viki.com",
+      "types": [
+        "video",
+        "drama",
+        "series"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "mixed",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "亚洲剧集与电影流媒体：多语字幕，部分内容免费、部分需会员。",
+      "descEn": "Asian drama and film streaming with multilingual subtitles; some titles free, some require membership.",
+      "tagsZh": [
+        "亚洲剧集",
+        "多语字幕"
+      ],
+      "tagsEn": [
+        "Asian drama",
+        "Subtitles"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "bbc-iplayer",
+      "name": "BBC iPlayer",
+      "nameEn": "BBC iPlayer",
+      "url": "https://www.bbc.co.uk/iplayer",
+      "officialDomain": "bbc.co.uk",
+      "types": [
+        "live",
+        "video",
+        "documentary"
+      ],
+      "region": [
+        "uk"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": true,
+      "hasMember": false,
+      "descZh": "BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。",
+      "descEn": "BBC’s official on-demand and live service: UK only, free account required; channels include children’s and documentary.",
+      "tagsZh": [
+        "英国",
+        "直播",
+        "纪录片"
+      ],
+      "tagsEn": [
+        "UK",
+        "Live",
+        "Documentary"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "natgeo-tv",
+      "name": "国家地理频道",
+      "nameEn": "National Geographic Channel",
+      "url": "https://www.natgeotv.com/",
+      "officialDomain": "natgeotv.com",
+      "types": [
+        "documentary",
+        "nature"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "en",
+        "multi"
+      ],
+      "access": "member",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "国家地理电视频道官网：节目表与片段，部分频道需电视服务商账号。",
+      "descEn": "National Geographic TV official site: schedules and clips; some streams need a TV provider sign-in.",
+      "tagsZh": [
+        "纪录片",
+        "自然",
+        "科普"
+      ],
+      "tagsEn": [
+        "Documentary",
+        "Nature",
+        "Science"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "smithsonian",
+      "name": "史密森尼频道",
+      "nameEn": "Smithsonian Channel",
+      "url": "https://www.smithsonianchannel.com/",
+      "officialDomain": "smithsonianchannel.com",
+      "types": [
+        "documentary",
+        "archive"
+      ],
+      "region": [
+        "us"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "史密森尼学会相关的纪录片频道：历史、科学、自然与航空纪实。",
+      "descEn": "Documentary channel tied to the Smithsonian: history, science, nature and aviation.",
+      "tagsZh": [
+        "纪录片",
+        "历史",
+        "科学"
+      ],
+      "tagsEn": [
+        "Documentary",
+        "History",
+        "Science"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity Stream",
+      "nameEn": "Curiosity Stream",
+      "url": "https://curiositystream.com/",
+      "officialDomain": "curiositystream.com",
+      "types": [
+        "documentary",
+        "learning"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "member",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "纪录片与知识类订阅流媒体：科学、自然、历史与技术专题。",
+      "descEn": "Documentary and knowledge subscription streaming: science, nature, history and technology.",
+      "tagsZh": [
+        "纪录片",
+        "知识",
+        "订阅"
+      ],
+      "tagsEn": [
+        "Documentary",
+        "Learning",
+        "Subscription"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "docuchina",
+      "name": "中国纪录片网",
+      "nameEn": "China Documentary Network",
+      "url": "https://www.docuchina.cn/",
+      "officialDomain": "docuchina.cn",
+      "types": [
+        "documentary",
+        "archive"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "国家级纪录片新媒体平台：纪录片片库、行业资讯与展播。",
+      "descEn": "National documentary media platform: film library, industry news and screenings.",
+      "tagsZh": [
+        "纪录片",
+        "片库"
+      ],
+      "tagsEn": [
+        "Documentary",
+        "Library"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
+      "status": "limited"
+    },
+    {
+      "id": "bili-doc",
+      "name": "哔哩哔哩纪录片",
+      "nameEn": "Bilibili Documentary",
+      "url": "https://www.bilibili.com/documentary/",
+      "officialDomain": "bilibili.com",
+      "types": [
+        "documentary",
+        "video"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "哔哩哔哩纪录片频道：纪录片片单、自制与版权纪录片集中入口。",
+      "descEn": "Bilibili’s documentary hub: curated lists, originals and licensed documentary.",
+      "tagsZh": [
+        "纪录片",
+        "频道"
+      ],
+      "tagsEn": [
+        "Documentary",
+        "Channel"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "ipanda",
+      "name": "熊猫频道",
+      "nameEn": "iPanda",
+      "url": "https://www.ipanda.com/",
+      "officialDomain": "ipanda.com",
+      "types": [
+        "nature",
+        "live",
+        "documentary"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh",
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。",
+      "descEn": "CCTV’s iPanda: giant panda live cameras and nature shorts, family-friendly.",
+      "tagsZh": [
+        "熊猫",
+        "自然",
+        "直播"
+      ],
+      "tagsEn": [
+        "Panda",
+        "Nature",
+        "Live"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "africam",
+      "name": "Africam 非洲野生动物直播",
+      "nameEn": "Africam Wildlife Live",
+      "url": "https://www.africam.com/",
+      "officialDomain": "africam.com",
+      "types": [
+        "nature",
+        "live"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "非洲多地野生动物园与水坑的 24 小时直播摄像头。",
+      "descEn": "Around-the-clock live cams of African reserves and waterholes.",
+      "tagsZh": [
+        "野生动物",
+        "慢直播"
+      ],
+      "tagsEn": [
+        "Wildlife",
+        "Slow TV"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "georgia-aquarium",
+      "name": "佐治亚水族馆直播",
+      "nameEn": "Georgia Aquarium Webcams",
+      "url": "https://www.georgiaaquarium.org/webcam/",
+      "officialDomain": "georgiaaquarium.org",
+      "types": [
+        "nature",
+        "live"
+      ],
+      "region": [
+        "us"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。",
+      "descEn": "Official aquarium webcams: whale sharks, belugas, penguins and jellyfish tanks.",
+      "tagsZh": [
+        "海洋",
+        "直播",
+        "水族馆"
+      ],
+      "tagsEn": [
+        "Ocean",
+        "Live",
+        "Aquarium"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "ncpa-classic",
+      "name": "国家大剧院古典音乐频道",
+      "nameEn": "NCPA Classical Music Channel",
+      "url": "https://www.ncpa-classic.com/",
+      "officialDomain": "ncpa-classic.com",
+      "types": [
+        "music",
+        "culture"
+      ],
+      "region": [
+        "cn"
+      ],
+      "language": [
+        "zh"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。",
+      "descEn": "China’s National Centre for the Performing Arts classical channel: concerts, opera and guides.",
+      "tagsZh": [
+        "古典音乐",
+        "音乐会",
+        "歌剧"
+      ],
+      "tagsEn": [
+        "Classical",
+        "Concert",
+        "Opera"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "medici",
+      "name": "medici.tv",
+      "nameEn": "medici.tv",
+      "url": "https://www.medici.tv/",
+      "officialDomain": "medici.tv",
+      "types": [
+        "music",
+        "culture"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "mixed",
+      "accountRequired": false,
+      "hasMember": true,
+      "descZh": "古典音乐与爵士直播与点播平台：音乐节、大师班与音乐节实况。",
+      "descEn": "Classical and jazz live and on-demand: festivals, masterclasses and concerts.",
+      "tagsZh": [
+        "古典音乐",
+        "爵士",
+        "音乐节"
+      ],
+      "tagsEn": [
+        "Classical",
+        "Jazz",
+        "Festivals"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "operavision",
+      "name": "OperaVision",
+      "nameEn": "OperaVision",
+      "url": "https://operavision.eu/",
+      "officialDomain": "operavision.eu",
+      "types": [
+        "culture",
+        "music"
+      ],
+      "region": [
+        "europe"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。",
+      "descEn": "Free opera streaming from Opera Europa members: European productions and behind-the-scenes.",
+      "tagsZh": [
+        "歌剧",
+        "免费",
+        "舞台"
+      ],
+      "tagsEn": [
+        "Opera",
+        "Free",
+        "Stage"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "digitalconcerthall",
+      "name": "柏林爱乐数字音乐厅",
+      "nameEn": "Berlin Philharmonic Digital Concert Hall",
+      "url": "https://www.digitalconcerthall.com/",
+      "officialDomain": "digitalconcerthall.com",
+      "types": [
+        "music",
+        "culture"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "member",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "柏林爱乐官方音乐会直播与档案：单场票或订阅，学生有优惠。",
+      "descEn": "Berlin Philharmonic’s official concert streams and archive: single tickets or subscription.",
+      "tagsZh": [
+        "柏林爱乐",
+        "音乐会",
+        "订阅"
+      ],
+      "tagsEn": [
+        "Berlin Phil",
+        "Concert",
+        "Subscription"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "youtubekids",
+      "name": "YouTube Kids",
+      "nameEn": "YouTube Kids",
+      "url": "https://www.youtubekids.com/",
+      "officialDomain": "youtubekids.com",
+      "types": [
+        "kids"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "multi"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "面向儿童的独立 YouTube 应用与网页，家长可设置内容与时长限制。",
+      "descEn": "YouTube’s separate children’s app and web, with parental content and time controls.",
+      "tagsZh": [
+        "少儿",
+        "动画",
+        "儿歌"
+      ],
+      "tagsEn": [
+        "Kids",
+        "Animation",
+        "Songs"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "nick",
+      "name": "Nickelodeon",
+      "nameEn": "Nickelodeon",
+      "url": "https://www.nick.com/",
+      "officialDomain": "nick.com",
+      "types": [
+        "kids"
+      ],
+      "region": [
+        "us",
+        "global"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "Nickelodeon 官方站点：动画剧集片段、游戏与短片。",
+      "descEn": "Nickelodeon’s official site: animation clips, games and shorts.",
+      "tagsZh": [
+        "少儿",
+        "动画"
+      ],
+      "tagsEn": [
+        "Kids",
+        "Animation"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "sesame",
+      "name": "Sesame Street",
+      "nameEn": "Sesame Street",
+      "url": "https://www.sesamestreet.org/",
+      "officialDomain": "sesamestreet.org",
+      "types": [
+        "kids",
+        "learning"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "芝麻街官方儿童学习站：动画、儿歌与亲子活动。",
+      "descEn": "Sesame Street’s official learning site: animation, songs and family activities.",
+      "tagsZh": [
+        "少儿",
+        "启蒙",
+        "儿歌"
+      ],
+      "tagsEn": [
+        "Kids",
+        "Learning",
+        "Songs"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "disneyjr",
+      "name": "Disney Junior",
+      "nameEn": "Disney Junior",
+      "url": "https://www.disneyjunior.com/",
+      "officialDomain": "disneyjunior.com",
+      "types": [
+        "kids"
+      ],
+      "region": [
+        "us"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "Disney Junior 官方站点：学龄前动画剧集与短片（部分地区重定向至 DisneyNOW）。",
+      "descEn": "Disney Junior’s official site: preschool animation and shorts (may redirect to DisneyNOW in some regions).",
+      "tagsZh": [
+        "少儿",
+        "学龄前",
+        "动画"
+      ],
+      "tagsEn": [
+        "Kids",
+        "Preschool",
+        "Animation"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    },
+    {
+      "id": "natgeo-kids",
+      "name": "国家地理儿童版",
+      "nameEn": "National Geographic Kids",
+      "url": "https://kids.nationalgeographic.com/",
+      "officialDomain": "kids.nationalgeographic.com",
+      "types": [
+        "kids",
+        "learning",
+        "nature"
+      ],
+      "region": [
+        "global"
+      ],
+      "language": [
+        "en"
+      ],
+      "access": "free",
+      "accountRequired": false,
+      "hasMember": false,
+      "descZh": "国家地理儿童版：动物、科学短视频与趣味知识，适合亲子英语共看。",
+      "descEn": "National Geographic Kids: animal and science videos and fun facts for family co-viewing.",
+      "tagsZh": [
+        "少儿",
+        "科普",
+        "动物"
+      ],
+      "tagsEn": [
+        "Kids",
+        "Science",
+        "Animals"
+      ],
+      "verifiedAt": "2026-12-28",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "meta": {
+    "title": "精选片单",
+    "updatedAt": "2026-12-28",
+    "note": "每个片单是编辑策展：一段导语 + 3–8 个官方直达入口或站内指南，每条注明“为什么推荐 / 看它学什么”。不伪造具体剧集链接；找不到稳定官方单链时，指向平台官方入口或站内指南。"
+  },
+  "themes": [
+    {
+      "id": "tonight",
+      "icon": "🌙",
+      "titleZh": "今晚看什么",
+      "titleEn": "What to watch tonight",
+      "introZh": "不想翻榜单，只想在 10 分钟内找到一个能看的入口：先开一部长片，或者去红果刷一部竖屏短剧。",
+      "introEn": "No chart scrolling needed: one long-form destination or one vertical short-drama platform, chosen in ten minutes.",
+      "items": [
+        {
+          "titleZh": "红果短剧",
+          "titleEn": "Hongguo Short Drama",
+          "url": "https://hongguoduanju.com/",
+          "whyZh": "竖屏短剧最集中的官方平台，打开就能看热播榜。",
+          "whyEn": "The densest official short-drama platform; open the hot chart directly.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "芒果TV",
+          "titleEn": "Mango TV",
+          "url": "https://www.mgtv.com/",
+          "whyZh": "综艺与剧集更新快，网页可直接打开。",
+          "whyEn": "Fast variety and drama updates, open in the browser.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "哔哩哔哩",
+          "titleEn": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "whyZh": "想在长视频里挑一部纪录片或国创动画，从这里进。",
+          "whyEn": "For a documentary or Chinese animation pick, start here.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "腾讯视频",
+          "titleEn": "Tencent Video",
+          "url": "https://v.qq.com/",
+          "whyZh": "剧集和电影库存大，热播榜公开可见。",
+          "whyEn": "Large drama and film library with public charts.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "Netflix",
+          "titleEn": "Netflix",
+          "url": "https://www.netflix.com/",
+          "whyZh": "有会员的话，今晚挑一部原始电影或纪录片。",
+          "whyEn": "If you have a subscription, pick an original film or documentary.",
+          "kind": "official",
+          "lastStatus": "blocked",
+          "lastStatusCode": 403,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "热播短剧怎么看",
+          "titleEn": "How to pick trending short dramas",
+          "url": "/guides/short-drama-guide/",
+          "whyZh": "先看选剧方法，再决定点哪一部。",
+          "whyEn": "Read the choosing method first, then pick a title.",
+          "kind": "watch"
+        }
+      ]
+    },
+    {
+      "id": "documentary-intro",
+      "icon": "🏔️",
+      "titleZh": "纪录片入门",
+      "titleEn": "Documentary starter",
+      "introZh": "从官方纪录片平台和长期更新的频道开始，先看结构，再学怎么把真实素材剪成故事。",
+      "introEn": "Start with official documentary platforms and channels that update continuously; watch structure first, then learn how real footage becomes a story.",
+      "items": [
+        {
+          "titleZh": "中国纪录片网",
+          "titleEn": "China Documentary Network",
+          "url": "https://www.docuchina.cn/",
+          "whyZh": "国家级纪录片片库，中文纪录片语境从这里建立。",
+          "whyEn": "A national documentary library for the Chinese documentary context.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "CCTV-9 纪录",
+          "titleEn": "CCTV-9 Documentary",
+          "url": "https://tv.cctv.com/live/cctv9/",
+          "whyZh": "官方纪录片频道直播，适合观察解说与画面的配比。",
+          "whyEn": "Official documentary channel live; watch the narration-to-image ratio.",
+          "kind": "official",
+          "lastStatus": "blocked",
+          "lastStatusCode": 403,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "Curiosity Stream",
+          "titleEn": "Curiosity Stream",
+          "url": "https://curiositystream.com/",
+          "whyZh": "订阅制纪录片平台，科学、自然、历史专题齐全。",
+          "whyEn": "Subscription documentary service across science, nature and history.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "哔哩哔哩纪录片",
+          "titleEn": "Bilibili Documentary",
+          "url": "https://www.bilibili.com/documentary/",
+          "whyZh": "纪录片片单入口，能找到自制与版权纪录片。",
+          "whyEn": "Bilibili’s documentary hub with originals and licensed titles.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "国家地理频道",
+          "titleEn": "National Geographic Channel",
+          "url": "https://www.natgeotv.com/",
+          "whyZh": "节目表与片段入口，观察自然与科普纪录片的镜头语言。",
+          "whyEn": "Schedules and clips for nature and science documentary craft.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "纪录档案片型页",
+          "titleEn": "Documentary & Archive format guide",
+          "url": "https://tvcn.org/formats/documentary-archive/",
+          "whyZh": "把纪录片来路、方法、AI 管线与验收清单放在一页。",
+          "whyEn": "Origin, method, AI pipeline and checklist on one page.",
+          "kind": "guide"
+        }
+      ]
+    },
+    {
+      "id": "learn-shots",
+      "icon": "🎥",
+      "titleZh": "学镜头",
+      "titleEn": "Learn from the shots",
+      "introZh": "看片也是学镜头：带着“这一镜为什么这样拍”去看，比刷十条剪辑教程更有效。",
+      "introEn": "Watching is shot study: ask why this shot is framed this way, and it beats ten editing tutorials.",
+      "items": [
+        {
+          "titleZh": "Vimeo",
+          "titleEn": "Vimeo",
+          "url": "https://vimeo.com/",
+          "whyZh": "独立短片与实验影像集中，适合逐镜拉片。",
+          "whyEn": "Independent shorts and experimental work — pause and study shot by shot.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "哔哩哔哩",
+          "titleEn": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "whyZh": "拉片、分镜拆解与幕后花絮的教程集中地。",
+          "whyEn": "Shot breakdowns and behind-the-scenes tutorials are concentrated here.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "TED",
+          "titleEn": "TED",
+          "url": "https://www.ted.com/",
+          "whyZh": "看演讲怎么用机位和幻灯片节奏撑住 18 分钟。",
+          "whyEn": "See how camera and slide rhythm carry an 18-minute talk.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "互联网档案馆影视库",
+          "titleEn": "Internet Archive · Movies",
+          "url": "https://archive.org/details/movies",
+          "whyZh": "公版老片与历史影像，适合观察经典镜头调度（逐条核对授权）。",
+          "whyEn": "Public-domain classics and historical footage for studying staging (check each item).",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "OperaVision",
+          "titleEn": "OperaVision",
+          "url": "https://operavision.eu/",
+          "whyZh": "免费歌剧录像，看舞台调度与多机位切换。",
+          "whyEn": "Free opera recordings: stage blocking and multi-camera switching.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "学镜头：分镜方法",
+          "titleEn": "Storyboard lessons",
+          "url": "https://learn.tvcn.org/article/storyboard/",
+          "whyZh": "把看到的镜头语言翻译成分镜表上的每一格。",
+          "whyEn": "Turn what you see into each cell of a storyboard.",
+          "kind": "guide"
+        }
+      ]
+    },
+    {
+      "id": "short-drama-rhythm",
+      "icon": "⚡",
+      "titleZh": "看短剧节奏",
+      "titleEn": "Short-drama rhythm",
+      "introZh": "竖屏短剧的钩子、反转与投流节奏都在前 3 秒和每集结尾。去官方平台看正片，再配两篇拆解。",
+      "introEn": "The hook and twist economy of vertical drama lives in the first three seconds and the end of every episode. Watch on official platforms, then read two breakdowns.",
+      "items": [
+        {
+          "titleZh": "红果短剧",
+          "titleEn": "Hongguo Short Drama",
+          "url": "https://hongguoduanju.com/",
+          "whyZh": "80 部热播榜单的原始来源，按题材挑一部看节奏。",
+          "whyEn": "Source of our 80-title snapshot; pick a genre and study the rhythm.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "抖音",
+          "titleEn": "Douyin",
+          "url": "https://www.douyin.com/",
+          "whyZh": "竖屏短剧的重要分发入口，看原生投流片段。",
+          "whyEn": "A major distribution channel for vertical drama — study native ad-cut clips.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "芒果TV",
+          "titleEn": "Mango TV",
+          "url": "https://www.mgtv.com/",
+          "whyZh": "传统平台做短剧的分区入口。",
+          "whyEn": "A traditional streamer’s short-drama entry point.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "腾讯视频",
+          "titleEn": "Tencent Video",
+          "url": "https://v.qq.com/",
+          "whyZh": "长视频平台的短剧与微剧场入口。",
+          "whyEn": "Short-drama and micro-theatre entries on a major streamer.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "热播短剧怎么看",
+          "titleEn": "How to pick trending short dramas",
+          "url": "/guides/short-drama-guide/",
+          "whyZh": "榜单口径、十类题材与选剧方法。",
+          "whyEn": "Chart rules, ten genres and a choosing method.",
+          "kind": "watch"
+        },
+        {
+          "titleZh": "竖屏短剧术语表",
+          "titleEn": "Vertical short-drama glossary",
+          "url": "/guides/short-drama-glossary/",
+          "whyZh": "钩子、反转、投流、HE/BE 一次看懂。",
+          "whyEn": "Hook, twist, ad spend, HE/BE in one page.",
+          "kind": "watch"
+        },
+        {
+          "titleZh": "短剧十类题材怎么看",
+          "titleEn": "Ten short-drama genres",
+          "url": "/guides/short-drama-genres-guide/",
+          "whyZh": "套路、看点与避雷。",
+          "whyEn": "Tropes, appeal and what to skip.",
+          "kind": "watch"
+        }
+      ]
+    },
+    {
+      "id": "ai-shorts",
+      "icon": "🤖",
+      "titleZh": "看 AI 短片",
+      "titleEn": "AI short films",
+      "introZh": "先看本地 AI 管线的真实样片，再去公开平台看别人怎么用 AI 做短片——分清“演示”与“成片”。",
+      "introEn": "Watch real samples from the local AI pipelines first, then see how others make AI shorts on public platforms — tell demos from finished films.",
+      "items": [
+        {
+          "titleZh": "23 条本地 AI 管线样片",
+          "titleEn": "23 local AI pipeline samples",
+          "url": "https://ai.tvcn.org/pipelines/",
+          "whyZh": "每条管线都有中英样片与主选、降级方案，先看真实输出。",
+          "whyEn": "Every pipeline has samples and primary/fallback choices — real output first.",
+          "kind": "guide"
+        },
+        {
+          "titleZh": "叙事短片片型页",
+          "titleEn": "Narrative short format guide",
+          "url": "https://tvcn.org/formats/narrative-short/",
+          "whyZh": "AI 样片 + 来路 + 学方法 + 验收清单，一页看全。",
+          "whyEn": "AI sample, origin, method and checklist on one page.",
+          "kind": "guide"
+        },
+        {
+          "titleZh": "Vimeo",
+          "titleEn": "Vimeo",
+          "url": "https://vimeo.com/",
+          "whyZh": "在官方平台搜索 “AI film / AI short”，看独立创作者的完整成片。",
+          "whyEn": "Search “AI film / AI short” on the official platform for finished indie shorts.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "哔哩哔哩",
+          "titleEn": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "whyZh": "中文 AI 短片与幕后拆解集中，注意区分演示与成片。",
+          "whyEn": "Chinese AI shorts and breakdowns — separate demos from finished films.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "TED · AI 专题",
+          "titleEn": "TED · AI topic",
+          "url": "https://www.ted.com/topics/ai",
+          "whyZh": "听一线创作者与研究者怎么谈 AI 的边界。",
+          "whyEn": "Hear practitioners and researchers discuss the boundaries of AI.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        }
+      ]
+    },
+    {
+      "id": "live-music",
+      "icon": "🎻",
+      "titleZh": "看现场与音乐",
+      "titleEn": "Live music & stage",
+      "introZh": "音乐会、歌剧与演出直播：看多机位怎么在舞台节奏里切换，也顺便练耳朵。",
+      "introEn": "Concerts, opera and stage streams: watch how multi-camera switches follow stage rhythm, and train your ear.",
+      "items": [
+        {
+          "titleZh": "国家大剧院古典音乐频道",
+          "titleEn": "NCPA Classical Music Channel",
+          "url": "https://www.ncpa-classic.com/",
+          "whyZh": "中文古典乐现场与导赏，演播品质稳定。",
+          "whyEn": "Chinese classical concerts and guides with steady production quality.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "Boiler Room",
+          "titleEn": "Boiler Room",
+          "url": "https://boilerroom.tv/",
+          "whyZh": "电子与俱乐部音乐现场直播，看手持与固定机位配合。",
+          "whyEn": "Electronic and club live sets — handheld and fixed cameras in sync.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "ARTE Concert",
+          "titleEn": "ARTE Concert",
+          "url": "https://www.arte.tv/en/arte-concert/",
+          "whyZh": "欧洲音乐节与音乐会免费点播。",
+          "whyEn": "Free European festivals and concerts on demand.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "medici.tv",
+          "titleEn": "medici.tv",
+          "url": "https://www.medici.tv/",
+          "whyZh": "古典与爵士音乐会直播与点播。",
+          "whyEn": "Classical and jazz concerts live and on demand.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "柏林爱乐数字音乐厅",
+          "titleEn": "Berlin Philharmonic Digital Concert Hall",
+          "url": "https://www.digitalconcerthall.com/",
+          "whyZh": "柏林爱乐官方直播与档案，单场或订阅。",
+          "whyEn": "Berlin Phil’s official streams and archive — single tickets or subscription.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "CCTV-15 音乐",
+          "titleEn": "CCTV-15 Music",
+          "url": "https://tv.cctv.com/live/cctv15/",
+          "whyZh": "官方音乐频道直播，免费直达。",
+          "whyEn": "Official music channel live, free.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "演出与博物馆直播怎么看",
+          "titleEn": "How to watch concerts and museum streams",
+          "url": "/guides/culture-live-guide/",
+          "whyZh": "官方排期、票务与免费边界。",
+          "whyEn": "Official schedules, ticketing and free boundaries.",
+          "kind": "watch"
+        }
+      ]
+    },
+    {
+      "id": "kids-family",
+      "icon": "🧸",
+      "titleZh": "亲子一起看",
+      "titleEn": "Watch with kids",
+      "introZh": "少儿内容先看官方、再看时长：下面这些官方入口有明确的儿童产品线或家长控制，适合一起看。",
+      "introEn": "Official first, screen time second: these official entries have dedicated kids products or parental controls, good for co-viewing.",
+      "items": [
+        {
+          "titleZh": "CCTV-14 少儿",
+          "titleEn": "CCTV-14 Kids",
+          "url": "https://tv.cctv.com/live/cctvchild/",
+          "whyZh": "官方少儿频道直播，免费直达。",
+          "whyEn": "Official children’s channel live, free.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "CBeebies",
+          "titleEn": "CBeebies",
+          "url": "https://www.bbc.co.uk/iplayer/live/cbeebies",
+          "whyZh": "BBC 少儿频道，英国地区可用。",
+          "whyEn": "BBC children’s channel, available in the UK.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "YouTube Kids",
+          "titleEn": "YouTube Kids",
+          "url": "https://www.youtubekids.com/",
+          "whyZh": "独立儿童应用，家长可设内容与时长。",
+          "whyEn": "Separate kids app with parental content and time controls.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "Sesame Street",
+          "titleEn": "Sesame Street",
+          "url": "https://www.sesamestreet.org/",
+          "whyZh": "芝麻街官方启蒙视频与活动。",
+          "whyEn": "Sesame Street’s official learning videos and activities.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "Disney Junior",
+          "titleEn": "Disney Junior",
+          "url": "https://www.disneyjunior.com/",
+          "whyZh": "学龄前动画官方入口。",
+          "whyEn": "Official preschool animation destination.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "国家地理儿童版",
+          "titleEn": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/",
+          "whyZh": "动物与科学短视频，适合亲子英语共看。",
+          "whyEn": "Animal and science shorts for family English co-viewing.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "熊猫频道",
+          "titleEn": "iPanda",
+          "url": "https://www.ipanda.com/",
+          "whyZh": "央视网熊猫直播，安静、无广告。",
+          "whyEn": "CCTV’s panda cams — calm and ad-free.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        }
+      ]
+    },
+    {
+      "id": "how-to-pick-platform",
+      "icon": "🧭",
+      "titleZh": "平台怎么选",
+      "titleEn": "How to choose a platform",
+      "introZh": "同样一部片，不同平台的入口、登录与会员规则完全不同。先读两篇指南，再按地区与语言选平台。",
+      "introEn": "The same title has different entries, sign-in and membership rules per platform. Read two guides, then choose by region and language.",
+      "items": [
+        {
+          "titleZh": "全部平台直达",
+          "titleEn": "All platforms",
+          "url": "/platforms/",
+          "whyZh": "按类型、地区、语言与访问门槛筛选官方平台。",
+          "whyEn": "Filter official platforms by type, region, language and access.",
+          "kind": "watch"
+        },
+        {
+          "titleZh": "短剧官方平台怎么选",
+          "titleEn": "How to choose official short-drama platforms",
+          "url": "/guides/short-drama-platform-guide/",
+          "whyZh": "应用、网页与观看边界一次说清。",
+          "whyEn": "Apps, web and viewing limits explained.",
+          "kind": "watch"
+        },
+        {
+          "titleZh": "全球直播怎么看",
+          "titleEn": "How to watch global live TV",
+          "url": "/guides/live-guide/",
+          "whyZh": "入口、时区与排期指南。",
+          "whyEn": "Entries, time zones and schedules.",
+          "kind": "watch"
+        },
+        {
+          "titleZh": "哔哩哔哩",
+          "titleEn": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "whyZh": "中文创作者内容与教程最全，免费内容多。",
+          "whyEn": "The deepest Chinese creator and tutorial library, much of it free.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "YouTube",
+          "titleEn": "YouTube",
+          "url": "https://www.youtube.com/",
+          "whyZh": "全球官方机构与创作者直播覆盖面最广。",
+          "whyEn": "The widest coverage of official and creator live streams worldwide.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        },
+        {
+          "titleZh": "红果短剧",
+          "titleEn": "Hongguo Short Drama",
+          "url": "https://hongguoduanju.com/",
+          "whyZh": "只看竖屏短剧的话，先从这里开始。",
+          "whyEn": "If you only want vertical short drama, start here.",
+          "kind": "official",
+          "lastStatus": "ok",
+          "lastStatusCode": 200,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+        },
+        {
+          "titleZh": "互联网档案馆影视库",
+          "titleEn": "Internet Archive · Movies",
+          "url": "https://archive.org/details/movies",
+          "whyZh": "看公版老片与档案影像，可下载引用。",
+          "whyEn": "Public-domain classics and archival footage to borrow and cite.",
+          "kind": "official",
+          "lastStatus": "unreachable",
+          "lastStatusCode": 0,
+          "verifiedAt": "2026-12-28",
+          "checkNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+        }
+      ]
+    }
+  ]
+}
