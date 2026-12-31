@@ -1,17 +1,17 @@
 {
   "meta": {
     "title": "精选片单",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-31",
     "note": "每个片单是编辑策展：一段导语 + 3–8 个官方直达入口或站内指南，每条注明“为什么推荐 / 看它学什么”。不伪造具体剧集链接；找不到稳定官方单链时，指向平台官方入口或站内指南。"
   },
   "themes": [
     {
       "id": "tonight",
       "icon": "🌙",
-      "titleZh": "今晚看什么",
-      "titleEn": "What to watch tonight",
-      "introZh": "不想翻榜单，只想在 10 分钟内找到一个能看的入口：先开一部长片，或者去红果刷一部竖屏短剧。",
-      "introEn": "No chart scrolling needed: one long-form destination or one vertical short-drama platform, chosen in ten minutes.",
+      "titleZh": "下班后轻松看 / 周末放松片单",
+      "titleEn": "Easy picks for after work or the weekend",
+      "introZh": "不用追热点、不用等更新：按心情和时长选一部，随时打开就能看。",
+      "introEn": "No trending list and no daily updates: pick by mood and length, and open whenever you have time.",
       "items": [
         {
           "titleZh": "红果短剧",

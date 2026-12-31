@@ -5,7 +5,7 @@
     "note": "English-language edition for viewers in the US and worldwide: 24/7 news and weather, free and paid live TV services, sports, science, nature and learning. Every link opens the broadcaster or service’s official page; regional restrictions, sign-in and subscription rules apply. We do not host, mirror or rebroadcast any stream.",
     "verifiedAt": "2026-12-31",
     "verificationMethod": "Scripted curl check following redirects through a local proxy on 2026-12-31; 2xx/3xx = ok, 401/403/429 = blocked (site live, script blocked), connection failures = unreachable (confirm in a browser). Paid services are marked pay=true and never described as free.",
-    "total": 91,
+    "total": 96,
     "lastCheck": {
       "checkedAt": "2026-12-31T07:44:29.385Z",
       "total": 91,
@@ -110,7 +110,9 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
-      "redirectedTo": "https://abcnews.com/Live"
+      "redirectedTo": "https://abcnews.com/Live",
+      "officialSite": "https://abcnews.go.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cbsnews",
@@ -131,7 +133,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.cbsnews.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "nbcnews",
@@ -153,7 +157,9 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
-      "redirectedTo": "https://www.nbcnews.com/watch"
+      "redirectedTo": "https://www.nbcnews.com/watch",
+      "officialSite": "https://www.nbcnews.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "livenowfox",
@@ -174,7 +180,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.livenowfox.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cnn",
@@ -194,7 +202,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.cnn.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "foxweather",
@@ -256,7 +266,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://news.sky.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "aljazeera",
@@ -277,7 +289,9 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
-      "redirectedTo": "https://www.aljazeera.com/video/live"
+      "redirectedTo": "https://www.aljazeera.com/video/live",
+      "officialSite": "https://www.aljazeera.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "france24",
@@ -297,7 +311,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "blocked",
       "lastStatusCode": 403,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 403; site is live but blocks scripts — open in a normal browser"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 403; site is live but blocks scripts — open in a normal browser",
+      "officialSite": "https://www.france24.com/en/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "dwnews",
@@ -317,7 +333,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.dw.com/en/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "nhkworld",
@@ -337,7 +355,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www3.nhk.or.jp/nhkworld/en/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cbc",
@@ -357,7 +377,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.cbc.ca/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "globalnews",
@@ -399,7 +421,9 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
-      "redirectedTo": "https://www.abc.net.au/news/newschannel"
+      "redirectedTo": "https://www.abc.net.au/news/newschannel",
+      "officialSite": "https://www.abc.net.au/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cna",
@@ -419,7 +443,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.channelnewsasia.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "euronews",
@@ -439,7 +465,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.euronews.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "wion",
@@ -797,7 +825,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.bbc.co.uk/iplayer",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cbcgem",
@@ -1310,7 +1340,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+      "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly",
+      "officialSite": "https://www.nasa.gov/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "nasaplus",
@@ -1990,6 +2022,106 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "lastCheckNote": "Checked by script on 2026-12-31: HTTP 200, official page opens directly"
+    },
+    {
+      "id": "9now",
+      "name": "9Now Live",
+      "org": "Nine Network",
+      "category": "tvhub",
+      "region": "Australia",
+      "language": "English",
+      "url": "https://www.9now.com.au/live/channel-9",
+      "desc": "Nine’s free Australian streaming service with live channels including Channel 9, 9Gem and 9Go!.",
+      "tags": [
+        "australia",
+        "free",
+        "live tv"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official live page redirects to Channel 9 (HTTP 200 checked 2026-12-31)"
+    },
+    {
+      "id": "7plus",
+      "name": "7plus Live",
+      "org": "Seven West Media",
+      "category": "tvhub",
+      "region": "Australia",
+      "language": "English",
+      "url": "https://7plus.com.au/live-tv",
+      "desc": "Seven’s free Australian streaming service with live channels, catch-up and news.",
+      "tags": [
+        "australia",
+        "free",
+        "live tv"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site reachable but blocks scripts (HTTP 403 checked 2026-12-31); open in a browser"
+    },
+    {
+      "id": "ctv",
+      "name": "CTV Live",
+      "org": "Bell Media",
+      "category": "tvhub",
+      "region": "Canada",
+      "language": "English",
+      "url": "https://www.ctv.ca/live",
+      "desc": "CTV’s official live and streaming entry in Canada, with live CTV channels and on-demand shows (redirects through Crave).",
+      "tags": [
+        "canada",
+        "free",
+        "live tv"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official live page redirects to CTV on Crave (HTTP 200 checked 2026-12-31)"
+    },
+    {
+      "id": "cbssports-hq",
+      "name": "CBS Sports HQ",
+      "org": "Paramount / CBS Sports",
+      "category": "sports",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.cbssports.com/cbs-sports-hq/",
+      "desc": "CBS Sports’ free 24/7 streaming news and highlights channel covering US sports.",
+      "tags": [
+        "sports",
+        "news",
+        "free"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "Official entry opens directly (HTTP 200 checked by script 2026-12-31)"
+    },
+    {
+      "id": "newsnation",
+      "name": "NewsNation",
+      "org": "Nexstar Media Group",
+      "category": "news",
+      "region": "United States",
+      "language": "English",
+      "url": "https://www.newsnationnow.com/",
+      "desc": "Nexstar’s US news network with a live stream, evening newscasts and breaking-news coverage.",
+      "tags": [
+        "news",
+        "us",
+        "live"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "Site reachable but blocks scripts (HTTP 403 checked 2026-12-31); open in a browser"
     }
   ]
 }

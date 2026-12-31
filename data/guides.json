@@ -8,11 +8,11 @@
       "titleEn": "How to watch global live TV: official entries, time zones and schedules",
       "eyebrow": "观看指南 · 全球直播",
       "eyebrowEn": "VIEWING GUIDE · GLOBAL LIVE TV",
-      "summary": "64 个官方直播入口按新闻、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子八类整理。这一页讲清怎么确认官方入口、怎么换算时区与查排期、地区受限时怎么办，以及一条底线：只在官方页面看。",
+      "summary": "136 个官方直播入口按新闻、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子11 类整理。这一页讲清怎么确认官方入口、怎么换算时区与查排期、地区受限时怎么办，以及一条底线：只在官方页面看。",
       "summaryEn": "64 official live entries across news, sports, finance, science & space, nature, culture, documentary & education and kids. This page explains how to confirm an official entry, convert time zones, find schedules, what to do when a region blocks a stream, and the one rule: watch on the official page only.",
       "forZh": "想找可靠直播入口的观众",
       "forEn": "Viewers who want reliable official live entries",
-      "spec": "64 个官方入口 · 8 类",
+      "spec": "136 个官方入口 · 8 类",
       "durationZh": "阅读约 6 分钟",
       "durationEn": "About 6 minutes to read",
       "levelZh": "通用",
@@ -26,7 +26,7 @@
         "capEn": "Start with category and official domain, then convert the time zone; never fall back to mirrors."
       },
       "table": {
-        "titleZh": "八类入口速查",
+        "titleZh": "11 类入口速查",
         "titleEn": "Eight categories at a glance",
         "columnsZh": [
           "类别",
@@ -213,7 +213,7 @@
       ],
       "links": [
         {
-          "labelZh": "看视频：全部 64 个直播入口",
+          "labelZh": "看视频：全部 136 个直播入口",
           "labelEn": "Watch: all 64 live entries",
           "hrefZh": "https://watch.tvcn.org/live/",
           "hrefEn": "https://watch.tvcn.org/en/live/"
@@ -253,7 +253,7 @@
         {
           "labelZh": "DW English 官方直播页",
           "labelEn": "DW English official live page",
-          "url": "https://www.dw.com/en/live-tv/channel-english/",
+          "url": "https://www.dw.com/en/live-tv/channel-english",
           "noteZh": "核对德国之声英文直播入口与地区可用性提示。",
           "noteEn": "DW English live entry and availability notes."
         },
@@ -1051,7 +1051,7 @@
         {
           "labelZh": "DW English 官方直播页",
           "labelEn": "DW English official live page",
-          "url": "https://www.dw.com/en/live-tv/channel-english/",
+          "url": "https://www.dw.com/en/live-tv/channel-english",
           "noteZh": "核对德国之声英文直播与地区可用性。",
           "noteEn": "DW English live and regional availability."
         },
@@ -1262,9 +1262,9 @@
       ],
       "sources": [
         {
-          "labelZh": "ARTE Concert 官方页",
-          "labelEn": "ARTE Concert official page",
-          "url": "https://www.arte.tv/en/concerts/",
+          "labelZh": "ARTE 官方页（演出与音乐会入口）",
+          "labelEn": "ARTE official site (concerts & performances)",
+          "url": "https://www.arte.tv/en/",
           "noteZh": "核对欧洲音乐会与演出官方点播/直播排期。",
           "noteEn": "European concert and performance official live/on-demand schedule."
         },
@@ -2061,6 +2061,1703 @@
       "caseTitleZh": "案例与反例：搜索“短剧免费看”下载到山寨 App",
       "caseZh": "假设你在搜索引擎看到“某短剧官方免费版下载”，点进去是网盘 APK，安装时要求通讯录、短信和“允许未知来源”，打开后先弹充值广告。正确路径是：从已知官方站点找应用商店链接，核对开发者名称与隐私政策，在商店内安装；如果不确定某入口是否官方，宁可在浏览器打开官方网页版先核对剧名与栏目。反例是安装后输入手机号和验证码，结果收到扣费与骚扰电话。记住：看剧不需要短信读取权限，也不需要你关闭手机安全设置。",
       "updated": "2026-12-27"
+    },
+    {
+      "slug": "cctv-satellite-live-guide",
+      "kind": "guide",
+      "title": "央视与卫视直播观看指南：官方入口、节目单与回看",
+      "titleEn": "How to watch CCTV and satellite channels live: official entries, schedules and replays",
+      "eyebrow": "观看指南 · 直播电视",
+      "eyebrowEn": "VIEWING GUIDE · LIVE TV",
+      "summary": "央视 18 个频道品牌与 14 家头部卫视，各自去哪里看官方直播、节目单怎么用、回看受哪些版权限制，一次讲清。",
+      "summaryEn": "Where to watch 18 CCTV channel brands and 14 leading satellite channels officially, how to read schedules and what limits replays.",
+      "forZh": "想看央视或卫视直播、但不想装一堆客户端的观众",
+      "forEn": "Viewers who want CCTV or satellite channels without installing many apps",
+      "spec": "直播 / 央视频道与卫视 · Live TV, CCTV and satellite",
+      "durationZh": "阅读约 7 分钟",
+      "durationEn": "About 7 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "三类频道，三种入口",
+        "titleEn": "Three channel groups, three entry routes",
+        "columnsZh": [
+          "频道类型",
+          "首选官方入口",
+          "注意边界"
+        ],
+        "columnsEn": [
+          "Channel type",
+          "Official entry",
+          "Boundary"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "央视综合与新闻频道",
+              "央视网 tv.cctv.com 直播页",
+              "免费；重大直播以总台排播为准"
+            ],
+            "en": [
+              "CCTV general and news channels",
+              "CCTV.com live page at tv.cctv.com",
+              "Free; major-event coverage follows CCTV scheduling"
+            ]
+          },
+          {
+            "zh": [
+              "央视专业频道（电影/纪录/少儿等）",
+              "央视网对应频道直播页",
+              "版权节目可能不回看，少儿频道直播地址为 cctvchild"
+            ],
+            "en": [
+              "CCTV specialist channels (film, docs, kids)",
+              "The matching CCTV.com live page",
+              "Some rights-restricted shows lack replays; the kids channel live id is cctvchild"
+            ]
+          },
+          {
+            "zh": [
+              "省级卫视（湖南、浙江、东方等）",
+              "央视频官方频道页",
+              "直播免费；综艺回看与会员节目通常在卫视自家平台"
+            ],
+            "en": [
+              "Provincial satellite channels (Hunan, Zhejiang, Dragon TV, etc.)",
+              "Official Yangshipin channel page",
+              "Live is free; variety replays and premium shows usually live on the broadcaster’s own platform"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先确认频道全称",
+          "titleEn": "Confirm the full channel name",
+          "descZh": "“CCTV-5”和“CCTV-5+ 体育赛事”是两个频道，卫视还要区分主频道与付费/海外版。",
+          "descEn": "CCTV-5 and CCTV-5+ are different channels, and satellite broadcasters may have main, paid or overseas feeds."
+        },
+        {
+          "titleZh": "优先用官方直播页",
+          "titleEn": "Start from the official live page",
+          "descZh": "央视网直播页或央视频频道页；避开名称仿冒的“高清直播”聚合站。",
+          "descEn": "Use CCTV.com live pages or Yangshipin channel pages; avoid look-alike “HD live” aggregators."
+        },
+        {
+          "titleZh": "在官方页面看节目单",
+          "titleEn": "Read the schedule on the official page",
+          "descZh": "央视直播页会列出当天节目；卫视节目单以卫视官网或央视频频道页为准。",
+          "descEn": "CCTV live pages list the day’s programmes; satellite schedules follow the broadcaster site or Yangshipin channel page."
+        },
+        {
+          "titleZh": "回看按版权提示走",
+          "titleEn": "Follow rights notices for replays",
+          "descZh": "电影、体育和引进剧常只提供直播不提供回看；不要到搬运站找“完整版”。",
+          "descEn": "Films, sport and imported dramas often have no replay; do not chase re-uploads."
+        }
+      ],
+      "avoidZh": [
+        "把 CCTV-5+ 当成 CCTV-5 的备用流",
+        "在第三方聚合站输入手机号和验证码",
+        "用“破解直播源”看版权赛事"
+      ],
+      "avoidEn": [
+        "Treating CCTV-5+ as a backup stream for CCTV-5",
+        "Entering phone numbers or codes on third-party aggregators",
+        "Using cracked streams for rights-protected sport"
+      ],
+      "checklistZh": [
+        "收藏的是官方直播页或央视频频道页",
+        "核对过频道全称与版本",
+        "知道节目单在哪里看",
+        "回看受限时接受官方提示"
+      ],
+      "checklistEn": [
+        "Saved an official live page or Yangshipin channel page",
+        "Checked the full channel name and feed",
+        "Know where the schedule lives",
+        "Accept the official notice when replays are unavailable"
+      ],
+      "links": [
+        {
+          "labelZh": "直播频道导航",
+          "labelEn": "Live TV directory",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "labelZh": "频道百科",
+          "labelEn": "Channel guides",
+          "hrefZh": "https://watch.tvcn.org/channels/",
+          "hrefEn": "https://watch.tvcn.org/en/channels/"
+        },
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "local-tv-website-guide",
+        "sports-live-platform-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "央视网直播页",
+          "labelEn": "CCTV.com live pages",
+          "url": "https://tv.cctv.com/",
+          "noteZh": "核对央视各频道直播与节目单。",
+          "noteEn": "Official CCTV live channels and schedules."
+        },
+        {
+          "labelZh": "央视频",
+          "labelEn": "Yangshipin",
+          "url": "https://www.yangshipin.cn/",
+          "noteZh": "核对卫视官方频道页面。",
+          "noteEn": "Official channel pages for satellite broadcasters."
+        },
+        {
+          "labelZh": "央视网",
+          "labelEn": "CCTV",
+          "url": "https://www.cctv.com/",
+          "noteZh": "核对频道品牌与节目信息。",
+          "noteEn": "Channel brands and programme information."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "为什么同一个频道有多个版本",
+          "titleEn": "Why one channel has several feeds",
+          "paragraphsZh": [
+            "CCTV-4 分亚洲、欧洲、美洲版，CCTV-5+ 与 CCTV-5 同时段可能播不同比赛，部分卫视还有国际版或付费频道。网页直播入口通常只对应一个版本，看到节目单和预期不一致时，先核对是哪一个 feed，而不是断言“播错了”。",
+            "卫视综艺和电视剧的版权通常在卫视自己的新媒体平台，央视频承担的是直播/频道入口角色。看直播用央视频，追独播综艺回看则转到芒果 TV、百视 TV 或中国蓝等官方平台，边界更清楚。"
+          ],
+          "paragraphsEn": [
+            "CCTV-4 has Asian, European and American feeds, CCTV-5+ may show a different match from CCTV-5, and some satellite channels have international or paid feeds. A web live entry usually maps to one feed; if the schedule looks wrong, check which feed you opened.",
+            "Variety and drama rights usually sit with the broadcaster’s own streaming platform, while Yangshipin acts as the live channel entry. Use Yangshipin for live TV and the broadcaster’s official platform for replays."
+          ]
+        },
+        {
+          "titleZh": "节目单、回看与版权边界",
+          "titleEn": "Schedules, replay limits and rights",
+          "paragraphsZh": [
+            "节目单以官方当日页面为准：央视各频道在央视网或央视频有分频道节目单，卫视一般在官网或广电自家平台提供；页面上“直播”“重播”标注要看清，跨天节目（晚间新闻、跨年晚会）以当天页为准，地方台节目单通常写的是本地时间。",
+            "回看限制因内容而异：央视频部分频道支持短期回看，卫视独播综艺和电视剧通常只在自家平台保留一段时间，体育赛事回看受版权约束，往往只留集锦。找不到回看时先读官方节目页说明，不要去第三方录播站。"
+          ],
+          "paragraphsEn": [
+            "Use the official schedule for the day: CCTV channels publish per-channel listings on CCTV.com and Yangshipin, while satellite broadcasters usually list theirs on the station site or its own app. Check the live/repeat labels and local time; late-night or New Year programmes may roll over midnight.",
+            "Replay windows differ by rights: some CCTV channels offer short catch-up on Yangshipin, satellite variety and drama usually stay on the broadcaster’s own platform for a limited time, and sports replays are often highlights only. If no replay exists, read the official note rather than using third-party recordings."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：想看《新闻联播》却点进了海外版",
+      "caseZh": "一位观众在搜索结果里点进 CCTV-4 美洲版，发现节目时间与国内不同。正确做法是回到频道百科核对“亚洲版”入口；如果只是看新闻，CCTV-13 或央视网《新闻联播》官方栏目页更直接。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "local-tv-website-guide",
+      "kind": "guide",
+      "title": "地方卫视与广电官网怎么用：直播、回看与本地新闻",
+      "titleEn": "How to use local broadcaster websites: live TV, replays and local news",
+      "eyebrow": "观看指南 · 地方广电",
+      "eyebrowEn": "VIEWING GUIDE · LOCAL BROADCASTERS",
+      "summary": "湖南、浙江、东方、江苏等 14 家头部卫视的官网与自家平台各有分工：直播在央视频，综艺回看和本地新闻在广电自家站点。",
+      "summaryEn": "For 14 leading satellite broadcasters, live TV sits on Yangshipin while variety replays and local news live on the broadcaster’s own sites.",
+      "forZh": "想追卫视综艺回看或看本地新闻的观众",
+      "forEn": "Viewers who want satellite variety replays or local news",
+      "spec": "地方广电 / 官网与自家平台 · Local broadcasters, official sites and apps",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "先分清三种平台",
+        "titleEn": "Separate three kinds of platform",
+        "columnsZh": [
+          "平台",
+          "典型内容",
+          "适合什么时候用"
+        ],
+        "columnsEn": [
+          "Platform",
+          "Typical content",
+          "When to use it"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "央视频卫视频道页",
+              "卫视同步直播",
+              "只想看正在播出的频道"
+            ],
+            "en": [
+              "Yangshipin satellite channel page",
+              "Live simulcast",
+              "When you only want the current broadcast"
+            ]
+          },
+          {
+            "zh": [
+              "广电自家客户端/网站",
+              "综艺回看、独播剧、本地新闻",
+              "追节目、看完整版或本地资讯"
+            ],
+            "en": [
+              "Broadcaster’s own site or app",
+              "Variety replays, exclusive dramas, local news",
+              "Following a show or watching local coverage"
+            ]
+          },
+          {
+            "zh": [
+              "广电官网",
+              "机构介绍、新闻稿、节目单",
+              "核对频道与节目官方信息"
+            ],
+            "en": [
+              "Broadcaster corporate site",
+              "About pages, press releases, schedules",
+              "Verifying official channel and programme information"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先看直播再找回看",
+          "titleEn": "Watch live first, then look for replays",
+          "descZh": "确认节目在哪个卫视播出，再决定去央视频还是广电自家平台。",
+          "descEn": "Confirm which channel airs the show, then choose Yangshipin or the broadcaster’s own platform."
+        },
+        {
+          "titleZh": "核对官方站点域名",
+          "titleEn": "Verify the official domain",
+          "descZh": "湖南广电系看 hunantv/mgtv，浙江看 zjstv，上海看 dragontv，广东看 gdtv。",
+          "descEn": "Hunan: hunantv/mgtv; Zhejiang: zjstv; Shanghai: dragontv; Guangdong: gdtv."
+        },
+        {
+          "titleZh": "注意会员与地区",
+          "titleEn": "Check membership and region",
+          "descZh": "独播综艺常需会员，部分本地新闻只对省内或国内开放。",
+          "descEn": "Exclusive variety usually needs VIP, and some local news is province- or mainland-only."
+        },
+        {
+          "titleZh": "用节目单核对排播",
+          "titleEn": "Check schedules before waiting",
+          "descZh": "卫视临时调整或加播很常见，以官方当天节目单为准。",
+          "descEn": "Satellite schedules change often; trust the official schedule for the day."
+        }
+      ],
+      "avoidZh": [
+        "把第三方“卫视直播源”当成官网",
+        "把旧节目单当成本周排播",
+        "在非官方页面输入电视会员账号"
+      ],
+      "avoidEn": [
+        "Treating third-party IPTV lists as official sites",
+        "Using an old schedule as this week’s line-up",
+        "Entering TV membership accounts on unofficial pages"
+      ],
+      "checklistZh": [
+        "知道直播去央视频频道页",
+        "回看已找到广电自家官方平台",
+        "核对过官网域名",
+        "接受地区与会员限制"
+      ],
+      "checklistEn": [
+        "Know live TV is on Yangshipin channel pages",
+        "Found the broadcaster’s own platform for replays",
+        "Checked the official domain",
+        "Accept region and membership limits"
+      ],
+      "links": [
+        {
+          "labelZh": "直播频道导航",
+          "labelEn": "Live TV directory",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "labelZh": "频道百科",
+          "labelEn": "Channel guides",
+          "hrefZh": "https://watch.tvcn.org/channels/",
+          "hrefEn": "https://watch.tvcn.org/en/channels/"
+        },
+        {
+          "labelZh": "直播总指南",
+          "labelEn": "Live TV guide",
+          "hrefZh": "https://watch.tvcn.org/guides/cctv-satellite-live-guide/",
+          "hrefEn": "https://watch.tvcn.org/en/guides/english-free-tv-guide/"
+        }
+      ],
+      "related": [
+        "cctv-satellite-live-guide",
+        "live-guide",
+        "free-fast-tv-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "湖南广电 / 芒果 TV",
+          "labelEn": "Hunan Broadcasting / Mango TV",
+          "url": "https://www.hunantv.com/",
+          "noteZh": "核对湖南卫视与芒果 TV 官方入口。",
+          "noteEn": "Official Hunan TV and Mango TV entry."
+        },
+        {
+          "labelZh": "浙江卫视",
+          "labelEn": "Zhejiang TV",
+          "url": "https://www.zjstv.com/",
+          "noteZh": "核对浙江卫视官方栏目。",
+          "noteEn": "Official Zhejiang TV programmes."
+        },
+        {
+          "labelZh": "东方卫视 / 上海广电",
+          "labelEn": "Dragon TV / Shanghai Media Group",
+          "url": "https://www.dragontv.cn/",
+          "noteZh": "核对东方卫视官方信息。",
+          "noteEn": "Official Dragon TV information."
+        },
+        {
+          "labelZh": "广东广播电视台",
+          "labelEn": "Guangdong Radio and Television",
+          "url": "https://www.gdtv.cn/",
+          "noteZh": "核对广东卫视与本地新闻。",
+          "noteEn": "Official Guangdong TV and local news."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "广电官网和自家 App 不是一回事",
+          "titleEn": "Corporate sites and streaming apps are not the same",
+          "paragraphsZh": [
+            "不少广电集团同时有集团官网、卫视频道页和独立视频 App。官网适合核对频道、节目单和新闻稿；完整节目回看往往在自家 App 或视频平台，例如湖南广电的芒果 TV、上海广电的百视 TV。把“官网”当播放页，容易在旧页面里找不到视频入口。",
+            "地方新闻具有明显地域性：部分内容只在省内或自家 App 提供，外地观众打不开是正常版权/区域安排，不是浏览器坏了。"
+          ],
+          "paragraphsEn": [
+            "Many broadcasters run a corporate site, a channel page and a separate streaming app. Corporate sites are best for schedules, channel facts and press releases; full replays usually sit in the streaming app, such as Mango TV for Hunan or BesTV for Shanghai.",
+            "Local news is often regional: some items are province-only or app-only, which is a rights arrangement rather than a browser fault."
+          ]
+        },
+        {
+          "titleZh": "从广电官网找到直播与本地新闻",
+          "titleEn": "Finding the live player and local news on a broadcaster site",
+          "paragraphsZh": [
+            "常见路径是：广电集团官网 → 频道或栏目页 → 官方 App、视频号或央视频直播跳转。官网首页往往以新闻稿和栏目介绍为主，直播入口可能藏在“频道”或“融媒”栏目里，找不到时以本站在直播频道导航里收录的官方链接为准。",
+            "核对站点真假可以看三点：域名是否与广电品牌一致、页脚是否有 ICP 备案与版权声明、是否把你跳转到无关的第三方播放器。本地民生新闻常在“新闻”“民生”栏目或广电官方视频号更新；外地打不开或只看到图文，多半是区域或版权安排，并非故障。"
+          ],
+          "paragraphsEn": [
+            "A common path runs from the broadcaster group site to its channel or programme page, then to the official app, WeChat video account or a Yangshipin live link. The homepage is often news-heavy, so look under channel or new-media sections, and rely on the official links collected in our live channel guide.",
+            "To check a site is genuine, look at the domain, the ICP filing and copyright notice in the footer, and whether it redirects you to an unrelated player. Local news often updates first on the news section or official video account; content that is unavailable outside the province is usually a regional rights decision, not a fault."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：追综艺只收藏了卫视官网",
+      "caseZh": "一位观众想回看上周的综艺，在卫视官网只找到节目介绍。正确做法是从频道百科确认节目名，再到芒果 TV 或百视 TV 等官方平台的节目页搜索；官网用来核对“哪个平台播”，不是回看播放器。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "free-fast-tv-guide",
+      "kind": "guide",
+      "title": "免费 FAST 电视怎么选：广告支持频道与公共点播",
+      "titleEn": "Free ad-supported TV (FAST): channels, public libraries and limits",
+      "eyebrow": "观看指南 · 免费电视",
+      "eyebrowEn": "VIEWING GUIDE · FREE TV",
+      "summary": "FAST 是“免费 + 广告”的线性频道与点播组合：Samsung TV Plus、Roku Channel、Tubi、Plex、Pluto 等怎么选，哪些地区能用。",
+      "summaryEn": "FAST means free, ad-supported linear channels and on-demand: how Samsung TV Plus, Roku Channel, Tubi, Plex, Pluto and peers differ by region.",
+      "forZh": "想不订阅、不安装有线电视就看免费频道的观众",
+      "forEn": "Viewers who want free channels without a cable or subscription",
+      "spec": "免费电视 / FAST · Free ad-supported TV",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "五个常见免费平台",
+        "titleEn": "Five common free platforms",
+        "columnsZh": [
+          "平台",
+          "特点",
+          "主要地区"
+        ],
+        "columnsEn": [
+          "Platform",
+          "Strength",
+          "Main region"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "Samsung TV Plus",
+              "频道多、网页可开，影视与新闻混合",
+              "美国为主，部分全球"
+            ],
+            "en": [
+              "Samsung TV Plus",
+              "Many channels, works on the web, film and news mix",
+              "US-led with some global reach"
+            ]
+          },
+          {
+            "zh": [
+              "The Roku Channel",
+              "电影剧集与直播频道，无需 Roku 设备",
+              "美国"
+            ],
+            "en": [
+              "The Roku Channel",
+              "Films, series and live channels, no Roku device needed",
+              "United States"
+            ]
+          },
+          {
+            "zh": [
+              "Tubi",
+              "电影与类型片多，广告支持",
+              "美国为主"
+            ],
+            "en": [
+              "Tubi",
+              "Deep film and genre catalogue, ad-supported",
+              "Mainly the United States"
+            ]
+          },
+          {
+            "zh": [
+              "Plex",
+              "免费片库 + 直播频道，可兼作个人媒体库",
+              "美国/多地区"
+            ],
+            "en": [
+              "Plex",
+              "Free library and live channels, also a personal media server",
+              "US and selected regions"
+            ]
+          },
+          {
+            "zh": [
+              "Pluto TV",
+              "线性频道体验，频道编排像电视",
+              "美国/欧洲/拉美"
+            ],
+            "en": [
+              "Pluto TV",
+              "Linear channel experience that feels like TV",
+              "US, Europe, Latin America"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先确认所在地区可用",
+          "titleEn": "Check regional availability first",
+          "descZh": "多数 FAST 平台限美国或特定国家，打不开先看官方地区说明。",
+          "descEn": "Most FAST services are US- or country-specific; check official availability before troubleshooting."
+        },
+        {
+          "titleZh": "优先用官方网页试看",
+          "titleEn": "Try the official web player first",
+          "descZh": "无需先装 App，确认片库与账号要求后再决定。",
+          "descEn": "Test the web player before installing an app, and check whether an account is required."
+        },
+        {
+          "titleZh": "把广告时长算进去",
+          "titleEn": "Account for ad breaks",
+          "descZh": "FAST 靠广告免费，电影中间插播广告是常态。",
+          "descEn": "FAST is funded by ads; commercial breaks inside films are normal."
+        },
+        {
+          "titleZh": "片库会轮换",
+          "titleEn": "Expect titles to rotate",
+          "descZh": "今天能看的片可能下月下架，想看的片尽早看并核对官方页面。",
+          "descEn": "Titles come and go; watch soon and verify on the official page."
+        }
+      ],
+      "avoidZh": [
+        "把 FAST 当作永久免费点播库",
+        "安装要求“关闭安全设置”的第三方电视 App",
+        "用假 GPS 绕过地区限制"
+      ],
+      "avoidEn": [
+        "Treating FAST as a permanent on-demand library",
+        "Installing third-party TV apps that ask you to disable security",
+        "Using fake GPS to bypass regional limits"
+      ],
+      "checklistZh": [
+        "确认平台在所在地区可用",
+        "已用官方网页试看",
+        "接受广告与片库轮换",
+        "不安装来源不明的电视应用"
+      ],
+      "checklistEn": [
+        "Confirmed the service works in your region",
+        "Tried the official web player",
+        "Accept ads and rotating catalogues",
+        "Did not install unknown TV apps"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "直播频道导航",
+          "labelEn": "Live TV directory",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "labelZh": "平台百科",
+          "labelEn": "Platform guides",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "video-platform-guide",
+        "local-tv-website-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "Samsung TV Plus",
+          "labelEn": "Samsung TV Plus",
+          "url": "https://www.samsungtvplus.com/",
+          "noteZh": "核对官方频道与地区说明。",
+          "noteEn": "Official channels and regional notes."
+        },
+        {
+          "labelZh": "The Roku Channel",
+          "labelEn": "The Roku Channel",
+          "url": "https://therokuchannel.roku.com/",
+          "noteZh": "核对官方网页入口。",
+          "noteEn": "Official web entry."
+        },
+        {
+          "labelZh": "Tubi",
+          "labelEn": "Tubi",
+          "url": "https://tubitv.com/",
+          "noteZh": "核对官方片库与地区。",
+          "noteEn": "Official catalogue and regions."
+        },
+        {
+          "labelZh": "Plex",
+          "labelEn": "Plex",
+          "url": "https://www.plex.tv/",
+          "noteZh": "核对免费片库与账号要求。",
+          "noteEn": "Free library and account requirements."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "FAST 和公共广播的点播不一样",
+          "titleEn": "FAST is not the same as public broadcaster on-demand",
+          "paragraphsZh": [
+            "FAST 平台以线性频道和广告支持点播为主，内容常是老片、类型片、真人秀和新闻频道；PBS、BBC 等公共广播则提供自家新闻、纪录片和少儿节目，免费但部分只在本国可看。两者可以互补：想随便打开一个频道当背景音用 FAST，想找特定节目或纪录片去公共广播官方站。",
+            "免费不代表无版权：FAST 的内容也按地区授权，且片库会轮换；不要因为“免费”就认为可以随意下载或二次搬运。"
+          ],
+          "paragraphsEn": [
+            "FAST services focus on linear channels and ad-supported on-demand, often with older films, genre titles, reality and news channels. Public broadcasters such as PBS and the BBC offer their own news, documentaries and kids shows, free but sometimes country-only. Use FAST for background TV and public broadcasters for specific programmes.",
+            "Free does not mean rights-free: FAST catalogues are licensed by region and rotate; do not download or re-upload titles just because they are free to watch."
+          ]
+        },
+        {
+          "titleZh": "地区、账号与频道轮换",
+          "titleEn": "Regions, accounts and rotating channels",
+          "paragraphsZh": [
+            "多数 FAST 平台以美国市场为主：Samsung TV Plus、Pluto TV、Tubi 的频道库按国家不同，The Roku Channel 可在网页使用但部分内容要登录，Plex 免费频道需要注册 Plex 账号。看到“not available in your region”属于版权限制，换用官方国际版或公共广播入口，不要找镜像站。",
+            "FAST 片库和频道会轮换：同一部老片这个月在 Tubi、下个月可能到 Pluto TV，某条频道也可能突然下线。追片时先在平台内搜索，找不到就换下一家，不必守着一个入口。PBS、PBS KIDS 免费但部分视频只限美国播放。"
+          ],
+          "paragraphsEn": [
+            "Most FAST services are US-first: channel line-ups on Samsung TV Plus, Pluto TV and Tubi vary by country, The Roku Channel works in a browser with sign-in for some titles, and Plex free channels need a Plex account. “Not available in your region” is a licensing limit; use an official international or public-broadcaster entry instead of mirrors.",
+            "Catalogues rotate: an older film may be on Tubi this month and Pluto TV the next, and individual channels can disappear. Search inside the platform rather than a search engine, and move on if a title is missing. PBS and PBS KIDS are free but some videos are US-only."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：到 Tubi 找一部“永远免费”的纪录片",
+      "caseZh": "一位观众把 Tubi 当固定片库，两个月后找不到收藏的片。正确做法是接受 FAST 轮换：想看的片尽量当月看；如果必须长期回看，去公共广播或官方订阅平台的片库核对。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "sports-live-platform-guide",
+      "kind": "guide",
+      "title": "体育赛事正版直播平台指南：项目、版权与地区",
+      "titleEn": "Live sports on official platforms: sports, rights and regions",
+      "eyebrow": "观看指南 · 体育直播",
+      "eyebrowEn": "VIEWING GUIDE · SPORTS LIVE",
+      "summary": "足球、篮球、网球、F1 等赛事版权分散在央视、咪咕、腾讯体育、爱奇艺体育与 ESPN、DAZN、F1 TV 等官方平台；先按项目找平台，再核对地区与会员范围。",
+      "summaryEn": "Football, basketball, tennis and F1 rights sit across CCTV, Migu, Tencent Sports, iQIYI Sports, ESPN, DAZN and F1 TV; find the platform by sport, then check region and package.",
+      "forZh": "想看正版体育直播但搞不清该买哪个会员的观众",
+      "forEn": "Viewers who want legal sports streams and do not know which package to buy",
+      "spec": "体育直播 / 版权与平台 · Sports live, rights and platforms",
+      "durationZh": "阅读约 7 分钟",
+      "durationEn": "About 7 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "按项目找官方平台",
+        "titleEn": "Find the platform by sport",
+        "columnsZh": [
+          "项目",
+          "中国大陆常见官方入口",
+          "海外常见官方入口"
+        ],
+        "columnsEn": [
+          "Sport",
+          "Mainland China official entries",
+          "International official entries"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "足球",
+              "央视体育、咪咕视频、爱奇艺体育（按赛事）",
+              "ESPN、DAZN、UEFA.tv、FIFA+（按赛事与地区）"
+            ],
+            "en": [
+              "Football",
+              "CCTV Sports, Migu Video, iQIYI Sports (by competition)",
+              "ESPN, DAZN, UEFA.tv, FIFA+ (by competition and region)"
+            ]
+          },
+          {
+            "zh": [
+              "篮球",
+              "腾讯体育、咪咕视频、央视体育",
+              "NBA League Pass、ESPN、FIBA"
+            ],
+            "en": [
+              "Basketball",
+              "Tencent Sports, Migu Video, CCTV Sports",
+              "NBA League Pass, ESPN, FIBA"
+            ]
+          },
+          {
+            "zh": [
+              "网球",
+              "爱奇艺体育、央视体育",
+              "Tennis TV、ESPN"
+            ],
+            "en": [
+              "Tennis",
+              "iQIYI Sports, CCTV Sports",
+              "Tennis TV, ESPN"
+            ]
+          },
+          {
+            "zh": [
+              "赛车 F1",
+              "央视体育、咪咕视频（按赛季）",
+              "F1 TV（Access / Pro，按地区）"
+            ],
+            "en": [
+              "Formula 1",
+              "CCTV Sports, Migu Video (by season)",
+              "F1 TV (Access / Pro, by region)"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "确认赛事与场次",
+          "titleEn": "Confirm the competition and match",
+          "descZh": "同一运动不同联赛版权不同，先查官方赛程上的轮次与时间。",
+          "descEn": "Rights differ by league, so check the exact round and time on the official schedule."
+        },
+        {
+          "titleZh": "查官方版权方",
+          "titleEn": "Check the official rights holder",
+          "descZh": "联赛官网的“Where to watch”最可靠，不要只看论坛链接。",
+          "descEn": "The league’s official “Where to watch” page is the most reliable source."
+        },
+        {
+          "titleZh": "核对地区与会员范围",
+          "titleEn": "Check region and package scope",
+          "descZh": "ESPN+ 不等于 ESPN 全频道，体育会员也未必覆盖全部赛事。",
+          "descEn": "ESPN+ is not all of ESPN, and a sports pass may not cover every competition."
+        },
+        {
+          "titleZh": "开赛前 10 分钟再确认",
+          "titleEn": "Re-check ten minutes before kick-off",
+          "descZh": "赛事可能临时改平台或需电视服务商登录。",
+          "descEn": "Matches can move platform or require a TV-provider login at short notice."
+        }
+      ],
+      "avoidZh": [
+        "购买“全赛事永久会员”话术的站外代充",
+        "把比分站当直播源",
+        "使用需要关闭安全设置的盗播插件"
+      ],
+      "avoidEn": [
+        "Buying off-site “all-sports lifetime” top-ups",
+        "Using score sites as streams",
+        "Installing pirated plugins that require disabling security"
+      ],
+      "checklistZh": [
+        "已确认具体赛事与轮次",
+        "查到联赛官方版权方",
+        "核对过所在地区与套餐范围",
+        "用官方账号登录观看"
+      ],
+      "checklistEn": [
+        "Confirmed the exact competition and round",
+        "Found the league’s official broadcaster",
+        "Checked region and package scope",
+        "Watching with an official account"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "直播频道导航",
+          "labelEn": "Live TV directory",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "labelZh": "体育平台百科",
+          "labelEn": "Sports platform guides",
+          "hrefZh": "https://watch.tvcn.org/platforms/espn/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/espn/"
+        }
+      ],
+      "related": [
+        "live-guide",
+        "free-fast-tv-guide",
+        "video-platform-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "央视体育",
+          "labelEn": "CCTV Sports",
+          "url": "https://sports.cctv.com/",
+          "noteZh": "核对央视体育赛事与直播信息。",
+          "noteEn": "Official CCTV Sports events and live info."
+        },
+        {
+          "labelZh": "咪咕视频",
+          "labelEn": "Migu Video",
+          "url": "https://www.miguvideo.com/",
+          "noteZh": "核对体育会员与赛事版权。",
+          "noteEn": "Sports membership and event rights."
+        },
+        {
+          "labelZh": "ESPN",
+          "labelEn": "ESPN",
+          "url": "https://www.espn.com/",
+          "noteZh": "核对美国赛事与 Watch 入口。",
+          "noteEn": "US events and ESPN Watch entries."
+        },
+        {
+          "labelZh": "F1 TV",
+          "labelEn": "F1 TV",
+          "url": "https://f1tv.formula1.com/",
+          "noteZh": "核对 F1 官方套餐与地区。",
+          "noteEn": "Official F1 plans and regions."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "为什么同一个联赛换平台",
+          "titleEn": "Why the same league changes platform",
+          "paragraphsZh": [
+            "体育版权按赛季、地区和媒体类型拆分：电视转播、流媒体独播、短视频集锦可能分属不同平台。一个赛季在咪咕，下赛季可能到腾讯或爱奇艺体育；海外版权又由 ESPN、DAZN 等分别持有。因此不要记“某队永远在 X 平台”，而要每次按赛事查官方版权方。",
+            "会员范围也要逐项核对：ESPN+ 不含全部 ESPN 电视频道节目，F1 TV 有 Access 与 Pro 档，NFL+ 主要面向美国本地市场。购买前读官方对比页，比看第三方测评更可靠。"
+          ],
+          "paragraphsEn": [
+            "Sports rights are split by season, region and media type: TV, exclusive streaming and highlights can all sit on different services. A league may move from one platform to another next season, and international rights sit with different broadcasters. Do not assume a team always lives on one platform; check the official broadcaster for each competition.",
+            "Package scope matters: ESPN+ does not include all ESPN TV channels, F1 TV has Access and Pro tiers, and NFL+ is mainly a US product. Read the official comparison page before buying."
+          ]
+        },
+        {
+          "titleZh": "赛程时间与开赛前核对",
+          "titleEn": "Schedules, kickoff times and pre-match checks",
+          "paragraphsZh": [
+            "赛程以赛事官方或持权平台为准：国际足联、欧足联、F1、NBA 官网都会列出各时区开球时间。换算北京时间时留意欧洲夏令时，每年 3 月末到 10 月末中欧比北京晚 6 小时，冬令时晚 7 小时；NBA 常规赛多在上午，F1 排位赛常在深夜。",
+            "开赛前 15 分钟重新打开官方直播页，显示“等待信号”或“即将开始”属正常。免费集锦和直播是两套版权：央视体育、咪咕、腾讯体育的免费场次与会员专享会分开标注；不要购买非官方“永久会员”或共享账号。"
+          ],
+          "paragraphsEn": [
+            "Use the competition organiser or rights holder for fixtures: FIFA, UEFA, F1 and the NBA publish kickoff times by time zone. Remember daylight saving when converting, and check whether a match falls in the early hours of your local morning.",
+            "Reopen the official stream 15 minutes before kickoff; a waiting or starting-soon screen is normal. Free highlights and live rights are separate packages, and free versus members-only matches are labelled on the rights holder’s page. Avoid unofficial lifetime memberships or shared logins."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：买了体育会员才发现比赛不在范围",
+      "caseZh": "一位观众为一场足球赛开了体育会员，开赛时发现该赛事属于另一家平台。正确做法是先在联赛官网或球队官网的“Where to watch”查本场比赛的官方转播方，再买对应平台的最小套餐。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "learning-video-guide",
+      "kind": "guide",
+      "title": "免费公开课与知识视频平台指南：先选课再学习",
+      "titleEn": "Free courses and learning video platforms: choose the course first",
+      "eyebrow": "观看指南 · 学习视频",
+      "eyebrowEn": "VIEWING GUIDE · LEARNING",
+      "summary": "中国大学 MOOC、学堂在线、国家中小学智慧教育平台、网易公开课与 B 站知识区怎么分工：系统课去慕课，碎片讲解去视频平台，先看课程大纲再投入时间。",
+      "summaryEn": "How China University MOOC, XuetangX, the national K-12 platform, NetEase Open Course and Bilibili differ: use MOOCs for structured courses and video platforms for quick explainers.",
+      "forZh": "想用免费视频系统学一门课的学生与职场人",
+      "forEn": "Students and professionals who want structured free video learning",
+      "spec": "学习视频 / 公开课与慕课 · Learning video, open courses and MOOCs",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "按学习目标选平台",
+        "titleEn": "Match the platform to the goal",
+        "columnsZh": [
+          "目标",
+          "更适合的平台",
+          "原因"
+        ],
+        "columnsEn": [
+          "Goal",
+          "Better platform",
+          "Why"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "系统学完一门大学课程",
+              "中国大学 MOOC、学堂在线",
+              "按周组织，有测验、作业和结课证明"
+            ],
+            "en": [
+              "Finish a university-level course",
+              "China University MOOC, XuetangX",
+              "Weekly structure with quizzes, assignments and certificates"
+            ]
+          },
+          {
+            "zh": [
+              "中小学同步学习",
+              "国家中小学智慧教育平台",
+              "教育部官方同步课，免费"
+            ],
+            "en": [
+              "K-12 curriculum support",
+              "National Smart Education Platform",
+              "Official Ministry of Education aligned lessons, free"
+            ]
+          },
+          {
+            "zh": [
+              "快速查一个知识点",
+              "B 站知识区、网易公开课",
+              "短视频/讲座切入快，适合补概念"
+            ],
+            "en": [
+              "Look up one concept quickly",
+              "Bilibili knowledge, NetEase Open Course",
+              "Fast explainers and lectures for filling a gap"
+            ]
+          },
+          {
+            "zh": [
+              "看名校公开讲座",
+              "网易公开课、学堂在线",
+              "聚合 TED、名校课程和讲座"
+            ],
+            "en": [
+              "Watch university lectures",
+              "NetEase Open Course, XuetangX",
+              "Aggregated TED talks and university lectures"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先写清学习目标",
+          "titleEn": "Write the learning goal first",
+          "descZh": "是考试、做项目还是补概念？目标不同，平台不同。",
+          "descEn": "Exam, project or general understanding? Different goals need different platforms."
+        },
+        {
+          "titleZh": "看大纲和开课时间",
+          "titleEn": "Read the syllabus and schedule",
+          "descZh": "慕课有开课周期，确认能否回看、是否有作业与证书。",
+          "descEn": "MOOCs run on schedules; check replay access, assignments and certificates."
+        },
+        {
+          "titleZh": "免费旁听还是付费认证",
+          "titleEn": "Audit free or pay for a certificate",
+          "descZh": "多数慕课可免费旁听，证书与认证按需购买。",
+          "descEn": "Most MOOCs can be audited free; buy a certificate only if you need it."
+        },
+        {
+          "titleZh": "学完做一个小产出",
+          "titleEn": "Finish with a small deliverable",
+          "descZh": "笔记、项目或复述录音，比“看完”更能检验掌握。",
+          "descEn": "Notes, a project or a recorded explanation tests learning better than finishing videos."
+        }
+      ],
+      "avoidZh": [
+        "一次收藏几十门课却不开始",
+        "只看短视频就宣称学会系统知识",
+        "为“包过证书”购买非官方渠道"
+      ],
+      "avoidEn": [
+        "Saving dozens of courses without starting",
+        "Claiming mastery from short clips alone",
+        "Buying “guaranteed certificates” from unofficial sellers"
+      ],
+      "checklistZh": [
+        "目标已写清",
+        "课程大纲与开课时间已看",
+        "知道免费与付费边界",
+        "安排了学完后的练习或产出"
+      ],
+      "checklistEn": [
+        "Goal written down",
+        "Checked syllabus and schedule",
+        "Know the free/paid boundary",
+        "Planned an exercise or output"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "学视频主站",
+          "labelEn": "Learn Video",
+          "hrefZh": "https://learn.tvcn.org/",
+          "hrefEn": "https://learn.tvcn.org/en/"
+        },
+        {
+          "labelZh": "知识视频平台百科",
+          "labelEn": "Learning platform guides",
+          "hrefZh": "https://watch.tvcn.org/platforms/icourse163/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/bilibili/"
+        }
+      ],
+      "related": [
+        "video-platform-guide",
+        "kids-video-guide",
+        "documentary-platform-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "中国大学 MOOC",
+          "labelEn": "China University MOOC",
+          "url": "https://www.icourse163.org/",
+          "noteZh": "核对课程与开课周期。",
+          "noteEn": "Courses and session dates."
+        },
+        {
+          "labelZh": "学堂在线",
+          "labelEn": "XuetangX",
+          "url": "https://www.xuetangx.com/",
+          "noteZh": "核对高校与职业课程。",
+          "noteEn": "University and career courses."
+        },
+        {
+          "labelZh": "国家中小学智慧教育平台",
+          "labelEn": "National Smart Education Platform",
+          "url": "https://basic.smartedu.cn/",
+          "noteZh": "核对中小学同步资源。",
+          "noteEn": "Official K-12 curriculum resources."
+        },
+        {
+          "labelZh": "网易公开课",
+          "labelEn": "NetEase Open Course",
+          "url": "https://open.163.com/",
+          "noteZh": "核对公开课与讲座。",
+          "noteEn": "Open courses and lectures."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "慕课和视频平台的分工",
+          "titleEn": "How MOOCs and video platforms divide the work",
+          "paragraphsZh": [
+            "慕课平台像学校：有课程大纲、按周视频、测验和结课要求，适合需要完整路径的人；B 站、小红书等视频平台像问答和灵感库，强在随时切入、讲解直观，但内容质量与完整性参差。高效用法是：先在视频平台搜一个概念建立直觉，再找一个慕课系统学完，最后用项目检验。",
+            "证书不是学习目的。多数免费旁听已经包含视频与测验，认证证书主要对求职或学分有用；如果只是自我提升，把钱和时间留给练习更划算。"
+          ],
+          "paragraphsEn": [
+            "A MOOC is like a school: syllabus, weekly videos, quizzes and completion rules, built for people who need a complete path. Video platforms are more like a Q&A and inspiration library: easy to dip into and visual, but uneven in depth. A good pattern is to use short videos to build intuition, then finish one MOOC for structure and test it with a project.",
+            "A certificate is not the goal. Free auditing usually includes videos and quizzes; paid certificates matter mainly for jobs or credit. If you are learning for yourself, spend the money and time on practice instead."
+          ]
+        },
+        {
+          "titleZh": "判断一门课值不值得投入",
+          "titleEn": "Judging whether a course is worth your time",
+          "paragraphsZh": [
+            "选课前看四样：课程大纲是否按周列出、有无先修要求、讲义和作业能否下载、最近一次开课时间。国家中小学智慧教育平台按教材版本和年级筛选，中国大学 MOOC 和学堂在线看是否支持免费旁听；只有视频列表、没有说明和作业的“课程”，更适合当讲座而非系统学习。",
+            "学习时先用导论判断难度，按周做笔记和练习，卡住再到 B 站或 YouTube 找某个知识点的短讲解，而不是一开始就囤十几门课。B 站长课程注意区分学校官方账号、原作者与搬运号；证书按需购买，多数免费旁听已包含视频和测验。"
+          ],
+          "paragraphsEn": [
+            "Before enrolling, check four things: a weekly syllabus, prerequisites, downloadable notes and assignments, and the latest start date. On YouTube, university open courses and public-broadcast channels are safer defaults than anonymous uploaders; a playlist with no syllabus is closer to a lecture than a course.",
+            "Use the introduction to judge difficulty, take notes and do exercises weekly, and only then search short explainers for a specific gap. Finish one short course before collecting more, and check whether a certificate is actually needed; most free audit tracks already include videos and quizzes."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：收藏了 40 门课还没开始",
+      "caseZh": "一位读者看到推荐就收藏课程，半年后一门没开。正确做法是先选一门 4–6 周、每周 2–3 小时的课，写在日历里，学完再收藏下一门；同时把“开课时间”记清楚，避免错过只能看回放的课。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "kids-video-guide",
+      "kind": "guide",
+      "title": "少儿动画与英语启蒙视频指南：年龄、语言与家长控制",
+      "titleEn": "Kids animation and English learning video: age, language and parental controls",
+      "eyebrow": "观看指南 · 亲子视频",
+      "eyebrowEn": "VIEWING GUIDE · KIDS & FAMILY",
+      "summary": "宝宝巴士、碰碰狐、CoComelon、Super Simple、PBS KIDS、CBeebies 各有年龄与语言侧重；选官方入口，开青少年模式，控制单次时长。",
+      "summaryEn": "BabyBus, Pinkfong, CoComelon, Super Simple, PBS KIDS and CBeebies each have an age and language focus; choose official entries, set controls and limit session length.",
+      "forZh": "给孩子挑英文儿歌、动画和启蒙视频的家长",
+      "forEn": "Parents choosing English songs, cartoons and learning videos for children",
+      "spec": "少儿视频 / 儿歌与启蒙 · Kids video, songs and early learning",
+      "durationZh": "阅读约 5 分钟",
+      "durationEn": "About 5 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "按年龄与语言选",
+        "titleEn": "Choose by age and language",
+        "columnsZh": [
+          "平台",
+          "适合年龄",
+          "内容侧重"
+        ],
+        "columnsEn": [
+          "Platform",
+          "Age",
+          "Focus"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "宝宝巴士",
+              "0–6 岁",
+              "中文儿歌、生活习惯与认知启蒙"
+            ],
+            "en": [
+              "BabyBus",
+              "0–6",
+              "Chinese nursery rhymes, habits and early concepts"
+            ]
+          },
+          {
+            "zh": [
+              "碰碰狐 Pinkfong",
+              "1–6 岁",
+              "英文/多语儿歌与动画"
+            ],
+            "en": [
+              "Pinkfong",
+              "1–6",
+              "English and multilingual songs and animation"
+            ]
+          },
+          {
+            "zh": [
+              "CoComelon",
+              "1–4 岁",
+              "英文儿歌、日常作息与颜色数字"
+            ],
+            "en": [
+              "CoComelon",
+              "1–4",
+              "English nursery rhymes, routines, colours and numbers"
+            ]
+          },
+          {
+            "zh": [
+              "Super Simple Songs",
+              "2–7 岁",
+              "英文儿歌、手工与课堂活动"
+            ],
+            "en": [
+              "Super Simple Songs",
+              "2–7",
+              "English songs, crafts and classroom activities"
+            ]
+          },
+          {
+            "zh": [
+              "PBS KIDS / CBeebies",
+              "2–8 岁",
+              "英语动画、故事与学习游戏；部分内容限地区"
+            ],
+            "en": [
+              "PBS KIDS / CBeebies",
+              "2–8",
+              "English animation, stories and learning games; some items region-limited"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先看年龄分级",
+          "titleEn": "Check the age rating first",
+          "descZh": "2 岁看儿歌，5 岁再看故事性动画，不按“热门”一刀切。",
+          "descEn": "Songs for age two, story cartoons later; do not choose by popularity alone."
+        },
+        {
+          "titleZh": "从官方入口进入",
+          "titleEn": "Open official entries only",
+          "descZh": "官网、官方 App 或官方频道；避开搬运合集和弹窗下载站。",
+          "descEn": "Official sites, apps or channels; avoid re-upload collections and pop-up download sites."
+        },
+        {
+          "titleZh": "打开家长控制",
+          "titleEn": "Turn on parental controls",
+          "descZh": "设置观看时长、青少年模式和免密支付关闭。",
+          "descEn": "Set time limits, kids mode and disable one-tap purchases."
+        },
+        {
+          "titleZh": "陪看并复述",
+          "titleEn": "Co-view and recap",
+          "descZh": "看完让孩子复述一个词或情节，比自动连播更有学习效果。",
+          "descEn": "Ask the child to recall one word or plot point; it beats autoplay."
+        }
+      ],
+      "avoidZh": [
+        "把手机交给孩子无限自动连播",
+        "下载“无广告破解版儿歌 App”",
+        "在不正规页面输入支付信息"
+      ],
+      "avoidEn": [
+        "Leaving a child alone with endless autoplay",
+        "Installing cracked “ad-free kids” apps",
+        "Entering payment details on unofficial pages"
+      ],
+      "checklistZh": [
+        "平台与年龄匹配",
+        "入口为官方站点或官方商店",
+        "家长控制与时长限制已开",
+        "陪看并做了简单复述"
+      ],
+      "checklistEn": [
+        "Platform matches the child’s age",
+        "Opened an official site or store listing",
+        "Parental controls and time limits are on",
+        "Co-viewed and did a short recap"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "少儿平台百科",
+          "labelEn": "Kids platform guides",
+          "hrefZh": "https://watch.tvcn.org/platforms/babybus/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/bilibili/"
+        },
+        {
+          "labelZh": "素材库",
+          "labelEn": "Resources",
+          "hrefZh": "https://res.tvcn.org/",
+          "hrefEn": "https://res.tvcn.org/en/"
+        }
+      ],
+      "related": [
+        "learning-video-guide",
+        "video-platform-guide",
+        "free-fast-tv-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "宝宝巴士",
+          "labelEn": "BabyBus",
+          "url": "https://www.babybus.com/",
+          "noteZh": "核对官方儿歌与动画入口。",
+          "noteEn": "Official songs and animation entry."
+        },
+        {
+          "labelZh": "Pinkfong",
+          "labelEn": "Pinkfong",
+          "url": "https://www.pinkfong.com/",
+          "noteZh": "核对官方儿歌与应用说明。",
+          "noteEn": "Official songs and app notes."
+        },
+        {
+          "labelZh": "Super Simple",
+          "labelEn": "Super Simple",
+          "url": "https://supersimple.com/",
+          "noteZh": "核对儿歌、手工与课堂资源。",
+          "noteEn": "Songs, crafts and classroom resources."
+        },
+        {
+          "labelZh": "PBS KIDS",
+          "labelEn": "PBS KIDS",
+          "url": "https://pbskids.org/",
+          "noteZh": "核对免费儿童视频与游戏。",
+          "noteEn": "Free kids videos and games."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "英语启蒙不是越早越好",
+          "titleEn": "Earlier is not automatically better",
+          "paragraphsZh": [
+            "低龄儿童看英文儿歌的关键是“可理解输入 + 重复”：短句、动作和图像对应，同一组儿歌反复看比不停换新内容有效。家长可以在旁边跟着做动作、指认物品，把屏幕内容变成互动，而不是把屏幕当保姆。",
+            "不同平台内容风格差异大：CoComelon 偏日常作息与颜色数字，Super Simple 偏课堂与手工，Pinkfong 偏节奏感强的儿歌，PBS KIDS 偏故事和探究。先按孩子当前兴趣选一条线，不要一次开五个平台。"
+          ],
+          "paragraphsEn": [
+            "For young children, English songs work through comprehensible input and repetition: short phrases matched to actions and pictures. Repeating a small set beats constantly switching. Co-viewing turns screen time into interaction instead of babysitting.",
+            "Styles differ: CoComelon leans on routines, colours and numbers; Super Simple on classroom and craft activities; Pinkfong on catchy songs; PBS KIDS on stories and inquiry. Pick one lane that fits the child’s interest instead of opening five services at once."
+          ]
+        },
+        {
+          "titleZh": "家长控制与观看习惯",
+          "titleEn": "Parental controls and viewing habits",
+          "paragraphsZh": [
+            "先打开平台儿童或青少年模式：YouTube Kids 选年龄段，B 站开青少年模式，PBS KIDS 按年龄分区，国内长视频 App 在“设置—青少年模式”设密码。同时关闭自动播放和推荐流，约定每次两到三集，用计时器提前说好结束时间。",
+            "优先官方 App 或官网，避开把儿歌剪成长时间合集、夹带广告的第三方频道；低龄儿童用外放音箱，不用耳机，保持距离和光线。中英文儿歌分时段看，同一主题（颜色、动物、数字）中英交替，比同时开两个语言更容易对应。"
+          ],
+          "paragraphsEn": [
+            "Turn on kids profiles first: YouTube Kids with an age setting, PBS KIDS by age band, CBeebies and other public-broadcast apps, and a passcode for any shared streaming profile. Switch off autoplay and recommendation feeds, agree on two or three episodes per session, and use a timer so the ending is predictable.",
+            "Prefer official apps and sites over unofficial compilation channels that splice long videos with ads and fast cuts. Check age ratings, co-view and talk about what is on screen. For bilingual children, separate Chinese and English sessions and repeat the same theme (colours, animals, numbers) across languages; use a speaker rather than headphones for young children."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：孩子刷到“十倍速儿歌合集”",
+      "caseZh": "家长发现孩子在看十个小时的“儿歌合集”，节奏被剪得很快、还带购物广告。正确做法是回到官方频道或官方 App，按 3–5 首一组播放，设置时长，看完一起唱一遍。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "documentary-platform-guide",
+      "kind": "guide",
+      "title": "纪录片与纪实平台指南：官方片库、频道与字幕",
+      "titleEn": "Documentary platforms and channels: official libraries, feeds and subtitles",
+      "eyebrow": "观看指南 · 纪录片",
+      "eyebrowEn": "VIEWING GUIDE · DOCUMENTARY",
+      "summary": "央视网纪录片、BBC Earth、DW Documentary、PBS、NPR Music 等官方纪实入口怎么选：免费片库、地区限制与中英字幕差异。",
+      "summaryEn": "How CCTV Documentary, BBC Earth, DW Documentary, PBS and NPR Music compare: free libraries, region limits and subtitle differences.",
+      "forZh": "喜欢自然、历史、社会纪录片并希望看正版完整片的观众",
+      "forEn": "Viewers who want legal full-length nature, history and society documentaries",
+      "spec": "纪录片 / 官方片库与频道 · Documentary, official libraries and channels",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "按题材和语言选",
+        "titleEn": "Choose by subject and language",
+        "columnsZh": [
+          "平台",
+          "优势题材",
+          "语言/地区"
+        ],
+        "columnsEn": [
+          "Platform",
+          "Strength",
+          "Language / region"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "央视网纪录片",
+              "中国历史、人文、自然与社会",
+              "中文，中国大陆免费"
+            ],
+            "en": [
+              "CCTV Documentary",
+              "Chinese history, culture, nature and society",
+              "Chinese, free in mainland China"
+            ]
+          },
+          {
+            "zh": [
+              "BBC Earth",
+              "自然与野生动物",
+              "英文，部分内容地区限制"
+            ],
+            "en": [
+              "BBC Earth",
+              "Nature and wildlife",
+              "English, some items region-limited"
+            ]
+          },
+          {
+            "zh": [
+              "DW Documentary",
+              "全球议题、社会与人文",
+              "英文/多语字幕，官网免费"
+            ],
+            "en": [
+              "DW Documentary",
+              "Global issues, society and culture",
+              "English/multilingual, free on site"
+            ]
+          },
+          {
+            "zh": [
+              "PBS",
+              "调查纪录片、科学、历史",
+              "英文，美国为主"
+            ],
+            "en": [
+              "PBS",
+              "Investigative, science and history films",
+              "English, mainly US"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先看官方片库页",
+          "titleEn": "Start on the official library page",
+          "descZh": "用官方分类或节目名搜索，避免只看搬运切片。",
+          "descEn": "Browse official genres or programme titles, not re-uploaded clips."
+        },
+        {
+          "titleZh": "核对字幕与语言",
+          "titleEn": "Check subtitles and language",
+          "descZh": "官网全集通常标注字幕语言，预告片不一定代表正片。",
+          "descEn": "Official pages usually list subtitle tracks; a trailer may differ from the full film."
+        },
+        {
+          "titleZh": "接受地区与时效",
+          "titleEn": "Accept region and availability limits",
+          "descZh": "版权片库会过期，公共广播部分节目仅本国可看。",
+          "descEn": "Rights expire and some public-broadcast films are country-only."
+        },
+        {
+          "titleZh": "深入看官方节目页",
+          "titleEn": "Read the official programme page",
+          "descZh": "制作方通常会列出拍摄背景与来源，便于判断信息质量。",
+          "descEn": "Producers usually list background and sources, helping you judge credibility."
+        }
+      ],
+      "avoidZh": [
+        "把切片当完整纪录片",
+        "下载压制版字幕并二次上传",
+        "在盗版站输入账号或安装插件"
+      ],
+      "avoidEn": [
+        "Mistaking clips for full documentaries",
+        "Downloading ripped subtitles and re-uploading",
+        "Logging in or installing plugins on piracy sites"
+      ],
+      "checklistZh": [
+        "从官方片库进入",
+        "确认正片与字幕语言",
+        "知道地区限制",
+        "看完记录来源与制作方"
+      ],
+      "checklistEn": [
+        "Started from the official library",
+        "Confirmed full film and subtitle language",
+        "Know the region limits",
+        "Noted source and producer after watching"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "纪实平台百科",
+          "labelEn": "Documentary platform guides",
+          "hrefZh": "https://watch.tvcn.org/platforms/pbs/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/pbs/"
+        },
+        {
+          "labelZh": "直播频道导航",
+          "labelEn": "Live TV directory",
+          "hrefZh": "https://watch.tvcn.org/live/",
+          "hrefEn": "https://watch.tvcn.org/en/live/"
+        }
+      ],
+      "related": [
+        "learning-video-guide",
+        "video-platform-guide",
+        "free-fast-tv-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "央视网纪录片",
+          "labelEn": "CCTV Documentary",
+          "url": "https://jishi.cctv.com/",
+          "noteZh": "核对官方纪录片片库。",
+          "noteEn": "Official documentary library."
+        },
+        {
+          "labelZh": "BBC Earth",
+          "labelEn": "BBC Earth",
+          "url": "https://www.bbcearth.com/",
+          "noteZh": "核对自然纪录片与官方栏目。",
+          "noteEn": "Nature documentaries and official programmes."
+        },
+        {
+          "labelZh": "DW Documentary",
+          "labelEn": "DW Documentary",
+          "url": "https://www.dw.com/en/tv/docfilm/s-3610",
+          "noteZh": "核对纪实节目与字幕。",
+          "noteEn": "Documentary programmes and subtitles."
+        },
+        {
+          "labelZh": "PBS",
+          "labelEn": "PBS",
+          "url": "https://www.pbs.org/",
+          "noteZh": "核对免费纪录片与地区限制。",
+          "noteEn": "Free documentaries and regional limits."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "公共广播纪录片为什么值得看",
+          "titleEn": "Why public-broadcast documentaries are worth your time",
+          "paragraphsZh": [
+            "BBC、PBS、DW、NHK 等公共广播机构通常有严格的编辑规范与事实核查流程，纪录片常在官网提供制作信息、采访对象和延伸阅读。相比短视频切片，完整版能保留论证链条和反方观点，适合想真正了解一个议题的人。",
+            "地区限制不是内容质量问题。公共广播靠公共资金或牌照费运营，版权按本国优先授权；海外观众可看官网新闻与官方 YouTube 频道的公开片段，完整片可查是否在官方国际平台上线。"
+          ],
+          "paragraphsEn": [
+            "Public broadcasters such as the BBC, PBS, DW and NHK usually follow strict editorial and fact-checking standards, and often publish production notes, interviewee details and further reading alongside documentaries. Full films preserve the argument and counter-arguments better than clips.",
+            "Geo-blocking is a rights arrangement, not a quality issue. Public broadcasters are funded by public money or licence fees and license content for their home market first; overseas viewers can still use official news sites and YouTube clips."
+          ]
+        },
+        {
+          "titleZh": "怎么找完整片与字幕",
+          "titleEn": "Finding full films and subtitles",
+          "paragraphsZh": [
+            "先查官方节目页：BBC 用 BBC Programmes 搜索片名，PBS 在 pbs.org 节目官网或 PBS Video 找，DW 在 dw.com 纪录片栏目，央视纪录片在央视网纪录频道按片名检索。节目页会写明制作年份、时长、字幕和可看地区，比在视频平台搜片名更准。",
+            "字幕以官方播放器为准：BBC Earth、DW Documentary 等官方 YouTube 频道通常提供 CC 英文字幕，部分配有中文字幕；PBS 和 BBC 官网多为英文字幕。自动翻译字幕容易译错人名和数字，需要引用原话时对照官网文字稿或节目页；完整片受地区限制时，先看官方预告、播客或文字稿，不要下载来源不明的片源。"
+          ],
+          "paragraphsEn": [
+            "Start with the official programme page: BBC Programmes, PBS Video or the programme site, DW’s documentary section, NHK WORLD VOD. The page states the year, duration, subtitles and availability window, which is more reliable than searching the title on a video platform.",
+            "Subtitles are most accurate in the official player: BBC Earth, DW Documentary and PBS usually provide captions on their own sites and official YouTube channels. Auto-translated captions can mangle names and figures; check the broadcaster’s transcript before quoting. When a full film is geo-blocked, use official trailers, podcasts or articles instead of reuploads."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：在短视频里看完了“纪录片”",
+      "caseZh": "一位观众在短视频平台刷到 3 分钟“纪录片解说”，以为已经了解事件全貌。正确做法是顺着标题找到原片官方页面，核对制作方、年份与完整采访，再决定是否值得看全集。",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "video-platform-guide",
+      "kind": "guide",
+      "title": "综合视频平台怎么选：长视频、短视频与官方入口",
+      "titleEn": "How to choose general video platforms: long-form, short-form and official entries",
+      "eyebrow": "观看指南 · 平台选择",
+      "eyebrowEn": "VIEWING GUIDE · PLATFORMS",
+      "summary": "腾讯视频、爱奇艺、优酷、芒果 TV、B 站、抖音、快手、小红书、微博视频、YouTube、Netflix 等 90 个官方入口怎么按需求选：看剧、学知识、追热点还是找灵感。",
+      "summaryEn": "How to choose among 90 official entries such as Tencent Video, iQIYI, Youku, Mango TV, Bilibili, Douyin, Kuaishou, Xiaohongshu, Weibo Video, YouTube and Netflix by need.",
+      "forZh": "面对一大堆视频平台不知道先打开哪个的用户",
+      "forEn": "Viewers overwhelmed by a long list of video platforms",
+      "spec": "综合平台 / 选平台与官方入口 · General platforms, choosing and official entries",
+      "durationZh": "阅读约 6 分钟",
+      "durationEn": "About 6 minutes",
+      "levelZh": "入门",
+      "levelEn": "Beginner",
+      "table": {
+        "titleZh": "按需求选平台",
+        "titleEn": "Match the platform to the need",
+        "columnsZh": [
+          "需求",
+          "优先平台",
+          "说明"
+        ],
+        "columnsEn": [
+          "Need",
+          "First choice",
+          "Notes"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "追国产剧、综艺、电影",
+              "腾讯视频、爱奇艺、优酷、芒果 TV",
+              "独播内容分散，先查版权再开会员"
+            ],
+            "en": [
+              "Chinese drama, variety and film",
+              "Tencent Video, iQIYI, Youku, Mango TV",
+              "Exclusives are split; confirm the rights holder before subscribing"
+            ]
+          },
+          {
+            "zh": [
+              "学知识、看中长视频",
+              "B 站、YouTube、公开课平台",
+              "B 站中文讲解多，YouTube 英文官方频道多"
+            ],
+            "en": [
+              "Learning and long-form",
+              "Bilibili, YouTube, MOOC platforms",
+              "Bilibili for Chinese explainers, YouTube for English official channels"
+            ]
+          },
+          {
+            "zh": [
+              "看热点、短视频",
+              "抖音、快手、微博视频、小红书、TikTok",
+              "热点看微博/抖音，生活方式看小红书"
+            ],
+            "en": [
+              "Trends and short video",
+              "Douyin, Kuaishou, Weibo Video, Xiaohongshu, TikTok",
+              "Weibo/Douyin for news, Xiaohongshu for lifestyle"
+            ]
+          },
+          {
+            "zh": [
+              "海外流媒体与原创",
+              "Netflix、Disney+、Prime Video、Max、Hulu",
+              "按地区订阅，片库差异大"
+            ],
+            "en": [
+              "International streaming and originals",
+              "Netflix, Disney+, Prime Video, Max, Hulu",
+              "Region-based subscriptions with different catalogues"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先判断内容类型",
+          "titleEn": "Identify the content type first",
+          "descZh": "长剧、短视频、直播还是课程？不同类型对应不同平台。",
+          "descEn": "Long drama, short video, live or course? Each maps to different platforms."
+        },
+        {
+          "titleZh": "查版权与官方入口",
+          "titleEn": "Check rights and the official entry",
+          "descZh": "用平台百科确认域名与地区，不点名称相似的仿冒站。",
+          "descEn": "Use platform guides to confirm domain and region; skip look-alike sites."
+        },
+        {
+          "titleZh": "比较会员与免费边界",
+          "titleEn": "Compare membership and free limits",
+          "descZh": "只为一部剧开会员前，先比较单月价格与免费内容。",
+          "descEn": "Before subscribing for one show, compare a single month and free alternatives."
+        },
+        {
+          "titleZh": "只装需要的 App",
+          "titleEn": "Install only what you need",
+          "descZh": "网页能解决的先用网页，减少通知打扰与自动续费。",
+          "descEn": "Use the web where possible to cut notifications and accidental renewals."
+        }
+      ],
+      "avoidZh": [
+        "相信“全网VIP免费看”的聚合站",
+        "一次性开多个连续包月",
+        "在非官方页面输入账号密码"
+      ],
+      "avoidEn": [
+        "Trusting “all VIP free” aggregator sites",
+        "Opening several auto-renewing subscriptions at once",
+        "Entering passwords on unofficial pages"
+      ],
+      "checklistZh": [
+        "内容类型与平台匹配",
+        "域名是官方入口",
+        "会员范围与地区已确认",
+        "关闭不需要的自动续费"
+      ],
+      "checklistEn": [
+        "Content type matches the platform",
+        "Domain is the official entry",
+        "Checked membership scope and region",
+        "Turned off unneeded auto-renewal"
+      ],
+      "links": [
+        {
+          "labelZh": "平台直达",
+          "labelEn": "Platform directory",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "平台筛选",
+          "labelEn": "Platform filters",
+          "hrefZh": "https://watch.tvcn.org/platforms/",
+          "hrefEn": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "labelZh": "热播短剧",
+          "labelEn": "Short dramas",
+          "hrefZh": "https://watch.tvcn.org/shorts/",
+          "hrefEn": "https://watch.tvcn.org/en/shorts/"
+        }
+      ],
+      "related": [
+        "free-fast-tv-guide",
+        "free-fast-tv-guide",
+        "learning-video-guide"
+      ],
+      "sources": [
+        {
+          "labelZh": "哔哩哔哩",
+          "labelEn": "Bilibili",
+          "url": "https://www.bilibili.com/",
+          "noteZh": "核对中文中长视频与知识内容。",
+          "noteEn": "Chinese long-form and knowledge video."
+        },
+        {
+          "labelZh": "腾讯视频",
+          "labelEn": "Tencent Video",
+          "url": "https://v.qq.com/",
+          "noteZh": "核对剧集、综艺与体育入口。",
+          "noteEn": "Drama, variety and sports entries."
+        },
+        {
+          "labelZh": "YouTube",
+          "labelEn": "YouTube",
+          "url": "https://www.youtube.com/",
+          "noteZh": "核对全球官方频道与直播。",
+          "noteEn": "Global official channels and live streams."
+        },
+        {
+          "labelZh": "Netflix",
+          "labelEn": "Netflix",
+          "url": "https://www.netflix.com/",
+          "noteZh": "核对原创片库与地区可用性。",
+          "noteEn": "Originals and regional availability."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "“一个入口看全网”为什么不可靠",
+          "titleEn": "Why “one site for everything” is unreliable",
+          "paragraphsZh": [
+            "视频版权按平台和地区拆分，同一部剧在不同平台、不同国家可能属于不同服务。声称“一个网站看全网”的聚合站多数没有授权，常见问题是画质低、字幕错、弹窗和恶意跳转，甚至诱导下载木马。官方平台入口虽然分散，但能保证正版、字幕和账号安全。",
+            "判断官方入口最简单的方法是看域名与平台百科是否一致，或者从官方 App 的“关于/官网”链接跳转，而不是从搜索广告第一条进。"
+          ],
+          "paragraphsEn": [
+            "Video rights are split by platform and country, so one series can belong to different services in different markets. Sites promising “everything in one place” usually lack licences and bring low quality, bad subtitles, pop-ups or malware. Official entries are more scattered but keep video, subtitles and accounts safe.",
+            "The simplest verification is to match the domain against a platform guide, or follow the official app’s website link rather than the first search ad."
+          ]
+        },
+        {
+          "titleZh": "账号、画质与会员怎么省钱",
+          "titleEn": "Accounts, quality and keeping memberships lean",
+          "paragraphsZh": [
+            "先按需求选类型：追剧和综艺看腾讯视频、爱奇艺、优酷、芒果 TV，知识和二创看 B 站，热点和直播切片看抖音、快手，生活方式看小红书；老电影可先看央视电影频道、1905 电影网等免费官方入口，再决定是否订阅。",
+            "会员按需开月卡，看完在支付设置里关掉自动续费；跨区订阅需要当地支付方式且可能违反服务条款，不建议尝试。官方 App 与网页的清晰度和缓存规则不同，电脑看用网页，手机缓存剧集注意有效期和清晰度档位。"
+          ],
+          "paragraphsEn": [
+            "Choose by need rather than habit: long-form dramas and variety on the big licensed platforms, knowledge and remix culture on Bilibili, breaking clips and live on Douyin or Kuaishou, lifestyle on Xiaohongshu. For older films, check free official entries such as CCTV-6 or 1905 before adding another subscription.",
+            "Buy monthly when you actually have something to watch and switch off auto-renew afterwards. Cross-region subscriptions need local payment methods and may break terms of service. Official apps and web players differ in quality tiers and downloads; use the web for a computer screen and check expiry rules for mobile downloads."
+          ]
+        }
+      ],
+      "caseTitleZh": "案例：为一部剧开了三个连续包月",
+      "caseZh": "一位观众为了找一部剧，先后在三个“免费看剧”站注册，结果被连续扣费。正确做法是先查平台百科确认版权平台，只在该平台买一个月会员，并在支付后立刻关闭自动续费提醒。",
+      "updated": "2026-12-31"
     }
   ]
 }

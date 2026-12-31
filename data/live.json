@@ -127,7 +127,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "news"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv1/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv13",
@@ -151,7 +154,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "news"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv13/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv5",
@@ -174,7 +180,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "sports"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv5/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv2",
@@ -197,7 +206,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "finance"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv2/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv6",
@@ -220,7 +232,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "culture"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv6/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv3",
@@ -243,7 +258,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "culture"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv3/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv8",
@@ -266,7 +284,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "culture"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv8/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv4",
@@ -289,7 +310,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "news"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv4/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv17",
@@ -309,7 +333,10 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv17/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv12",
@@ -329,7 +356,10 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv12/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv10",
@@ -352,7 +382,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "documentary"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv10/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv11",
@@ -375,7 +408,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "culture"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv11/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv15",
@@ -398,7 +434,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "culture"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv15/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv7",
@@ -418,7 +457,10 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv7/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv14",
@@ -441,7 +483,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "kids"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctvchild/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv9",
@@ -464,7 +509,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开",
       "alsoCats": [
         "documentary"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv9/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv16",
@@ -487,7 +535,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "sports"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv16/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctv5plus",
@@ -510,7 +561,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "sports"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctv5plus/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctveurope",
@@ -533,7 +587,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "news"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctveurope/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "cctvamerica",
@@ -556,7 +613,10 @@
       "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "alsoCats": [
         "news"
-      ]
+      ],
+      "officialSite": "https://tv.cctv.com/",
+      "scheduleUrl": "https://tv.cctv.com/live/cctvamerica/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "hunan",
@@ -576,7 +636,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.hunantv.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "zhejiang",
@@ -596,7 +658,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.zjstv.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "dongfang",
@@ -616,7 +680,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.dragontv.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "jiangsu",
@@ -636,7 +702,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.jstv.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "beijing",
@@ -656,7 +724,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.brtv.com.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "guangdong",
@@ -676,7 +746,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.gdtv.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "anhui",
@@ -696,7 +768,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.ahtv.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "shandong",
@@ -716,7 +790,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.iqilu.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "shenzhen",
@@ -736,7 +812,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.sztv.com.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "henan",
@@ -756,7 +834,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.hntv.tv/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "hubei",
@@ -776,7 +856,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.hbtv.com.cn/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "sichuan",
@@ -796,7 +878,9 @@
       "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "officialSite": "https://www.sctv.com/",
+      "enhancedAt": "2026-12-31"
     },
     {
       "id": "chongqing",

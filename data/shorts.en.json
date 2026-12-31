@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "English short-drama platforms",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-31",
     "verifiedAt": "2026-12-27",
-    "total": 8,
+    "total": 14,
     "note": "English-language directory of official international short-drama platforms. Platforms are listed alphabetically, not ranked; catalogue size, pricing, app availability and audio/subtitle tracks change frequently and are governed by each platform. Always confirm the audio/subtitle track on a title page before paying.",
     "verificationMethod": "Each official website was opened with curl (following redirects, browser user agent) on 2026-12-27; all eight returned HTTP 200 and English-language pages. Supplementary platform facts come from the official website metadata and official app-store listings.",
     "lastCheck": {
@@ -107,6 +107,46 @@
       "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
     },
     {
+      "id": "dreameshort",
+      "name": "DreameShort",
+      "org": "CRATER PTE. LTD.",
+      "url": "https://www.dreameshort.com/",
+      "domain": "dreameshort.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "English short-drama service from Dreame with web and app catalogue",
+      "desc": "DreameShort is a vertical short-drama platform from CRATER PTE. LTD., with an English website and apps covering romance, fantasy, revenge and urban stories.",
+      "whatItIs": "DreameShort is the short-drama service connected to the Dreame reading brand. Its English website lists serialised vertical dramas with episode pages and app links, while the reading and viewing experience is centred on the mobile app. Use the official site to check titles and region availability.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Fantasy",
+        "Dreame",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "DreameShort official website",
+          "url": "https://www.dreameshort.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and redirected to its English page in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable via /en (HTTP 200, 2026-12-31)"
+    },
+    {
       "id": "flareflow",
       "name": "FlareFlow",
       "org": "FlareFlow Pte. Ltd.",
@@ -146,6 +186,86 @@
       "lastStatusCode": 0,
       "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
       "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
+    },
+    {
+      "id": "flextv",
+      "name": "FlexTV",
+      "org": "YUDER PTE. LTD.",
+      "url": "https://flextv.cc/",
+      "domain": "flextv.cc",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical short-drama platform with an English web catalogue and apps",
+      "desc": "FlexTV is a vertical short-drama service with an English website and mobile apps, offering romance, revenge, fantasy and urban serials in short episodes.",
+      "whatItIs": "FlexTV is published by YUDER PTE. LTD. and presents a catalogue of vertical drama series on its English website, with genre browsing and title pages that show episode counts and viewing options. It is designed for short episodes on a phone and also works as a discovery site on the web.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Revenge",
+        "Fantasy",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "FlexTV official website",
+          "url": "https://flextv.cc/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable (HTTP 200, 2026-12-31)"
+    },
+    {
+      "id": "flickreels",
+      "name": "FlickReels",
+      "org": "FARSUN PTE. LTD.",
+      "url": "https://flickreels.net/",
+      "domain": "flickreels.net",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical short-drama and mini-series platform",
+      "desc": "FlickReels is a short-drama service with a web catalogue and mobile apps, featuring romance, billionaire, revenge and fantasy mini-series.",
+      "whatItIs": "FlickReels is operated by FARSUN PTE. LTD. and distributes vertical short dramas through its website and apps. Title pages show episode information and available viewing options; the official site also links to the app stores. Check the domain flickreels.net rather than look-alike sites.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Billionaire",
+        "Fantasy",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "FlickReels official website",
+          "url": "https://flickreels.net/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable (HTTP 200, 2026-12-31)"
     },
     {
       "id": "goodshort",
@@ -197,6 +317,46 @@
       "lastCheckNote": "Site is up but blocks scripts (HTTP 403); confirm in a real browser (2026-12-28)"
     },
     {
+      "id": "joyreels",
+      "name": "JoyReels",
+      "org": "JoyReels",
+      "url": "https://www.joyreels.com/",
+      "domain": "joyreels.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Short-drama streaming service with web and app catalogue",
+      "desc": "JoyReels is a short-drama streaming site and app with vertical series across romance, family, revenge and fantasy genres.",
+      "whatItIs": "JoyReels presents serialised short dramas on an English website and through mobile apps. The site offers genre browsing and episode pages, with a mix of free and paid unlocks depending on the title and region. Use the official website to reach the current app links.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Family",
+        "Revenge",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "JoyReels official website",
+          "url": "https://www.joyreels.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable (HTTP 200, 2026-12-31)"
+    },
+    {
       "id": "kalostv",
       "name": "Kalos TV",
       "org": "Storyverse Co., Limited",
@@ -236,6 +396,46 @@
       "lastStatusCode": 200,
       "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
       "lastCheckNote": "Official entry reachable (script check HTTP 200, 2026-12-28)"
+    },
+    {
+      "id": "moboreels",
+      "name": "MoboReels",
+      "org": "MOBOREADER TECHNOLOGY USA CO LTD",
+      "url": "https://www.moboreels.com/",
+      "domain": "moboreels.com",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical short-drama platform with web and app catalogue",
+      "desc": "MoboReels is a vertical short-drama service with an English web catalogue and mobile apps, covering romance, billionaire, revenge, werewolf and suspense stories.",
+      "whatItIs": "MoboReels is operated by MOBOREADER TECHNOLOGY USA CO LTD and offers serialised vertical dramas through a website and apps. The site groups titles by genre and presents episode lists, so viewers can compare series before installing the app or starting a paid unlock.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Werewolf",
+        "Revenge",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "MoboReels official website",
+          "url": "https://www.moboreels.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable (HTTP 200, 2026-12-31)"
     },
     {
       "id": "netshort",
@@ -375,6 +575,46 @@
       "lastStatusCode": 0,
       "siteCheck": "Official website returned HTTP 200 and served an English-language page in the 2026-12-27 check.",
       "lastCheckNote": "Unreachable from our network; automated check limited, confirm in a browser (2026-12-28)"
+    },
+    {
+      "id": "stardusttv",
+      "name": "Stardust TV",
+      "org": "Hongxing Media Co., Limited",
+      "url": "https://www.stardusttv.cc/",
+      "domain": "stardusttv.cc",
+      "access": "Official website + iOS and Android apps",
+      "interfaceLanguage": "English",
+      "positioning": "Vertical short-drama platform with an English web presence",
+      "desc": "Stardust TV is a short-drama app and website offering serialised vertical dramas, typically in romance, fantasy, revenge and family-conflict genres.",
+      "whatItIs": "Stardust TV is published by Hongxing Media Co., Limited. The official website introduces the app and a browsable catalogue of short dramas; full episodes and episode unlocks are normally handled in the mobile app. Confirm the latest app store listing from the official website before installing.",
+      "checkBefore": [
+        "Read the title page for total episodes and confirm the audio and subtitle tracks available in your region.",
+        "Check whether episodes are free, ad-supported, coin-unlocked or subscription-only; the mix varies by series and country.",
+        "If you create a web account, confirm whether it works in the official mobile app and whether purchases sync.",
+        "Use the official support, terms and refund pages before entering payment details; prices are shown in local currency where available."
+      ],
+      "languageNote": "The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.",
+      "regionNote": "Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.",
+      "paymentNote": "Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.",
+      "safetyNote": "Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.",
+      "tags": [
+        "Vertical series",
+        "Romance",
+        "Fantasy",
+        "Revenge",
+        "App + web"
+      ],
+      "sources": [
+        {
+          "label": "Stardust TV official website",
+          "url": "https://www.stardusttv.cc/"
+        }
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "siteCheck": "Official website returned HTTP 200 in the 2026-12-31 check.",
+      "lastCheckNote": "Official entry reachable (HTTP 200, 2026-12-31)"
     }
   ]
 }

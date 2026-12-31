@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F6F3EB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1014" media="(prefers-color-scheme: dark)">
 <title>平台直达：官方视频平台入口目录（按类型/地区/门槛筛选） · TVCN 看视频</title>
-<meta name="description" content="平台直达：40 个官方视频、直播与短剧平台入口，标明官方域名、内容类型、地区与语言、访问门槛和最近核验日期。">
+<meta name="description" content="平台直达：90 个官方视频、直播与短剧平台入口，标明官方域名、内容类型、地区与语言、访问门槛和最近核验日期。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="website">
 <meta property="og:title" content="平台直达：官方视频平台入口目录（按类型/地区/门槛筛选） · TVCN 看视频">
-<meta property="og:description" content="平台直达：40 个官方视频、直播与短剧平台入口，标明官方域名、内容类型、地区与语言、访问门槛和最近核验日期。">
+<meta property="og:description" content="平台直达：90 个官方视频、直播与短剧平台入口，标明官方域名、内容类型、地区与语言、访问门槛和最近核验日期。">
 <meta property="og:url" content="https://watch.tvcn.org/platforms/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://watch.tvcn.org/assets/og-cover-watch.jpg">
@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://watch.tvcn.org/assets/og-cover-watch.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"平台直达","url":"https://watch.tvcn.org/platforms/","inLanguage":"zh-CN"}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=06aa9359">
+<link rel="stylesheet" href="../assets/v5.css?v=a5e2093a">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 </head>
@@ -63,52 +63,441 @@
 <div class="v5-breadcrumb-line"><a href="../">看视频</a><span>/</span><span>平台直达</span></div>
 <section class="v5-watch-hero is-compact">
   <h1>平台直达</h1>
-  <p class="v5-hero-deck">40 个官方平台入口，按内容类型、地区与门槛筛选；点卡片直达官方站点。</p>
-  <div class="v5-filter-bar" role="group" aria-label="按内容类型筛选">
-    <button type="button" class="v5-chip is-active" data-type-filter="all" aria-pressed="true">全部 40</button>
-    <button type="button" class="v5-chip" data-type-filter="live" aria-pressed="false">直播</button><button type="button" class="v5-chip" data-type-filter="video" aria-pressed="false">长短视频</button><button type="button" class="v5-chip" data-type-filter="film" aria-pressed="false">电影</button><button type="button" class="v5-chip" data-type-filter="series" aria-pressed="false">剧集</button><button type="button" class="v5-chip" data-type-filter="drama" aria-pressed="false">电视剧</button><button type="button" class="v5-chip" data-type-filter="variety" aria-pressed="false">综艺</button><button type="button" class="v5-chip" data-type-filter="short-drama" aria-pressed="false">短剧</button><button type="button" class="v5-chip" data-type-filter="documentary" aria-pressed="false">纪录片</button><button type="button" class="v5-chip" data-type-filter="learning" aria-pressed="false">教程</button><button type="button" class="v5-chip" data-type-filter="talk" aria-pressed="false">演讲</button><button type="button" class="v5-chip" data-type-filter="culture" aria-pressed="false">文化演出</button><button type="button" class="v5-chip" data-type-filter="music" aria-pressed="false">音乐</button><button type="button" class="v5-chip" data-type-filter="nature" aria-pressed="false">自然</button><button type="button" class="v5-chip" data-type-filter="kids" aria-pressed="false">少儿</button><button type="button" class="v5-chip" data-type-filter="news" aria-pressed="false">新闻</button><button type="button" class="v5-chip" data-type-filter="sports" aria-pressed="false">体育</button><button type="button" class="v5-chip" data-type-filter="gaming" aria-pressed="false">游戏电竞</button><button type="button" class="v5-chip" data-type-filter="archive" aria-pressed="false">档案</button>
+  <p class="v5-hero-deck">90 个官方平台入口，按类型、地区、门槛与语言筛选；30 个头部平台附百科页。</p>
+  <div class="v5-platform-filters">
+    <div class="v5-platform-filter-group" role="group" aria-label="内容类型"><span class="v5-small v5-muted">内容类型</span><button type="button" class="v5-chip is-active" data-filter-group="type" data-filter-value="all" data-type-filter="all" aria-pressed="true">全部 90</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="live" data-type-filter="live" aria-pressed="false">直播</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="video" data-type-filter="video" aria-pressed="false">长短视频</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="film" data-type-filter="film" aria-pressed="false">电影</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="series" data-type-filter="series" aria-pressed="false">剧集</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="drama" data-type-filter="drama" aria-pressed="false">电视剧</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="variety" data-type-filter="variety" aria-pressed="false">综艺</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="short-drama" data-type-filter="short-drama" aria-pressed="false">短剧</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="documentary" data-type-filter="documentary" aria-pressed="false">纪录片</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="learning" data-type-filter="learning" aria-pressed="false">教程</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="talk" data-type-filter="talk" aria-pressed="false">演讲</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="culture" data-type-filter="culture" aria-pressed="false">文化演出</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="music" data-type-filter="music" aria-pressed="false">音乐</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="nature" data-type-filter="nature" aria-pressed="false">自然</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="kids" data-type-filter="kids" aria-pressed="false">少儿</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="news" data-type-filter="news" aria-pressed="false">新闻</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="sports" data-type-filter="sports" aria-pressed="false">体育</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="gaming" data-type-filter="gaming" aria-pressed="false">游戏电竞</button><button type="button" class="v5-chip" data-filter-group="type" data-filter-value="archive" data-type-filter="archive" aria-pressed="false">档案</button></div>
+    <div class="v5-platform-filter-group" role="group" aria-label="地区"><span class="v5-small v5-muted">地区</span><button type="button" class="v5-chip is-active" data-filter-group="region" data-filter-value="all" aria-pressed="true">全部地区</button><button type="button" class="v5-chip" data-filter-group="region" data-filter-value="cn" aria-pressed="false">中国大陆</button><button type="button" class="v5-chip" data-filter-group="region" data-filter-value="global" aria-pressed="false">全球/多地区</button><button type="button" class="v5-chip" data-filter-group="region" data-filter-value="us" aria-pressed="false">美国</button><button type="button" class="v5-chip" data-filter-group="region" data-filter-value="uk" aria-pressed="false">英国</button><button type="button" class="v5-chip" data-filter-group="region" data-filter-value="europe" aria-pressed="false">欧洲</button></div>
+    <div class="v5-platform-filter-group" role="group" aria-label="访问门槛"><span class="v5-small v5-muted">访问门槛</span><button type="button" class="v5-chip is-active" data-filter-group="access" data-filter-value="all" aria-pressed="true">全部门槛</button><button type="button" class="v5-chip" data-filter-group="access" data-filter-value="free" aria-pressed="false">免费为主</button><button type="button" class="v5-chip" data-filter-group="access" data-filter-value="mixed" aria-pressed="false">免费 + 会员</button><button type="button" class="v5-chip" data-filter-group="access" data-filter-value="member" aria-pressed="false">需会员/订阅</button></div>
+    <div class="v5-platform-filter-group" role="group" aria-label="语言"><span class="v5-small v5-muted">语言</span><button type="button" class="v5-chip is-active" data-filter-group="lang" data-filter-value="all" aria-pressed="true">全部语言</button><button type="button" class="v5-chip" data-filter-group="lang" data-filter-value="zh" aria-pressed="false">中文</button><button type="button" class="v5-chip" data-filter-group="lang" data-filter-value="en" aria-pressed="false">English</button><button type="button" class="v5-chip" data-filter-group="lang" data-filter-value="multi" aria-pressed="false">多语言</button></div>
   </div>
   <div class="v5-filter-bar">
     <input class="v5-search-input" type="search" placeholder="搜平台名、域名或关键词，如 短剧 / 纪录片 / 少儿 / bilibili" data-filter-q aria-label="搜索平台">
-    <span class="v5-small v5-muted">当前显示 <b data-filter-count>40</b> 个入口</span>
+    <span class="v5-small v5-muted">当前显示 <b data-filter-count>90</b> 个入口</span>
   </div>
 </section>
 <section class="v5-section v5-watch-sec-list" data-filter-root>
   <div class="v5-grid v5-grid-2">
-<a class="v5-card v5-card-hover" href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live learning" data-q="哔哩哔哩 哔哩哔哩 bilibili.com 综合视频与直播平台：创作向内容、教程、纪录片、国创动画与直播都在这里，适合作品参照与学习。 综合 学习 直播 创作 长短视频 · 直播 · 教程 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+<article class="v5-card v5-card-hover" data-type="video live learning" data-region="global" data-access="free" data-lang="multi" data-q="youtube youtube youtube youtube.com 全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。 全球 直播 教程 长短视频 · 直播 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
+    <span class="v5-small v5-muted">youtube.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/youtube/" style="color:inherit;text-decoration:none">YouTube <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 教程</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">全球</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/youtube/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video film series documentary" data-region="global" data-access="member" data-lang="multi" data-q="netflix netflix netflix netflix.com 会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。 剧集 电影 纪录片 长短视频 · 电影 · 剧集 · 纪录片 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">自动检测受限（站点拦截脚本）· 请以浏览器打开为准 2026-12-28</span>
+    <span class="v5-small v5-muted">netflix.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/netflix/" style="color:inherit;text-decoration:none">Netflix <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影 · 剧集 · 纪录片</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/netflix/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live learning" data-region="cn" data-access="mixed" data-lang="zh" data-q="哔哩哔哩 哔哩哔哩 bilibili bilibili.com 综合视频与直播平台：创作向内容、教程、纪录片、国创动画与直播都在这里，适合作品参照与学习。 综合 学习 直播 创作 长短视频 · 直播 · 教程 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">bilibili.com</span>
   </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">哔哩哔哩 <span aria-hidden="true">↗</span></h2>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/bilibili/" style="color:inherit;text-decoration:none">哔哩哔哩 <span aria-hidden="true">→</span></a></h2>
   <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">综合视频与直播平台：创作向内容、教程、纪录片、国创动画与直播都在这里，适合作品参照与学习。</p>
   <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 教程</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">综合</span><span class="v5-tag" style="background:#8B6CFF1f">学习</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live short-drama" data-q="抖音 抖音 douyin.com 短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览公开内容。 短视频 直播 短剧 长短视频 · 直播 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/bilibili/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live short-drama" data-region="cn" data-access="free" data-lang="zh" data-q="抖音 抖音 douyin douyin.com 短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览公开内容。 短视频 直播 短剧 长短视频 · 直播 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">douyin.com</span>
   </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">抖音 <span aria-hidden="true">↗</span></h2>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/douyin/" style="color:inherit;text-decoration:none">抖音 <span aria-hidden="true">→</span></a></h2>
   <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览公开内容。</p>
   <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 短剧</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">短视频</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.ixigua.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video film short-drama" data-q="西瓜视频 西瓜视频 ixigua.com 综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。 综合 中长视频 短剧 长短视频 · 电影 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/douyin/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video series variety short-drama" data-region="cn" data-access="mixed" data-lang="zh" data-q="腾讯视频 腾讯视频 tencent video v.qq.com 腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。 剧集 电影 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">v.qq.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/vqq/" style="color:inherit;text-decoration:none">腾讯视频 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/vqq/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://v.qq.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video series variety short-drama" data-region="cn" data-access="mixed" data-lang="zh" data-q="爱奇艺 爱奇艺 iqiyi iqiyi.com 长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iq.com。 剧集 综艺 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">iqiyi.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/iqiyi/" style="color:inherit;text-decoration:none">爱奇艺 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iQ.com。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">综艺</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/iqiyi/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.iqiyi.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video series variety short-drama" data-region="cn" data-access="mixed" data-lang="zh" data-q="优酷 优酷 youku youku.com 阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。 剧集 综艺 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">youku.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/youku/" style="color:inherit;text-decoration:none">优酷 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">综艺</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/youku/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.youku.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live variety short-drama" data-region="cn" data-access="mixed" data-lang="zh" data-q="芒果tv 芒果tv mango tv mgtv.com 湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。 综艺 剧集 短剧 长短视频 · 直播 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">mgtv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/mgtv/" style="color:inherit;text-decoration:none">芒果TV <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 综艺 · 短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">综艺</span><span class="v5-tag" style="background:#8B6CFF1f">剧集</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/mgtv/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.mgtv.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="live video news" data-region="cn" data-access="free" data-lang="zh" data-q="央视频 央视频 yangshipin yangshipin.cn 中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。 央视 直播 新闻 直播 · 长短视频 · 新闻 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">yangshipin.cn</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/yangshipin/" style="color:inherit;text-decoration:none">央视频 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">直播 · 长短视频 · 新闻</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">央视</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/yangshipin/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.yangshipin.cn/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live sports" data-region="cn" data-access="mixed" data-lang="zh" data-q="咪咕视频 咪咕视频 migu video miguvideo.com 中国移动旗下视频平台，体育赛事直播与影视内容并重。 体育 直播 影视 长短视频 · 直播 · 体育 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">miguvideo.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/migu/" style="color:inherit;text-decoration:none">咪咕视频 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">中国移动旗下视频平台，体育赛事直播与影视内容并重。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 体育</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">体育</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/migu/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.miguvideo.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live short-drama" data-region="cn" data-access="free" data-lang="zh" data-q="快手 快手 kuaishou kuaishou.com 短视频与直播平台，短剧与直播内容活跃。 短视频 直播 短剧 长短视频 · 直播 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">kuaishou.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/kuaishou/" style="color:inherit;text-decoration:none">快手 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">短视频与直播平台，短剧与直播内容活跃。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">短视频</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/kuaishou/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.kuaishou.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video live" data-region="cn" data-access="mixed" data-lang="zh" data-q="小红书 小红书 xiaohongshu (red) xiaohongshu.com 生活方式社区与短视频平台：穿搭、美食、旅行、学习笔记多，网页版部分内容需要登录后查看。 生活方式 短视频 笔记 长短视频 · 直播 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">xiaohongshu.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/xiaohongshu/" style="color:inherit;text-decoration:none">小红书 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">生活方式社区与短视频平台：穿搭、美食、旅行、学习笔记多，网页版部分内容需要登录后查看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">生活方式</span><span class="v5-tag" style="background:#8B6CFF1f">短视频</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/xiaohongshu/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.xiaohongshu.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video news" data-region="cn" data-access="mixed" data-lang="zh" data-q="微博视频 微博视频 weibo video weibo.com 微博官方视频频道：热点新闻现场、影视片段与创作者短视频集中，部分内容需登录。 热点 短视频 社交 长短视频 · 新闻 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">weibo.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/weibo-video/" style="color:inherit;text-decoration:none">微博视频 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">微博官方视频频道：热点新闻现场、影视片段与创作者短视频集中，部分内容需登录。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 新闻</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">热点</span><span class="v5-tag" style="background:#8B6CFF1f">短视频</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/weibo-video/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://video.weibo.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video" data-region="global" data-access="mixed" data-lang="multi" data-q="tiktok tiktok tiktok tiktok.com 全球短视频平台官网：热门短视频、直播与创作者内容；网页版与地区可用性以官方提示为准。 短视频 全球 创作者 长短视频 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">tiktok.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/tiktok/" style="color:inherit;text-decoration:none">TikTok <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">全球短视频平台官网：热门短视频、直播与创作者内容；网页版与地区可用性以官方提示为准。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">短视频</span><span class="v5-tag" style="background:#8B6CFF1f">全球</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/tiktok/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="film series live" data-region="global" data-access="member" data-lang="multi" data-q="prime video prime video prime video primevideo.com 亚马逊流媒体平台：电影、剧集、原创节目与体育赛事，需 prime 会员或单独订阅，地区片库不同。 订阅 原创 电影 电影 · 剧集 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">primevideo.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/primevideo/" style="color:inherit;text-decoration:none">Prime Video <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">亚马逊流媒体平台：电影、剧集、原创节目与体育赛事，需 Prime 会员或单独订阅，地区片库不同。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 剧集 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">订阅</span><span class="v5-tag" style="background:#8B6CFF1f">原创</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/primevideo/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.primevideo.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="film series kids" data-region="global" data-access="member" data-lang="multi" data-q="disney+ disney+ disney+ disneyplus.com 迪士尼流媒体平台：迪士尼、皮克斯、漫威、星球大战与国家地理内容，需订阅并按地区提供。 订阅 迪士尼 家庭 电影 · 剧集 · 少儿 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">disneyplus.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/disneyplus/" style="color:inherit;text-decoration:none">Disney+ <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">迪士尼流媒体平台：迪士尼、皮克斯、漫威、星球大战与国家地理内容，需订阅并按地区提供。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 剧集 · 少儿</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">订阅</span><span class="v5-tag" style="background:#8B6CFF1f">迪士尼</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/disneyplus/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.disneyplus.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="film series documentary" data-region="us global" data-access="member" data-lang="en multi" data-q="max max max max.com 华纳兄弟探索旗下流媒体：hbo 原创、华纳电影、dc 与纪录片，需订阅并按地区可用。 hbo 订阅 原创 电影 · 剧集 · 纪录片 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">max.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/max/" style="color:inherit;text-decoration:none">Max <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">华纳兄弟探索旗下流媒体：HBO 原创、华纳电影、DC 与纪录片，需订阅并按地区可用。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 剧集 · 纪录片</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English / 多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">HBO</span><span class="v5-tag" style="background:#8B6CFF1f">订阅</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/max/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.max.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="series film live" data-region="us" data-access="member" data-lang="en" data-q="hulu hulu hulu hulu.com 美国流媒体与直播电视平台：剧集、电影、原创节目及 hulu + live tv，主要面向美国用户。 美剧 订阅 直播电视 剧集 · 电影 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">hulu.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/hulu/" style="color:inherit;text-decoration:none">Hulu <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">美国流媒体与直播电视平台：剧集、电影、原创节目及 Hulu + Live TV，主要面向美国用户。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影 · 直播</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">美剧</span><span class="v5-tag" style="background:#8B6CFF1f">订阅</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/hulu/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.hulu.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="series film" data-region="global" data-access="member" data-lang="multi" data-q="apple tv+ apple tv+ apple tv+ apple.com apple 原创剧集与电影订阅服务：官网展示原创片库与预告，观看需 apple tv+ 订阅。 原创 订阅 剧集 剧集 · 电影 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">apple.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/appletv/" style="color:inherit;text-decoration:none">Apple TV+ <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">Apple 原创剧集与电影订阅服务：官网展示原创片库与预告，观看需 Apple TV+ 订阅。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">原创</span><span class="v5-tag" style="background:#8B6CFF1f">订阅</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/appletv/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://tv.apple.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="live gaming" data-region="global" data-access="free" data-lang="multi" data-q="twitch twitch twitch twitch.tv 游戏与电竞赛事直播平台：官方联赛频道常驻直播。 游戏 电竞 直播 直播 · 游戏电竞 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
+    <span class="v5-small v5-muted">twitch.tv</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/twitch/" style="color:inherit;text-decoration:none">Twitch <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">游戏与电竞赛事直播平台：官方联赛频道常驻直播。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">直播 · 游戏电竞</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">游戏</span><span class="v5-tag" style="background:#8B6CFF1f">电竞</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/twitch/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.twitch.tv/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="short-drama" data-region="cn" data-access="free" data-lang="zh" data-q="红果短剧 红果短剧 hongguo short drama hongguoduanju.com 短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 app 均可看。 短剧 榜单 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
+    <span class="v5-small v5-muted">hongguoduanju.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/hongguo/" style="color:inherit;text-decoration:none">红果短剧 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 App 均可看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">短剧</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">短剧</span><span class="v5-tag" style="background:#8B6CFF1f">榜单</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/hongguo/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://hongguoduanju.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<a class="v5-card v5-card-hover" data-type="sports news live" data-region="cn" data-access="free" data-lang="zh" data-q="央视体育 央视体育 cctv sports cctv.com 央视体育官方页面：赛事新闻、官方直播入口与视频集锦，大赛版权以页面提示为准。 体育 赛事 直播 体育 · 新闻 · 直播 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://sports.cctv.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">cctv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">央视体育 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">央视体育官方页面：赛事新闻、官方直播入口与视频集锦，大赛版权以页面提示为准。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 新闻 · 直播</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">体育</span><span class="v5-tag" style="background:#8B6CFF1f">赛事</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<article class="v5-card v5-card-hover" data-type="learning" data-region="cn" data-access="free" data-lang="zh" data-q="中国大学mooc 中国大学mooc china university mooc icourse163.org 高校公开课程平台：大量免费大学课程与慕课视频，注册后可学习并参加测验。 公开课 大学 慕课 教程 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">icourse163.org</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/icourse163/" style="color:inherit;text-decoration:none">中国大学MOOC <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">高校公开课程平台：大量免费大学课程与慕课视频，注册后可学习并参加测验。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">教程</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">公开课</span><span class="v5-tag" style="background:#8B6CFF1f">大学</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/icourse163/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.icourse163.org/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="kids" data-region="cn global" data-access="free" data-lang="zh en" data-q="宝宝巴士 宝宝巴士 babybus babybus.com 儿童儿歌、动画与启蒙内容品牌官网：官方儿歌、故事与益智动画入口。 儿歌 启蒙 动画 少儿 中国大陆 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">babybus.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/babybus/" style="color:inherit;text-decoration:none">宝宝巴士 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">儿童儿歌、动画与启蒙内容品牌官网：官方儿歌、故事与益智动画入口。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿</span>
+    <span class="v5-tag">中国大陆 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文 / English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">儿歌</span><span class="v5-tag" style="background:#8B6CFF1f">启蒙</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/babybus/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.babybus.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="sports news live" data-region="us global" data-access="mixed" data-lang="en" data-q="espn espn espn espn.com espn 官方体育入口：赛事资讯、比分、节目与 watch 直播入口，观看直播通常需要电视订阅或 espn+。 体育 直播 比分 体育 · 新闻 · 直播 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">espn.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/espn/" style="color:inherit;text-decoration:none">ESPN <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">ESPN 官方体育入口：赛事资讯、比分、节目与 Watch 直播入口，观看直播通常需要电视订阅或 ESPN+。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 新闻 · 直播</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">体育</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/espn/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.espn.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="documentary news kids" data-region="us" data-access="free" data-lang="en" data-q="pbs pbs pbs pbs.org 美国公共广播电视官网：新闻、纪录片、文化节目与教育内容，大量节目免费在线。 公共媒体 纪录片 新闻 纪录片 · 新闻 · 少儿 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">pbs.org</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/pbs/" style="color:inherit;text-decoration:none">PBS <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">美国公共广播电视官网：新闻、纪录片、文化节目与教育内容，大量节目免费在线。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 新闻 · 少儿</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">公共媒体</span><span class="v5-tag" style="background:#8B6CFF1f">纪录片</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/pbs/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.pbs.org/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="live video documentary" data-region="uk" data-access="free" data-lang="en" data-q="bbc iplayer bbc iplayer bbc iplayer bbc.co.uk bbc 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。 英国 直播 纪录片 直播 · 长短视频 · 纪录片 英国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
+    <span class="v5-small v5-muted">bbc.co.uk</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/bbc-iplayer/" style="color:inherit;text-decoration:none">BBC iPlayer <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">直播 · 长短视频 · 纪录片</span>
+    <span class="v5-tag">英国</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">英国</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/bbc-iplayer/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="video film" data-region="us" data-access="free" data-lang="en" data-q="tubi tubi tubi tubitv.com 免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。 免费 电影 剧集 长短视频 · 电影 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
+    <span class="v5-small v5-muted">tubitv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/tubi/" style="color:inherit;text-decoration:none">Tubi <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/tubi/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://tubitv.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="series variety film" data-region="global" data-access="mixed" data-lang="multi" data-q="wetv wetv wetv wetv.vip 腾讯视频国际版：华语剧集、综艺与动画，面向海外用户提供多语字幕，部分内容需会员。 华语剧 国际版 字幕 剧集 · 综艺 · 电影 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">wetv.vip</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/wetv/" style="color:inherit;text-decoration:none">WeTV <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">腾讯视频国际版：华语剧集、综艺与动画，面向海外用户提供多语字幕，部分内容需会员。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 综艺 · 电影</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">华语剧</span><span class="v5-tag" style="background:#8B6CFF1f">国际版</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/wetv/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.wetv.vip/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<article class="v5-card v5-card-hover" data-type="series film" data-region="global" data-access="mixed" data-lang="multi" data-q="crunchyroll crunchyroll crunchyroll crunchyroll.com 动漫流媒体平台：日本动画、漫画改编与同步新番，部分内容免费带广告，更多需会员。 动漫 新番 订阅 剧集 · 电影 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">crunchyroll.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/crunchyroll/" style="color:inherit;text-decoration:none">Crunchyroll <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">动漫流媒体平台：日本动画、漫画改编与同步新番，部分内容免费带广告，更多需会员。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">动漫</span><span class="v5-tag" style="background:#8B6CFF1f">新番</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/crunchyroll/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.crunchyroll.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<a class="v5-card v5-card-hover" data-type="video film short-drama" data-region="cn" data-access="free" data-lang="zh" data-q="西瓜视频 西瓜视频 xigua video ixigua.com 综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。 综合 中长视频 短剧 长短视频 · 电影 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.ixigua.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">ixigua.com</span>
   </div>
@@ -118,77 +507,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影 · 短剧</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">综合</span><span class="v5-tag" style="background:#8B6CFF1f">中长视频</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.yangshipin.cn/" target="_blank" rel="noopener noreferrer nofollow" data-type="live video news" data-q="央视频 央视频 yangshipin.cn 中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。 央视 直播 新闻 直播 · 长短视频 · 新闻 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">yangshipin.cn</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">央视频 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">直播 · 长短视频 · 新闻</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">央视</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.mgtv.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live variety short-drama" data-q="芒果tv 芒果tv mgtv.com 湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。 综艺 剧集 短剧 长短视频 · 直播 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">mgtv.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">芒果TV <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 综艺 · 短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">综艺</span><span class="v5-tag" style="background:#8B6CFF1f">剧集</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://v.qq.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video series variety short-drama" data-q="腾讯视频 腾讯视频 v.qq.com 腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。 剧集 电影 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">v.qq.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">腾讯视频 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.iqiyi.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video series variety short-drama" data-q="爱奇艺 爱奇艺 iqiyi.com 长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iq.com。 剧集 综艺 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">iqiyi.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">爱奇艺 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iQ.com。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">综艺</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.iq.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video drama series" data-q="爱奇艺国际版 爱奇艺国际版 iq.com iqiyi 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。 亚洲剧集 多语字幕 长短视频 · 电视剧 · 剧集 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video drama series" data-region="global" data-access="mixed" data-lang="zh en multi" data-q="爱奇艺国际版 爱奇艺国际版 iqiyi international iq.com iqiyi 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。 亚洲剧集 多语字幕 长短视频 · 电视剧 · 剧集 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.iq.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">iq.com</span>
   </div>
@@ -198,45 +521,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电视剧 · 剧集</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
-    <span class="v5-tag">zh / en / multi</span>
+    <span class="v5-tag">中文 / English / 多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">亚洲剧集</span><span class="v5-tag" style="background:#8B6CFF1f">多语字幕</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.youku.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video series variety short-drama" data-q="优酷 优酷 youku.com 阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。 剧集 综艺 短剧 长短视频 · 剧集 · 综艺 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">youku.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">优酷 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集 · 综艺 · 短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">综艺</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.miguvideo.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live sports" data-q="咪咕视频 咪咕视频 miguvideo.com 中国移动旗下视频平台，体育赛事直播与影视内容并重。 体育 直播 影视 长短视频 · 直播 · 体育 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">miguvideo.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">咪咕视频 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">中国移动旗下视频平台，体育赛事直播与影视内容并重。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 体育</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">体育</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://tv.sohu.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video series" data-q="搜狐视频 搜狐视频 tv.sohu.com 搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。 剧集 自制 长短视频 · 剧集 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video series" data-region="cn" data-access="free" data-lang="zh" data-q="搜狐视频 搜狐视频 sohu video tv.sohu.com 搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。 剧集 自制 长短视频 · 剧集 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://tv.sohu.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">tv.sohu.com</span>
   </div>
@@ -246,61 +535,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 剧集</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">自制</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://hongguoduanju.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="short-drama" data-q="红果短剧 红果短剧 hongguoduanju.com 短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 app 均可看。 短剧 榜单 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">hongguoduanju.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">红果短剧 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 App 均可看。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">短剧</span><span class="v5-tag" style="background:#8B6CFF1f">榜单</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.kuaishou.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live short-drama" data-q="快手 快手 kuaishou.com 短视频与直播平台，短剧与直播内容活跃。 短视频 直播 短剧 长短视频 · 直播 · 短剧 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
-    <span class="v5-small v5-muted">kuaishou.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">快手 <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">短视频与直播平台，短剧与直播内容活跃。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 短剧</span>
-    <span class="v5-tag">中国大陆</span>
-    <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">短视频</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video live learning" data-q="youtube youtube youtube.com 全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。 全球 直播 教程 长短视频 · 直播 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
-    <span class="v5-small v5-muted">youtube.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">YouTube <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 直播 · 教程</span>
-    <span class="v5-tag">全球/多地区</span>
-    <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">multi</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">全球</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://vimeo.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video film learning" data-q="vimeo vimeo vimeo.com 以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。 短片 创作者 动画 长短视频 · 电影 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video film learning" data-region="global" data-access="mixed" data-lang="multi" data-q="vimeo vimeo vimeo vimeo.com 以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。 短片 创作者 动画 长短视频 · 电影 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://vimeo.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
     <span class="v5-small v5-muted">vimeo.com</span>
   </div>
@@ -310,45 +549,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影 · 教程</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">短片</span><span class="v5-tag" style="background:#8B6CFF1f">创作者</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video film series documentary" data-q="netflix netflix netflix.com 会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。 剧集 电影 纪录片 长短视频 · 电影 · 剧集 · 纪录片 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#F2A93B33">自动检测受限（站点拦截脚本）· 请以浏览器打开为准 2026-12-28</span>
-    <span class="v5-small v5-muted">netflix.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Netflix <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影 · 剧集 · 纪录片</span>
-    <span class="v5-tag">全球/多地区</span>
-    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
-    <span class="v5-tag">multi</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">剧集</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.twitch.tv/" target="_blank" rel="noopener noreferrer nofollow" data-type="live gaming" data-q="twitch twitch twitch.tv 游戏与电竞赛事直播平台：官方联赛频道常驻直播。 游戏 电竞 直播 直播 · 游戏电竞 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
-    <span class="v5-small v5-muted">twitch.tv</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Twitch <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">游戏与电竞赛事直播平台：官方联赛频道常驻直播。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">直播 · 游戏电竞</span>
-    <span class="v5-tag">全球/多地区</span>
-    <span class="v5-tag">免费为主 · 可能需要登录</span>
-    <span class="v5-tag">multi</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">游戏</span><span class="v5-tag" style="background:#8B6CFF1f">电竞</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.ted.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video talk learning" data-q="ted ted ted.com 演讲与知识视频平台：看表达结构、幻灯片节奏与 18 分钟叙事，也能对照 ai 议题的公开演讲。 演讲 知识 表达 长短视频 · 演讲 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video talk learning" data-region="global" data-access="free" data-lang="en multi" data-q="ted ted ted ted.com 演讲与知识视频平台：看表达结构、幻灯片节奏与 18 分钟叙事，也能对照 ai 议题的公开演讲。 演讲 知识 表达 长短视频 · 演讲 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.ted.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">ted.com</span>
   </div>
@@ -358,13 +563,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 演讲 · 教程</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en / multi</span>
+    <span class="v5-tag">English / 多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">演讲</span><span class="v5-tag" style="background:#8B6CFF1f">知识</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://archive.org/details/movies" target="_blank" rel="noopener noreferrer nofollow" data-type="video archive" data-q="互联网档案馆影视库 互联网档案馆影视库 archive.org 非营利数字图书馆的影片馆藏：公版电影、纪录片与历史影像，可下载与引用（逐条核对授权）。 公版 档案 历史影像 长短视频 · 档案 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video archive" data-region="global" data-access="free" data-lang="multi" data-q="互联网档案馆影视库 互联网档案馆影视库 internet archive · movies archive.org 非营利数字图书馆的影片馆藏：公版电影、纪录片与历史影像，可下载与引用（逐条核对授权）。 公版 档案 历史影像 长短视频 · 档案 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://archive.org/details/movies" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
     <span class="v5-small v5-muted">archive.org</span>
   </div>
@@ -374,13 +577,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 档案</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">公版</span><span class="v5-tag" style="background:#8B6CFF1f">档案</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://pluto.tv/" target="_blank" rel="noopener noreferrer nofollow" data-type="live video" data-q="pluto tv pluto tv pluto.tv 免费广告支持的线性电视频道流媒体，部分地区可用，无需订阅。 免费 线性频道 直播 直播 · 长短视频 美国 / 欧洲" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="live video" data-region="us europe" data-access="free" data-lang="en multi" data-q="pluto tv pluto tv pluto tv pluto.tv 免费广告支持的线性电视频道流媒体，部分地区可用，无需订阅。 免费 线性频道 直播 直播 · 长短视频 美国 / 欧洲" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://pluto.tv/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">pluto.tv</span>
   </div>
@@ -390,29 +591,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">直播 · 长短视频</span>
     <span class="v5-tag">美国 / 欧洲</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en / multi</span>
+    <span class="v5-tag">English / 多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">线性频道</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://tubitv.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video film" data-q="tubi tubi tubitv.com 免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。 免费 电影 剧集 长短视频 · 电影 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
-    <span class="v5-small v5-muted">tubitv.com</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Tubi <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电影</span>
-    <span class="v5-tag">美国</span>
-    <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.viki.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="video drama series" data-q="rakuten viki rakuten viki viki.com 亚洲剧集与电影流媒体：多语字幕，部分内容免费、部分需会员。 亚洲剧集 多语字幕 长短视频 · 电视剧 · 剧集 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="video drama series" data-region="global" data-access="mixed" data-lang="multi" data-q="rakuten viki rakuten viki rakuten viki viki.com 亚洲剧集与电影流媒体：多语字幕，部分内容免费、部分需会员。 亚洲剧集 多语字幕 长短视频 · 电视剧 · 剧集 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.viki.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">viki.com</span>
   </div>
@@ -422,29 +605,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">长短视频 · 电视剧 · 剧集</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">亚洲剧集</span><span class="v5-tag" style="background:#8B6CFF1f">多语字幕</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener noreferrer nofollow" data-type="live video documentary" data-q="bbc iplayer bbc iplayer bbc.co.uk bbc 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。 英国 直播 纪录片 直播 · 长短视频 · 纪录片 英国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
-    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
-    <span class="v5-small v5-muted">bbc.co.uk</span>
-  </div>
-  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">BBC iPlayer <span aria-hidden="true">↗</span></h2>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。</p>
-  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
-    <span class="v5-tag" style="background:#FF6B4A22">直播 · 长短视频 · 纪录片</span>
-    <span class="v5-tag">英国</span>
-    <span class="v5-tag">免费为主 · 可能需要登录</span>
-    <span class="v5-tag">en</span>
-    <span class="v5-tag" style="background:#8B6CFF1f">英国</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
-  </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.natgeotv.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="documentary nature" data-q="国家地理频道 国家地理频道 natgeotv.com 国家地理电视频道官网：节目表与片段，部分频道需电视服务商账号。 纪录片 自然 科普 纪录片 · 自然 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary nature" data-region="global" data-access="member" data-lang="en multi" data-q="国家地理频道 国家地理频道 national geographic channel natgeotv.com 国家地理电视频道官网：节目表与片段，部分频道需电视服务商账号。 纪录片 自然 科普 纪录片 · 自然 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.natgeotv.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">natgeotv.com</span>
   </div>
@@ -454,13 +619,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 自然</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
-    <span class="v5-tag">en / multi</span>
+    <span class="v5-tag">English / 多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">自然</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.smithsonianchannel.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="documentary archive" data-q="史密森尼频道 史密森尼频道 smithsonianchannel.com 史密森尼学会相关的纪录片频道：历史、科学、自然与航空纪实。 纪录片 历史 科学 纪录片 · 档案 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary archive" data-region="us" data-access="free" data-lang="en" data-q="史密森尼频道 史密森尼频道 smithsonian channel smithsonianchannel.com 史密森尼学会相关的纪录片频道：历史、科学、自然与航空纪实。 纪录片 历史 科学 纪录片 · 档案 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.smithsonianchannel.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">smithsonianchannel.com</span>
   </div>
@@ -470,13 +633,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 档案</span>
     <span class="v5-tag">美国</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">历史</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://curiositystream.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="documentary learning" data-q="curiosity stream curiosity stream curiositystream.com 纪录片与知识类订阅流媒体：科学、自然、历史与技术专题。 纪录片 知识 订阅 纪录片 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary learning" data-region="global" data-access="member" data-lang="multi" data-q="curiosity stream curiosity stream curiosity stream curiositystream.com 纪录片与知识类订阅流媒体：科学、自然、历史与技术专题。 纪录片 知识 订阅 纪录片 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://curiositystream.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">curiositystream.com</span>
   </div>
@@ -486,13 +647,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 教程</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">知识</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.docuchina.cn/" target="_blank" rel="noopener noreferrer nofollow" data-type="documentary archive" data-q="中国纪录片网 中国纪录片网 docuchina.cn 国家级纪录片新媒体平台：纪录片片库、行业资讯与展播。 纪录片 片库 纪录片 · 档案 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary archive" data-region="cn" data-access="free" data-lang="zh" data-q="中国纪录片网 中国纪录片网 china documentary network docuchina.cn 国家级纪录片新媒体平台：纪录片片库、行业资讯与展播。 纪录片 片库 纪录片 · 档案 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.docuchina.cn/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-28</span>
     <span class="v5-small v5-muted">docuchina.cn</span>
   </div>
@@ -502,13 +661,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 档案</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">片库</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.bilibili.com/documentary/" target="_blank" rel="noopener noreferrer nofollow" data-type="documentary video" data-q="哔哩哔哩纪录片 哔哩哔哩纪录片 bilibili.com 哔哩哔哩纪录片频道：纪录片片单、自制与版权纪录片集中入口。 纪录片 频道 纪录片 · 长短视频 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary video" data-region="cn" data-access="mixed" data-lang="zh" data-q="哔哩哔哩纪录片 哔哩哔哩纪录片 bilibili documentary bilibili.com 哔哩哔哩纪录片频道：纪录片片单、自制与版权纪录片集中入口。 纪录片 频道 纪录片 · 长短视频 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.bilibili.com/documentary/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">bilibili.com</span>
   </div>
@@ -518,13 +675,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 长短视频</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">频道</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.ipanda.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="nature live documentary" data-q="熊猫频道 熊猫频道 ipanda.com 央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。 熊猫 自然 直播 自然 · 直播 · 纪录片 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="nature live documentary" data-region="cn" data-access="free" data-lang="zh en" data-q="熊猫频道 熊猫频道 ipanda ipanda.com 央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。 熊猫 自然 直播 自然 · 直播 · 纪录片 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.ipanda.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">ipanda.com</span>
   </div>
@@ -534,13 +689,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">自然 · 直播 · 纪录片</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh / en</span>
+    <span class="v5-tag">中文 / English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">熊猫</span><span class="v5-tag" style="background:#8B6CFF1f">自然</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.africam.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="nature live" data-q="africam 非洲野生动物直播 africam 非洲野生动物直播 africam.com 非洲多地野生动物园与水坑的 24 小时直播摄像头。 野生动物 慢直播 自然 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="nature live" data-region="global" data-access="free" data-lang="en" data-q="africam 非洲野生动物直播 africam 非洲野生动物直播 africam wildlife live africam.com 非洲多地野生动物园与水坑的 24 小时直播摄像头。 野生动物 慢直播 自然 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.africam.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">africam.com</span>
   </div>
@@ -550,13 +703,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">自然 · 直播</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">野生动物</span><span class="v5-tag" style="background:#8B6CFF1f">慢直播</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.georgiaaquarium.org/webcam/" target="_blank" rel="noopener noreferrer nofollow" data-type="nature live" data-q="佐治亚水族馆直播 佐治亚水族馆直播 georgiaaquarium.org 水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。 海洋 直播 水族馆 自然 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="nature live" data-region="us" data-access="free" data-lang="en" data-q="佐治亚水族馆直播 佐治亚水族馆直播 georgia aquarium webcams georgiaaquarium.org 水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。 海洋 直播 水族馆 自然 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.georgiaaquarium.org/webcam/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">georgiaaquarium.org</span>
   </div>
@@ -566,13 +717,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">自然 · 直播</span>
     <span class="v5-tag">美国</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">海洋</span><span class="v5-tag" style="background:#8B6CFF1f">直播</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.ncpa-classic.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="music culture" data-q="国家大剧院古典音乐频道 国家大剧院古典音乐频道 ncpa-classic.com 国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。 古典音乐 音乐会 歌剧 音乐 · 文化演出 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="music culture" data-region="cn" data-access="free" data-lang="zh" data-q="国家大剧院古典音乐频道 国家大剧院古典音乐频道 ncpa classical music channel ncpa-classic.com 国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。 古典音乐 音乐会 歌剧 音乐 · 文化演出 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.ncpa-classic.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">ncpa-classic.com</span>
   </div>
@@ -582,13 +731,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">音乐 · 文化演出</span>
     <span class="v5-tag">中国大陆</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">zh</span>
+    <span class="v5-tag">中文</span>
     <span class="v5-tag" style="background:#8B6CFF1f">古典音乐</span><span class="v5-tag" style="background:#8B6CFF1f">音乐会</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.medici.tv/" target="_blank" rel="noopener noreferrer nofollow" data-type="music culture" data-q="medici.tv medici.tv medici.tv 古典音乐与爵士直播与点播平台：音乐节、大师班与音乐节实况。 古典音乐 爵士 音乐节 音乐 · 文化演出 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="music culture" data-region="global" data-access="mixed" data-lang="multi" data-q="medici.tv medici.tv medici.tv medici.tv 古典音乐与爵士直播与点播平台：音乐节、大师班与音乐节实况。 古典音乐 爵士 音乐节 音乐 · 文化演出 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.medici.tv/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">medici.tv</span>
   </div>
@@ -598,13 +745,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">音乐 · 文化演出</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费 + 会员内容</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">古典音乐</span><span class="v5-tag" style="background:#8B6CFF1f">爵士</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://operavision.eu/" target="_blank" rel="noopener noreferrer nofollow" data-type="culture music" data-q="operavision operavision operavision.eu opera europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。 歌剧 免费 舞台 文化演出 · 音乐 欧洲" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="culture music" data-region="europe" data-access="free" data-lang="multi" data-q="operavision operavision operavision operavision.eu opera europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。 歌剧 免费 舞台 文化演出 · 音乐 欧洲" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://operavision.eu/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">operavision.eu</span>
   </div>
@@ -614,13 +759,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">文化演出 · 音乐</span>
     <span class="v5-tag">欧洲</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">歌剧</span><span class="v5-tag" style="background:#8B6CFF1f">免费</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.digitalconcerthall.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="music culture" data-q="柏林爱乐数字音乐厅 柏林爱乐数字音乐厅 digitalconcerthall.com 柏林爱乐官方音乐会直播与档案：单场票或订阅，学生有优惠。 柏林爱乐 音乐会 订阅 音乐 · 文化演出 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="music culture" data-region="global" data-access="member" data-lang="multi" data-q="柏林爱乐数字音乐厅 柏林爱乐数字音乐厅 berlin philharmonic digital concert hall digitalconcerthall.com 柏林爱乐官方音乐会直播与档案：单场票或订阅，学生有优惠。 柏林爱乐 音乐会 订阅 音乐 · 文化演出 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.digitalconcerthall.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">digitalconcerthall.com</span>
   </div>
@@ -630,13 +773,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">音乐 · 文化演出</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">柏林爱乐</span><span class="v5-tag" style="background:#8B6CFF1f">音乐会</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.youtubekids.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="kids" data-q="youtube kids youtube kids youtubekids.com 面向儿童的独立 youtube 应用与网页，家长可设置内容与时长限制。 少儿 动画 儿歌 少儿 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids" data-region="global" data-access="free" data-lang="multi" data-q="youtube kids youtube kids youtube kids youtubekids.com 面向儿童的独立 youtube 应用与网页，家长可设置内容与时长限制。 少儿 动画 儿歌 少儿 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.youtubekids.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">youtubekids.com</span>
   </div>
@@ -646,13 +787,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">少儿</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">multi</span>
+    <span class="v5-tag">多语言</span>
     <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">动画</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.nick.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="kids" data-q="nickelodeon nickelodeon nick.com nickelodeon 官方站点：动画剧集片段、游戏与短片。 少儿 动画 少儿 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids" data-region="us global" data-access="free" data-lang="en" data-q="nickelodeon nickelodeon nickelodeon nick.com nickelodeon 官方站点：动画剧集片段、游戏与短片。 少儿 动画 少儿 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.nick.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">nick.com</span>
   </div>
@@ -662,13 +801,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">少儿</span>
     <span class="v5-tag">美国 / 全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">动画</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.sesamestreet.org/" target="_blank" rel="noopener noreferrer nofollow" data-type="kids learning" data-q="sesame street sesame street sesamestreet.org 芝麻街官方儿童学习站：动画、儿歌与亲子活动。 少儿 启蒙 儿歌 少儿 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids learning" data-region="global" data-access="free" data-lang="en" data-q="sesame street sesame street sesame street sesamestreet.org 芝麻街官方儿童学习站：动画、儿歌与亲子活动。 少儿 启蒙 儿歌 少儿 · 教程 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.sesamestreet.org/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">sesamestreet.org</span>
   </div>
@@ -678,13 +815,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">少儿 · 教程</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">启蒙</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://www.disneyjunior.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="kids" data-q="disney junior disney junior disneyjunior.com disney junior 官方站点：学龄前动画剧集与短片（部分地区重定向至 disneynow）。 少儿 学龄前 动画 少儿 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids" data-region="us" data-access="free" data-lang="en" data-q="disney junior disney junior disney junior disneyjunior.com disney junior 官方站点：学龄前动画剧集与短片（部分地区重定向至 disneynow）。 少儿 学龄前 动画 少儿 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.disneyjunior.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">disneyjunior.com</span>
   </div>
@@ -694,13 +829,11 @@
     <span class="v5-tag" style="background:#FF6B4A22">少儿</span>
     <span class="v5-tag">美国</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">学龄前</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
-<a class="v5-card v5-card-hover" href="https://kids.nationalgeographic.com/" target="_blank" rel="noopener noreferrer nofollow" data-type="kids learning nature" data-q="国家地理儿童版 国家地理儿童版 kids.nationalgeographic.com 国家地理儿童版：动物、科学短视频与趣味知识，适合亲子英语共看。 少儿 科普 动物 少儿 · 教程 · 自然 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px">
-  <div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids learning nature" data-region="global" data-access="free" data-lang="en" data-q="国家地理儿童版 国家地理儿童版 national geographic kids kids.nationalgeographic.com 国家地理儿童版：动物、科学短视频与趣味知识，适合亲子英语共看。 少儿 科普 动物 少儿 · 教程 · 自然 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://kids.nationalgeographic.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
     <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-28</span>
     <span class="v5-small v5-muted">kids.nationalgeographic.com</span>
   </div>
@@ -710,16 +843,505 @@
     <span class="v5-tag" style="background:#FF6B4A22">少儿 · 教程 · 自然</span>
     <span class="v5-tag">全球/多地区</span>
     <span class="v5-tag">免费为主</span>
-    <span class="v5-tag">en</span>
+    <span class="v5-tag">English</span>
     <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">科普</span>
   </div>
-  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span>
-</a>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<article class="v5-card v5-card-hover" data-type="film video" data-region="cn" data-access="free" data-lang="zh" data-q="1905电影网 1905电影网 1905 movie network 1905.com 电影频道旗下官方电影网站：免费正版电影、预告片、影评与电影资讯，部分影片需登录。 电影 正版 影评 电影 · 长短视频 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">自动检测受限（站点拦截脚本）· 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">1905.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3"><a href="../../platforms/1905/" style="color:inherit;text-decoration:none">1905电影网 <span aria-hidden="true">→</span></a></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">电影频道旗下官方电影网站：免费正版电影、预告片、影评与电影资讯，部分影片需登录。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 长短视频</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">电影</span><span class="v5-tag" style="background:#8B6CFF1f">正版</span>
+  </div>
+  <div class="v5-row" style="margin-top:auto;gap:8px;flex-wrap:wrap"><a class="v5-btn v5-btn-sm" href="../../platforms/1905/">平台百科 →</a><a class="v5-btn v5-btn-sm v5-btn-primary" href="https://www.1905.com/" target="_blank" rel="noopener noreferrer nofollow">官方入口 ↗</a></div></article>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="cn" data-access="mixed" data-lang="zh" data-q="腾讯体育 腾讯体育 tencent sports qq.com 腾讯体育官方入口：篮球、足球等赛事资讯、直播与回放，部分赛事需会员。 篮球 足球 赛事 体育 · 直播 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://sports.qq.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">qq.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">腾讯体育 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">腾讯体育官方入口：篮球、足球等赛事资讯、直播与回放，部分赛事需会员。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">篮球</span><span class="v5-tag" style="background:#8B6CFF1f">足球</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="cn" data-access="mixed" data-lang="zh" data-q="爱奇艺体育 爱奇艺体育 iqiyi sports iqiyi.com 爱奇艺体育官方入口：足球、网球等赛事直播与点播，热门赛事通常需要会员。 足球 网球 会员 体育 · 直播 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://sports.iqiyi.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">iqiyi.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">爱奇艺体育 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">爱奇艺体育官方入口：足球、网球等赛事直播与点播，热门赛事通常需要会员。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">足球</span><span class="v5-tag" style="background:#8B6CFF1f">网球</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="learning" data-region="cn" data-access="free" data-lang="zh" data-q="学堂在线 学堂在线 xuetangx xuetangx.com 清华大学发起的在线课程平台：高校课程、职业课程与讲座视频，部分课程可免费旁听。 公开课 高校 职业 教程 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.xuetangx.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">xuetangx.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">学堂在线 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">清华大学发起的在线课程平台：高校课程、职业课程与讲座视频，部分课程可免费旁听。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">教程</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">公开课</span><span class="v5-tag" style="background:#8B6CFF1f">高校</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="learning talk" data-region="cn" data-access="free" data-lang="zh" data-q="网易公开课 网易公开课 netease open course 163.com 聚合公开课、ted 演讲与名校课程的免费学习入口，以中英字幕视频为主。 公开课 ted 通识 教程 · 演讲 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://open.163.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">163.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">网易公开课 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">聚合公开课、TED 演讲与名校课程的免费学习入口，以中英字幕视频为主。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">教程 · 演讲</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">公开课</span><span class="v5-tag" style="background:#8B6CFF1f">TED</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="learning" data-region="cn" data-access="free" data-lang="zh" data-q="国家中小学智慧教育平台 国家中小学智慧教育平台 national smart education platform smartedu.cn 教育部官方中小学课程资源平台：同步课程、专题教育与家庭教育视频，免费使用。 中小学 同步课 免费 教程 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://basic.smartedu.cn/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">smartedu.cn</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">国家中小学智慧教育平台 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">教育部官方中小学课程资源平台：同步课程、专题教育与家庭教育视频，免费使用。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">教程</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">中小学</span><span class="v5-tag" style="background:#8B6CFF1f">同步课</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids music" data-region="global us" data-access="mixed" data-lang="en multi" data-q="碰碰狐 碰碰狐 pinkfong pinkfong.com pinkfong 官方儿歌与动画网站：鲨鱼宝宝等经典儿歌、故事与亲子视频，部分内容导流至官方应用。 儿歌 亲子 英文 少儿 · 音乐 全球/多地区 / 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.pinkfong.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">pinkfong.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">碰碰狐 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">Pinkfong 官方儿歌与动画网站：鲨鱼宝宝等经典儿歌、故事与亲子视频，部分内容导流至官方应用。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿 · 音乐</span>
+    <span class="v5-tag">全球/多地区 / 美国</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">English / 多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">儿歌</span><span class="v5-tag" style="background:#8B6CFF1f">亲子</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids music" data-region="us global" data-access="free" data-lang="en" data-q="cocomelon cocomelon cocomelon cocomelon.com cocomelon 官方儿童儿歌与动画网站：英文儿歌、生活启蒙与亲子短片入口。 儿歌 英语启蒙 动画 少儿 · 音乐 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.cocomelon.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">cocomelon.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">CoComelon <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">CoComelon 官方儿童儿歌与动画网站：英文儿歌、生活启蒙与亲子短片入口。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿 · 音乐</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">儿歌</span><span class="v5-tag" style="background:#8B6CFF1f">英语启蒙</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids music learning" data-region="us global" data-access="free" data-lang="en" data-q="super simple songs super simple songs super simple songs supersimple.com super simple 官方儿歌与英语启蒙资源：歌曲、手工、课堂活动与视频，适合低龄儿童。 儿歌 英语启蒙 手工 少儿 · 音乐 · 教程 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://supersimple.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">supersimple.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Super Simple Songs <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">Super Simple 官方儿歌与英语启蒙资源：歌曲、手工、课堂活动与视频，适合低龄儿童。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿 · 音乐 · 教程</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">儿歌</span><span class="v5-tag" style="background:#8B6CFF1f">英语启蒙</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary" data-region="cn" data-access="free" data-lang="zh" data-q="央视网纪录片 央视网纪录片 cctv documentary cctv.com 央视网纪录片官方频道：人文、历史、自然与科学纪录片，网页端免费观看。 纪录片 人文 历史 纪录片 中国大陆" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://jishi.cctv.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">cctv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">央视网纪录片 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">央视网纪录片官方频道：人文、历史、自然与科学纪录片，网页端免费观看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">纪录片</span>
+    <span class="v5-tag">中国大陆</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">中文</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">纪录片</span><span class="v5-tag" style="background:#8B6CFF1f">人文</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary nature" data-region="uk global" data-access="free" data-lang="en" data-q="bbc earth bbc earth bbc earth bbcearth.com bbc earth 官方自然与科学内容网站：自然纪录片片段、文章与节目资讯。 自然 纪录片 科学 纪录片 · 自然 英国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.bbcearth.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">bbcearth.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">BBC Earth <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">BBC Earth 官方自然与科学内容网站：自然纪录片片段、文章与节目资讯。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 自然</span>
+    <span class="v5-tag">英国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">自然</span><span class="v5-tag" style="background:#8B6CFF1f">纪录片</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="documentary news" data-region="europe global" data-access="free" data-lang="en multi" data-q="dw documentary dw documentary dw documentary dw.com 德国之声纪实频道：全球议题、社会与人文纪录片，官网免费观看并配多语字幕。 纪实 国际 免费 纪录片 · 新闻 欧洲 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.dw.com/en/tv/docfilm/s-3610" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">dw.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">DW Documentary <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">德国之声纪实频道：全球议题、社会与人文纪录片，官网免费观看并配多语字幕。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">纪录片 · 新闻</span>
+    <span class="v5-tag">欧洲 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English / 多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">纪实</span><span class="v5-tag" style="background:#8B6CFF1f">国际</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="music culture" data-region="us global" data-access="free" data-lang="en" data-q="npr music npr music npr music npr.org npr 音乐官方页面：tiny desk 现场、音乐访谈与现场录像，官网免费收听收看。 现场 tiny desk 音乐 音乐 · 文化演出 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.npr.org/music/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">自动检测受限（站点拦截脚本）· 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">npr.org</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">NPR Music <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">NPR 音乐官方页面：Tiny Desk 现场、音乐访谈与现场录像，官网免费收听收看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">音乐 · 文化演出</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">现场</span><span class="v5-tag" style="background:#8B6CFF1f">Tiny Desk</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="music" data-region="us global" data-access="free" data-lang="en multi" data-q="vevo vevo vevo vevo.com 官方音乐录像平台：主流歌手 mv、现场与播放列表，部分视频在官网直接播放。 mv 音乐录像 流行 音乐 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.vevo.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">vevo.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Vevo <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">官方音乐录像平台：主流歌手 MV、现场与播放列表，部分视频在官网直接播放。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">音乐</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">English / 多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">MV</span><span class="v5-tag" style="background:#8B6CFF1f">音乐录像</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="series film live" data-region="us global" data-access="member" data-lang="en" data-q="paramount+ paramount+ paramount+ paramountplus.com 派拉蒙流媒体平台：剧集、电影、原创与直播新闻，需订阅并按地区提供。 订阅 电影 直播 剧集 · 电影 · 直播 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.paramountplus.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">paramountplus.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Paramount+ <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">派拉蒙流媒体平台：剧集、电影、原创与直播新闻，需订阅并按地区提供。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影 · 直播</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">订阅</span><span class="v5-tag" style="background:#8B6CFF1f">电影</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="series film live" data-region="us" data-access="mixed" data-lang="en" data-q="peacock peacock peacock peacocktv.com nbcuniversal 流媒体平台：免费广告层加付费会员，含剧集、电影、新闻与体育直播。 免费层 会员 美剧 剧集 · 电影 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.peacocktv.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">peacocktv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Peacock <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">NBCUniversal 流媒体平台：免费广告层加付费会员，含剧集、电影、新闻与体育直播。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影 · 直播</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">免费 + 会员内容</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">免费层</span><span class="v5-tag" style="background:#8B6CFF1f">会员</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="series film live news" data-region="uk" data-access="free" data-lang="en" data-q="itvx itvx itvx itv.com 英国 itv 流媒体平台：免费带广告的剧集、电影与直播频道，部分内容需注册或付费订阅。 英剧 免费 直播 剧集 · 电影 · 直播 · 新闻 英国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.itv.com/itvx" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">itv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">ITVX <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">英国 ITV 流媒体平台：免费带广告的剧集、电影与直播频道，部分内容需注册或付费订阅。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影 · 直播 · 新闻</span>
+    <span class="v5-tag">英国</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">英剧</span><span class="v5-tag" style="background:#8B6CFF1f">免费</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="series film live documentary" data-region="uk" data-access="free" data-lang="en" data-q="channel 4 channel 4 channel 4 channel4.com 英国 channel 4 官方流媒体：免费剧集、纪录片、真人秀与直播频道，部分内容需注册。 英剧 纪录片 免费 剧集 · 电影 · 直播 · 纪录片 英国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.channel4.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">channel4.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Channel 4 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">英国 Channel 4 官方流媒体：免费剧集、纪录片、真人秀与直播频道，部分内容需注册。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 电影 · 直播 · 纪录片</span>
+    <span class="v5-tag">英国</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">英剧</span><span class="v5-tag" style="background:#8B6CFF1f">纪录片</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="series documentary live" data-region="uk" data-access="free" data-lang="en" data-q="my5 my5 my5 channel5.com 英国 channel 5 官方流媒体 my5：免费剧集、纪录片与直播频道，部分节目需年龄或账号验证。 英剧 纪实 免费 剧集 · 纪录片 · 直播 英国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.channel5.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">channel5.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">My5 <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">英国 Channel 5 官方流媒体 My5：免费剧集、纪录片与直播频道，部分节目需年龄或账号验证。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">剧集 · 纪录片 · 直播</span>
+    <span class="v5-tag">英国</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">英剧</span><span class="v5-tag" style="background:#8B6CFF1f">纪实</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="film series live" data-region="us" data-access="free" data-lang="en" data-q="the roku channel the roku channel the roku channel roku.com roku 免费广告支持频道：电影、剧集与直播频道，无需 roku 设备也可在网页观看。 免费 fast 电影 电影 · 剧集 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://therokuchannel.roku.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">roku.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">The Roku Channel <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">Roku 免费广告支持频道：电影、剧集与直播频道，无需 Roku 设备也可在网页观看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 剧集 · 直播</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">FAST</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="live film series" data-region="us global" data-access="free" data-lang="en" data-q="samsung tv plus samsung tv plus samsung tv plus samsungtvplus.com 三星免费广告支持电视服务：数百个直播频道与点播节目，网页端可直接打开。 免费 fast 直播电视 直播 · 电影 · 剧集 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.samsungtvplus.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">samsungtvplus.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Samsung TV Plus <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">三星免费广告支持电视服务：数百个直播频道与点播节目，网页端可直接打开。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">直播 · 电影 · 剧集</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">FAST</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="film series live" data-region="us global" data-access="mixed" data-lang="en multi" data-q="plex plex plex plex.tv plex 官方入口：免费广告支持的电影、剧集与直播频道，个人媒体库功能需注册。 免费 媒体库 fast 电影 · 剧集 · 直播 美国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.plex.tv/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">plex.tv</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Plex <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">Plex 官方入口：免费广告支持的电影、剧集与直播频道，个人媒体库功能需注册。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">电影 · 剧集 · 直播</span>
+    <span class="v5-tag">美国 / 全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">English / 多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">免费</span><span class="v5-tag" style="background:#8B6CFF1f">媒体库</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids learning" data-region="us" data-access="free" data-lang="en" data-q="pbs kids pbs kids pbs kids pbskids.org pbs 官方儿童频道：动画、儿歌、游戏与学习视频，免费且无广告。 少儿 动画 免费 少儿 · 教程 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://pbskids.org/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">pbskids.org</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">PBS KIDS <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">PBS 官方儿童频道：动画、儿歌、游戏与学习视频，免费且无广告。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿 · 教程</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">动画</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="kids learning" data-region="uk global" data-access="free" data-lang="en" data-q="cbeebies cbeebies cbeebies bbc.co.uk bbc 少儿频道官网：动画、儿歌、睡前故事与亲子活动，部分节目在英国境内可看。 少儿 bbc 亲子 少儿 · 教程 英国 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.bbc.co.uk/cbeebies" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">bbc.co.uk</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">CBeebies <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">BBC 少儿频道官网：动画、儿歌、睡前故事与亲子活动，部分节目在英国境内可看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">少儿 · 教程</span>
+    <span class="v5-tag">英国 / 全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">少儿</span><span class="v5-tag" style="background:#8B6CFF1f">BBC</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="us" data-access="member" data-lang="en" data-q="espn+ espn+ espn+ espn.com espn 的付费流媒体服务：独家赛事、足球与格斗内容，需单独订阅并受美国地区限制。 付费 赛事 订阅 体育 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://plus.espn.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">espn.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">ESPN+ <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">ESPN 的付费流媒体服务：独家赛事、足球与格斗内容，需单独订阅并受美国地区限制。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">付费</span><span class="v5-tag" style="background:#8B6CFF1f">赛事</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="global" data-access="member" data-lang="multi" data-q="dazn dazn dazn dazn.com 全球体育流媒体：拳击、足球、赛车等赛事按地区订阅，赛程与版权随时段变化。 付费 拳击 足球 体育 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.dazn.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">dazn.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">DAZN <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">全球体育流媒体：拳击、足球、赛车等赛事按地区订阅，赛程与版权随时段变化。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">付费</span><span class="v5-tag" style="background:#8B6CFF1f">拳击</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live news" data-region="global" data-access="free" data-lang="multi" data-q="olympics.com olympics.com olympics.com olympics.com 国际奥委会官方奥林匹克频道：赛事直播、回放、集锦与奥运新闻，部分内容按地区提供。 奥运 赛事 官方 体育 · 直播 · 新闻 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.olympics.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">olympics.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Olympics.com <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">国际奥委会官方奥林匹克频道：赛事直播、回放、集锦与奥运新闻，部分内容按地区提供。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播 · 新闻</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">奥运</span><span class="v5-tag" style="background:#8B6CFF1f">赛事</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="europe global" data-access="free" data-lang="multi" data-q="uefa.tv uefa.tv uefa.tv uefa.tv 欧足联官方免费频道：欧冠、欧联等赛事集锦、经典回放与部分直播，需注册观看。 足球 欧足联 回放 体育 · 直播 欧洲 / 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.uefa.tv/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">uefa.tv</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">UEFA.tv <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">欧足联官方免费频道：欧冠、欧联等赛事集锦、经典回放与部分直播，需注册观看。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">欧洲 / 全球/多地区</span>
+    <span class="v5-tag">免费为主 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">足球</span><span class="v5-tag" style="background:#8B6CFF1f">欧足联</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live documentary" data-region="global" data-access="free" data-lang="multi" data-q="fifa+ fifa+ fifa+ fifa.com 国际足联官方免费平台：赛事直播、集锦、足球纪录片与全球足球内容。 足球 fifa 免费 体育 · 直播 · 纪录片 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.fifa.com/en/fifa-plus" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">fifa.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">FIFA+ <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">国际足联官方免费平台：赛事直播、集锦、足球纪录片与全球足球内容。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播 · 纪录片</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">足球</span><span class="v5-tag" style="background:#8B6CFF1f">FIFA</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="us" data-access="member" data-lang="en" data-q="nfl+ nfl+ nfl+ nfl.com nfl 官方订阅服务：本地季前赛、比赛回放与球队音频，主要面向美国用户。 橄榄球 nfl 订阅 体育 · 直播 美国" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.nfl.com/plus/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#F2A93B33">本机网络无法直测 · 请以浏览器打开为准 2026-12-31</span>
+    <span class="v5-small v5-muted">nfl.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">NFL+ <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">NFL 官方订阅服务：本地季前赛、比赛回放与球队音频，主要面向美国用户。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">美国</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">橄榄球</span><span class="v5-tag" style="background:#8B6CFF1f">NFL</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="global" data-access="member" data-lang="multi" data-q="nba league pass nba league pass nba league pass nba.com nba 官方赛事订阅：常规赛直播与回放，按地区和套餐提供，部分场次受本地转播限制。 篮球 nba 订阅 体育 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.nba.com/watch" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">nba.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">NBA League Pass <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">NBA 官方赛事订阅：常规赛直播与回放，按地区和套餐提供，部分场次受本地转播限制。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">篮球</span><span class="v5-tag" style="background:#8B6CFF1f">NBA</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="global" data-access="member" data-lang="en" data-q="mlb.tv mlb.tv mlb.tv mlb.com 美国职棒大联盟官方直播订阅：常规赛直播、回放与多视角，受地区转播限制。 棒球 mlb 订阅 体育 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.mlb.com/tv" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">mlb.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">MLB.TV <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">美国职棒大联盟官方直播订阅：常规赛直播、回放与多视角，受地区转播限制。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">棒球</span><span class="v5-tag" style="background:#8B6CFF1f">MLB</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="global" data-access="mixed" data-lang="multi" data-q="f1 tv f1 tv f1 tv formula1.com f1 官方流媒体：f1 tv access 与 pro 提供直播、车载镜头、计时与回放，部分功能免费，按地区提供。 f1 赛车 订阅 体育 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://f1tv.formula1.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">formula1.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">F1 TV <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">F1 官方流媒体：F1 TV Access 与 Pro 提供直播、车载镜头、计时与回放，部分功能免费，按地区提供。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费 + 会员内容 · 可能需要登录</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">F1</span><span class="v5-tag" style="background:#8B6CFF1f">赛车</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live" data-region="global" data-access="member" data-lang="en" data-q="tennis tv tennis tv tennis tv tennistv.com atp 官方网球直播服务：巡回赛直播与回放，按地区订阅，部分赛事受转播权限制。 网球 atp 订阅 体育 · 直播 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.tennistv.com/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">tennistv.com</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">Tennis TV <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">ATP 官方网球直播服务：巡回赛直播与回放，按地区订阅，部分赛事受转播权限制。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">需会员/订阅 · 可能需要登录</span>
+    <span class="v5-tag">English</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">网球</span><span class="v5-tag" style="background:#8B6CFF1f">ATP</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
+<a class="v5-card v5-card-hover" data-type="sports live news" data-region="global" data-access="free" data-lang="multi" data-q="fiba fiba fiba fiba.basketball 国际篮联官方篮球门户：赛事资讯、赛程结果与官方直播/回放入口，部分赛事需订阅。 篮球 国际赛事 官方 体育 · 直播 · 新闻 全球/多地区" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;padding:14px" href="https://www.fiba.basketball/" target="_blank" rel="noopener noreferrer nofollow"><div class="v5-row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+    <span class="v5-sticker" style="background:#36C98E33">已核验 2026-12-31</span>
+    <span class="v5-small v5-muted">fiba.basketball</span>
+  </div>
+  <h2 style="margin:2px 0 0;font-size:19px;line-height:1.3">FIBA <span aria-hidden="true">↗</span></h2>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.55">国际篮联官方篮球门户：赛事资讯、赛程结果与官方直播/回放入口，部分赛事需订阅。</p>
+  <div class="v5-filter-bar" style="gap:5px;margin:2px 0 4px">
+    <span class="v5-tag" style="background:#FF6B4A22">体育 · 直播 · 新闻</span>
+    <span class="v5-tag">全球/多地区</span>
+    <span class="v5-tag">免费为主</span>
+    <span class="v5-tag">多语言</span>
+    <span class="v5-tag" style="background:#8B6CFF1f">篮球</span><span class="v5-tag" style="background:#8B6CFF1f">国际赛事</span>
+  </div>
+  <span class="v5-btn v5-btn-sm v5-btn-primary" style="align-self:flex-start;margin-top:auto">直达官方平台 ↗</span></a>
   </div>
   <p class="v5-note" data-filter-empty hidden style="margin-top:16px">没有匹配的平台，换个关键词或点“全部”试试。</p>
-  <p class="v5-watch-foot-line">卡片上的“已核验”为本机实测状态（32 个可达，8 个自动检测受限/拦截），以浏览器实际打开为准；核验口径见<a href="../method/">使用与版权说明</a>。</p>
+  <p class="v5-watch-foot-line">卡片上的“已核验”为本机实测状态（70 个可达，20 个自动检测受限/拦截），以浏览器实际打开为准；核验口径见<a href="../method/">使用与版权说明</a>。</p>
 </section>
-<p class="v5-watch-foot-line"><a href="../live/">正在直播</a> · <a href="../shorts/">热播短剧</a> · <a href="../picks/">精选片单</a></p>
+<p class="v5-watch-foot-line"><a href="../live/">正在直播</a> · <a href="../channels/">频道百科</a> · <a href="../shorts/">热播短剧</a> · <a href="../picks/">精选片单</a></p>
 <section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
   <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS</p><h2>下一步</h2></div></div>
   <div class="v5-next-grid">
@@ -795,6 +1417,6 @@
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
 <script src="../assets/v5.js?v=9ceaef15" defer></script>
-<script>(function(){var root=document.querySelector('[data-filter-root]');if(!root)return;var cards=[].slice.call(root.querySelectorAll('[data-type]'));var input=document.querySelector('[data-filter-q]');var count=document.querySelector('[data-filter-count]');var empty=document.querySelector('[data-filter-empty]');var btns=[].slice.call(document.querySelectorAll('[data-type-filter]'));var type='all';function apply(){var q=(input&&input.value||'').trim().toLowerCase();var n=0;cards.forEach(function(c){var ok=(!q||(c.getAttribute('data-q')||'').indexOf(q)!==-1)&&(type==='all'||(' '+c.getAttribute('data-type')+' ').indexOf(' '+type+' ')>-1);c.hidden=!ok;if(ok)n++;});if(count)count.textContent=n;if(empty)empty.hidden=n!==0;}btns.forEach(function(b){b.addEventListener('click',function(){type=b.getAttribute('data-type-filter');btns.forEach(function(x){var a=x===b;x.classList.toggle('is-active',a);x.setAttribute('aria-pressed',a?'true':'false');});apply();});});if(input)input.addEventListener('input',apply);})();</script>
+<script>(function(){var root=document.querySelector('[data-filter-root]');if(!root)return;var cards=[].slice.call(root.querySelectorAll('[data-type]'));var input=document.querySelector('[data-filter-q]');var count=document.querySelector('[data-filter-count]');var empty=document.querySelector('[data-filter-empty]');var state={type:'all',region:'all',access:'all',lang:'all'};var btns=[].slice.call(document.querySelectorAll('[data-filter-group]'));function apply(){var q=(input&&input.value||'').trim().toLowerCase();var n=0;cards.forEach(function(c){var ok=(!q||(c.getAttribute('data-q')||'').indexOf(q)!==-1);['type','region','access','lang'].forEach(function(k){if(!ok||state[k]==='all')return;var v=state[k];var a=(c.getAttribute('data-'+k)||'').split(/\s+/);ok=a.indexOf(v)!==-1;});c.hidden=!ok;if(ok)n++;});if(count)count.textContent=n;if(empty)empty.hidden=n!==0;}btns.forEach(function(b){b.addEventListener('click',function(){var g=b.getAttribute('data-filter-group');var v=b.getAttribute('data-filter-value');state[g]=v;btns.forEach(function(x){if(x.getAttribute('data-filter-group')!==g)return;var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});apply();});});if(input)input.addEventListener('input',apply);})();</script>
 </body>
 </html>

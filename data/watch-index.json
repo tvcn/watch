@@ -1,12 +1,13 @@
 {
   "version": 1,
   "lang": "zh-CN",
-  "generatedFrom": "content/video-watch-guide/{live,platforms,shorts,picks}.json",
+  "generatedFrom": "content/video-watch-guide/{live,platforms,shorts,picks,channels,platform-wiki}.json",
   "counts": {
     "live": 136,
-    "platform": 48,
+    "platform": 100,
     "short": 80,
-    "pick": 8
+    "pick": 8,
+    "channel": 32
   },
   "items": [
     {
@@ -4118,7 +4119,7 @@
         "BBC",
         "少儿",
         "英语",
-        "BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。"
+        "BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账…"
       ],
       "category": "kids",
       "categoryLabel": "少儿亲子",
@@ -4182,7 +4183,7 @@
         "少儿",
         "学龄前",
         "动画",
-        "Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。"
+        "Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 …"
       ],
       "category": "kids",
       "categoryLabel": "少儿亲子",
@@ -4290,6 +4291,70 @@
       "brief": "国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。"
     },
     {
+      "id": "platform-youtube",
+      "type": "platform",
+      "title": "YouTube",
+      "aliases": [
+        "YouTube",
+        "youtube.com",
+        "全球",
+        "直播",
+        "教程"
+      ],
+      "keywords": [
+        "长短视频",
+        "直播",
+        "全球/多地区",
+        "全球",
+        "教程",
+        "全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。",
+        "youtube.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.youtube.com/",
+      "detailPath": "/platforms/youtube/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 1,
+      "brief": "全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区…"
+    },
+    {
+      "id": "platform-netflix",
+      "type": "platform",
+      "title": "Netflix",
+      "aliases": [
+        "Netflix",
+        "netflix.com",
+        "剧集",
+        "电影",
+        "纪录片"
+      ],
+      "keywords": [
+        "长短视频",
+        "电影",
+        "全球/多地区",
+        "剧集",
+        "纪录片",
+        "会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。",
+        "netflix.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 电影",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.netflix.com/",
+      "detailPath": "/platforms/netflix/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 2,
+      "brief": "会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可…"
+    },
+    {
       "id": "platform-bilibili",
       "type": "platform",
       "title": "哔哩哔哩",
@@ -4298,13 +4363,11 @@
         "bilibili.com",
         "综合",
         "学习",
-        "直播",
-        "创作"
+        "直播"
       ],
       "keywords": [
         "长短视频",
         "直播",
-        "教程",
         "中国大陆",
         "综合",
         "学习",
@@ -4318,9 +4381,10 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.bilibili.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/bilibili/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
-      "rank": 1,
+      "rank": 3,
       "brief": "综合视频与直播平台：创作向内容、教程、纪录片、国创动画与直播都在这…"
     },
     {
@@ -4337,9 +4401,9 @@
       "keywords": [
         "长短视频",
         "直播",
-        "短剧",
         "中国大陆",
         "短视频",
+        "短剧",
         "短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览公开内容。",
         "douyin.com"
       ],
@@ -4349,105 +4413,11 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.douyin.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 2,
-      "brief": "短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览…"
-    },
-    {
-      "id": "platform-xigua",
-      "type": "platform",
-      "title": "西瓜视频",
-      "aliases": [
-        "Xigua Video",
-        "ixigua.com",
-        "综合",
-        "中长视频",
-        "短剧"
-      ],
-      "keywords": [
-        "长短视频",
-        "电影",
-        "短剧",
-        "中国大陆",
-        "综合",
-        "中长视频",
-        "综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。",
-        "ixigua.com"
-      ],
-      "category": "video",
-      "categoryLabel": "长短视频 · 电影",
-      "region": "中国大陆",
-      "language": "zh",
-      "access": "official",
-      "officialUrl": "https://www.ixigua.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 3,
-      "brief": "综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。"
-    },
-    {
-      "id": "platform-yangshipin",
-      "type": "platform",
-      "title": "央视频",
-      "aliases": [
-        "Yangshipin",
-        "yangshipin.cn",
-        "央视",
-        "直播",
-        "新闻"
-      ],
-      "keywords": [
-        "直播",
-        "长短视频",
-        "新闻",
-        "中国大陆",
-        "央视",
-        "中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。",
-        "yangshipin.cn"
-      ],
-      "category": "live",
-      "categoryLabel": "直播 · 长短视频",
-      "region": "中国大陆",
-      "language": "zh",
-      "access": "official",
-      "officialUrl": "https://www.yangshipin.cn/",
-      "detailPath": null,
+      "detailPath": "/platforms/douyin/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
       "rank": 4,
-      "brief": "中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。"
-    },
-    {
-      "id": "platform-mgtv",
-      "type": "platform",
-      "title": "芒果TV",
-      "aliases": [
-        "Mango TV",
-        "mgtv.com",
-        "综艺",
-        "剧集",
-        "短剧"
-      ],
-      "keywords": [
-        "长短视频",
-        "直播",
-        "综艺",
-        "短剧",
-        "中国大陆",
-        "剧集",
-        "湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。",
-        "mgtv.com"
-      ],
-      "category": "video",
-      "categoryLabel": "长短视频 · 直播",
-      "region": "中国大陆",
-      "language": "zh",
-      "access": "official",
-      "officialUrl": "https://www.mgtv.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 5,
-      "brief": "湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。"
+      "brief": "短视频与直播平台，也是竖屏短剧的重要分发入口；官方网页版可直接浏览…"
     },
     {
       "id": "platform-vqq",
@@ -4463,10 +4433,9 @@
       "keywords": [
         "长短视频",
         "剧集",
-        "综艺",
-        "短剧",
         "中国大陆",
         "电影",
+        "短剧",
         "腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。",
         "v.qq.com"
       ],
@@ -4476,9 +4445,10 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://v.qq.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/vqq/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
-      "rank": 6,
+      "rank": 5,
       "brief": "腾讯旗下长视频平台：剧集、电影、综艺与短剧，热播榜可直接在网页查看。"
     },
     {
@@ -4495,9 +4465,9 @@
       "keywords": [
         "长短视频",
         "剧集",
+        "中国大陆",
         "综艺",
         "短剧",
-        "中国大陆",
         "长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iQ.com。",
         "iqiyi.com"
       ],
@@ -4507,41 +4477,11 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.iqiyi.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/iqiyi/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
-      "rank": 7,
+      "rank": 6,
       "brief": "长视频平台：剧集、综艺、电影与短剧；海外访问可使用国际版 iQ.c…"
-    },
-    {
-      "id": "platform-iq",
-      "type": "platform",
-      "title": "爱奇艺国际版",
-      "aliases": [
-        "iQIYI International",
-        "iq.com",
-        "亚洲剧集",
-        "多语字幕"
-      ],
-      "keywords": [
-        "长短视频",
-        "电视剧",
-        "剧集",
-        "全球/多地区",
-        "亚洲剧集",
-        "多语字幕",
-        "iQIYI 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。",
-        "iq.com"
-      ],
-      "category": "video",
-      "categoryLabel": "长短视频 · 电视剧",
-      "region": "全球/多地区",
-      "language": "zh / en / multi",
-      "access": "login",
-      "officialUrl": "https://www.iq.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 8,
-      "brief": "iQIYI 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。"
     },
     {
       "id": "platform-youku",
@@ -4557,9 +4497,9 @@
       "keywords": [
         "长短视频",
         "剧集",
+        "中国大陆",
         "综艺",
         "短剧",
-        "中国大陆",
         "阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。",
         "youku.com"
       ],
@@ -4569,10 +4509,76 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.youku.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/youku/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 7,
+      "brief": "阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。"
+    },
+    {
+      "id": "platform-mgtv",
+      "type": "platform",
+      "title": "芒果TV",
+      "aliases": [
+        "Mango TV",
+        "mgtv.com",
+        "综艺",
+        "剧集",
+        "短剧"
+      ],
+      "keywords": [
+        "长短视频",
+        "直播",
+        "中国大陆",
+        "综艺",
+        "剧集",
+        "短剧",
+        "湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。",
+        "mgtv.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 直播",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://www.mgtv.com/",
+      "detailPath": "/platforms/mgtv/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 8,
+      "brief": "湖南广电旗下长视频平台：综艺、剧集与短剧内容，部分内容需会员。"
+    },
+    {
+      "id": "platform-yangshipin",
+      "type": "platform",
+      "title": "央视频",
+      "aliases": [
+        "Yangshipin",
+        "yangshipin.cn",
+        "央视",
+        "直播",
+        "新闻"
+      ],
+      "keywords": [
+        "直播",
+        "长短视频",
+        "中国大陆",
+        "央视",
+        "新闻",
+        "中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。",
+        "yangshipin.cn"
+      ],
+      "category": "live",
+      "categoryLabel": "直播 · 长短视频",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://www.yangshipin.cn/",
+      "detailPath": "/platforms/yangshipin/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
       "rank": 9,
-      "brief": "阿里旗下长视频平台：剧集、综艺、电影、动漫与短剧。"
+      "brief": "中央广播电视总台官方视频平台：央视各频道直播、新闻与节目回看。"
     },
     {
       "id": "platform-migu",
@@ -4588,8 +4594,8 @@
       "keywords": [
         "长短视频",
         "直播",
-        "体育",
         "中国大陆",
+        "体育",
         "影视",
         "中国移动旗下视频平台，体育赛事直播与影视内容并重。",
         "miguvideo.com"
@@ -4600,67 +4606,11 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.miguvideo.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/migu/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
       "rank": 10,
       "brief": "中国移动旗下视频平台，体育赛事直播与影视内容并重。"
-    },
-    {
-      "id": "platform-sohu",
-      "type": "platform",
-      "title": "搜狐视频",
-      "aliases": [
-        "Sohu Video",
-        "tv.sohu.com",
-        "剧集",
-        "自制"
-      ],
-      "keywords": [
-        "长短视频",
-        "剧集",
-        "中国大陆",
-        "自制",
-        "搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。",
-        "tv.sohu.com"
-      ],
-      "category": "video",
-      "categoryLabel": "长短视频 · 剧集",
-      "region": "中国大陆",
-      "language": "zh",
-      "access": "official",
-      "officialUrl": "https://tv.sohu.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 11,
-      "brief": "搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。"
-    },
-    {
-      "id": "platform-hongguo",
-      "type": "platform",
-      "title": "红果短剧",
-      "aliases": [
-        "Hongguo Short Drama",
-        "hongguoduanju.com",
-        "短剧",
-        "榜单"
-      ],
-      "keywords": [
-        "短剧",
-        "中国大陆",
-        "榜单",
-        "短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 App 均可看。",
-        "hongguoduanju.com"
-      ],
-      "category": "short-drama",
-      "categoryLabel": "短剧",
-      "region": "中国大陆",
-      "language": "zh",
-      "access": "official",
-      "officialUrl": "https://hongguoduanju.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 12,
-      "brief": "短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与…"
     },
     {
       "id": "platform-kuaishou",
@@ -4676,9 +4626,9 @@
       "keywords": [
         "长短视频",
         "直播",
-        "短剧",
         "中国大陆",
         "短视频",
+        "短剧",
         "短视频与直播平台，短剧与直播内容活跃。",
         "kuaishou.com"
       ],
@@ -4688,105 +4638,273 @@
       "language": "zh",
       "access": "official",
       "officialUrl": "https://www.kuaishou.com/",
-      "detailPath": null,
+      "detailPath": "/platforms/kuaishou/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
-      "rank": 13,
+      "rank": 11,
       "brief": "短视频与直播平台，短剧与直播内容活跃。"
     },
     {
-      "id": "platform-youtube",
+      "id": "platform-xiaohongshu",
       "type": "platform",
-      "title": "YouTube",
+      "title": "小红书",
       "aliases": [
-        "YouTube",
-        "youtube.com",
-        "全球",
-        "直播",
-        "教程"
+        "Xiaohongshu (RED)",
+        "xiaohongshu.com",
+        "生活方式",
+        "短视频",
+        "笔记"
       ],
       "keywords": [
         "长短视频",
         "直播",
-        "教程",
-        "全球/多地区",
-        "全球",
-        "全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区可用性不同。",
-        "youtube.com"
+        "中国大陆",
+        "生活方式",
+        "短视频",
+        "笔记",
+        "生活方式社区与短视频平台：穿搭、美食、旅行、学习笔记多，网页版部分内容需要登录后查看。",
+        "xiaohongshu.com"
       ],
       "category": "video",
       "categoryLabel": "长短视频 · 直播",
-      "region": "全球/多地区",
-      "language": "multi",
-      "access": "official",
-      "officialUrl": "https://www.youtube.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 14,
-      "brief": "全球最大的视频平台：官方机构直播、创作者短片与教程都能找到；各地区…"
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://www.xiaohongshu.com/",
+      "detailPath": "/platforms/xiaohongshu/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 12,
+      "brief": "生活方式社区与短视频平台：穿搭、美食、旅行、学习笔记多，网页版部分…"
     },
     {
-      "id": "platform-vimeo",
+      "id": "platform-weibo-video",
       "type": "platform",
-      "title": "Vimeo",
+      "title": "微博视频",
       "aliases": [
-        "Vimeo",
-        "vimeo.com",
-        "短片",
-        "创作者",
-        "动画"
+        "Weibo Video",
+        "weibo.com",
+        "热点",
+        "短视频",
+        "社交"
       ],
       "keywords": [
         "长短视频",
-        "电影",
-        "教程",
-        "全球/多地区",
-        "短片",
-        "创作者",
-        "动画",
-        "以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。",
-        "vimeo.com"
+        "新闻",
+        "中国大陆",
+        "热点",
+        "短视频",
+        "社交",
+        "微博官方视频频道：热点新闻现场、影视片段与创作者短视频集中，部分内容需登录。",
+        "weibo.com"
       ],
       "category": "video",
-      "categoryLabel": "长短视频 · 电影",
-      "region": "全球/多地区",
-      "language": "multi",
-      "access": "official",
-      "officialUrl": "https://vimeo.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 15,
-      "brief": "以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。"
+      "categoryLabel": "长短视频 · 新闻",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://video.weibo.com/",
+      "detailPath": "/platforms/weibo-video/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 13,
+      "brief": "微博官方视频频道：热点新闻现场、影视片段与创作者短视频集中，部分内…"
     },
     {
-      "id": "platform-netflix",
+      "id": "platform-tiktok",
       "type": "platform",
-      "title": "Netflix",
+      "title": "TikTok",
       "aliases": [
-        "Netflix",
-        "netflix.com",
-        "剧集",
-        "电影",
-        "纪录片"
+        "TikTok",
+        "tiktok.com",
+        "短视频",
+        "全球",
+        "创作者"
       ],
       "keywords": [
         "长短视频",
-        "电影",
-        "剧集",
-        "纪录片",
         "全球/多地区",
-        "会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可用。",
-        "netflix.com"
+        "短视频",
+        "全球",
+        "创作者",
+        "全球短视频平台官网：热门短视频、直播与创作者内容；网页版与地区可用性以官方提示为准。",
+        "tiktok.com"
       ],
       "category": "video",
-      "categoryLabel": "长短视频 · 电影",
+      "categoryLabel": "长短视频",
       "region": "全球/多地区",
       "language": "multi",
       "access": "login",
-      "officialUrl": "https://www.netflix.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
+      "officialUrl": "https://www.tiktok.com/",
+      "detailPath": "/platforms/tiktok/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 14,
+      "brief": "全球短视频平台官网：热门短视频、直播与创作者内容；网页版与地区可用…"
+    },
+    {
+      "id": "platform-primevideo",
+      "type": "platform",
+      "title": "Prime Video",
+      "aliases": [
+        "Prime Video",
+        "primevideo.com",
+        "订阅",
+        "原创",
+        "电影"
+      ],
+      "keywords": [
+        "电影",
+        "剧集",
+        "全球/多地区",
+        "订阅",
+        "原创",
+        "亚马逊流媒体平台：电影、剧集、原创节目与体育赛事，需 Prime 会员或单独订阅，地区片库不同。",
+        "primevideo.com"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 剧集",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.primevideo.com/",
+      "detailPath": "/platforms/primevideo/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 15,
+      "brief": "亚马逊流媒体平台：电影、剧集、原创节目与体育赛事，需 Prime …"
+    },
+    {
+      "id": "platform-disneyplus",
+      "type": "platform",
+      "title": "Disney+",
+      "aliases": [
+        "Disney+",
+        "disneyplus.com",
+        "订阅",
+        "迪士尼",
+        "家庭"
+      ],
+      "keywords": [
+        "电影",
+        "剧集",
+        "全球/多地区",
+        "订阅",
+        "迪士尼",
+        "家庭",
+        "迪士尼流媒体平台：迪士尼、皮克斯、漫威、星球大战与国家地理内容，需订阅并按地区提供。",
+        "disneyplus.com"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 剧集",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.disneyplus.com/",
+      "detailPath": "/platforms/disneyplus/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
       "rank": 16,
-      "brief": "会员制流媒体：剧集、电影与纪录片；仅作官方入口导航，不承诺各地区可…"
+      "brief": "迪士尼流媒体平台：迪士尼、皮克斯、漫威、星球大战与国家地理内容，需…"
+    },
+    {
+      "id": "platform-max",
+      "type": "platform",
+      "title": "Max",
+      "aliases": [
+        "Max",
+        "max.com",
+        "HBO",
+        "订阅",
+        "原创"
+      ],
+      "keywords": [
+        "电影",
+        "剧集",
+        "美国",
+        "全球/多地区",
+        "HBO",
+        "订阅",
+        "原创",
+        "华纳兄弟探索旗下流媒体：HBO 原创、华纳电影、DC 与纪录片，需订阅并按地区可用。",
+        "max.com"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 剧集",
+      "region": "美国 / 全球/多地区",
+      "language": "en / multi",
+      "access": "login",
+      "officialUrl": "https://www.max.com/",
+      "detailPath": "/platforms/max/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 17,
+      "brief": "华纳兄弟探索旗下流媒体：HBO 原创、华纳电影、DC 与纪录片，需…"
+    },
+    {
+      "id": "platform-hulu",
+      "type": "platform",
+      "title": "Hulu",
+      "aliases": [
+        "Hulu",
+        "hulu.com",
+        "美剧",
+        "订阅",
+        "直播电视"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "美国",
+        "美剧",
+        "订阅",
+        "直播电视",
+        "美国流媒体与直播电视平台：剧集、电影、原创节目及 Hulu + Live TV，主要面向美国用户。",
+        "hulu.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "美国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.hulu.com/",
+      "detailPath": "/platforms/hulu/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 18,
+      "brief": "美国流媒体与直播电视平台：剧集、电影、原创节目及 Hulu + L…"
+    },
+    {
+      "id": "platform-appletv",
+      "type": "platform",
+      "title": "Apple TV+",
+      "aliases": [
+        "Apple TV+",
+        "apple.com",
+        "原创",
+        "订阅",
+        "剧集"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "全球/多地区",
+        "原创",
+        "订阅",
+        "Apple 原创剧集与电影订阅服务：官网展示原创片库与预告，观看需 Apple TV+ 订阅。",
+        "apple.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://tv.apple.com/",
+      "detailPath": "/platforms/appletv/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 19,
+      "brief": "Apple 原创剧集与电影订阅服务：官网展示原创片库与预告，观看需…"
     },
     {
       "id": "platform-twitch",
@@ -4814,10 +4932,457 @@
       "language": "multi",
       "access": "login",
       "officialUrl": "https://www.twitch.tv/",
-      "detailPath": null,
+      "detailPath": "/platforms/twitch/",
+      "preferDetail": true,
       "verifiedAt": "2026-12-28",
-      "rank": 17,
+      "rank": 20,
       "brief": "游戏与电竞赛事直播平台：官方联赛频道常驻直播。"
+    },
+    {
+      "id": "platform-hongguo",
+      "type": "platform",
+      "title": "红果短剧",
+      "aliases": [
+        "Hongguo Short Drama",
+        "hongguoduanju.com",
+        "短剧",
+        "榜单"
+      ],
+      "keywords": [
+        "短剧",
+        "中国大陆",
+        "榜单",
+        "短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与 App 均可看。",
+        "hongguoduanju.com"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "短剧",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://hongguoduanju.com/",
+      "detailPath": "/platforms/hongguo/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 21,
+      "brief": "短剧官方平台：公开热播榜与分类页（本站短剧榜单的数据来源），网页与…"
+    },
+    {
+      "id": "platform-cctv-sports",
+      "type": "platform",
+      "title": "央视体育",
+      "aliases": [
+        "CCTV Sports",
+        "cctv.com",
+        "体育",
+        "赛事",
+        "直播"
+      ],
+      "keywords": [
+        "体育",
+        "新闻",
+        "中国大陆",
+        "赛事",
+        "直播",
+        "央视体育官方页面：赛事新闻、官方直播入口与视频集锦，大赛版权以页面提示为准。",
+        "cctv.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 新闻",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://sports.cctv.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 22,
+      "brief": "央视体育官方页面：赛事新闻、官方直播入口与视频集锦，大赛版权以页面…"
+    },
+    {
+      "id": "platform-icourse163",
+      "type": "platform",
+      "title": "中国大学MOOC",
+      "aliases": [
+        "China University MOOC",
+        "icourse163.org",
+        "公开课",
+        "大学",
+        "慕课"
+      ],
+      "keywords": [
+        "教程",
+        "中国大陆",
+        "公开课",
+        "大学",
+        "慕课",
+        "高校公开课程平台：大量免费大学课程与慕课视频，注册后可学习并参加测验。",
+        "icourse163.org"
+      ],
+      "category": "learning",
+      "categoryLabel": "教程",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://www.icourse163.org/",
+      "detailPath": "/platforms/icourse163/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 23,
+      "brief": "高校公开课程平台：大量免费大学课程与慕课视频，注册后可学习并参加测…"
+    },
+    {
+      "id": "platform-babybus",
+      "type": "platform",
+      "title": "宝宝巴士",
+      "aliases": [
+        "BabyBus",
+        "babybus.com",
+        "儿歌",
+        "启蒙",
+        "动画"
+      ],
+      "keywords": [
+        "少儿",
+        "中国大陆",
+        "全球/多地区",
+        "儿歌",
+        "启蒙",
+        "动画",
+        "儿童儿歌、动画与启蒙内容品牌官网：官方儿歌、故事与益智动画入口。",
+        "babybus.com"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿",
+      "region": "中国大陆 / 全球/多地区",
+      "language": "zh / en",
+      "access": "official",
+      "officialUrl": "https://www.babybus.com/",
+      "detailPath": "/platforms/babybus/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 24,
+      "brief": "儿童儿歌、动画与启蒙内容品牌官网：官方儿歌、故事与益智动画入口。"
+    },
+    {
+      "id": "platform-espn",
+      "type": "platform",
+      "title": "ESPN",
+      "aliases": [
+        "ESPN",
+        "espn.com",
+        "体育",
+        "直播",
+        "比分"
+      ],
+      "keywords": [
+        "体育",
+        "新闻",
+        "美国",
+        "全球/多地区",
+        "直播",
+        "比分",
+        "ESPN 官方体育入口：赛事资讯、比分、节目与 Watch 直播入口，观看直播通常需要电视订阅或 ESPN+。",
+        "espn.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 新闻",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.espn.com/",
+      "detailPath": "/platforms/espn/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 25,
+      "brief": "ESPN 官方体育入口：赛事资讯、比分、节目与 Watch 直播入…"
+    },
+    {
+      "id": "platform-pbs",
+      "type": "platform",
+      "title": "PBS",
+      "aliases": [
+        "PBS",
+        "pbs.org",
+        "公共媒体",
+        "纪录片",
+        "新闻"
+      ],
+      "keywords": [
+        "纪录片",
+        "新闻",
+        "美国",
+        "公共媒体",
+        "美国公共广播电视官网：新闻、纪录片、文化节目与教育内容，大量节目免费在线。",
+        "pbs.org"
+      ],
+      "category": "documentary",
+      "categoryLabel": "纪录片 · 新闻",
+      "region": "美国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.pbs.org/",
+      "detailPath": "/platforms/pbs/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 26,
+      "brief": "美国公共广播电视官网：新闻、纪录片、文化节目与教育内容，大量节目免…"
+    },
+    {
+      "id": "platform-bbc-iplayer",
+      "type": "platform",
+      "title": "BBC iPlayer",
+      "aliases": [
+        "BBC iPlayer",
+        "bbc.co.uk",
+        "英国",
+        "直播",
+        "纪录片"
+      ],
+      "keywords": [
+        "直播",
+        "长短视频",
+        "英国",
+        "纪录片",
+        "BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。",
+        "bbc.co.uk"
+      ],
+      "category": "live",
+      "categoryLabel": "直播 · 长短视频",
+      "region": "英国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.bbc.co.uk/iplayer",
+      "detailPath": "/platforms/bbc-iplayer/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 27,
+      "brief": "BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道…"
+    },
+    {
+      "id": "platform-tubi",
+      "type": "platform",
+      "title": "Tubi",
+      "aliases": [
+        "Tubi",
+        "tubitv.com",
+        "免费",
+        "电影",
+        "剧集"
+      ],
+      "keywords": [
+        "长短视频",
+        "电影",
+        "美国",
+        "免费",
+        "剧集",
+        "免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。",
+        "tubitv.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 电影",
+      "region": "美国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://tubitv.com/",
+      "detailPath": "/platforms/tubi/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-28",
+      "rank": 28,
+      "brief": "免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。"
+    },
+    {
+      "id": "platform-wetv",
+      "type": "platform",
+      "title": "WeTV",
+      "aliases": [
+        "WeTV",
+        "wetv.vip",
+        "华语剧",
+        "国际版",
+        "字幕"
+      ],
+      "keywords": [
+        "剧集",
+        "综艺",
+        "全球/多地区",
+        "华语剧",
+        "国际版",
+        "字幕",
+        "腾讯视频国际版：华语剧集、综艺与动画，面向海外用户提供多语字幕，部分内容需会员。",
+        "wetv.vip"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 综艺",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.wetv.vip/",
+      "detailPath": "/platforms/wetv/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 29,
+      "brief": "腾讯视频国际版：华语剧集、综艺与动画，面向海外用户提供多语字幕，部…"
+    },
+    {
+      "id": "platform-crunchyroll",
+      "type": "platform",
+      "title": "Crunchyroll",
+      "aliases": [
+        "Crunchyroll",
+        "crunchyroll.com",
+        "动漫",
+        "新番",
+        "订阅"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "全球/多地区",
+        "动漫",
+        "新番",
+        "订阅",
+        "动漫流媒体平台：日本动画、漫画改编与同步新番，部分内容免费带广告，更多需会员。",
+        "crunchyroll.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.crunchyroll.com/",
+      "detailPath": "/platforms/crunchyroll/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 30,
+      "brief": "动漫流媒体平台：日本动画、漫画改编与同步新番，部分内容免费带广告，…"
+    },
+    {
+      "id": "platform-xigua",
+      "type": "platform",
+      "title": "西瓜视频",
+      "aliases": [
+        "Xigua Video",
+        "ixigua.com",
+        "综合",
+        "中长视频",
+        "短剧"
+      ],
+      "keywords": [
+        "长短视频",
+        "电影",
+        "中国大陆",
+        "综合",
+        "中长视频",
+        "短剧",
+        "综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。",
+        "ixigua.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 电影",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://www.ixigua.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-28",
+      "rank": 31,
+      "brief": "综合视频平台，含影视、纪录片、知识类中长视频与短剧内容。"
+    },
+    {
+      "id": "platform-iq",
+      "type": "platform",
+      "title": "爱奇艺国际版",
+      "aliases": [
+        "iQIYI International",
+        "iq.com",
+        "亚洲剧集",
+        "多语字幕"
+      ],
+      "keywords": [
+        "长短视频",
+        "电视剧",
+        "全球/多地区",
+        "亚洲剧集",
+        "多语字幕",
+        "iQIYI 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。",
+        "iq.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 电视剧",
+      "region": "全球/多地区",
+      "language": "zh / en / multi",
+      "access": "login",
+      "officialUrl": "https://www.iq.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-28",
+      "rank": 32,
+      "brief": "iQIYI 国际版：多语字幕的亚洲剧集与综艺，部分内容需登录或会员。"
+    },
+    {
+      "id": "platform-sohu",
+      "type": "platform",
+      "title": "搜狐视频",
+      "aliases": [
+        "Sohu Video",
+        "tv.sohu.com",
+        "剧集",
+        "自制"
+      ],
+      "keywords": [
+        "长短视频",
+        "剧集",
+        "中国大陆",
+        "自制",
+        "搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。",
+        "tv.sohu.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 剧集",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://tv.sohu.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-28",
+      "rank": 33,
+      "brief": "搜狐旗下视频平台：剧集、综艺、纪录片与自制内容。"
+    },
+    {
+      "id": "platform-vimeo",
+      "type": "platform",
+      "title": "Vimeo",
+      "aliases": [
+        "Vimeo",
+        "vimeo.com",
+        "短片",
+        "创作者",
+        "动画"
+      ],
+      "keywords": [
+        "长短视频",
+        "电影",
+        "全球/多地区",
+        "短片",
+        "创作者",
+        "动画",
+        "以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。",
+        "vimeo.com"
+      ],
+      "category": "video",
+      "categoryLabel": "长短视频 · 电影",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://vimeo.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-28",
+      "rank": 34,
+      "brief": "以创作者和短片见长的视频平台：独立短片、动画、幕后与实验影像集中。"
     },
     {
       "id": "platform-ted",
@@ -4833,7 +5398,6 @@
       "keywords": [
         "长短视频",
         "演讲",
-        "教程",
         "全球/多地区",
         "知识",
         "表达",
@@ -4847,8 +5411,9 @@
       "access": "official",
       "officialUrl": "https://www.ted.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 18,
+      "rank": 35,
       "brief": "演讲与知识视频平台：看表达结构、幻灯片节奏与 18 分钟叙事，也能…"
     },
     {
@@ -4878,8 +5443,9 @@
       "access": "official",
       "officialUrl": "https://archive.org/details/movies",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 19,
+      "rank": 36,
       "brief": "非营利数字图书馆的影片馆藏：公版电影、纪录片与历史影像，可下载与引…"
     },
     {
@@ -4910,40 +5476,10 @@
       "access": "official",
       "officialUrl": "https://pluto.tv/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 20,
+      "rank": 37,
       "brief": "免费广告支持的线性电视频道流媒体，部分地区可用，无需订阅。"
-    },
-    {
-      "id": "platform-tubi",
-      "type": "platform",
-      "title": "Tubi",
-      "aliases": [
-        "Tubi",
-        "tubitv.com",
-        "免费",
-        "电影",
-        "剧集"
-      ],
-      "keywords": [
-        "长短视频",
-        "电影",
-        "美国",
-        "免费",
-        "剧集",
-        "免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。",
-        "tubitv.com"
-      ],
-      "category": "video",
-      "categoryLabel": "长短视频 · 电影",
-      "region": "美国",
-      "language": "en",
-      "access": "official",
-      "officialUrl": "https://tubitv.com/",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 21,
-      "brief": "免费广告支持的影视平台，主要面向美国地区，影片与剧集带广告。"
     },
     {
       "id": "platform-viki",
@@ -4958,7 +5494,6 @@
       "keywords": [
         "长短视频",
         "电视剧",
-        "剧集",
         "全球/多地区",
         "亚洲剧集",
         "多语字幕",
@@ -4972,39 +5507,10 @@
       "access": "login",
       "officialUrl": "https://www.viki.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 22,
+      "rank": 38,
       "brief": "亚洲剧集与电影流媒体：多语字幕，部分内容免费、部分需会员。"
-    },
-    {
-      "id": "platform-bbc-iplayer",
-      "type": "platform",
-      "title": "BBC iPlayer",
-      "aliases": [
-        "BBC iPlayer",
-        "bbc.co.uk",
-        "英国",
-        "直播",
-        "纪录片"
-      ],
-      "keywords": [
-        "直播",
-        "长短视频",
-        "纪录片",
-        "英国",
-        "BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道含少儿与纪录片。",
-        "bbc.co.uk"
-      ],
-      "category": "live",
-      "categoryLabel": "直播 · 长短视频",
-      "region": "英国",
-      "language": "en",
-      "access": "login",
-      "officialUrl": "https://www.bbc.co.uk/iplayer",
-      "detailPath": null,
-      "verifiedAt": "2026-12-28",
-      "rank": 23,
-      "brief": "BBC 官方点播与直播平台：仅英国地区可用，需免费账号；各直播频道…"
     },
     {
       "id": "platform-natgeo-tv",
@@ -5032,8 +5538,9 @@
       "access": "login",
       "officialUrl": "https://www.natgeotv.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 24,
+      "rank": 39,
       "brief": "国家地理电视频道官网：节目表与片段，部分频道需电视服务商账号。"
     },
     {
@@ -5063,8 +5570,9 @@
       "access": "official",
       "officialUrl": "https://www.smithsonianchannel.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 25,
+      "rank": 40,
       "brief": "史密森尼学会相关的纪录片频道：历史、科学、自然与航空纪实。"
     },
     {
@@ -5094,8 +5602,9 @@
       "access": "login",
       "officialUrl": "https://curiositystream.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 26,
+      "rank": 41,
       "brief": "纪录片与知识类订阅流媒体：科学、自然、历史与技术专题。"
     },
     {
@@ -5123,8 +5632,9 @@
       "access": "official",
       "officialUrl": "https://www.docuchina.cn/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 27,
+      "rank": 42,
       "brief": "国家级纪录片新媒体平台：纪录片片库、行业资讯与展播。"
     },
     {
@@ -5152,8 +5662,9 @@
       "access": "official",
       "officialUrl": "https://www.bilibili.com/documentary/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 28,
+      "rank": 43,
       "brief": "哔哩哔哩纪录片频道：纪录片片单、自制与版权纪录片集中入口。"
     },
     {
@@ -5170,7 +5681,6 @@
       "keywords": [
         "自然",
         "直播",
-        "纪录片",
         "中国大陆",
         "熊猫",
         "央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。",
@@ -5183,8 +5693,9 @@
       "access": "official",
       "officialUrl": "https://www.ipanda.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 29,
+      "rank": 44,
       "brief": "央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。"
     },
     {
@@ -5213,8 +5724,9 @@
       "access": "official",
       "officialUrl": "https://www.africam.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 30,
+      "rank": 45,
       "brief": "非洲多地野生动物园与水坑的 24 小时直播摄像头。"
     },
     {
@@ -5244,8 +5756,9 @@
       "access": "official",
       "officialUrl": "https://www.georgiaaquarium.org/webcam/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 31,
+      "rank": 46,
       "brief": "水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。"
     },
     {
@@ -5276,8 +5789,9 @@
       "access": "official",
       "officialUrl": "https://www.ncpa-classic.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 32,
+      "rank": 47,
       "brief": "国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。"
     },
     {
@@ -5307,8 +5821,9 @@
       "access": "official",
       "officialUrl": "https://www.medici.tv/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 33,
+      "rank": 48,
       "brief": "古典音乐与爵士直播与点播平台：音乐节、大师班与音乐节实况。"
     },
     {
@@ -5339,8 +5854,9 @@
       "access": "official",
       "officialUrl": "https://operavision.eu/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 34,
+      "rank": 49,
       "brief": "Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。"
     },
     {
@@ -5371,8 +5887,9 @@
       "access": "login",
       "officialUrl": "https://www.digitalconcerthall.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 35,
+      "rank": 50,
       "brief": "柏林爱乐官方音乐会直播与档案：单场票或订阅，学生有优惠。"
     },
     {
@@ -5401,8 +5918,9 @@
       "access": "official",
       "officialUrl": "https://www.youtubekids.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 36,
+      "rank": 51,
       "brief": "面向儿童的独立 YouTube 应用与网页，家长可设置内容与时长限…"
     },
     {
@@ -5430,8 +5948,9 @@
       "access": "official",
       "officialUrl": "https://www.nick.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 37,
+      "rank": 52,
       "brief": "Nickelodeon 官方站点：动画剧集片段、游戏与短片。"
     },
     {
@@ -5461,8 +5980,9 @@
       "access": "official",
       "officialUrl": "https://www.sesamestreet.org/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 38,
+      "rank": 53,
       "brief": "芝麻街官方儿童学习站：动画、儿歌与亲子活动。"
     },
     {
@@ -5491,8 +6011,9 @@
       "access": "official",
       "officialUrl": "https://www.disneyjunior.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 39,
+      "rank": 54,
       "brief": "Disney Junior 官方站点：学龄前动画剧集与短片（部分地…"
     },
     {
@@ -5509,7 +6030,6 @@
       "keywords": [
         "少儿",
         "教程",
-        "自然",
         "全球/多地区",
         "科普",
         "动物",
@@ -5523,9 +6043,1164 @@
       "access": "official",
       "officialUrl": "https://kids.nationalgeographic.com/",
       "detailPath": null,
+      "preferDetail": false,
       "verifiedAt": "2026-12-28",
-      "rank": 40,
+      "rank": 55,
       "brief": "国家地理儿童版：动物、科学短视频与趣味知识，适合亲子英语共看。"
+    },
+    {
+      "id": "platform-1905",
+      "type": "platform",
+      "title": "1905电影网",
+      "aliases": [
+        "1905 Movie Network",
+        "1905.com",
+        "电影",
+        "正版",
+        "影评"
+      ],
+      "keywords": [
+        "电影",
+        "长短视频",
+        "中国大陆",
+        "正版",
+        "影评",
+        "电影频道旗下官方电影网站：免费正版电影、预告片、影评与电影资讯，部分影片需登录。",
+        "1905.com"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 长短视频",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://www.1905.com/",
+      "detailPath": "/platforms/1905/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 56,
+      "brief": "电影频道旗下官方电影网站：免费正版电影、预告片、影评与电影资讯，部…"
+    },
+    {
+      "id": "platform-tencent-sports",
+      "type": "platform",
+      "title": "腾讯体育",
+      "aliases": [
+        "Tencent Sports",
+        "qq.com",
+        "篮球",
+        "足球",
+        "赛事"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "中国大陆",
+        "篮球",
+        "足球",
+        "赛事",
+        "腾讯体育官方入口：篮球、足球等赛事资讯、直播与回放，部分赛事需会员。",
+        "qq.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://sports.qq.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 57,
+      "brief": "腾讯体育官方入口：篮球、足球等赛事资讯、直播与回放，部分赛事需会员。"
+    },
+    {
+      "id": "platform-iqiyi-sports",
+      "type": "platform",
+      "title": "爱奇艺体育",
+      "aliases": [
+        "iQIYI Sports",
+        "iqiyi.com",
+        "足球",
+        "网球",
+        "会员"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "中国大陆",
+        "足球",
+        "网球",
+        "会员",
+        "爱奇艺体育官方入口：足球、网球等赛事直播与点播，热门赛事通常需要会员。",
+        "iqiyi.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://sports.iqiyi.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 58,
+      "brief": "爱奇艺体育官方入口：足球、网球等赛事直播与点播，热门赛事通常需要会…"
+    },
+    {
+      "id": "platform-xuetangx",
+      "type": "platform",
+      "title": "学堂在线",
+      "aliases": [
+        "XuetangX",
+        "xuetangx.com",
+        "公开课",
+        "高校",
+        "职业"
+      ],
+      "keywords": [
+        "教程",
+        "中国大陆",
+        "公开课",
+        "高校",
+        "职业",
+        "清华大学发起的在线课程平台：高校课程、职业课程与讲座视频，部分课程可免费旁听。",
+        "xuetangx.com"
+      ],
+      "category": "learning",
+      "categoryLabel": "教程",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "login",
+      "officialUrl": "https://www.xuetangx.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 59,
+      "brief": "清华大学发起的在线课程平台：高校课程、职业课程与讲座视频，部分课程…"
+    },
+    {
+      "id": "platform-open163",
+      "type": "platform",
+      "title": "网易公开课",
+      "aliases": [
+        "NetEase Open Course",
+        "163.com",
+        "公开课",
+        "TED",
+        "通识"
+      ],
+      "keywords": [
+        "教程",
+        "演讲",
+        "中国大陆",
+        "公开课",
+        "TED",
+        "通识",
+        "聚合公开课、TED 演讲与名校课程的免费学习入口，以中英字幕视频为主。",
+        "163.com"
+      ],
+      "category": "learning",
+      "categoryLabel": "教程 · 演讲",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://open.163.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 60,
+      "brief": "聚合公开课、TED 演讲与名校课程的免费学习入口，以中英字幕视频为…"
+    },
+    {
+      "id": "platform-smartedu",
+      "type": "platform",
+      "title": "国家中小学智慧教育平台",
+      "aliases": [
+        "National Smart Education Platform",
+        "smartedu.cn",
+        "中小学",
+        "同步课",
+        "免费"
+      ],
+      "keywords": [
+        "教程",
+        "中国大陆",
+        "中小学",
+        "同步课",
+        "免费",
+        "教育部官方中小学课程资源平台：同步课程、专题教育与家庭教育视频，免费使用。",
+        "smartedu.cn"
+      ],
+      "category": "learning",
+      "categoryLabel": "教程",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://basic.smartedu.cn/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 61,
+      "brief": "教育部官方中小学课程资源平台：同步课程、专题教育与家庭教育视频，免…"
+    },
+    {
+      "id": "platform-pinkfong",
+      "type": "platform",
+      "title": "碰碰狐",
+      "aliases": [
+        "Pinkfong",
+        "pinkfong.com",
+        "儿歌",
+        "亲子",
+        "英文"
+      ],
+      "keywords": [
+        "少儿",
+        "音乐",
+        "全球/多地区",
+        "美国",
+        "儿歌",
+        "亲子",
+        "英文",
+        "Pinkfong 官方儿歌与动画网站：鲨鱼宝宝等经典儿歌、故事与亲子视频，部分内容导流至官方应用。",
+        "pinkfong.com"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿 · 音乐",
+      "region": "全球/多地区 / 美国",
+      "language": "en / multi",
+      "access": "official",
+      "officialUrl": "https://www.pinkfong.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 62,
+      "brief": "Pinkfong 官方儿歌与动画网站：鲨鱼宝宝等经典儿歌、故事与亲…"
+    },
+    {
+      "id": "platform-cocomelon",
+      "type": "platform",
+      "title": "CoComelon",
+      "aliases": [
+        "CoComelon",
+        "cocomelon.com",
+        "儿歌",
+        "英语启蒙",
+        "动画"
+      ],
+      "keywords": [
+        "少儿",
+        "音乐",
+        "美国",
+        "全球/多地区",
+        "儿歌",
+        "英语启蒙",
+        "动画",
+        "CoComelon 官方儿童儿歌与动画网站：英文儿歌、生活启蒙与亲子短片入口。",
+        "cocomelon.com"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿 · 音乐",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.cocomelon.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 63,
+      "brief": "CoComelon 官方儿童儿歌与动画网站：英文儿歌、生活启蒙与亲…"
+    },
+    {
+      "id": "platform-supersimple",
+      "type": "platform",
+      "title": "Super Simple Songs",
+      "aliases": [
+        "Super Simple Songs",
+        "supersimple.com",
+        "儿歌",
+        "英语启蒙",
+        "手工"
+      ],
+      "keywords": [
+        "少儿",
+        "音乐",
+        "美国",
+        "全球/多地区",
+        "儿歌",
+        "英语启蒙",
+        "手工",
+        "Super Simple 官方儿歌与英语启蒙资源：歌曲、手工、课堂活动与视频，适合低龄儿童。",
+        "supersimple.com"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿 · 音乐",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://supersimple.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 64,
+      "brief": "Super Simple 官方儿歌与英语启蒙资源：歌曲、手工、课堂…"
+    },
+    {
+      "id": "platform-cctv-doc",
+      "type": "platform",
+      "title": "央视网纪录片",
+      "aliases": [
+        "CCTV Documentary",
+        "cctv.com",
+        "纪录片",
+        "人文",
+        "历史"
+      ],
+      "keywords": [
+        "纪录片",
+        "中国大陆",
+        "人文",
+        "历史",
+        "央视网纪录片官方频道：人文、历史、自然与科学纪录片，网页端免费观看。",
+        "cctv.com"
+      ],
+      "category": "documentary",
+      "categoryLabel": "纪录片",
+      "region": "中国大陆",
+      "language": "zh",
+      "access": "official",
+      "officialUrl": "https://jishi.cctv.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 65,
+      "brief": "央视网纪录片官方频道：人文、历史、自然与科学纪录片，网页端免费观看。"
+    },
+    {
+      "id": "platform-bbcearth",
+      "type": "platform",
+      "title": "BBC Earth",
+      "aliases": [
+        "BBC Earth",
+        "bbcearth.com",
+        "自然",
+        "纪录片",
+        "科学"
+      ],
+      "keywords": [
+        "纪录片",
+        "自然",
+        "英国",
+        "全球/多地区",
+        "科学",
+        "BBC Earth 官方自然与科学内容网站：自然纪录片片段、文章与节目资讯。",
+        "bbcearth.com"
+      ],
+      "category": "documentary",
+      "categoryLabel": "纪录片 · 自然",
+      "region": "英国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.bbcearth.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 66,
+      "brief": "BBC Earth 官方自然与科学内容网站：自然纪录片片段、文章与…"
+    },
+    {
+      "id": "platform-dw-doc",
+      "type": "platform",
+      "title": "DW Documentary",
+      "aliases": [
+        "DW Documentary",
+        "dw.com",
+        "纪实",
+        "国际",
+        "免费"
+      ],
+      "keywords": [
+        "纪录片",
+        "新闻",
+        "欧洲",
+        "全球/多地区",
+        "纪实",
+        "国际",
+        "免费",
+        "德国之声纪实频道：全球议题、社会与人文纪录片，官网免费观看并配多语字幕。",
+        "dw.com"
+      ],
+      "category": "documentary",
+      "categoryLabel": "纪录片 · 新闻",
+      "region": "欧洲 / 全球/多地区",
+      "language": "en / multi",
+      "access": "official",
+      "officialUrl": "https://www.dw.com/en/tv/docfilm/s-3610",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 67,
+      "brief": "德国之声纪实频道：全球议题、社会与人文纪录片，官网免费观看并配多语…"
+    },
+    {
+      "id": "platform-nprmusic",
+      "type": "platform",
+      "title": "NPR Music",
+      "aliases": [
+        "NPR Music",
+        "npr.org",
+        "现场",
+        "Tiny Desk",
+        "音乐"
+      ],
+      "keywords": [
+        "音乐",
+        "文化演出",
+        "美国",
+        "全球/多地区",
+        "现场",
+        "Tiny Desk",
+        "NPR 音乐官方页面：Tiny Desk 现场、音乐访谈与现场录像，官网免费收听收看。",
+        "npr.org"
+      ],
+      "category": "music",
+      "categoryLabel": "音乐 · 文化演出",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.npr.org/music/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 68,
+      "brief": "NPR 音乐官方页面：Tiny Desk 现场、音乐访谈与现场录像…"
+    },
+    {
+      "id": "platform-vevo",
+      "type": "platform",
+      "title": "Vevo",
+      "aliases": [
+        "Vevo",
+        "vevo.com",
+        "MV",
+        "音乐录像",
+        "流行"
+      ],
+      "keywords": [
+        "音乐",
+        "美国",
+        "全球/多地区",
+        "MV",
+        "音乐录像",
+        "流行",
+        "官方音乐录像平台：主流歌手 MV、现场与播放列表，部分视频在官网直接播放。",
+        "vevo.com"
+      ],
+      "category": "music",
+      "categoryLabel": "音乐",
+      "region": "美国 / 全球/多地区",
+      "language": "en / multi",
+      "access": "login",
+      "officialUrl": "https://www.vevo.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 69,
+      "brief": "官方音乐录像平台：主流歌手 MV、现场与播放列表，部分视频在官网直…"
+    },
+    {
+      "id": "platform-paramountplus",
+      "type": "platform",
+      "title": "Paramount+",
+      "aliases": [
+        "Paramount+",
+        "paramountplus.com",
+        "订阅",
+        "电影",
+        "直播"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "美国",
+        "全球/多地区",
+        "订阅",
+        "直播",
+        "派拉蒙流媒体平台：剧集、电影、原创与直播新闻，需订阅并按地区提供。",
+        "paramountplus.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.paramountplus.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 70,
+      "brief": "派拉蒙流媒体平台：剧集、电影、原创与直播新闻，需订阅并按地区提供。"
+    },
+    {
+      "id": "platform-peacock",
+      "type": "platform",
+      "title": "Peacock",
+      "aliases": [
+        "Peacock",
+        "peacocktv.com",
+        "免费层",
+        "会员",
+        "美剧"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "美国",
+        "免费层",
+        "会员",
+        "美剧",
+        "NBCUniversal 流媒体平台：免费广告层加付费会员，含剧集、电影、新闻与体育直播。",
+        "peacocktv.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "美国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.peacocktv.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 71,
+      "brief": "NBCUniversal 流媒体平台：免费广告层加付费会员，含剧集…"
+    },
+    {
+      "id": "platform-itvx",
+      "type": "platform",
+      "title": "ITVX",
+      "aliases": [
+        "ITVX",
+        "itv.com",
+        "英剧",
+        "免费",
+        "直播"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "英国",
+        "英剧",
+        "免费",
+        "直播",
+        "英国 ITV 流媒体平台：免费带广告的剧集、电影与直播频道，部分内容需注册或付费订阅。",
+        "itv.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "英国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.itv.com/itvx",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 72,
+      "brief": "英国 ITV 流媒体平台：免费带广告的剧集、电影与直播频道，部分内…"
+    },
+    {
+      "id": "platform-channel4",
+      "type": "platform",
+      "title": "Channel 4",
+      "aliases": [
+        "Channel 4",
+        "channel4.com",
+        "英剧",
+        "纪录片",
+        "免费"
+      ],
+      "keywords": [
+        "剧集",
+        "电影",
+        "英国",
+        "英剧",
+        "纪录片",
+        "免费",
+        "英国 Channel 4 官方流媒体：免费剧集、纪录片、真人秀与直播频道，部分内容需注册。",
+        "channel4.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 电影",
+      "region": "英国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.channel4.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 73,
+      "brief": "英国 Channel 4 官方流媒体：免费剧集、纪录片、真人秀与直…"
+    },
+    {
+      "id": "platform-my5",
+      "type": "platform",
+      "title": "My5",
+      "aliases": [
+        "My5",
+        "channel5.com",
+        "英剧",
+        "纪实",
+        "免费"
+      ],
+      "keywords": [
+        "剧集",
+        "纪录片",
+        "英国",
+        "英剧",
+        "纪实",
+        "免费",
+        "英国 Channel 5 官方流媒体 My5：免费剧集、纪录片与直播频道，部分节目需年龄或账号验证。",
+        "channel5.com"
+      ],
+      "category": "series",
+      "categoryLabel": "剧集 · 纪录片",
+      "region": "英国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.channel5.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 74,
+      "brief": "英国 Channel 5 官方流媒体 My5：免费剧集、纪录片与直…"
+    },
+    {
+      "id": "platform-roku",
+      "type": "platform",
+      "title": "The Roku Channel",
+      "aliases": [
+        "The Roku Channel",
+        "roku.com",
+        "免费",
+        "FAST",
+        "电影"
+      ],
+      "keywords": [
+        "电影",
+        "剧集",
+        "美国",
+        "免费",
+        "FAST",
+        "Roku 免费广告支持频道：电影、剧集与直播频道，无需 Roku 设备也可在网页观看。",
+        "roku.com"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 剧集",
+      "region": "美国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://therokuchannel.roku.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 75,
+      "brief": "Roku 免费广告支持频道：电影、剧集与直播频道，无需 Roku …"
+    },
+    {
+      "id": "platform-samsungtvplus",
+      "type": "platform",
+      "title": "Samsung TV Plus",
+      "aliases": [
+        "Samsung TV Plus",
+        "samsungtvplus.com",
+        "免费",
+        "FAST",
+        "直播电视"
+      ],
+      "keywords": [
+        "直播",
+        "电影",
+        "美国",
+        "全球/多地区",
+        "免费",
+        "FAST",
+        "直播电视",
+        "三星免费广告支持电视服务：数百个直播频道与点播节目，网页端可直接打开。",
+        "samsungtvplus.com"
+      ],
+      "category": "live",
+      "categoryLabel": "直播 · 电影",
+      "region": "美国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.samsungtvplus.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 76,
+      "brief": "三星免费广告支持电视服务：数百个直播频道与点播节目，网页端可直接打…"
+    },
+    {
+      "id": "platform-plex",
+      "type": "platform",
+      "title": "Plex",
+      "aliases": [
+        "Plex",
+        "plex.tv",
+        "免费",
+        "媒体库",
+        "FAST"
+      ],
+      "keywords": [
+        "电影",
+        "剧集",
+        "美国",
+        "全球/多地区",
+        "免费",
+        "媒体库",
+        "FAST",
+        "Plex 官方入口：免费广告支持的电影、剧集与直播频道，个人媒体库功能需注册。",
+        "plex.tv"
+      ],
+      "category": "film",
+      "categoryLabel": "电影 · 剧集",
+      "region": "美国 / 全球/多地区",
+      "language": "en / multi",
+      "access": "login",
+      "officialUrl": "https://www.plex.tv/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 77,
+      "brief": "Plex 官方入口：免费广告支持的电影、剧集与直播频道，个人媒体库…"
+    },
+    {
+      "id": "platform-pbskids",
+      "type": "platform",
+      "title": "PBS KIDS",
+      "aliases": [
+        "PBS KIDS",
+        "pbskids.org",
+        "少儿",
+        "动画",
+        "免费"
+      ],
+      "keywords": [
+        "少儿",
+        "教程",
+        "美国",
+        "动画",
+        "免费",
+        "PBS 官方儿童频道：动画、儿歌、游戏与学习视频，免费且无广告。",
+        "pbskids.org"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿 · 教程",
+      "region": "美国",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://pbskids.org/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 78,
+      "brief": "PBS 官方儿童频道：动画、儿歌、游戏与学习视频，免费且无广告。"
+    },
+    {
+      "id": "platform-cbeebies",
+      "type": "platform",
+      "title": "CBeebies",
+      "aliases": [
+        "CBeebies",
+        "bbc.co.uk",
+        "少儿",
+        "BBC",
+        "亲子"
+      ],
+      "keywords": [
+        "少儿",
+        "教程",
+        "英国",
+        "全球/多地区",
+        "BBC",
+        "亲子",
+        "BBC 少儿频道官网：动画、儿歌、睡前故事与亲子活动，部分节目在英国境内可看。",
+        "bbc.co.uk"
+      ],
+      "category": "kids",
+      "categoryLabel": "少儿 · 教程",
+      "region": "英国 / 全球/多地区",
+      "language": "en",
+      "access": "official",
+      "officialUrl": "https://www.bbc.co.uk/cbeebies",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 79,
+      "brief": "BBC 少儿频道官网：动画、儿歌、睡前故事与亲子活动，部分节目在英…"
+    },
+    {
+      "id": "platform-espnplus",
+      "type": "platform",
+      "title": "ESPN+",
+      "aliases": [
+        "ESPN+",
+        "espn.com",
+        "付费",
+        "赛事",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "美国",
+        "付费",
+        "赛事",
+        "订阅",
+        "ESPN 的付费流媒体服务：独家赛事、足球与格斗内容，需单独订阅并受美国地区限制。",
+        "espn.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "美国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://plus.espn.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 80,
+      "brief": "ESPN 的付费流媒体服务：独家赛事、足球与格斗内容，需单独订阅并…"
+    },
+    {
+      "id": "platform-dazn",
+      "type": "platform",
+      "title": "DAZN",
+      "aliases": [
+        "DAZN",
+        "dazn.com",
+        "付费",
+        "拳击",
+        "足球"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "付费",
+        "拳击",
+        "足球",
+        "全球体育流媒体：拳击、足球、赛车等赛事按地区订阅，赛程与版权随时段变化。",
+        "dazn.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.dazn.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 81,
+      "brief": "全球体育流媒体：拳击、足球、赛车等赛事按地区订阅，赛程与版权随时段…"
+    },
+    {
+      "id": "platform-olympics",
+      "type": "platform",
+      "title": "Olympics.com",
+      "aliases": [
+        "Olympics.com",
+        "olympics.com",
+        "奥运",
+        "赛事",
+        "官方"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "奥运",
+        "赛事",
+        "官方",
+        "国际奥委会官方奥林匹克频道：赛事直播、回放、集锦与奥运新闻，部分内容按地区提供。",
+        "olympics.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.olympics.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 82,
+      "brief": "国际奥委会官方奥林匹克频道：赛事直播、回放、集锦与奥运新闻，部分内…"
+    },
+    {
+      "id": "platform-uefatv",
+      "type": "platform",
+      "title": "UEFA.tv",
+      "aliases": [
+        "UEFA.tv",
+        "uefa.tv",
+        "足球",
+        "欧足联",
+        "回放"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "欧洲",
+        "全球/多地区",
+        "足球",
+        "欧足联",
+        "回放",
+        "欧足联官方免费频道：欧冠、欧联等赛事集锦、经典回放与部分直播，需注册观看。",
+        "uefa.tv"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "欧洲 / 全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.uefa.tv/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 83,
+      "brief": "欧足联官方免费频道：欧冠、欧联等赛事集锦、经典回放与部分直播，需注…"
+    },
+    {
+      "id": "platform-fifa",
+      "type": "platform",
+      "title": "FIFA+",
+      "aliases": [
+        "FIFA+",
+        "fifa.com",
+        "足球",
+        "FIFA",
+        "免费"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "足球",
+        "FIFA",
+        "免费",
+        "国际足联官方免费平台：赛事直播、集锦、足球纪录片与全球足球内容。",
+        "fifa.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.fifa.com/en/fifa-plus",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 84,
+      "brief": "国际足联官方免费平台：赛事直播、集锦、足球纪录片与全球足球内容。"
+    },
+    {
+      "id": "platform-nflplus",
+      "type": "platform",
+      "title": "NFL+",
+      "aliases": [
+        "NFL+",
+        "nfl.com",
+        "橄榄球",
+        "NFL",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "美国",
+        "橄榄球",
+        "NFL",
+        "订阅",
+        "NFL 官方订阅服务：本地季前赛、比赛回放与球队音频，主要面向美国用户。",
+        "nfl.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "美国",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.nfl.com/plus/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 85,
+      "brief": "NFL 官方订阅服务：本地季前赛、比赛回放与球队音频，主要面向美国…"
+    },
+    {
+      "id": "platform-nbaleaguepass",
+      "type": "platform",
+      "title": "NBA League Pass",
+      "aliases": [
+        "NBA League Pass",
+        "nba.com",
+        "篮球",
+        "NBA",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "篮球",
+        "NBA",
+        "订阅",
+        "NBA 官方赛事订阅：常规赛直播与回放，按地区和套餐提供，部分场次受本地转播限制。",
+        "nba.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://www.nba.com/watch",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 86,
+      "brief": "NBA 官方赛事订阅：常规赛直播与回放，按地区和套餐提供，部分场次…"
+    },
+    {
+      "id": "platform-mlbtv",
+      "type": "platform",
+      "title": "MLB.TV",
+      "aliases": [
+        "MLB.TV",
+        "mlb.com",
+        "棒球",
+        "MLB",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "棒球",
+        "MLB",
+        "订阅",
+        "美国职棒大联盟官方直播订阅：常规赛直播、回放与多视角，受地区转播限制。",
+        "mlb.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.mlb.com/tv",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 87,
+      "brief": "美国职棒大联盟官方直播订阅：常规赛直播、回放与多视角，受地区转播限…"
+    },
+    {
+      "id": "platform-f1tv",
+      "type": "platform",
+      "title": "F1 TV",
+      "aliases": [
+        "F1 TV",
+        "formula1.com",
+        "F1",
+        "赛车",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "F1",
+        "赛车",
+        "订阅",
+        "F1 官方流媒体：F1 TV Access 与 Pro 提供直播、车载镜头、计时与回放，部分功能免费，按地区提供。",
+        "formula1.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "login",
+      "officialUrl": "https://f1tv.formula1.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 88,
+      "brief": "F1 官方流媒体：F1 TV Access 与 Pro 提供直播、…"
+    },
+    {
+      "id": "platform-tennistv",
+      "type": "platform",
+      "title": "Tennis TV",
+      "aliases": [
+        "Tennis TV",
+        "tennistv.com",
+        "网球",
+        "ATP",
+        "订阅"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "网球",
+        "ATP",
+        "订阅",
+        "ATP 官方网球直播服务：巡回赛直播与回放，按地区订阅，部分赛事受转播权限制。",
+        "tennistv.com"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "en",
+      "access": "login",
+      "officialUrl": "https://www.tennistv.com/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 89,
+      "brief": "ATP 官方网球直播服务：巡回赛直播与回放，按地区订阅，部分赛事受…"
+    },
+    {
+      "id": "platform-fiba",
+      "type": "platform",
+      "title": "FIBA",
+      "aliases": [
+        "FIBA",
+        "fiba.basketball",
+        "篮球",
+        "国际赛事",
+        "官方"
+      ],
+      "keywords": [
+        "体育",
+        "直播",
+        "全球/多地区",
+        "篮球",
+        "国际赛事",
+        "官方",
+        "国际篮联官方篮球门户：赛事资讯、赛程结果与官方直播/回放入口，部分赛事需订阅。",
+        "fiba.basketball"
+      ],
+      "category": "sports",
+      "categoryLabel": "体育 · 直播",
+      "region": "全球/多地区",
+      "language": "multi",
+      "access": "official",
+      "officialUrl": "https://www.fiba.basketball/",
+      "detailPath": null,
+      "preferDetail": false,
+      "verifiedAt": "2026-12-31",
+      "rank": 90,
+      "brief": "国际篮联官方篮球门户：赛事资讯、赛程结果与官方直播/回放入口，部分…"
     },
     {
       "id": "short-7717682679008742424",
@@ -5545,8 +7220,7 @@
         "独孤求败",
         "灶台小王子",
         "红果短剧",
-        "7436万",
-        "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所…"
+        "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -5577,8 +7251,7 @@
         "陈昊宇",
         "99号",
         "红果短剧",
-        "7118万",
-        "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他…"
+        "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -5605,8 +7278,7 @@
         "漫剧",
         "家庭",
         "红果短剧",
-        "6891万",
-        "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事…"
+        "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -5637,8 +7309,7 @@
         "秦关",
         "南柔",
         "红果短剧",
-        "6701万",
-        "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混…"
+        "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -5669,8 +7340,7 @@
         "苏清鸢",
         "萧景珩",
         "红果短剧",
-        "6670万",
-        "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给…"
+        "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -5701,8 +7371,7 @@
         "张旋",
         "黄云云",
         "红果短剧",
-        "6636万",
-        "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验…"
+        "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -5733,8 +7402,7 @@
         "马秋元",
         "沉思",
         "红果短剧",
-        "6559万",
-        "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插…"
+        "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -5765,8 +7433,7 @@
         "苏休",
         "敲门鬼",
         "红果短剧",
-        "6502万",
-        "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为…"
+        "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -5793,8 +7460,7 @@
         "漫剧",
         "奇幻",
         "红果短剧",
-        "6256万",
-        "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被…"
+        "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -5825,8 +7491,7 @@
         "二狗子",
         "沈娘",
         "红果短剧",
-        "6196万",
-        "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想…"
+        "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -5857,8 +7522,7 @@
         "叶秋",
         "明月",
         "红果短剧",
-        "6190万",
-        "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒…"
+        "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -5889,8 +7553,7 @@
         "涂山瑶",
         "霍云铮",
         "红果短剧",
-        "6076万",
-        "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额…"
+        "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -5921,8 +7584,7 @@
         "殷念",
         "元辛碎",
         "红果短剧",
-        "6066万",
-        "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇…"
+        "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -5953,8 +7615,7 @@
         "贺平生",
         "王敦",
         "红果短剧",
-        "6052万",
-        "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以…"
+        "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -5985,8 +7646,7 @@
         "徐晓莉",
         "王彪",
         "红果短剧",
-        "6017万",
-        "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六…"
+        "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新…"
       ],
       "category": "career",
       "categoryLabel": "职场逆袭",
@@ -6017,8 +7677,7 @@
         "沈知意",
         "陆峥",
         "红果短剧",
-        "6015万",
-        "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在…"
+        "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
@@ -6049,8 +7708,7 @@
         "韩相宜",
         "傅卿尘",
         "红果短剧",
-        "5951万",
-        "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康…"
+        "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -6081,8 +7739,7 @@
         "苏休",
         "敲门鬼",
         "红果短剧",
-        "5922万",
-        "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为…"
+        "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -6113,8 +7770,7 @@
         "南栀",
         "南屿",
         "红果短剧",
-        "5917万",
-        "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹…"
+        "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -6145,8 +7801,7 @@
         "周易",
         "长孙皇后",
         "红果短剧",
-        "5817万",
-        "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回…"
+        "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -6175,7 +7830,7 @@
         "人生转折",
         "年代创业",
         "红果短剧",
-        "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话…"
+        "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收…"
       ],
       "category": "era",
       "categoryLabel": "年代奋斗",
@@ -6204,7 +7859,7 @@
         "新生成长",
         "奇幻脑洞",
         "红果短剧",
-        "江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改过自新，从一无所有开始，凭借系统助力和自身努力不断积累财…"
+        "江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改…"
       ],
       "category": "era",
       "categoryLabel": "年代奋斗",
@@ -6233,7 +7888,7 @@
         "都市爱情",
         "日久生情",
         "红果短剧",
-        "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对…"
+        "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -6261,7 +7916,7 @@
         "成长",
         "命运翻盘",
         "红果短剧",
-        "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却…"
+        "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
@@ -6289,14 +7944,14 @@
         "成长",
         "咎由自取",
         "红果短剧",
-        "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟…"
+        "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
       "region": "中国大陆",
       "language": "中文",
       "access": "official",
-      "officialUrl": "https://hongguoduanju.com/detail?series_id=7710529905368239166",
+      "officialUrl": "https://hongguoduanju.com/search?query=%E6%AD%A4%E5%A9%9A%E4%B8%80%E5%88%AB%E4%B8%8D%E5%9B%9E%E5%A4%B4",
       "detailPath": "/shorts/detail/7710529905368239166/",
       "verifiedAt": "2026-12-27",
       "rank": 25,
@@ -6318,7 +7973,7 @@
         "朝堂谋略",
         "恩怨谋略",
         "红果短剧",
-        "现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死北境，他身中奇毒命悬一线，意外携古墓得来的九层紫铜剑塔重…"
+        "现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -6347,7 +8002,7 @@
         "人生转折",
         "日久生情",
         "红果短剧",
-        "大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出息，卷走他的十万彩礼，投奔情夫！林浮生一怒之下，追到城里…"
+        "大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出…"
       ],
       "category": "career",
       "categoryLabel": "职场逆袭",
@@ -6376,7 +8031,7 @@
         "年代风云",
         "势力纷争",
         "红果短剧",
-        "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一…"
+        "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。…"
       ],
       "category": "era",
       "categoryLabel": "年代奋斗",
@@ -6405,7 +8060,7 @@
         "末世灾难",
         "奇幻脑洞",
         "红果短剧",
-        "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲…"
+        "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒…"
       ],
       "category": "action",
       "categoryLabel": "悬疑动作",
@@ -6434,7 +8089,7 @@
         "都市爱情",
         "穿书",
         "红果短剧",
-        "阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活命，她决定洗心革面、装乖卖怂，伺机跑路。可表面温润、实则…"
+        "阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活…"
       ],
       "category": "sweet",
       "categoryLabel": "甜宠萌宝",
@@ -6463,7 +8118,7 @@
         "朝堂谋略",
         "古装传奇",
         "红果短剧",
-        "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化…"
+        "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -6491,7 +8146,7 @@
         "家庭",
         "人生转折",
         "红果短剧",
-        "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘…"
+        "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -6520,7 +8175,7 @@
         "都市日常",
         "正反交锋",
         "红果短剧",
-        "公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁掀桌不干了！公司卸磨杀驴，她选择高调反击！而在她果断离场…"
+        "公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁…"
       ],
       "category": "career",
       "categoryLabel": "职场逆袭",
@@ -6548,7 +8203,7 @@
         "成长",
         "隐藏实力",
         "红果短剧",
-        "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，…"
+        "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
@@ -6577,7 +8232,7 @@
         "家庭伦理",
         "隐藏实力",
         "红果短剧",
-        "长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长…"
+        "长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -6606,7 +8261,7 @@
         "年代爱情",
         "家庭温情",
         "红果短剧",
-        "苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。本季她替三个孩子认回亲爹，把登门找事的一家一家顶回去；靠…"
+        "苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。…"
       ],
       "category": "sweet",
       "categoryLabel": "甜宠萌宝",
@@ -6635,7 +8290,7 @@
         "年代爱情",
         "高糖甜蜜",
         "红果短剧",
-        "70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回工作，手撕重男轻女的二嫂、绿茶女知青与虚荣堂妹，全心守护…"
+        "70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回…"
       ],
       "category": "sweet",
       "categoryLabel": "甜宠萌宝",
@@ -6664,7 +8319,7 @@
         "年代爱情",
         "先婚后爱",
         "红果短剧",
-        "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明…"
+        "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场…"
       ],
       "category": "era",
       "categoryLabel": "年代奋斗",
@@ -6693,7 +8348,7 @@
         "朝堂谋略",
         "古风爱情",
         "红果短剧",
-        "清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家；一本复式账救活亏空的天香阁，一瓶香水打进汴京贵女圈，一…"
+        "清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -6722,7 +8377,7 @@
         "警匪刑侦",
         "大男主",
         "红果短剧",
-        "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店…"
+        "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。…"
       ],
       "category": "action",
       "categoryLabel": "悬疑动作",
@@ -6751,7 +8406,7 @@
         "家庭伦理",
         "揭露阴谋",
         "红果短剧",
-        "十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼…"
+        "十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -6780,7 +8435,7 @@
         "都市爱情",
         "萌宝助攻",
         "红果短剧",
-        "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离…"
+        "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅…"
       ],
       "category": "sweet",
       "categoryLabel": "甜宠萌宝",
@@ -6809,7 +8464,7 @@
         "火拼对决",
         "打击犯罪",
         "红果短剧",
-        "陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只想陪女儿陈珊珊平静生活。一次南洋旅行中，陈珊珊意外被卷入…"
+        "陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只…"
       ],
       "category": "action",
       "categoryLabel": "悬疑动作",
@@ -6837,7 +8492,7 @@
         "家庭",
         "正反交锋",
         "红果短剧",
-        "从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很…"
+        "从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -6866,7 +8521,7 @@
         "轻喜剧",
         "隐藏实力",
         "红果短剧",
-        "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验…"
+        "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、…"
       ],
       "category": "career",
       "categoryLabel": "职场逆袭",
@@ -6895,7 +8550,7 @@
         "都市爱情",
         "故人重逢",
         "红果短剧",
-        "年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严重受损，暂别赛道，并借机住进许馥家中。朝夕相处间，年下直…"
+        "年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -6924,7 +8579,7 @@
         "都市爱情",
         "日久生情",
         "红果短剧",
-        "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去…"
+        "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -6953,7 +8608,7 @@
         "奇幻脑洞",
         "玄学",
         "红果短剧",
-        "失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎一同入梦，问他有何心愿。林澈正愁找不到工作，两人竟真给了…"
+        "失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎…"
       ],
       "category": "action",
       "categoryLabel": "悬疑动作",
@@ -6982,7 +8637,7 @@
         "都市爱情",
         "先婚后爱",
         "红果短剧",
-        "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董…"
+        "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -7011,7 +8666,7 @@
         "新生成长",
         "自我救赎",
         "红果短剧",
-        "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红…"
+        "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
@@ -7041,8 +8696,7 @@
         "奇幻",
         "高能生存",
         "红果短剧",
-        "分类热播",
-        "神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭开古老仙门之谜，他们在一次次考验中突破自身极限。然而，看…"
+        "神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7072,8 +8726,7 @@
         "玄幻",
         "势力纷争",
         "红果短剧",
-        "分类热播",
-        "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为…"
+        "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -7104,8 +8757,7 @@
         "古装传奇",
         "朝堂谋略",
         "红果短剧",
-        "分类热播",
-        "大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、齐三国联手设下毒计，以倾国代价重金邀他出仕，当众羞辱武曌…"
+        "大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -7135,8 +8787,7 @@
         "玄幻",
         "系统",
         "红果短剧",
-        "分类热播",
-        "陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次人生转折，让他带着两个女儿重返魔域，也由此开启一段轻松热…"
+        "陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -7166,8 +8817,7 @@
         "反转",
         "命运翻盘",
         "红果短剧",
-        "分类热播",
-        "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧…"
+        "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7197,8 +8847,7 @@
         "奇幻",
         "时空穿梭",
         "红果短剧",
-        "分类热播",
-        "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺…"
+        "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7228,8 +8877,7 @@
         "奇幻",
         "时空穿梭",
         "红果短剧",
-        "分类热播",
-        "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。…"
+        "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7259,8 +8907,7 @@
         "奇幻",
         "能源危机",
         "红果短剧",
-        "分类热播",
-        "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐…"
+        "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7290,8 +8937,7 @@
         "奇幻",
         "末世灾难",
         "红果短剧",
-        "分类热播",
-        "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀…"
+        "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7321,8 +8967,7 @@
         "奇幻",
         "诡秘冒险",
         "红果短剧",
-        "分类热播",
-        "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚…"
+        "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7353,8 +8998,7 @@
         "都市爱情",
         "日久生情",
         "红果短剧",
-        "分类热播",
-        "苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪孩子慢慢长大。"
+        "苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -7385,8 +9029,7 @@
         "朝堂谋略",
         "奇幻脑洞",
         "红果短剧",
-        "分类热播",
-        "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写命运。"
+        "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写…"
       ],
       "category": "guzhuang",
       "categoryLabel": "古装权谋",
@@ -7417,7 +9060,6 @@
         "古风爱情",
         "先婚后爱",
         "红果短剧",
-        "分类热播",
         "侯府嫡女陆笙笙遭未婚夫背叛，不愿委身为妾，主动放弃婚约，借机嫁入王府并整顿侯府。"
       ],
       "category": "romance",
@@ -7449,7 +9091,6 @@
         "古风爱情",
         "正反交锋",
         "红果短剧",
-        "分类热播",
         "黛蜜梨被未婚夫退婚，还被逼做妾，走投无路之下参加镇北王选妃，命运由此转向。"
       ],
       "category": "romance",
@@ -7480,8 +9121,7 @@
         "家庭",
         "困境突破",
         "红果短剧",
-        "分类热播",
-        "方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出个省状元。"
+        "方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -7511,7 +9151,6 @@
         "成长",
         "正反交锋",
         "红果短剧",
-        "分类热播",
         "乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐的沉默让她决定为自己争一口气。"
       ],
       "category": "growth",
@@ -7542,8 +9181,7 @@
         "年代",
         "年代亲情",
         "红果短剧",
-        "分类热播",
-        "上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵挂；大姐郑大霞在京市打拼，克服难题开起包子铺。马小满的太…"
+        "上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7574,8 +9212,7 @@
         "人生转折",
         "经营奋斗",
         "红果短剧",
-        "分类热播",
-        "大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，解锁惊喜！”李航咬着牙迈开脚管住嘴，一点点蜕变。和室友徐…"
+        "大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，…"
       ],
       "category": "romance",
       "categoryLabel": "情感恋爱",
@@ -7606,8 +9243,7 @@
         "年代爱情",
         "系统",
         "红果短剧",
-        "分类热播",
-        "重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，两人渐生情愫。陈山不仅张罗自己和红梅的婚事，还撮合父亲陈…"
+        "重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，…"
       ],
       "category": "xuanhuan",
       "categoryLabel": "玄幻仙侠",
@@ -7637,8 +9273,7 @@
         "年代",
         "年代爱情",
         "红果短剧",
-        "分类热播",
-        "林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天…"
+        "林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7669,8 +9304,7 @@
         "都市爱情",
         "闪婚",
         "红果短剧",
-        "分类热播",
-        "为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴，姐妹俩绝不妥协，凭智慧硬核反杀，活出女性独立锋芒！冷酷…"
+        "为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴…"
       ],
       "category": "sweet",
       "categoryLabel": "甜宠萌宝",
@@ -7701,8 +9335,7 @@
         "都市日常",
         "反套路主角",
         "红果短剧",
-        "分类热播",
-        "高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈实和张猛也出声提醒，苏晴却始终觉得，自己开得慢一点，后面…"
+        "高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -7733,8 +9366,7 @@
         "年代亲情",
         "年代爱情",
         "红果短剧",
-        "分类热播",
-        "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回…"
+        "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -7765,8 +9397,7 @@
         "年代创业",
         "日久生情",
         "红果短剧",
-        "分类热播",
-        "现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴、贫困和欺凌的陈芸母女，他决心改变原身的生活方式，承担家…"
+        "现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴…"
       ],
       "category": "career",
       "categoryLabel": "职场逆袭",
@@ -7797,8 +9428,7 @@
         "家庭伦理",
         "错位人生",
         "红果短剧",
-        "分类热播",
-        "青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。五年前被陆家接回家的陆舟，身上也有半块玉。为了把事情弄明…"
+        "青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -7828,8 +9458,7 @@
         "成长",
         "姐妹情",
         "红果短剧",
-        "分类热播",
-        "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带…"
+        "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后…"
       ],
       "category": "growth",
       "categoryLabel": "女性成长",
@@ -7860,8 +9489,7 @@
         "家庭伦理",
         "正反交锋",
         "红果短剧",
-        "分类热播",
-        "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断…"
+        "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱…"
       ],
       "category": "family",
       "categoryLabel": "家庭温情",
@@ -7891,8 +9519,7 @@
         "悬疑",
         "副本闯关",
         "红果短剧",
-        "分类热播",
-        "第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借智慧化解真理公司的重重阻碍。返回后，林御获得新能力，与施…"
+        "第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7923,8 +9550,7 @@
         "悬疑推理",
         "时空逆转",
         "红果短剧",
-        "分类热播",
-        "2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场人证女总裁魏冰岚拒绝出面作证，死者卢月更是几个月前就开始…"
+        "2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -7955,8 +9581,7 @@
         "悬疑推理",
         "大男主",
         "红果短剧",
-        "分类热播",
-        "十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意外让他背上不属于自己的天命。从乡村到市井，师兄弟二人辗转…"
+        "十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意…"
       ],
       "category": "fantasy",
       "categoryLabel": "奇幻脑洞",
@@ -8196,32 +9821,86 @@
       "brief": "综合视频平台，含影视、纪录片、知识中长视频与短剧内容。"
     },
     {
+      "id": "short-platform-hemaju",
+      "type": "platform",
+      "title": "河马剧场",
+      "aliases": [
+        "Hema Theatre",
+        "官方 iOS 应用（App Store）",
+        "Official iOS app (App Store)",
+        "apps.apple.com"
+      ],
+      "keywords": [
+        "独立短剧",
+        "竖屏",
+        "短剧",
+        "App",
+        "点众",
+        "点众科技旗下免费短剧应用，主打竖屏短剧；暂无独立网页版，本卡直达官方 App Store 页面。",
+        "apps.apple.com"
+      ],
+      "category": "short-platform",
+      "categoryLabel": "短剧平台",
+      "region": "中国大陆",
+      "language": "中文",
+      "access": "official",
+      "officialUrl": "https://apps.apple.com/cn/app/id6451242037",
+      "detailPath": "/shorts/",
+      "verifiedAt": "2026-12-31",
+      "rank": 109,
+      "brief": "点众科技旗下免费短剧应用，主打竖屏短剧；暂无独立网页版，本…"
+    },
+    {
+      "id": "short-platform-fanhua",
+      "type": "platform",
+      "title": "繁花剧场",
+      "aliases": [
+        "Fanhua Theatre",
+        "官方 iOS 应用（App Store）",
+        "Official iOS app (App Store)",
+        "apps.apple.com"
+      ],
+      "keywords": [
+        "独立短剧",
+        "竖屏",
+        "短剧",
+        "App",
+        "会员",
+        "点众科技旗下短剧应用，偏付费解锁与会员模式；暂无独立网页版，本卡直达官方 App Store 页面。",
+        "apps.apple.com"
+      ],
+      "category": "short-platform",
+      "categoryLabel": "短剧平台",
+      "region": "中国大陆",
+      "language": "中文",
+      "access": "official",
+      "officialUrl": "https://apps.apple.com/cn/app/id6502927070",
+      "detailPath": "/shorts/",
+      "verifiedAt": "2026-12-31",
+      "rank": 110,
+      "brief": "点众科技旗下短剧应用，偏付费解锁与会员模式；暂无独立网页版…"
+    },
+    {
       "id": "pick-tonight",
       "type": "pick",
-      "title": "今晚看什么",
+      "title": "下班后轻松看 / 周末放松片单",
       "aliases": [
-        "What to watch tonight",
+        "Easy picks for after work or the weekend",
         "tonight"
       ],
       "keywords": [
-        "不想翻榜单，只想在 10 分钟内找到一个能看的入口：先开一部长片，或者去红果刷一部竖屏短剧。",
+        "不用追热点、不用等更新：按心情和时长选一部，随时打开就能看。",
         "红果短剧",
         "Hongguo Short Drama",
-        "竖屏短剧最集中的官方平台，打开就能看热播榜。",
         "芒果TV",
         "Mango TV",
-        "综艺与剧集更新快，网页可直接打开。",
         "哔哩哔哩",
         "Bilibili",
-        "想在长视频里挑一部纪录片或国创动画，从这里进。",
         "腾讯视频",
         "Tencent Video",
-        "剧集和电影库存大，热播榜公开可见。",
         "Netflix",
-        "有会员的话，今晚挑一部原始电影或纪录片。",
         "热播短剧怎么看",
-        "How to pick trending short dramas",
-        "先看选剧方法，再决定点哪一部。"
+        "How to pick trending short dramas"
       ],
       "category": "tonight",
       "categoryLabel": "精选片单",
@@ -8230,9 +9909,9 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-tonight",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 1,
-      "brief": "不想翻榜单，只想在 10 分钟内找到一个能看的入口：先开一部长片，或者去红…"
+      "brief": "不用追热点、不用等更新：按心情和时长选一部，随时打开就能看。"
     },
     {
       "id": "pick-documentary-intro",
@@ -8246,21 +9925,15 @@
         "从官方纪录片平台和长期更新的频道开始，先看结构，再学怎么把真实素材剪成故事。",
         "中国纪录片网",
         "China Documentary Network",
-        "国家级纪录片片库，中文纪录片语境从这里建立。",
         "CCTV-9 纪录",
         "CCTV-9 Documentary",
-        "官方纪录片频道直播，适合观察解说与画面的配比。",
         "Curiosity Stream",
-        "订阅制纪录片平台，科学、自然、历史专题齐全。",
         "哔哩哔哩纪录片",
         "Bilibili Documentary",
-        "纪录片片单入口，能找到自制与版权纪录片。",
         "国家地理频道",
         "National Geographic Channel",
-        "节目表与片段入口，观察自然与科普纪录片的镜头语言。",
         "纪录档案片型页",
-        "Documentary & Archive format guide",
-        "把纪录片来路、方法、AI 管线与验收清单放在一页。"
+        "Documentary & Archive format guide"
       ],
       "category": "documentary-intro",
       "categoryLabel": "精选片单",
@@ -8269,7 +9942,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-documentary-intro",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 2,
       "brief": "从官方纪录片平台和长期更新的频道开始，先看结构，再学怎么把真实素材剪成故事。"
     },
@@ -8284,20 +9957,14 @@
       "keywords": [
         "看片也是学镜头：带着“这一镜为什么这样拍”去看，比刷十条剪辑教程更有效。",
         "Vimeo",
-        "独立短片与实验影像集中，适合逐镜拉片。",
         "哔哩哔哩",
         "Bilibili",
-        "拉片、分镜拆解与幕后花絮的教程集中地。",
         "TED",
-        "看演讲怎么用机位和幻灯片节奏撑住 18 分钟。",
         "互联网档案馆影视库",
         "Internet Archive · Movies",
-        "公版老片与历史影像，适合观察经典镜头调度（逐条核对授权）。",
         "OperaVision",
-        "免费歌剧录像，看舞台调度与多机位切换。",
         "学镜头：分镜方法",
-        "Storyboard lessons",
-        "把看到的镜头语言翻译成分镜表上的每一格。"
+        "Storyboard lessons"
       ],
       "category": "learn-shots",
       "categoryLabel": "精选片单",
@@ -8306,7 +9973,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-learn-shots",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 3,
       "brief": "看片也是学镜头：带着“这一镜为什么这样拍”去看，比刷十条剪辑教程更有效。"
     },
@@ -8322,25 +9989,18 @@
         "竖屏短剧的钩子、反转与投流节奏都在前 3 秒和每集结尾。去官方平台看正片，再配两篇拆解。",
         "红果短剧",
         "Hongguo Short Drama",
-        "80 部热播榜单的原始来源，按题材挑一部看节奏。",
         "抖音",
         "Douyin",
-        "竖屏短剧的重要分发入口，看原生投流片段。",
         "芒果TV",
         "Mango TV",
-        "传统平台做短剧的分区入口。",
         "腾讯视频",
         "Tencent Video",
-        "长视频平台的短剧与微剧场入口。",
         "热播短剧怎么看",
         "How to pick trending short dramas",
-        "榜单口径、十类题材与选剧方法。",
         "竖屏短剧术语表",
         "Vertical short-drama glossary",
-        "钩子、反转、投流、HE/BE 一次看懂。",
         "短剧十类题材怎么看",
-        "Ten short-drama genres",
-        "套路、看点与避雷。"
+        "Ten short-drama genres"
       ],
       "category": "short-drama-rhythm",
       "categoryLabel": "精选片单",
@@ -8349,7 +10009,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-short-drama-rhythm",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 4,
       "brief": "竖屏短剧的钩子、反转与投流节奏都在前 3 秒和每集结尾。去官方平台看正片，…"
     },
@@ -8365,18 +10025,13 @@
         "先看本地 AI 管线的真实样片，再去公开平台看别人怎么用 AI 做短片——分清“演示”与“成片”。",
         "23 条本地 AI 管线样片",
         "23 local AI pipeline samples",
-        "每条管线都有中英样片与主选、降级方案，先看真实输出。",
         "叙事短片片型页",
         "Narrative short format guide",
-        "AI 样片 + 来路 + 学方法 + 验收清单，一页看全。",
         "Vimeo",
-        "在官方平台搜索 “AI film / AI short”，看独立创作者的完整成片。",
         "哔哩哔哩",
         "Bilibili",
-        "中文 AI 短片与幕后拆解集中，注意区分演示与成片。",
         "TED · AI 专题",
-        "TED · AI topic",
-        "听一线创作者与研究者怎么谈 AI 的边界。"
+        "TED · AI topic"
       ],
       "category": "ai-shorts",
       "categoryLabel": "精选片单",
@@ -8385,7 +10040,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-ai-shorts",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 5,
       "brief": "先看本地 AI 管线的真实样片，再去公开平台看别人怎么用 AI 做短片——…"
     },
@@ -8401,22 +10056,15 @@
         "音乐会、歌剧与演出直播：看多机位怎么在舞台节奏里切换，也顺便练耳朵。",
         "国家大剧院古典音乐频道",
         "NCPA Classical Music Channel",
-        "中文古典乐现场与导赏，演播品质稳定。",
         "Boiler Room",
-        "电子与俱乐部音乐现场直播，看手持与固定机位配合。",
         "ARTE Concert",
-        "欧洲音乐节与音乐会免费点播。",
         "medici.tv",
-        "古典与爵士音乐会直播与点播。",
         "柏林爱乐数字音乐厅",
         "Berlin Philharmonic Digital Concert Hall",
-        "柏林爱乐官方直播与档案，单场或订阅。",
         "CCTV-15 音乐",
         "CCTV-15 Music",
-        "官方音乐频道直播，免费直达。",
         "演出与博物馆直播怎么看",
-        "How to watch concerts and museum streams",
-        "官方排期、票务与免费边界。"
+        "How to watch concerts and museum streams"
       ],
       "category": "live-music",
       "categoryLabel": "精选片单",
@@ -8425,7 +10073,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-live-music",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 6,
       "brief": "音乐会、歌剧与演出直播：看多机位怎么在舞台节奏里切换，也顺便练耳朵。"
     },
@@ -8441,21 +10089,14 @@
         "少儿内容先看官方、再看时长：下面这些官方入口有明确的儿童产品线或家长控制，适合一起看。",
         "CCTV-14 少儿",
         "CCTV-14 Kids",
-        "官方少儿频道直播，免费直达。",
         "CBeebies",
-        "BBC 少儿频道，英国地区可用。",
         "YouTube Kids",
-        "独立儿童应用，家长可设内容与时长。",
         "Sesame Street",
-        "芝麻街官方启蒙视频与活动。",
         "Disney Junior",
-        "学龄前动画官方入口。",
         "国家地理儿童版",
         "National Geographic Kids",
-        "动物与科学短视频，适合亲子英语共看。",
         "熊猫频道",
-        "iPanda",
-        "央视网熊猫直播，安静、无广告。"
+        "iPanda"
       ],
       "category": "kids-family",
       "categoryLabel": "精选片单",
@@ -8464,7 +10105,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-kids-family",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 7,
       "brief": "少儿内容先看官方、再看时长：下面这些官方入口有明确的儿童产品线或家长控制，…"
     },
@@ -8480,24 +10121,17 @@
         "同样一部片，不同平台的入口、登录与会员规则完全不同。先读两篇指南，再按地区与语言选平台。",
         "全部平台直达",
         "All platforms",
-        "按类型、地区、语言与访问门槛筛选官方平台。",
         "短剧官方平台怎么选",
         "How to choose official short-drama platforms",
-        "应用、网页与观看边界一次说清。",
         "全球直播怎么看",
         "How to watch global live TV",
-        "入口、时区与排期指南。",
         "哔哩哔哩",
         "Bilibili",
-        "中文创作者内容与教程最全，免费内容多。",
         "YouTube",
-        "全球官方机构与创作者直播覆盖面最广。",
         "红果短剧",
         "Hongguo Short Drama",
-        "只看竖屏短剧的话，先从这里开始。",
         "互联网档案馆影视库",
-        "Internet Archive · Movies",
-        "看公版老片与档案影像，可下载引用。"
+        "Internet Archive · Movies"
       ],
       "category": "how-to-pick-platform",
       "categoryLabel": "精选片单",
@@ -8506,9 +10140,905 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/picks/#pick-how-to-pick-platform",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 8,
       "brief": "同样一部片，不同平台的入口、登录与会员规则完全不同。先读两篇指南，再按地区…"
+    },
+    {
+      "id": "channel-cctv1",
+      "type": "channel",
+      "title": "CCTV-1 综合",
+      "aliases": [
+        "cctv1",
+        "全国",
+        "新闻联播",
+        "焦点访谈"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "中央广播电视总台综合频道，新闻、重大报道、文化节目和黄金档电视剧并…",
+        "新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv1/",
+      "detailPath": "/channels/cctv1/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 300,
+      "brief": "中央广播电视总台综合频道，新闻、重大报道、文化节目和黄…"
+    },
+    {
+      "id": "channel-cctv2",
+      "type": "channel",
+      "title": "CCTV-2 财经",
+      "aliases": [
+        "cctv2",
+        "全国",
+        "第一时间",
+        "经济半小时"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "财经频道，覆盖宏观经济、市场资讯、消费与生活服务。",
+        "第一时间"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv2/",
+      "detailPath": "/channels/cctv2/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 301,
+      "brief": "财经频道，覆盖宏观经济、市场资讯、消费与生活服务。"
+    },
+    {
+      "id": "channel-cctv3",
+      "type": "channel",
+      "title": "CCTV-3 综艺",
+      "aliases": [
+        "cctv3",
+        "全国",
+        "开门大吉",
+        "星光大道"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "综艺频道，以晚会、音乐、曲艺、文化综艺和大型活动为主。",
+        "开门大吉"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv3/",
+      "detailPath": "/channels/cctv3/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 302,
+      "brief": "综艺频道，以晚会、音乐、曲艺、文化综艺和大型活动为主。"
+    },
+    {
+      "id": "channel-cctv4",
+      "type": "channel",
+      "title": "CCTV-4 中文国际",
+      "aliases": [
+        "cctv4",
+        "全球华人",
+        "中国新闻",
+        "海峡两岸"
+      ],
+      "keywords": [
+        "cctv",
+        "全球华人",
+        "中文国际频道，面向全球华人的新闻、文化、历史与两岸资讯，分亚洲、欧…",
+        "中国新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全球华人",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv4/",
+      "detailPath": "/channels/cctv4/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 303,
+      "brief": "中文国际频道，面向全球华人的新闻、文化、历史与两岸资讯…"
+    },
+    {
+      "id": "channel-cctv5",
+      "type": "channel",
+      "title": "CCTV-5 体育",
+      "aliases": [
+        "cctv5",
+        "全国",
+        "体育新闻",
+        "天下足球"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "体育频道，赛事直播、体育新闻和专题节目集中，热门赛事版权随赛程变化。",
+        "体育新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv5/",
+      "detailPath": "/channels/cctv5/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 304,
+      "brief": "体育频道，赛事直播、体育新闻和专题节目集中，热门赛事版…"
+    },
+    {
+      "id": "channel-cctv5plus",
+      "type": "channel",
+      "title": "CCTV-5+ 体育赛事",
+      "aliases": [
+        "cctv5plus",
+        "全国",
+        "体育赛事直播",
+        "赛事录播"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "体育赛事频道，以完整赛事直播和录播为主，常与 CCTV-5 分流同…",
+        "体育赛事直播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv5plus/",
+      "detailPath": "/channels/cctv5plus/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 305,
+      "brief": "体育赛事频道，以完整赛事直播和录播为主，常与 CCTV…"
+    },
+    {
+      "id": "channel-cctv6",
+      "type": "channel",
+      "title": "CCTV-6 电影",
+      "aliases": [
+        "cctv6",
+        "全国",
+        "电影直播",
+        "佳片有约"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "电影频道，全天播出电影、电影资讯与栏目，部分节目带版权限制。",
+        "电影直播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv6/",
+      "detailPath": "/channels/cctv6/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 306,
+      "brief": "电影频道，全天播出电影、电影资讯与栏目，部分节目带版权…"
+    },
+    {
+      "id": "channel-cctv7",
+      "type": "channel",
+      "title": "CCTV-7 国防军事",
+      "aliases": [
+        "cctv7",
+        "全国",
+        "军事报道",
+        "国防军事早新闻"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "国防军事频道，提供国防新闻、军事专题、装备与历史节目。",
+        "军事报道"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv7/",
+      "detailPath": "/channels/cctv7/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 307,
+      "brief": "国防军事频道，提供国防新闻、军事专题、装备与历史节目。"
+    },
+    {
+      "id": "channel-cctv8",
+      "type": "channel",
+      "title": "CCTV-8 电视剧",
+      "aliases": [
+        "cctv8",
+        "全国",
+        "黄金强档",
+        "魅力剧场"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "电视剧频道，全天剧场排播国产剧与引进剧，黄金档新剧集中。",
+        "黄金强档"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv8/",
+      "detailPath": "/channels/cctv8/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 308,
+      "brief": "电视剧频道，全天剧场排播国产剧与引进剧，黄金档新剧集中。"
+    },
+    {
+      "id": "channel-cctv9",
+      "type": "channel",
+      "title": "CCTV-9 纪录",
+      "aliases": [
+        "cctv9",
+        "全国",
+        "自然",
+        "人文地理"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "纪录频道，播出自然、人文、历史、社会与科学纪录片，中英文双语品牌。",
+        "自然"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv9/",
+      "detailPath": "/channels/cctv9/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 309,
+      "brief": "纪录频道，播出自然、人文、历史、社会与科学纪录片，中英…"
+    },
+    {
+      "id": "channel-cctv10",
+      "type": "channel",
+      "title": "CCTV-10 科教",
+      "aliases": [
+        "cctv10",
+        "全国",
+        "百家讲坛",
+        "探索·发现"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "科教频道，以讲座、探索、健康、地理与科技节目为主。",
+        "百家讲坛"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv10/",
+      "detailPath": "/channels/cctv10/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 310,
+      "brief": "科教频道，以讲座、探索、健康、地理与科技节目为主。"
+    },
+    {
+      "id": "channel-cctv11",
+      "type": "channel",
+      "title": "CCTV-11 戏曲",
+      "aliases": [
+        "cctv11",
+        "全国",
+        "空中剧院",
+        "梨园周刊"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "戏曲频道，覆盖京剧、越剧、豫剧等剧种，剧场演出与名段欣赏并重。",
+        "空中剧院"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv11/",
+      "detailPath": "/channels/cctv11/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 311,
+      "brief": "戏曲频道，覆盖京剧、越剧、豫剧等剧种，剧场演出与名段欣…"
+    },
+    {
+      "id": "channel-cctv12",
+      "type": "channel",
+      "title": "CCTV-12 社会与法",
+      "aliases": [
+        "cctv12",
+        "全国",
+        "今日说法",
+        "一线"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "社会与法频道，聚焦法治案例、社会故事、道德观察与普法节目。",
+        "今日说法"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv12/",
+      "detailPath": "/channels/cctv12/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 312,
+      "brief": "社会与法频道，聚焦法治案例、社会故事、道德观察与普法节…"
+    },
+    {
+      "id": "channel-cctv13",
+      "type": "channel",
+      "title": "CCTV-13 新闻",
+      "aliases": [
+        "cctv13",
+        "全国",
+        "新闻联播",
+        "朝闻天下"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "新闻频道，24 小时新闻滚动、重大事件直播与新闻评论。",
+        "新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv13/",
+      "detailPath": "/channels/cctv13/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 313,
+      "brief": "新闻频道，24 小时新闻滚动、重大事件直播与新闻评论。"
+    },
+    {
+      "id": "channel-cctv14",
+      "type": "channel",
+      "title": "CCTV-14 少儿",
+      "aliases": [
+        "cctv14",
+        "全国",
+        "大风车",
+        "智慧树"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "少儿频道，面向儿童和家庭的动画、益智、亲子与才艺节目。",
+        "大风车"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctvchild/",
+      "detailPath": "/channels/cctv14/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 314,
+      "brief": "少儿频道，面向儿童和家庭的动画、益智、亲子与才艺节目。"
+    },
+    {
+      "id": "channel-cctv15",
+      "type": "channel",
+      "title": "CCTV-15 音乐",
+      "aliases": [
+        "cctv15",
+        "全国",
+        "音乐公开课",
+        "精彩音乐汇"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "音乐频道，播出音乐现场、音乐会、民歌与音乐专题。",
+        "音乐公开课"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv15/",
+      "detailPath": "/channels/cctv15/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 315,
+      "brief": "音乐频道，播出音乐现场、音乐会、民歌与音乐专题。"
+    },
+    {
+      "id": "channel-cctv16",
+      "type": "channel",
+      "title": "CCTV-16 奥林匹克",
+      "aliases": [
+        "cctv16",
+        "全国",
+        "奥运赛事直播",
+        "体坛快讯"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "奥林匹克频道，聚焦奥运赛事、奥林匹克文化与体育专题，4K 信号按地…",
+        "奥运赛事直播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv16/",
+      "detailPath": "/channels/cctv16/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 316,
+      "brief": "奥林匹克频道，聚焦奥运赛事、奥林匹克文化与体育专题，4…"
+    },
+    {
+      "id": "channel-cctv17",
+      "type": "channel",
+      "title": "CCTV-17 农业农村",
+      "aliases": [
+        "cctv17",
+        "全国",
+        "三农群英汇",
+        "乡村大舞台"
+      ],
+      "keywords": [
+        "cctv",
+        "全国",
+        "农业农村频道，服务三农，覆盖农业技术、乡村振兴与乡村文化。",
+        "三农群英汇"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 央视",
+      "region": "全国",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://tv.cctv.com/live/cctv17/",
+      "detailPath": "/channels/cctv17/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 317,
+      "brief": "农业农村频道，服务三农，覆盖农业技术、乡村振兴与乡村文…"
+    },
+    {
+      "id": "channel-hunan",
+      "type": "channel",
+      "title": "湖南卫视",
+      "aliases": [
+        "hunan",
+        "湖南",
+        "你好，星期六",
+        "歌手"
+      ],
+      "keywords": [
+        "satellite",
+        "湖南",
+        "湖南广播电视台卫星频道，综艺娱乐与青春剧集强势，芒果 TV 为其官…",
+        "你好，星期六"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "湖南",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002475",
+      "detailPath": "/channels/hunan/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 318,
+      "brief": "湖南广播电视台卫星频道，综艺娱乐与青春剧集强势，芒果 …"
+    },
+    {
+      "id": "channel-zhejiang",
+      "type": "channel",
+      "title": "浙江卫视",
+      "aliases": [
+        "zhejiang",
+        "浙江",
+        "奔跑吧",
+        "王牌对王牌"
+      ],
+      "keywords": [
+        "satellite",
+        "浙江",
+        "浙江广播电视集团卫星频道，综艺、文化节目与新闻并重，综艺制作辨识度…",
+        "奔跑吧"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "浙江",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002520",
+      "detailPath": "/channels/zhejiang/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 319,
+      "brief": "浙江广播电视集团卫星频道，综艺、文化节目与新闻并重，综…"
+    },
+    {
+      "id": "channel-dongfang",
+      "type": "channel",
+      "title": "东方卫视",
+      "aliases": [
+        "dongfang",
+        "上海",
+        "东方新闻",
+        "极限挑战"
+      ],
+      "keywords": [
+        "satellite",
+        "上海",
+        "上海广播电视台卫星频道，新闻、综艺、纪录片与都市文化内容兼具。",
+        "东方新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "上海",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002483",
+      "detailPath": "/channels/dongfang/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 320,
+      "brief": "上海广播电视台卫星频道，新闻、综艺、纪录片与都市文化内…"
+    },
+    {
+      "id": "channel-jiangsu",
+      "type": "channel",
+      "title": "江苏卫视",
+      "aliases": [
+        "jiangsu",
+        "江苏",
+        "非诚勿扰",
+        "最强大脑"
+      ],
+      "keywords": [
+        "satellite",
+        "江苏",
+        "江苏省广播电视总台卫星频道，情感综艺、益智节目与新闻资讯并重。",
+        "非诚勿扰"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "江苏",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002521",
+      "detailPath": "/channels/jiangsu/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 321,
+      "brief": "江苏省广播电视总台卫星频道，情感综艺、益智节目与新闻资…"
+    },
+    {
+      "id": "channel-beijing",
+      "type": "channel",
+      "title": "北京卫视",
+      "aliases": [
+        "beijing",
+        "北京",
+        "北京新闻",
+        "养生堂"
+      ],
+      "keywords": [
+        "satellite",
+        "北京",
+        "北京广播电视台卫星频道，新闻、文化、健康与纪录片内容较突出。",
+        "北京新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "北京",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002309",
+      "detailPath": "/channels/beijing/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 322,
+      "brief": "北京广播电视台卫星频道，新闻、文化、健康与纪录片内容较…"
+    },
+    {
+      "id": "channel-guangdong",
+      "type": "channel",
+      "title": "广东卫视",
+      "aliases": [
+        "guangdong",
+        "广东",
+        "广东新闻联播",
+        "财经郎眼"
+      ],
+      "keywords": [
+        "satellite",
+        "广东",
+        "广东广播电视台卫星频道，岭南文化、财经与美食纪录片是特色。",
+        "广东新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "广东",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002485",
+      "detailPath": "/channels/guangdong/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 323,
+      "brief": "广东广播电视台卫星频道，岭南文化、财经与美食纪录片是特…"
+    },
+    {
+      "id": "channel-shenzhen",
+      "type": "channel",
+      "title": "深圳卫视",
+      "aliases": [
+        "shenzhen",
+        "深圳",
+        "直播港澳台",
+        "深视新闻"
+      ],
+      "keywords": [
+        "satellite",
+        "深圳",
+        "深圳广播电影电视集团卫星频道，新闻、港澳台资讯与都市文化并重。",
+        "直播港澳台"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "深圳",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002481",
+      "detailPath": "/channels/shenzhen/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 324,
+      "brief": "深圳广播电影电视集团卫星频道，新闻、港澳台资讯与都市文…"
+    },
+    {
+      "id": "channel-henan",
+      "type": "channel",
+      "title": "河南卫视",
+      "aliases": [
+        "henan",
+        "河南",
+        "河南新闻联播",
+        "梨园春"
+      ],
+      "keywords": [
+        "satellite",
+        "河南",
+        "河南广播电视台卫星频道，以戏曲、武术和“中国节日”系列文化节目出圈。",
+        "河南新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "河南",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002525",
+      "detailPath": "/channels/henan/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 325,
+      "brief": "河南广播电视台卫星频道，以戏曲、武术和“中国节日”系列…"
+    },
+    {
+      "id": "channel-hubei",
+      "type": "channel",
+      "title": "湖北卫视",
+      "aliases": [
+        "hubei",
+        "湖北",
+        "湖北新闻",
+        "长江新闻号"
+      ],
+      "keywords": [
+        "satellite",
+        "湖北",
+        "湖北广播电视台卫星频道，长江文化、新闻评论与文化访谈节目较有特色。",
+        "湖北新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "湖北",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002508",
+      "detailPath": "/channels/hubei/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 326,
+      "brief": "湖北广播电视台卫星频道，长江文化、新闻评论与文化访谈节…"
+    },
+    {
+      "id": "channel-sichuan",
+      "type": "channel",
+      "title": "四川卫视",
+      "aliases": [
+        "sichuan",
+        "四川",
+        "四川新闻",
+        "黄金 30 分"
+      ],
+      "keywords": [
+        "satellite",
+        "四川",
+        "四川广播电视台卫星频道，巴蜀文化、新闻与综艺内容并重。",
+        "四川新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "四川",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002516",
+      "detailPath": "/channels/sichuan/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 327,
+      "brief": "四川广播电视台卫星频道，巴蜀文化、新闻与综艺内容并重。"
+    },
+    {
+      "id": "channel-anhui",
+      "type": "channel",
+      "title": "安徽卫视",
+      "aliases": [
+        "anhui",
+        "安徽",
+        "安徽新闻联播",
+        "超级演说家"
+      ],
+      "keywords": [
+        "satellite",
+        "安徽",
+        "安徽广播电视台卫星频道，以电视剧剧场、综艺与新闻为主。",
+        "安徽新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "安徽",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002532",
+      "detailPath": "/channels/anhui/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 328,
+      "brief": "安徽广播电视台卫星频道，以电视剧剧场、综艺与新闻为主。"
+    },
+    {
+      "id": "channel-shandong",
+      "type": "channel",
+      "title": "山东卫视",
+      "aliases": [
+        "shandong",
+        "山东",
+        "山东新闻联播",
+        "问政山东"
+      ],
+      "keywords": [
+        "satellite",
+        "山东",
+        "山东广播电视台卫星频道，新闻、文化综艺与民生节目并重。",
+        "山东新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "山东",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002513",
+      "detailPath": "/channels/shandong/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 329,
+      "brief": "山东广播电视台卫星频道，新闻、文化综艺与民生节目并重。"
+    },
+    {
+      "id": "channel-tianjin",
+      "type": "channel",
+      "title": "天津卫视",
+      "aliases": [
+        "tianjin",
+        "天津",
+        "天津新闻",
+        "非你莫属"
+      ],
+      "keywords": [
+        "satellite",
+        "天津",
+        "天津广播电视台卫星频道，职场、情感综艺与新闻节目较有辨识度。",
+        "天津新闻"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "天津",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600152137",
+      "detailPath": "/channels/tianjin/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 330,
+      "brief": "天津广播电视台卫星频道，职场、情感综艺与新闻节目较有辨…"
+    },
+    {
+      "id": "channel-chongqing",
+      "type": "channel",
+      "title": "重庆卫视",
+      "aliases": [
+        "chongqing",
+        "重庆",
+        "重庆新闻联播",
+        "谢谢你来了"
+      ],
+      "keywords": [
+        "satellite",
+        "重庆",
+        "重庆广播电视集团卫星频道，新闻、民生故事与本土文化节目并重。",
+        "重庆新闻联播"
+      ],
+      "category": "channel",
+      "categoryLabel": "频道百科 · 卫视",
+      "region": "重庆",
+      "language": "中文",
+      "access": "detail",
+      "officialUrl": "https://www.yangshipin.cn/tv/home?pid=600002531",
+      "detailPath": "/channels/chongqing/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 331,
+      "brief": "重庆广播电视集团卫星频道，新闻、民生故事与本土文化节目…"
     }
   ]
 }

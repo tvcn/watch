@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "热播短剧推荐",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-31",
     "sourceName": "红果短剧官网公开榜单与分类页",
     "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
     "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检。2026-12-31 复核发现 29 条官方图床封面已变为占位图，已从各自官方详情页重新获取并缓存为 640px 宽本地封面（其余 51 条仍外链官方图床）；封面版权归原平台及权利人所有，加载失败时显示自绘占位。",
@@ -1127,7 +1127,7 @@
       "synopsis": "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟奕辰竟用了秘书夏若彤的酒杯，沈知意暗生疑窦。又听闻小叔子孟奕伟透露，大哥此举另有隐情，一场商业暗局正悄然浮出水面。",
       "source": "hongguo",
       "sourceName": "红果短剧",
-      "sourceUrl": "https://hongguoduanju.com/detail?series_id=7710529905368239166",
+      "sourceUrl": "https://hongguoduanju.com/search?query=%E6%AD%A4%E5%A9%9A%E4%B8%80%E5%88%AB%E4%B8%8D%E5%9B%9E%E5%A4%B4",
       "sources": [
         {
           "name": "红果短剧热播榜",
@@ -3582,7 +3582,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "mgtv",
@@ -3617,7 +3618,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "vqq",
@@ -3652,7 +3654,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "iqiyi",
@@ -3687,7 +3690,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "youku",
@@ -3722,7 +3726,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "douyin",
@@ -3757,7 +3762,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "kuaishou",
@@ -3792,7 +3798,8 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
     },
     {
       "id": "xigua",
@@ -3827,7 +3834,84 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "checkNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "platformKind": "general"
+    },
+    {
+      "id": "hemaju",
+      "source": "hemaju",
+      "platformKind": "dedicated",
+      "platformZh": "河马剧场",
+      "platformEn": "Hema Theatre",
+      "channelZh": "官方 iOS 应用（App Store）",
+      "channelEn": "Official iOS app (App Store)",
+      "url": "https://apps.apple.com/cn/app/id6451242037",
+      "officialDomain": "apps.apple.com",
+      "typesZh": [
+        "独立短剧",
+        "竖屏"
+      ],
+      "typesEn": [
+        "Dedicated short drama",
+        "Vertical"
+      ],
+      "access": "mixed",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "点众科技旗下免费短剧应用，主打竖屏短剧；暂无独立网页版，本卡直达官方 App Store 页面。",
+      "descEn": "Free vertical short-drama app from Dianzhong Technology; there is no standalone web player, so this card links to the official App Store listing.",
+      "tagsZh": [
+        "短剧",
+        "App",
+        "点众"
+      ],
+      "tagsEn": [
+        "Short drama",
+        "App",
+        "Dianzhong"
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方 App Store 页面直达（2026-12-31 脚本实测 HTTP 200）"
+    },
+    {
+      "id": "fanhua",
+      "source": "fanhua",
+      "platformKind": "dedicated",
+      "platformZh": "繁花剧场",
+      "platformEn": "Fanhua Theatre",
+      "channelZh": "官方 iOS 应用（App Store）",
+      "channelEn": "Official iOS app (App Store)",
+      "url": "https://apps.apple.com/cn/app/id6502927070",
+      "officialDomain": "apps.apple.com",
+      "typesZh": [
+        "独立短剧",
+        "竖屏"
+      ],
+      "typesEn": [
+        "Dedicated short drama",
+        "Vertical"
+      ],
+      "access": "mixed",
+      "accountRequired": true,
+      "hasMember": true,
+      "descZh": "点众科技旗下短剧应用，偏付费解锁与会员模式；暂无独立网页版，本卡直达官方 App Store 页面。",
+      "descEn": "Short-drama app from Dianzhong Technology with paid unlocks and membership; there is no standalone web player, so this card links to the official App Store listing.",
+      "tagsZh": [
+        "短剧",
+        "App",
+        "会员"
+      ],
+      "tagsEn": [
+        "Short drama",
+        "App",
+        "Membership"
+      ],
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "checkNote": "官方 App Store 页面直达（2026-12-31 脚本实测 HTTP 200）"
     }
   ]
 }

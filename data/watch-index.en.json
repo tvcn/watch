@@ -1,12 +1,13 @@
 {
   "version": 1,
   "lang": "en",
-  "generatedFrom": "content/video-watch-guide/{live.en,shorts.en,picks}.json",
+  "generatedFrom": "content/video-watch-guide/{live.en,shorts.en,picks,channels.en}.json",
   "counts": {
-    "live": 91,
-    "platform": 8,
+    "live": 96,
+    "platform": 14,
     "short": 0,
-    "pick": 8
+    "pick": 8,
+    "channel": 16
   },
   "items": [
     {
@@ -29,7 +30,7 @@
         "24/7",
         "US news",
         "free",
-        "ABC News' free 24/7 streaming channel — breaking US headlin…"
+        "ABC News' free 24/7 streaming channel — bre…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -62,7 +63,7 @@
         "24/7",
         "US news",
         "free",
-        "CBS News' free 24/7 news stream — top stories, breaking new…"
+        "CBS News' free 24/7 news stream — top stori…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -95,7 +96,7 @@
         "24/7",
         "US news",
         "free",
-        "NBC News' free streaming network — rolling headlines, live …"
+        "NBC News' free streaming network — rolling …"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -128,7 +129,7 @@
         "24/7",
         "US news",
         "free",
-        "Free 24/7 streaming news from FOX — breaking stories, live …"
+        "Free 24/7 streaming news from FOX — breakin…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -159,7 +160,7 @@
         "CNN",
         "24/7",
         "US news",
-        "CNN's live news page — breaking news, press briefings and l…"
+        "CNN's live news page — breaking news, press…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -192,7 +193,7 @@
         "24/7",
         "weather",
         "free",
-        "Free 24/7 FOX Weather stream — live radar, forecasts and se…"
+        "Free 24/7 FOX Weather stream — live radar, …"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -225,7 +226,7 @@
         "24/7",
         "weather",
         "free",
-        "Free 24/7 weather streaming service — national forecasts an…"
+        "Free 24/7 weather streaming service — natio…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -256,7 +257,7 @@
         "Sky",
         "world news",
         "UK",
-        "Sky News' free live stream — breaking UK, European and worl…"
+        "Sky News' free live stream — breaking UK, E…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -287,7 +288,7 @@
         "Al Jazeera",
         "world news",
         "Middle East",
-        "Al Jazeera English live — Middle East, Africa and global ne…"
+        "Al Jazeera English live — Middle East, Afri…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -318,7 +319,7 @@
         "France Médias Monde",
         "world news",
         "France",
-        "France 24's English live stream — world news, culture and a…"
+        "France 24's English live stream — world new…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -349,7 +350,7 @@
         "Deutsche Welle",
         "world news",
         "Europe",
-        "Deutsche Welle's English live channel — European and global…"
+        "Deutsche Welle's English live channel — Eur…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -380,7 +381,7 @@
         "NHK",
         "world news",
         "Japan",
-        "NHK's English live channel — Japan and Asia news, travel an…"
+        "NHK's English live channel — Japan and Asia…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -411,7 +412,7 @@
         "CBC",
         "world news",
         "Canada",
-        "CBC's live news channel — Canadian and international news, …"
+        "CBC's live news channel — Canadian and inte…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -442,7 +443,7 @@
         "Global News",
         "world news",
         "Canada",
-        "Global News' live page — breaking news from Canada and arou…"
+        "Global News' live page — breaking news from…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -473,7 +474,7 @@
         "ABC Australia",
         "world news",
         "Australia",
-        "ABC Australia's free live news channel — Asia-Pacific and g…"
+        "ABC Australia's free live news channel — As…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -504,7 +505,7 @@
         "Mediacorp",
         "world news",
         "Asia",
-        "Channel NewsAsia's live stream — Asia business, politics an…"
+        "Channel NewsAsia's live stream — Asia busin…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -535,7 +536,7 @@
         "Euronews",
         "world news",
         "Europe",
-        "Euronews' English live stream — European and international …"
+        "Euronews' English live stream — European an…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -565,7 +566,7 @@
         "English",
         "WION",
         "world news",
-        "WION's English live channel — India, South Asia and global …"
+        "WION's English live channel — India, South …"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -595,7 +596,7 @@
         "English",
         "TRT",
         "world news",
-        "TRT World's English live stream — international news from I…"
+        "TRT World's English live stream — internati…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -626,7 +627,7 @@
         "Arirang",
         "world news",
         "Korea",
-        "Arirang TV live — Korea news, culture and global affairs in…"
+        "Arirang TV live — Korea news, culture and g…"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -657,7 +658,7 @@
         "China Media Group",
         "world news",
         "China",
-        "CGTN's English live stream — international news, business a…"
+        "CGTN's English live stream — international …"
       ],
       "category": "news",
       "categoryLabel": "US & World News",
@@ -690,7 +691,7 @@
         "free",
         "FAST",
         "live TV",
-        "Paramount's free ad-supported live TV service — hundreds of…"
+        "Paramount's free ad-supported live TV servi…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -723,7 +724,7 @@
         "free",
         "FAST",
         "live TV",
-        "Free ad-supported streaming from FOX — live channels, movie…"
+        "Free ad-supported streaming from FOX — live…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -756,7 +757,7 @@
         "free",
         "FAST",
         "live TV",
-        "Plex's free live TV guide — news, sports and entertainment …"
+        "Plex's free live TV guide — news, sports an…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -789,7 +790,7 @@
         "free",
         "FAST",
         "live TV",
-        "Samsung's free live TV service — news, sports and entertain…"
+        "Samsung's free live TV service — news, spor…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -822,7 +823,7 @@
         "free",
         "FAST",
         "live TV",
-        "Roku's free streaming channel — live news, sports, movies a…"
+        "Roku's free streaming channel — live news, …"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -855,7 +856,7 @@
         "free",
         "FAST",
         "live TV",
-        "Sling's free ad-supported TV service — live channels with a…"
+        "Sling's free ad-supported TV service — live…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -888,7 +889,7 @@
         "free",
         "FAST",
         "live TV",
-        "Xumo's free live TV service — news, sports, movies and genr…"
+        "Xumo's free live TV service — news, sports,…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -921,7 +922,7 @@
         "free",
         "FAST",
         "live TV",
-        "LG's free streaming channels — browse live news, sports and…"
+        "LG's free streaming channels — browse live …"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -954,7 +955,7 @@
         "free",
         "live",
         "creator",
-        "Live streaming platform — news, esports, music and creators…"
+        "Live streaming platform — news, esports, mu…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -987,7 +988,7 @@
         "free",
         "UK",
         "live TV",
-        "ITVX's live channels — ITV1, ITV2, ITV3 and ITV4; UK region…"
+        "ITVX's live channels — ITV1, ITV2, ITV3 and…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1020,7 +1021,7 @@
         "free",
         "UK",
         "live TV",
-        "Channel 4's streaming home — live Channel 4 channels and on…"
+        "Channel 4's streaming home — live Channel 4…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1053,7 +1054,7 @@
         "free",
         "UK",
         "live TV",
-        "Channel 5's My5 service — live Channel 5 channels and catch…"
+        "Channel 5's My5 service — live Channel 5 ch…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1086,7 +1087,7 @@
         "free",
         "UK",
         "live TV",
-        "BBC iPlayer's live BBC One stream — UK region and free acco…"
+        "BBC iPlayer's live BBC One stream — UK regi…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1118,7 +1119,7 @@
         "CBC",
         "free",
         "live TV",
-        "CBC Gem's live channels — CBC News, CBC TV and Canadian sho…"
+        "CBC Gem's live channels — CBC News, CBC TV …"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1150,7 +1151,7 @@
         "Network 10",
         "free",
         "live TV",
-        "Network 10's free live stream — Australian channels, news a…"
+        "Network 10's free live stream — Australian …"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1182,7 +1183,7 @@
         "ABC Australia",
         "free",
         "live TV",
-        "ABC iview's home — live ABC TV channels and on-demand; Aust…"
+        "ABC iview's home — live ABC TV channels and…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1214,7 +1215,7 @@
         "SBS",
         "free",
         "live TV",
-        "SBS On Demand's live channels — news, sport, food and world…"
+        "SBS On Demand's live channels — news, sport…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1247,7 +1248,7 @@
         "paid",
         "US",
         "live TV",
-        "YouTube TV's live TV subscription — US channels, cloud DVR …"
+        "YouTube TV's live TV subscription — US chan…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1280,7 +1281,7 @@
         "paid",
         "US",
         "live TV",
-        "Hulu's live TV plan — US live channels plus its streaming l…"
+        "Hulu's live TV plan — US live channels plus…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1313,7 +1314,7 @@
         "paid",
         "US",
         "live TV",
-        "Fubo's live TV streaming plans — sports, news and entertain…"
+        "Fubo's live TV streaming plans — sports, ne…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1346,7 +1347,7 @@
         "paid",
         "US",
         "live TV",
-        "Sling's live TV plans — customizable US channel packages; p…"
+        "Sling's live TV plans — customizable US cha…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1379,7 +1380,7 @@
         "paid",
         "US",
         "live TV",
-        "DIRECTV's no-satellite live TV service — US channels and sp…"
+        "DIRECTV's no-satellite live TV service — US…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1412,7 +1413,7 @@
         "paid",
         "US",
         "streaming",
-        "NBC's streaming service — live sports and news plus films; …"
+        "NBC's streaming service — live sports and n…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1444,7 +1445,7 @@
         "Bell Media",
         "paid",
         "streaming",
-        "Bell Media's Canadian streaming service — live channels and…"
+        "Bell Media's Canadian streaming service — l…"
       ],
       "category": "tvhub",
       "categoryLabel": "Live TV & Streaming",
@@ -1476,7 +1477,7 @@
         "FIFA",
         "football",
         "free",
-        "FIFA's free streaming platform — live football, full-match …"
+        "FIFA's free streaming platform — live footb…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1506,7 +1507,7 @@
         "English",
         "Red Bull",
         "free",
-        "Red Bull's free channel — action sports, adventure, music a…"
+        "Red Bull's free channel — action sports, ad…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1536,7 +1537,7 @@
         "English",
         "ESPN",
         "US",
-        "ESPN's streaming hub — live games, TV schedules and ESPN+ o…"
+        "ESPN's streaming hub — live games, TV sched…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1568,7 +1569,7 @@
         "ESPN",
         "paid",
         "US",
-        "ESPN's subscription streaming service — live sports, soccer…"
+        "ESPN's subscription streaming service — liv…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1600,7 +1601,7 @@
         "NFL",
         "paid",
         "US",
-        "NFL's official streaming service — live local games, replay…"
+        "NFL's official streaming service — live loc…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1632,7 +1633,7 @@
         "NBA",
         "paid",
         "basketball",
-        "NBA's official live game subscription — out-of-market games…"
+        "NBA's official live game subscription — out…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1664,7 +1665,7 @@
         "MLB",
         "paid",
         "baseball",
-        "MLB's official streaming service — live out-of-market baseb…"
+        "MLB's official streaming service — live out…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1695,7 +1696,7 @@
         "ESL",
         "esports",
         "Twitch",
-        "ESL's official Twitch channel — Counter-Strike tournaments …"
+        "ESL's official Twitch channel — Counter-Str…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1726,7 +1727,7 @@
         "BLAST",
         "esports",
         "Twitch",
-        "BLAST's official Twitch channel — CS2 and Dota 2 tournament…"
+        "BLAST's official Twitch channel — CS2 and D…"
       ],
       "category": "sports",
       "categoryLabel": "Sports & Esports",
@@ -1756,7 +1757,7 @@
         "English",
         "CNBC",
         "markets",
-        "CNBC's free live TV — US markets, business news and intervi…"
+        "CNBC's free live TV — US markets, business …"
       ],
       "category": "finance",
       "categoryLabel": "Business & Markets",
@@ -1786,7 +1787,7 @@
         "English",
         "Bloomberg",
         "markets",
-        "Bloomberg TV's live markets coverage — global business, sto…"
+        "Bloomberg TV's live markets coverage — glob…"
       ],
       "category": "finance",
       "categoryLabel": "Business & Markets",
@@ -1816,7 +1817,7 @@
         "English",
         "Yahoo Finance",
         "markets",
-        "Yahoo Finance's live market shows — stocks, earnings and an…"
+        "Yahoo Finance's live market shows — stocks,…"
       ],
       "category": "finance",
       "categoryLabel": "Business & Markets",
@@ -1844,7 +1845,7 @@
         "United States / Global",
         "English",
         "NASA",
-        "Official NASA live — launches, spacewalks, press briefings …"
+        "Official NASA live — launches, spacewalks, …"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -1874,7 +1875,7 @@
         "English",
         "NASA",
         "NASA+",
-        "NASA+ official streaming platform — live events and on-dema…"
+        "NASA+ official streaming platform — live ev…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -1904,7 +1905,7 @@
         "English",
         "European Space Agency",
         "ESA Web TV",
-        "Official ESA Web TV — launches, science missions and space-…"
+        "Official ESA Web TV — launches, science mis…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -1934,7 +1935,7 @@
         "English",
         "SpaceX",
         "SpaceX Launch Webcast",
-        "Official SpaceX launch page — webcast links appear when a m…"
+        "Official SpaceX launch page — webcast links…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -1962,7 +1963,7 @@
         "United States / Global",
         "English",
         "Blue Origin",
-        "Official Blue Origin mission and webcast page — launches an…"
+        "Official Blue Origin mission and webcast pa…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -1990,7 +1991,7 @@
         "United States / Global",
         "English",
         "Rocket Lab",
-        "Official Rocket Lab launch webcast page — launches and miss…"
+        "Official Rocket Lab launch webcast page — l…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -2020,7 +2021,7 @@
         "English",
         "JAXA",
         "space",
-        "JAXA's official channel — Japanese space missions, launches…"
+        "JAXA's official channel — Japanese space mi…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -2048,7 +2049,7 @@
         "India",
         "English",
         "ISRO",
-        "Official ISRO live channel — launches and mission updates."
+        "Official ISRO live channel — launches and m…"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -2076,7 +2077,7 @@
         "Europe / Global",
         "English",
         "Arianespace",
-        "Official Arianespace live channel — Ariane rocket launches …"
+        "Official Arianespace live channel — Ariane …"
       ],
       "category": "tech",
       "categoryLabel": "Science & Space",
@@ -2106,7 +2107,7 @@
         "English",
         "Explore.org",
         "explore.org Live",
-        "Live nature and wildlife cams from Explore.org — bears, wha…"
+        "Live nature and wildlife cams from Explore.…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2136,7 +2137,7 @@
         "English",
         "Monterey Bay Aquarium",
         "Monterey Bay Aquarium Live",
-        "Official Monterey Bay Aquarium cams — sea otters, jellyfish…"
+        "Official Monterey Bay Aquarium cams — sea o…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2166,7 +2167,7 @@
         "English",
         "Smithsonian’s National Zoo",
         "Smithsonian National Zoo",
-        "Official Smithsonian’s National Zoo webcams — elephants, li…"
+        "Official Smithsonian’s National Zoo webcams…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2196,7 +2197,7 @@
         "English",
         "San Diego Zoo",
         "San Diego Zoo Live",
-        "Official San Diego Zoo webcams — penguins, giraffes, elepha…"
+        "Official San Diego Zoo webcams — penguins, …"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2224,7 +2225,7 @@
         "United States",
         "English",
         "Houston Zoo",
-        "Official Houston Zoo webcams — elephants, giraffes and habi…"
+        "Official Houston Zoo webcams — elephants, g…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2254,7 +2255,7 @@
         "English",
         "Explore.org",
         "Katmai Brown Bear",
-        "Explore.org live brown bear and salmon cams at Katmai Natio…"
+        "Explore.org live brown bear and salmon cams…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2284,7 +2285,7 @@
         "English",
         "US National Park Service",
         "Yellowstone National Park",
-        "Official US National Park Service webcams — geysers, landsc…"
+        "Official US National Park Service webcams —…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2314,7 +2315,7 @@
         "English",
         "Africam",
         "wildlife",
-        "Africam's live safari cams — watering holes and African wil…"
+        "Africam's live safari cams — watering holes…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2344,7 +2345,7 @@
         "English",
         "Georgia Aquarium",
         "wildlife",
-        "Georgia Aquarium's official webcams — whale sharks, belugas…"
+        "Georgia Aquarium's official webcams — whale…"
       ],
       "category": "nature",
       "categoryLabel": "Nature & Wildlife",
@@ -2375,7 +2376,7 @@
         "Boiler Room",
         "music",
         "DJ",
-        "Boiler Room — live DJ sets, club culture and electronic mus…"
+        "Boiler Room — live DJ sets, club culture an…"
       ],
       "category": "culture",
       "categoryLabel": "Music & Performance",
@@ -2406,7 +2407,7 @@
         "ARTE",
         "music",
         "concerts",
-        "ARTE Concert's free live channel — classical, jazz, rock an…"
+        "ARTE Concert's free live channel — classica…"
       ],
       "category": "culture",
       "categoryLabel": "Music & Performance",
@@ -2439,7 +2440,7 @@
         "music",
         "radio",
         "free",
-        "KEXP's free live video channel — daily studio sessions and …"
+        "KEXP's free live video channel — daily stud…"
       ],
       "category": "culture",
       "categoryLabel": "Music & Performance",
@@ -2472,7 +2473,7 @@
         "music",
         "radio",
         "free",
-        "NTS's free live radio and video — DJs, live sessions and gl…"
+        "NTS's free live radio and video — DJs, live…"
       ],
       "category": "culture",
       "categoryLabel": "Music & Performance",
@@ -2504,7 +2505,7 @@
         "Curiosity Stream",
         "learning",
         "paid",
-        "Curiosity Stream's documentary streaming service — science,…"
+        "Curiosity Stream's documentary streaming se…"
       ],
       "category": "documentary",
       "categoryLabel": "Documentary & Learning",
@@ -2534,7 +2535,7 @@
         "English",
         "National Geographic",
         "learning",
-        "National Geographic TV's official site — browse series, sch…"
+        "National Geographic TV's official site — br…"
       ],
       "category": "documentary",
       "categoryLabel": "Documentary & Learning",
@@ -2564,7 +2565,7 @@
         "English",
         "Smithsonian Networks",
         "learning",
-        "Smithsonian Channel's official site — documentaries, series…"
+        "Smithsonian Channel's official site — docum…"
       ],
       "category": "documentary",
       "categoryLabel": "Documentary & Learning",
@@ -2596,7 +2597,7 @@
         "PBS",
         "learning",
         "US",
-        "PBS's official site — find local stations, live TV schedule…"
+        "PBS's official site — find local stations, …"
       ],
       "category": "documentary",
       "categoryLabel": "Documentary & Learning",
@@ -2626,7 +2627,7 @@
         "English",
         "China Media Group",
         "learning",
-        "CGTN Documentary's official live channel — global documenta…"
+        "CGTN Documentary's official live channel — …"
       ],
       "category": "documentary",
       "categoryLabel": "Documentary & Learning",
@@ -2658,7 +2659,7 @@
         "PBS",
         "free",
         "US",
-        "PBS KIDS' free videos and games — full episodes and clips; …"
+        "PBS KIDS' free videos and games — full epis…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2690,7 +2691,7 @@
         "BBC",
         "UK",
         "live TV",
-        "BBC CBeebies live — preschool shows; UK region and free acc…"
+        "BBC CBeebies live — preschool shows; UK reg…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2720,7 +2721,7 @@
         "English",
         "Sesame Workshop",
         "learning",
-        "Sesame Street's official hub — videos, games and learning r…"
+        "Sesame Street's official hub — videos, game…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2750,7 +2751,7 @@
         "English",
         "National Geographic",
         "learning",
-        "National Geographic Kids' official site — facts, videos, ga…"
+        "National Geographic Kids' official site — f…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2780,7 +2781,7 @@
         "English",
         "Disney",
         "US",
-        "Disney Junior's official site — preschool shows, videos and…"
+        "Disney Junior's official site — preschool s…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2810,7 +2811,7 @@
         "English",
         "Nickelodeon",
         "US",
-        "Nickelodeon's official site — kids' shows, games and video …"
+        "Nickelodeon's official site — kids' shows, …"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2840,7 +2841,7 @@
         "English",
         "YouTube",
         "free",
-        "YouTube Kids' official app — a curated video space for chil…"
+        "YouTube Kids' official app — a curated vide…"
       ],
       "category": "kids",
       "categoryLabel": "Kids & Family",
@@ -2854,6 +2855,164 @@
       "brief": "YouTube Kids' official app — a curated vide…"
     },
     {
+      "id": "live-9now",
+      "type": "live",
+      "title": "9Now Live",
+      "aliases": [
+        "Nine Network",
+        "australia",
+        "free",
+        "live tv"
+      ],
+      "keywords": [
+        "Live TV & Streaming",
+        "tvhub",
+        "Australia",
+        "English",
+        "Nine Network",
+        "australia",
+        "free",
+        "live tv",
+        "Nine’s free Australian streaming service wi…"
+      ],
+      "category": "tvhub",
+      "categoryLabel": "Live TV & Streaming",
+      "region": "Australia",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.9now.com.au/live/channel-9",
+      "detailPath": null,
+      "verifiedAt": "2026-12-31",
+      "rank": 92,
+      "brief": "Nine’s free Australian streaming service wi…"
+    },
+    {
+      "id": "live-7plus",
+      "type": "live",
+      "title": "7plus Live",
+      "aliases": [
+        "Seven West Media",
+        "australia",
+        "free",
+        "live tv"
+      ],
+      "keywords": [
+        "Live TV & Streaming",
+        "tvhub",
+        "Australia",
+        "English",
+        "Seven West Media",
+        "australia",
+        "free",
+        "live tv",
+        "Seven’s free Australian streaming service w…"
+      ],
+      "category": "tvhub",
+      "categoryLabel": "Live TV & Streaming",
+      "region": "Australia",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://7plus.com.au/live-tv",
+      "detailPath": null,
+      "verifiedAt": "2026-12-31",
+      "rank": 93,
+      "brief": "Seven’s free Australian streaming service w…"
+    },
+    {
+      "id": "live-ctv",
+      "type": "live",
+      "title": "CTV Live",
+      "aliases": [
+        "Bell Media",
+        "canada",
+        "free",
+        "live tv"
+      ],
+      "keywords": [
+        "Live TV & Streaming",
+        "tvhub",
+        "Canada",
+        "English",
+        "Bell Media",
+        "canada",
+        "free",
+        "live tv",
+        "CTV’s official live and streaming entry in …"
+      ],
+      "category": "tvhub",
+      "categoryLabel": "Live TV & Streaming",
+      "region": "Canada",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.ctv.ca/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-31",
+      "rank": 94,
+      "brief": "CTV’s official live and streaming entry in …"
+    },
+    {
+      "id": "live-cbssports-hq",
+      "type": "live",
+      "title": "CBS Sports HQ",
+      "aliases": [
+        "Paramount / CBS Sports",
+        "sports",
+        "news",
+        "free"
+      ],
+      "keywords": [
+        "Sports & Esports",
+        "sports",
+        "United States",
+        "English",
+        "Paramount / CBS Sports",
+        "news",
+        "free",
+        "CBS Sports’ free 24/7 streaming news and hi…"
+      ],
+      "category": "sports",
+      "categoryLabel": "Sports & Esports",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.cbssports.com/cbs-sports-hq/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-31",
+      "rank": 95,
+      "brief": "CBS Sports’ free 24/7 streaming news and hi…"
+    },
+    {
+      "id": "live-newsnation",
+      "type": "live",
+      "title": "NewsNation",
+      "aliases": [
+        "Nexstar Media Group",
+        "news",
+        "us",
+        "live"
+      ],
+      "keywords": [
+        "US & World News",
+        "news",
+        "United States",
+        "English",
+        "Nexstar Media Group",
+        "us",
+        "live",
+        "Nexstar’s US news network with a live strea…"
+      ],
+      "category": "news",
+      "categoryLabel": "US & World News",
+      "region": "United States",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://www.newsnationnow.com/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-31",
+      "rank": 96,
+      "brief": "Nexstar’s US news network with a live strea…"
+    },
+    {
       "id": "platform-dramabox",
       "type": "platform",
       "title": "DramaBox",
@@ -2864,7 +3023,7 @@
       ],
       "keywords": [
         "Vertical short-drama service with a broad English web catalogue",
-        "A vertical-drama platform with an English website and apps. The official catalogue spans romance, fantasy, revenge and suspense, with standalone series and mini-series.",
+        "A vertical-drama platform with an English website and apps. The official catalogue span…",
         "STORYMATRIX",
         "English"
       ],
@@ -2890,7 +3049,7 @@
       ],
       "keywords": [
         "Exclusive vertical TV series and mini-movies",
-        "An English-language vertical-drama platform whose official homepage describes exclusive HD vertical TV videos, series and movies. The public site is light on detail, so verify titles and billing inside the platform.",
+        "An English-language vertical-drama platform whose official homepage describes exclusive…",
         "DramaWave",
         "English"
       ],
@@ -2906,6 +3065,32 @@
       "brief": "Exclusive vertical TV series and mini-movies"
     },
     {
+      "id": "platform-dreameshort",
+      "type": "platform",
+      "title": "DreameShort",
+      "aliases": [
+        "CRATER PTE. LTD.",
+        "dreameshort.com",
+        "English"
+      ],
+      "keywords": [
+        "English short-drama service from Dreame with web and app catalo…",
+        "DreameShort is a vertical short-drama platform from CRATER PTE. LTD., with an English w…",
+        "CRATER PTE. LTD.",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.dreameshort.com/",
+      "detailPath": "/en/shorts/platform/dreameshort/",
+      "verifiedAt": "2026-12-31",
+      "rank": 3,
+      "brief": "English short-drama service from Dreame wit…"
+    },
+    {
       "id": "platform-flareflow",
       "type": "platform",
       "title": "FlareFlow",
@@ -2915,8 +3100,8 @@
         "English"
       ],
       "keywords": [
-        "One-minute vertical dramas across romance, revenge, suspense and fantasy",
-        "An English short-drama service built around one-minute episodes. Official app listings and its English website describe romance, revenge, suspense and fantasy titles, with a membership tier advertising ad-free 1080p viewing.",
+        "One-minute vertical dramas across romance, revenge, suspense an…",
+        "An English short-drama service built around one-minute episodes. Official app listings …",
         "FlareFlow Pte. Ltd.",
         "English"
       ],
@@ -2928,8 +3113,60 @@
       "officialUrl": "https://flareflow.tv/",
       "detailPath": "/en/shorts/platform/flareflow/",
       "verifiedAt": "2026-12-28",
-      "rank": 3,
+      "rank": 4,
       "brief": "One-minute vertical dramas across romance, …"
+    },
+    {
+      "id": "platform-flextv",
+      "type": "platform",
+      "title": "FlexTV",
+      "aliases": [
+        "YUDER PTE. LTD.",
+        "flextv.cc",
+        "English"
+      ],
+      "keywords": [
+        "Vertical short-drama platform with an English web catalogue and…",
+        "FlexTV is a vertical short-drama service with an English website and mobile apps, offer…",
+        "YUDER PTE. LTD.",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://flextv.cc/",
+      "detailPath": "/en/shorts/platform/flextv/",
+      "verifiedAt": "2026-12-31",
+      "rank": 5,
+      "brief": "Vertical short-drama platform with an Engli…"
+    },
+    {
+      "id": "platform-flickreels",
+      "type": "platform",
+      "title": "FlickReels",
+      "aliases": [
+        "FARSUN PTE. LTD.",
+        "flickreels.net",
+        "English"
+      ],
+      "keywords": [
+        "Vertical short-drama and mini-series platform",
+        "FlickReels is a short-drama service with a web catalogue and mobile apps, featuring rom…",
+        "FARSUN PTE. LTD.",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://flickreels.net/",
+      "detailPath": "/en/shorts/platform/flickreels/",
+      "verifiedAt": "2026-12-31",
+      "rank": 6,
+      "brief": "Vertical short-drama and mini-series platfo…"
     },
     {
       "id": "platform-goodshort",
@@ -2941,8 +3178,8 @@
         "English"
       ],
       "keywords": [
-        "Short dramas adapted from web novels, with fantasy, historical and contemporary romance",
-        "An English short-drama service linked to the GoodNovel reading ecosystem. Its official site and apps emphasise original playlets and novel adaptations across myth, historical fantasy, romance and revenge.",
+        "Short dramas adapted from web novels, with fantasy, historical …",
+        "An English short-drama service linked to the GoodNovel reading ecosystem. Its official …",
         "GoodNovel / Singapore New Reading Technology",
         "English"
       ],
@@ -2954,8 +3191,34 @@
       "officialUrl": "https://www.goodshort.com/",
       "detailPath": "/en/shorts/platform/goodshort/",
       "verifiedAt": "2026-12-28",
-      "rank": 4,
+      "rank": 7,
       "brief": "Short dramas adapted from web novels, with …"
+    },
+    {
+      "id": "platform-joyreels",
+      "type": "platform",
+      "title": "JoyReels",
+      "aliases": [
+        "JoyReels",
+        "joyreels.com",
+        "English"
+      ],
+      "keywords": [
+        "Short-drama streaming service with web and app catalogue",
+        "JoyReels is a short-drama streaming site and app with vertical series across romance, f…",
+        "JoyReels",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.joyreels.com/",
+      "detailPath": "/en/shorts/platform/joyreels/",
+      "verifiedAt": "2026-12-31",
+      "rank": 8,
+      "brief": "Short-drama streaming service with web and …"
     },
     {
       "id": "platform-kalostv",
@@ -2968,7 +3231,7 @@
       ],
       "keywords": [
         "Original short dramas and reels with multi-language options",
-        "A short-drama and reels app with an English website. Official app listings describe exclusive original dramas across urban romance, historical fantasy and werewolf stories, with playback speeds up to 2x.",
+        "A short-drama and reels app with an English website. Official app listings describe exc…",
         "Storyverse Co., Limited",
         "English"
       ],
@@ -2980,8 +3243,34 @@
       "officialUrl": "https://www.kalostv.com/",
       "detailPath": "/en/shorts/platform/kalostv/",
       "verifiedAt": "2026-12-28",
-      "rank": 5,
+      "rank": 9,
       "brief": "Original short dramas and reels with multi-…"
+    },
+    {
+      "id": "platform-moboreels",
+      "type": "platform",
+      "title": "MoboReels",
+      "aliases": [
+        "MOBOREADER TECHNOLOGY USA CO LTD",
+        "moboreels.com",
+        "English"
+      ],
+      "keywords": [
+        "Vertical short-drama platform with web and app catalogue",
+        "MoboReels is a vertical short-drama service with an English web catalogue and mobile ap…",
+        "MOBOREADER TECHNOLOGY USA CO LTD",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.moboreels.com/",
+      "detailPath": "/en/shorts/platform/moboreels/",
+      "verifiedAt": "2026-12-31",
+      "rank": 10,
+      "brief": "Vertical short-drama platform with web and …"
     },
     {
       "id": "platform-netshort",
@@ -2994,7 +3283,7 @@
       ],
       "keywords": [
         "Large, frequently updated catalogue of vertical microdramas",
-        "A vertical microdrama site with an English homepage and a very large, daily-updated catalogue. The official site emphasises free online viewing, full series and short episodes.",
+        "A vertical microdrama site with an English homepage and a very large, daily-updated cat…",
         "NetShort",
         "English"
       ],
@@ -3006,7 +3295,7 @@
       "officialUrl": "https://netshort.com/",
       "detailPath": "/en/shorts/platform/netshort/",
       "verifiedAt": "2026-12-28",
-      "rank": 6,
+      "rank": 11,
       "brief": "Large, frequently updated catalogue of vert…"
     },
     {
@@ -3020,7 +3309,7 @@
       ],
       "keywords": [
         "Vertical live-action drama with one-minute episodes",
-        "One of the best-known English vertical-drama services, with a web catalogue and apps. Its official homepage highlights werewolf and billionaire romances, mafia tales and campus romance.",
+        "One of the best-known English vertical-drama services, with a web catalogue and apps. I…",
         "NewLeaf Publishing",
         "English"
       ],
@@ -3032,7 +3321,7 @@
       "officialUrl": "https://www.reelshort.com/",
       "detailPath": "/en/shorts/platform/reelshort/",
       "verifiedAt": "2026-12-28",
-      "rank": 7,
+      "rank": 12,
       "brief": "Vertical live-action drama with one-minute …"
     },
     {
@@ -3045,8 +3334,8 @@
         "English"
       ],
       "keywords": [
-        "Large multi-genre short-drama catalogue with multilingual options",
-        "A high-volume global short-drama platform with an English website and app. Official listings advertise multilingual subtitles and dubbing across genres such as revenge romance, werewolf romance and fantasy thrillers.",
+        "Large multi-genre short-drama catalogue with multilingual optio…",
+        "A high-volume global short-drama platform with an English website and app. Official lis…",
         "SHORTTV LIMITED",
         "English"
       ],
@@ -3058,31 +3347,51 @@
       "officialUrl": "https://www.shorttv.live/",
       "detailPath": "/en/shorts/platform/shortmax/",
       "verifiedAt": "2026-12-28",
-      "rank": 8,
+      "rank": 13,
       "brief": "Large multi-genre short-drama catalogue wit…"
+    },
+    {
+      "id": "platform-stardusttv",
+      "type": "platform",
+      "title": "Stardust TV",
+      "aliases": [
+        "Hongxing Media Co., Limited",
+        "stardusttv.cc",
+        "English"
+      ],
+      "keywords": [
+        "Vertical short-drama platform with an English web presence",
+        "Stardust TV is a short-drama app and website offering serialised vertical dramas, typic…",
+        "Hongxing Media Co., Limited",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.stardusttv.cc/",
+      "detailPath": "/en/shorts/platform/stardusttv/",
+      "verifiedAt": "2026-12-31",
+      "rank": 14,
+      "brief": "Vertical short-drama platform with an Engli…"
     },
     {
       "id": "pick-tonight",
       "type": "pick",
-      "title": "What to watch tonight",
+      "title": "Easy picks for after work or the weekend",
       "aliases": [
-        "今晚看什么",
+        "下班后轻松看 / 周末放松片单",
         "tonight"
       ],
       "keywords": [
-        "No chart scrolling needed: one long-form destination or one vertical short-drama platform, chosen in ten minutes.",
+        "No trending list and no daily updates: pick by mood and length, and open whenever you have time.",
         "Hongguo Short Drama",
-        "The densest official short-drama platform; open the hot chart directly.",
         "Mango TV",
-        "Fast variety and drama updates, open in the browser.",
         "Bilibili",
-        "For a documentary or Chinese animation pick, start here.",
         "Tencent Video",
-        "Large drama and film library with public charts.",
         "Netflix",
-        "If you have a subscription, pick an original film or documentary.",
-        "How to pick trending short dramas",
-        "Read the choosing method first, then pick a title."
+        "How to pick trending short dramas"
       ],
       "category": "tonight",
       "categoryLabel": "Curated picks",
@@ -3091,9 +3400,9 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-tonight",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 1,
-      "brief": "No chart scrolling needed: one long-form de…"
+      "brief": "No trending list and no daily updates: pick…"
     },
     {
       "id": "pick-documentary-intro",
@@ -3106,17 +3415,11 @@
       "keywords": [
         "Start with official documentary platforms and channels that update continuously; watch structure first, then learn how real footage becomes a story.",
         "China Documentary Network",
-        "A national documentary library for the Chinese documentary context.",
         "CCTV-9 Documentary",
-        "Official documentary channel live; watch the narration-to-image ratio.",
         "Curiosity Stream",
-        "Subscription documentary service across science, nature and history.",
         "Bilibili Documentary",
-        "Bilibili’s documentary hub with originals and licensed titles.",
         "National Geographic Channel",
-        "Schedules and clips for nature and science documentary craft.",
-        "Documentary & Archive format guide",
-        "Origin, method, AI pipeline and checklist on one page."
+        "Documentary & Archive format guide"
       ],
       "category": "documentary-intro",
       "categoryLabel": "Curated picks",
@@ -3125,7 +3428,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-documentary-intro",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 2,
       "brief": "Start with official documentary platforms a…"
     },
@@ -3140,17 +3443,11 @@
       "keywords": [
         "Watching is shot study: ask why this shot is framed this way, and it beats ten editing tutorials.",
         "Vimeo",
-        "Independent shorts and experimental work — pause and study shot by shot.",
         "Bilibili",
-        "Shot breakdowns and behind-the-scenes tutorials are concentrated here.",
         "TED",
-        "See how camera and slide rhythm carry an 18-minute talk.",
         "Internet Archive · Movies",
-        "Public-domain classics and historical footage for studying staging (check each item).",
         "OperaVision",
-        "Free opera recordings: stage blocking and multi-camera switching.",
-        "Storyboard lessons",
-        "Turn what you see into each cell of a storyboard."
+        "Storyboard lessons"
       ],
       "category": "learn-shots",
       "categoryLabel": "Curated picks",
@@ -3159,7 +3456,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-learn-shots",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 3,
       "brief": "Watching is shot study: ask why this shot i…"
     },
@@ -3174,19 +3471,12 @@
       "keywords": [
         "The hook and twist economy of vertical drama lives in the first three seconds and the end of every episode. Watch on official platforms, then read two breakdowns.",
         "Hongguo Short Drama",
-        "Source of our 80-title snapshot; pick a genre and study the rhythm.",
         "Douyin",
-        "A major distribution channel for vertical drama — study native ad-cut clips.",
         "Mango TV",
-        "A traditional streamer’s short-drama entry point.",
         "Tencent Video",
-        "Short-drama and micro-theatre entries on a major streamer.",
         "How to pick trending short dramas",
-        "Chart rules, ten genres and a choosing method.",
         "Vertical short-drama glossary",
-        "Hook, twist, ad spend, HE/BE in one page.",
-        "Ten short-drama genres",
-        "Tropes, appeal and what to skip."
+        "Ten short-drama genres"
       ],
       "category": "short-drama-rhythm",
       "categoryLabel": "Curated picks",
@@ -3195,7 +3485,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-short-drama-rhythm",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 4,
       "brief": "The hook and twist economy of vertical dram…"
     },
@@ -3210,15 +3500,10 @@
       "keywords": [
         "Watch real samples from the local AI pipelines first, then see how others make AI shorts on public platforms — tell demos from finished films.",
         "23 local AI pipeline samples",
-        "Every pipeline has samples and primary/fallback choices — real output first.",
         "Narrative short format guide",
-        "AI sample, origin, method and checklist on one page.",
         "Vimeo",
-        "Search “AI film / AI short” on the official platform for finished indie shorts.",
         "Bilibili",
-        "Chinese AI shorts and breakdowns — separate demos from finished films.",
-        "TED · AI topic",
-        "Hear practitioners and researchers discuss the boundaries of AI."
+        "TED · AI topic"
       ],
       "category": "ai-shorts",
       "categoryLabel": "Curated picks",
@@ -3227,7 +3512,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-ai-shorts",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 5,
       "brief": "Watch real samples from the local AI pipeli…"
     },
@@ -3242,19 +3527,12 @@
       "keywords": [
         "Concerts, opera and stage streams: watch how multi-camera switches follow stage rhythm, and train your ear.",
         "NCPA Classical Music Channel",
-        "Chinese classical concerts and guides with steady production quality.",
         "Boiler Room",
-        "Electronic and club live sets — handheld and fixed cameras in sync.",
         "ARTE Concert",
-        "Free European festivals and concerts on demand.",
         "medici.tv",
-        "Classical and jazz concerts live and on demand.",
         "Berlin Philharmonic Digital Concert Hall",
-        "Berlin Phil’s official streams and archive — single tickets or subscription.",
         "CCTV-15 Music",
-        "Official music channel live, free.",
-        "How to watch concerts and museum streams",
-        "Official schedules, ticketing and free boundaries."
+        "How to watch concerts and museum streams"
       ],
       "category": "live-music",
       "categoryLabel": "Curated picks",
@@ -3263,7 +3541,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-live-music",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 6,
       "brief": "Concerts, opera and stage streams: watch ho…"
     },
@@ -3278,19 +3556,12 @@
       "keywords": [
         "Official first, screen time second: these official entries have dedicated kids products or parental controls, good for co-viewing.",
         "CCTV-14 Kids",
-        "Official children’s channel live, free.",
         "CBeebies",
-        "BBC children’s channel, available in the UK.",
         "YouTube Kids",
-        "Separate kids app with parental content and time controls.",
         "Sesame Street",
-        "Sesame Street’s official learning videos and activities.",
         "Disney Junior",
-        "Official preschool animation destination.",
         "National Geographic Kids",
-        "Animal and science shorts for family English co-viewing.",
-        "iPanda",
-        "CCTV’s panda cams — calm and ad-free."
+        "iPanda"
       ],
       "category": "kids-family",
       "categoryLabel": "Curated picks",
@@ -3299,7 +3570,7 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-kids-family",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 7,
       "brief": "Official first, screen time second: these o…"
     },
@@ -3314,19 +3585,12 @@
       "keywords": [
         "The same title has different entries, sign-in and membership rules per platform. Read two guides, then choose by region and language.",
         "All platforms",
-        "Filter official platforms by type, region, language and access.",
         "How to choose official short-drama platforms",
-        "Apps, web and viewing limits explained.",
         "How to watch global live TV",
-        "Entries, time zones and schedules.",
         "Bilibili",
-        "The deepest Chinese creator and tutorial library, much of it free.",
         "YouTube",
-        "The widest coverage of official and creator live streams worldwide.",
         "Hongguo Short Drama",
-        "If you only want vertical short drama, start here.",
-        "Internet Archive · Movies",
-        "Public-domain classics and archival footage to borrow and cite."
+        "Internet Archive · Movies"
       ],
       "category": "how-to-pick-platform",
       "categoryLabel": "Curated picks",
@@ -3335,9 +3599,457 @@
       "access": "detail",
       "officialUrl": "",
       "detailPath": "/en/picks/#pick-how-to-pick-platform",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "rank": 8,
       "brief": "The same title has different entries, sign-…"
+    },
+    {
+      "id": "channel-abclive",
+      "type": "channel",
+      "title": "ABC News Live",
+      "aliases": [
+        "abclive",
+        "United States",
+        "ABC News Live Prime",
+        "ABC News Live Weekend"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "ABC News’ 24/7 streaming news channel with …",
+        "ABC News Live Prime"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://abcnews.go.com/Live",
+      "detailPath": "/en/channels/abclive/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 300,
+      "brief": "ABC News’ 24/7 streaming news channel with …"
+    },
+    {
+      "id": "channel-cbsnews",
+      "type": "channel",
+      "title": "CBS News 24/7",
+      "aliases": [
+        "cbsnews",
+        "United States",
+        "CBS News 24/7",
+        "The Daily Report"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "CBS News’ free 24/7 streaming channel, comb…",
+        "CBS News 24/7"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.cbsnews.com/live/",
+      "detailPath": "/en/channels/cbsnews/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 301,
+      "brief": "CBS News’ free 24/7 streaming channel, comb…"
+    },
+    {
+      "id": "channel-nbcnews",
+      "type": "channel",
+      "title": "NBC News NOW",
+      "aliases": [
+        "nbcnews",
+        "United States",
+        "NBC News NOW",
+        "NBC Nightly News clips"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "NBC News’ free streaming news network with …",
+        "NBC News NOW"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.nbcnews.com/now",
+      "detailPath": "/en/channels/nbcnews/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 302,
+      "brief": "NBC News’ free streaming news network with …"
+    },
+    {
+      "id": "channel-livenowfox",
+      "type": "channel",
+      "title": "LiveNOW from FOX",
+      "aliases": [
+        "livenowfox",
+        "United States",
+        "LiveNOW from FOX",
+        "Breaking-news coverage"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "Fox’s free live news streaming service focu…",
+        "LiveNOW from FOX"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.livenowfox.com/",
+      "detailPath": "/en/channels/livenowfox/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 303,
+      "brief": "Fox’s free live news streaming service focu…"
+    },
+    {
+      "id": "channel-cnn",
+      "type": "channel",
+      "title": "CNN Live",
+      "aliases": [
+        "cnn",
+        "United States",
+        "CNN Live",
+        "Headline updates"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "CNN’s live news entry for headline coverage…",
+        "CNN Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://edition.cnn.com/videos/live",
+      "detailPath": "/en/channels/cnn/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 304,
+      "brief": "CNN’s live news entry for headline coverage…"
+    },
+    {
+      "id": "channel-skynews",
+      "type": "channel",
+      "title": "Sky News",
+      "aliases": [
+        "skynews",
+        "United Kingdom",
+        "Sky News Live",
+        "Business Live"
+      ],
+      "keywords": [
+        "news",
+        "United Kingdom",
+        "Sky News’ free 24/7 news channel with UK an…",
+        "Sky News Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United Kingdom",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://news.sky.com/watch-live",
+      "detailPath": "/en/channels/skynews/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 305,
+      "brief": "Sky News’ free 24/7 news channel with UK an…"
+    },
+    {
+      "id": "channel-aljazeera",
+      "type": "channel",
+      "title": "Al Jazeera English",
+      "aliases": [
+        "aljazeera",
+        "Qatar / global",
+        "Al Jazeera English Live",
+        "The Stream"
+      ],
+      "keywords": [
+        "news",
+        "Qatar / global",
+        "Al Jazeera’s English news and documentary c…",
+        "Al Jazeera English Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Qatar / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.aljazeera.com/live",
+      "detailPath": "/en/channels/aljazeera/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 306,
+      "brief": "Al Jazeera’s English news and documentary c…"
+    },
+    {
+      "id": "channel-france24",
+      "type": "channel",
+      "title": "France 24 English",
+      "aliases": [
+        "france24",
+        "France / global",
+        "France 24 English Live",
+        "The News"
+      ],
+      "keywords": [
+        "news",
+        "France / global",
+        "France 24’s English-language international …",
+        "France 24 English Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "France / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.france24.com/en/live",
+      "detailPath": "/en/channels/france24/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 307,
+      "brief": "France 24’s English-language international …"
+    },
+    {
+      "id": "channel-dwnews",
+      "type": "channel",
+      "title": "DW News",
+      "aliases": [
+        "dwnews",
+        "Germany / global",
+        "DW News Live",
+        "Conflict Zone"
+      ],
+      "keywords": [
+        "news",
+        "Germany / global",
+        "Germany’s international broadcaster in Engl…",
+        "DW News Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Germany / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.dw.com/en/live-tv/channel-english",
+      "detailPath": "/en/channels/dwnews/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 308,
+      "brief": "Germany’s international broadcaster in Engl…"
+    },
+    {
+      "id": "channel-nhkworld",
+      "type": "channel",
+      "title": "NHK WORLD-JAPAN",
+      "aliases": [
+        "nhkworld",
+        "Japan / global",
+        "NHK NEWSLINE",
+        "Newsroom Tokyo"
+      ],
+      "keywords": [
+        "news",
+        "Japan / global",
+        "NHK’s English-language international servic…",
+        "NHK NEWSLINE"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Japan / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www3.nhk.or.jp/nhkworld/en/live/",
+      "detailPath": "/en/channels/nhkworld/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 309,
+      "brief": "NHK’s English-language international servic…"
+    },
+    {
+      "id": "channel-cbc",
+      "type": "channel",
+      "title": "CBC News Live",
+      "aliases": [
+        "cbc",
+        "Canada",
+        "CBC News Network",
+        "The National"
+      ],
+      "keywords": [
+        "news",
+        "Canada",
+        "Canada’s public broadcaster news channel wi…",
+        "CBC News Network"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Canada",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.cbc.ca/player/live",
+      "detailPath": "/en/channels/cbc/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 310,
+      "brief": "Canada’s public broadcaster news channel wi…"
+    },
+    {
+      "id": "channel-abcaus",
+      "type": "channel",
+      "title": "ABC News Australia",
+      "aliases": [
+        "abcaus",
+        "Australia",
+        "ABC News Channel",
+        "News Breakfast"
+      ],
+      "keywords": [
+        "news",
+        "Australia",
+        "Australia’s public broadcaster news channel…",
+        "ABC News Channel"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Australia",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.abc.net.au/news/newschannel/",
+      "detailPath": "/en/channels/abcaus/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 311,
+      "brief": "Australia’s public broadcaster news channel…"
+    },
+    {
+      "id": "channel-cna",
+      "type": "channel",
+      "title": "CNA Live",
+      "aliases": [
+        "cna",
+        "Singapore / Asia",
+        "CNA News Live",
+        "Asia First"
+      ],
+      "keywords": [
+        "news",
+        "Singapore / Asia",
+        "Singapore’s Mediacorp news channel covering…",
+        "CNA News Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Singapore / Asia",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.channelnewsasia.com/watch",
+      "detailPath": "/en/channels/cna/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 312,
+      "brief": "Singapore’s Mediacorp news channel covering…"
+    },
+    {
+      "id": "channel-euronews",
+      "type": "channel",
+      "title": "Euronews Live",
+      "aliases": [
+        "euronews",
+        "Europe / global",
+        "Euronews Live",
+        "Europe Now"
+      ],
+      "keywords": [
+        "news",
+        "Europe / global",
+        "European news network with live multilingua…",
+        "Euronews Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "Europe / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.euronews.com/live",
+      "detailPath": "/en/channels/euronews/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 313,
+      "brief": "European news network with live multilingua…"
+    },
+    {
+      "id": "channel-nasa",
+      "type": "channel",
+      "title": "NASA Live",
+      "aliases": [
+        "nasa",
+        "United States / global",
+        "NASA Live",
+        "Launch coverage"
+      ],
+      "keywords": [
+        "public",
+        "United States / global",
+        "NASA’s official live channel for launches, …",
+        "NASA Live"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United States / global",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.nasa.gov/live/",
+      "detailPath": "/en/channels/nasa/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 314,
+      "brief": "NASA’s official live channel for launches, …"
+    },
+    {
+      "id": "channel-bbc-iplayer",
+      "type": "channel",
+      "title": "BBC One Live",
+      "aliases": [
+        "bbc-iplayer",
+        "United Kingdom",
+        "BBC News",
+        "BBC Breakfast"
+      ],
+      "keywords": [
+        "public",
+        "United Kingdom",
+        "BBC’s flagship channel live page on iPlayer…",
+        "BBC News"
+      ],
+      "category": "channel",
+      "categoryLabel": "Channel guide",
+      "region": "United Kingdom",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "https://www.bbc.co.uk/iplayer/live/bbcone",
+      "detailPath": "/en/channels/bbc-iplayer/",
+      "preferDetail": true,
+      "verifiedAt": "2026-12-31",
+      "rank": 315,
+      "brief": "BBC’s flagship channel live page on iPlayer…"
     }
   ]
 }

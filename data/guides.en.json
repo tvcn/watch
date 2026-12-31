@@ -7,7 +7,7 @@
       "eyebrow": "VIEWING GUIDE · ENGLISH LIVE TV",
       "summary": "42 English-language official live entries are organised into seven categories: news, sports and esports, business and markets, science and space, nature and wildlife, music and performance, and kids and family. This guide explains how to confirm an official page, convert schedules into your own time zone, handle a geo-block, and why the only safe fallback is another official channel.",
       "forWho": "Viewers who want English-language live streams from official sources",
-      "spec": "42 official entries · 7 categories",
+      "spec": "42 official entries · 9 categories",
       "readTime": "About 6 minutes to read",
       "level": "All levels",
       "diagram": {
@@ -186,9 +186,9 @@
       "slug": "world-news-live-guide",
       "title": "How to follow world news live across regions and time zones",
       "eyebrow": "VIEWING GUIDE · WORLD NEWS",
-      "summary": "Seventeen English-language news streams are listed in the English edition, from public broadcasters to international newsrooms across North America, Europe, the Middle East and Asia-Pacific. Instead of looking for one “neutral” channel, watch two or three from different regions, check timestamps, and separate live reporting from repeated bulletins.",
+      "summary": "Twenty-two English-language news streams are listed in the English edition, from public broadcasters to international newsrooms across North America, Europe, the Middle East and Asia-Pacific. Instead of looking for one “neutral” channel, watch two or three from different regions, check timestamps, and separate live reporting from repeated bulletins.",
       "forWho": "Viewers who want to compare how different regions report the same story",
-      "spec": "17 English news streams · global",
+      "spec": "22 English news streams · global",
       "readTime": "About 5 minutes to read",
       "level": "All levels",
       "diagram": {
@@ -1258,11 +1258,11 @@
     },
     {
       "slug": "short-drama-platform-guide",
-      "title": "Where to watch English short dramas: 8 official platforms compared",
+      "title": "Where to watch English short dramas: 14 official platforms compared",
       "eyebrow": "VIEWING GUIDE · PLATFORMS",
-      "summary": "The English edition lists eight official international short-drama platforms: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort and ShortMax. They are listed alphabetically, not ranked by traffic or quality. This guide compares what each one is known for and the four checks to make before paying on any of them.",
+      "summary": "The English edition lists fourteen official international short-drama platforms: DramaBox, DramaWave, FlareFlow, GoodShort, Kalos TV, NetShort, ReelShort and ShortMax. They are listed alphabetically, not ranked by traffic or quality. This guide compares what each one is known for and the four checks to make before paying on any of them.",
       "forWho": "English-speaking viewers choosing which short-drama platform to try first",
-      "spec": "8 official platforms · alphabetical, not ranked",
+      "spec": "14 official platforms · alphabetical, not ranked",
       "readTime": "About 7 minutes to read",
       "level": "All levels",
       "diagram": {
@@ -1457,6 +1457,1078 @@
       "caseTitle": "Case and counterexample: a “free coins” offer in a fan group",
       "case": "A viewer joins a fan group where someone offers “cheap coins, just send your login code”. The viewer instead opens the app’s official help and sees that top-ups are sold only in-app, and that account sharing can get the account suspended. The counterexample is sending the SMS code: the stranger logs in, spends saved coins or changes the payment method. Safe path: buy only through the official in-app store page, check the price in local currency, and keep the app-store receipt.",
       "updated": "2026-12-27"
+    },
+    {
+      "slug": "english-free-tv-guide",
+      "title": "Free TV and FAST channels in English: official entries and limits",
+      "eyebrow": "VIEWING GUIDE · FREE TV",
+      "summary": "How to watch free ad-supported TV and public streaming in English: Samsung TV Plus, The Roku Channel, Tubi, Pluto TV, PBS, PBS KIDS and more, with region and account notes.",
+      "forWho": "Viewers who want free English-language channels without a subscription",
+      "spec": "Free TV / FAST and public streaming · Free ad-supported TV",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Which free service to open first",
+        "columns": [
+          "Service",
+          "What it offers",
+          "Region and notes"
+        ],
+        "rows": [
+          [
+            "Samsung TV Plus",
+            "Free live channels and on-demand shows across news, film and lifestyle",
+            "US-led, with some global availability; web player opens without a TV"
+          ],
+          [
+            "The Roku Channel",
+            "Free films, series and live channels; no Roku device needed on the web",
+            "US; no account required for most viewing"
+          ],
+          [
+            "Tubi",
+            "Large ad-supported film and genre catalogue",
+            "Mainly US; titles rotate"
+          ],
+          [
+            "Pluto TV",
+            "Linear channels that feel like traditional TV",
+            "US, Europe and Latin America; lineup varies by country"
+          ],
+          [
+            "PBS and PBS KIDS",
+            "Public news, documentaries and children’s shows",
+            "US-led; some videos are region-limited"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Check regional availability",
+          "desc": "Most FAST services are licensed by country. If a page says unavailable, that is a rights boundary, not a browser bug."
+        },
+        {
+          "title": "Use the official web player first",
+          "desc": "Test the catalogue and account requirements in a browser before installing an app."
+        },
+        {
+          "title": "Expect ads and rotating titles",
+          "desc": "FAST is funded by advertising and catalogues change; watch a title while it is listed."
+        },
+        {
+          "title": "Stick to official entries",
+          "desc": "Avoid third-party IPTV lists and apps that ask you to disable device security."
+        }
+      ],
+      "avoid": [
+        "Treating FAST as a permanent on-demand library",
+        "Installing unknown third-party TV apps",
+        "Using fake location tools to bypass regional limits"
+      ],
+      "checklist": [
+        "Confirmed the service works in my region",
+        "Tried the official web player",
+        "Accepted ads and rotating catalogues",
+        "Used only official entries"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "Live TV directory",
+          "href": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "label": "Platform guide: Tubi",
+          "href": "https://watch.tvcn.org/en/platforms/tubi/"
+        }
+      ],
+      "related": [
+        "documentary-youtube-guide-en",
+        "us-news-live-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Samsung TV Plus official site",
+          "url": "https://www.samsungtvplus.com/",
+          "note": "Official channels and regional notes."
+        },
+        {
+          "label": "The Roku Channel official site",
+          "url": "https://therokuchannel.roku.com/",
+          "note": "Official web player."
+        },
+        {
+          "label": "Tubi official site",
+          "url": "https://tubitv.com/",
+          "note": "Official catalogue and availability."
+        },
+        {
+          "label": "PBS official site",
+          "url": "https://www.pbs.org/",
+          "note": "Free news, documentaries and PBS KIDS."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "FAST versus public broadcaster on-demand",
+          "paragraphs": [
+            "FAST services are built around linear channels and ad-supported on-demand, often with older films, genre titles, reality and news channels. Public broadcasters such as PBS and the BBC offer their own news, documentaries and children’s programmes, free but sometimes limited to their home country. Use FAST when you want something on in the background, and public broadcasters when you want a specific programme.",
+            "Free to watch does not mean free to redistribute. FAST titles are licensed by region and rotate, so do not download or re-upload them."
+          ]
+        },
+        {
+          "title": "Regions, accounts and what to do when a channel is missing",
+          "paragraphs": [
+            "FAST services vary by country: Samsung TV Plus, Pluto TV and Tubi show different line-ups outside the US, The Roku Channel works in a browser with an optional sign-in, and Plex channels need a free Plex account. A “not available in your region” notice is a licensing boundary; switch to an official international or public-broadcaster entry rather than a mirror.",
+            "Channels and titles rotate. A film can move from Tubi to Pluto TV or expire, and a channel can vanish overnight. Search inside the platform’s own library instead of a web search, and try another official service if it is gone. PBS and PBS KIDS are free but some videos are restricted to the US."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a “permanently free” film disappeared",
+      "case": "A viewer saved a film on Tubi and came back two months later to find it gone. FAST catalogues rotate. The fix is to check the official page and watch while a title is listed; for long-term access, use a public broadcaster or a paid library that carries it.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "us-news-live-guide",
+      "title": "US news live streams: free networks, apps and context",
+      "eyebrow": "VIEWING GUIDE · US NEWS",
+      "summary": "ABC News Live, CBS News 24/7, NBC News NOW, LiveNOW from FOX, CNN Live and NewsNation: which US news streams are free, where to watch officially and how to verify breaking news.",
+      "forWho": "Viewers outside or inside the US who want English-language US news live",
+      "spec": "News live / US networks · Live news, US networks",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "US news streams at a glance",
+        "columns": [
+          "Network",
+          "Free stream",
+          "Official entry and notes"
+        ],
+        "rows": [
+          [
+            "ABC News Live",
+            "Yes, 24/7 on ABC News site and app",
+            "Some regional availability limits outside the US"
+          ],
+          [
+            "CBS News 24/7",
+            "Yes, free on CBS News site and app",
+            "No cable login needed"
+          ],
+          [
+            "NBC News NOW",
+            "Yes, free on NBC News site, app and Peacock",
+            "Availability can vary by region"
+          ],
+          [
+            "LiveNOW from FOX",
+            "Yes, free on its site and connected-TV apps",
+            "Breaking news and raw live events"
+          ],
+          [
+            "CNN Live",
+            "Selected streams free; some need a TV provider",
+            "Use the official CNN site or app"
+          ],
+          [
+            "NewsNation",
+            "Yes on the official site and apps",
+            "Nexstar’s US news network; site may block automated checks"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Open the network’s own site or app",
+          "desc": "Each network carries its free stream on its official domain; avoid re-streams on video platforms."
+        },
+        {
+          "title": "Check whether a login is required",
+          "desc": "CBS News 24/7, ABC News Live, NBC News NOW and LiveNOW are free; some CNN streams need a TV provider."
+        },
+        {
+          "title": "Cross-check breaking news",
+          "desc": "When an event is developing, compare two networks and open the original statement or press conference."
+        },
+        {
+          "title": "Expect regional limits",
+          "desc": "US networks may restrict some streams outside the country; a legal local broadcaster is the alternative."
+        }
+      ],
+      "avoid": [
+        "Trusting a single clip without context",
+        "Watching re-uploaded streams on unofficial channels",
+        "Entering TV-provider passwords on look-alike sites"
+      ],
+      "checklist": [
+        "Opened the official network site or app",
+        "Know whether a login is needed",
+        "Cross-checked breaking news with a second source",
+        "Accepted regional limits"
+      ],
+      "links": [
+        {
+          "label": "English live directory",
+          "href": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "label": "US channel guides",
+          "href": "https://watch.tvcn.org/en/channels/"
+        },
+        {
+          "label": "International news guide",
+          "href": "https://watch.tvcn.org/en/guides/international-news-live-guide/"
+        }
+      ],
+      "related": [
+        "international-news-live-guide",
+        "english-free-tv-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "ABC News Live",
+          "url": "https://abcnews.go.com/",
+          "note": "Official ABC News Live entry."
+        },
+        {
+          "label": "CBS News 24/7",
+          "url": "https://www.cbsnews.com/",
+          "note": "Official free news stream."
+        },
+        {
+          "label": "NBC News NOW",
+          "url": "https://www.nbcnews.com/",
+          "note": "Official NBC News stream and app links."
+        },
+        {
+          "label": "LiveNOW from FOX",
+          "url": "https://www.livenowfox.com/",
+          "note": "Official free live news service."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Free streams, TV subscriptions and context",
+          "paragraphs": [
+            "US networks run two different products: free streaming channels such as ABC News Live, CBS News 24/7 and NBC News NOW, and their main cable or broadcast channels, which may need a TV provider login. Free streams are built for continuous breaking coverage and often repeat updates, while evening newscasts and analysis shows sit behind different access rules.",
+            "For breaking news, speed matters less than verification. Compare at least two official streams and look for the primary document, press conference or official statement. Clips on social platforms can be trimmed or mislabelled."
+          ]
+        },
+        {
+          "title": "Keeping up without drowning in alerts",
+          "paragraphs": [
+            "Pick one free stream for continuous coverage, one evening newscast for a daily summary, and go to primary sources — court filings, agency statements, press conferences — before sharing a claim. Free streams often repeat the same package; check the timestamp and whether a “live” label is actually a loop.",
+            "Network streams cover national stories, while local stations stream local breaking news on their own sites and apps. For elections and courts, check state election offices and court channels. Free stream schedules change, so use the official app or live page as the source of truth."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a muted clip of a press briefing",
+      "case": "A viewer sees a 20-second clip of a briefing with a dramatic caption. Checking the network’s full stream shows the sentence was answered two minutes later. Use official full streams and primary statements before sharing.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "international-news-live-guide",
+      "title": "International news in English: global broadcasters and region limits",
+      "eyebrow": "VIEWING GUIDE · WORLD NEWS",
+      "summary": "Sky News, Al Jazeera English, France 24 English, DW News, NHK WORLD-JAPAN, CBC News, ABC News Australia, CNA, Euronews and BBC News: free English streams and how to compare perspectives.",
+      "forWho": "Viewers who want English-language world news beyond US networks",
+      "spec": "News live / international broadcasters · Global news in English",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Global English news streams",
+        "columns": [
+          "Broadcaster",
+          "Home base",
+          "Free stream and notes"
+        ],
+        "rows": [
+          [
+            "Sky News",
+            "United Kingdom",
+            "Free live stream on official site, app and YouTube"
+          ],
+          [
+            "Al Jazeera English",
+            "Qatar / global",
+            "Free on official site and app; Global South perspective"
+          ],
+          [
+            "France 24 English",
+            "France / global",
+            "Free live stream on official site and YouTube"
+          ],
+          [
+            "DW News",
+            "Germany / global",
+            "Free on official site and YouTube"
+          ],
+          [
+            "NHK WORLD-JAPAN",
+            "Japan / global",
+            "Free on official site and app"
+          ],
+          [
+            "CBC / ABC Australia / CNA",
+            "Canada / Australia / Singapore",
+            "Free streams; some programmes are country-only"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Use the broadcaster’s official site",
+          "desc": "Each broadcaster carries a free English stream on its own domain; avoid unofficial restreams."
+        },
+        {
+          "title": "Check regional restrictions",
+          "desc": "CBC, ABC Australia and BBC iPlayer have country-only content; their news sites may still be accessible."
+        },
+        {
+          "title": "Compare two perspectives",
+          "desc": "For a major international story, watch two broadcasters from different regions and note what each omits."
+        },
+        {
+          "title": "Go to primary sources",
+          "desc": "Follow links to official statements, data and documents rather than relying on captions."
+        }
+      ],
+      "avoid": [
+        "Assuming one broadcaster is neutral by default",
+        "Sharing clips without checking the full context",
+        "Using unofficial restreams that require disabling security"
+      ],
+      "checklist": [
+        "Opened the official broadcaster site",
+        "Checked regional restrictions",
+        "Compared at least two perspectives",
+        "Found a primary source"
+      ],
+      "links": [
+        {
+          "label": "English live directory",
+          "href": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "label": "English channel guides",
+          "href": "https://watch.tvcn.org/en/channels/"
+        },
+        {
+          "label": "Public broadcaster guide",
+          "href": "https://watch.tvcn.org/en/guides/public-broadcaster-guide/"
+        }
+      ],
+      "related": [
+        "us-news-live-guide",
+        "public-broadcaster-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "Sky News",
+          "url": "https://news.sky.com/",
+          "note": "Official UK and world news stream."
+        },
+        {
+          "label": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/",
+          "note": "Official English news and live stream."
+        },
+        {
+          "label": "DW News",
+          "url": "https://www.dw.com/en/",
+          "note": "Germany’s international English news service."
+        },
+        {
+          "label": "NHK WORLD-JAPAN",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/",
+          "note": "Japan’s English-language international service."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Why comparing broadcasters matters",
+          "paragraphs": [
+            "Every international broadcaster has a home audience and an editorial lens. Comparing, for example, Al Jazeera English, Sky News and NHK WORLD-JAPAN on the same story quickly reveals different emphasis, sources and missed context. That does not mean all are equally reliable; check who is quoted and whether primary documents are linked.",
+            "Free streams are not always the full channel. Some broadcasters put a curated live feed online while TV-only programmes stay regional. Use the official live page to see what is actually streaming."
+          ]
+        },
+        {
+          "title": "Time zones, schedules and language settings",
+          "paragraphs": [
+            "Live pages usually show the broadcaster’s home time. Convert to your time zone and check daylight saving. Sky News, Al Jazeera English, France 24 English, DW and NHK WORLD-JAPAN run rolling streams, while CBC, ABC Australia and CNA may stream only scheduled bulletins — read the official schedule.",
+            "Language matters: France 24 English and French are separate services, as are DW English and German; NHK WORLD has an English service. Some streams offer subtitle or audio-track options. If you do not read the local language, compare within official English services rather than relying on unofficial translators."
+          ]
+        }
+      ],
+      "caseTitle": "Case: one headline, three different framings",
+      "case": "A viewer sees three different headlines about the same election result on three networks. Reading each official article and checking the electoral commission’s numbers resolves the contradiction faster than arguing in comments.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "live-sports-guide-en",
+      "title": "Live sports in English: official platforms, rights and schedules",
+      "eyebrow": "VIEWING GUIDE · LIVE SPORTS",
+      "summary": "ESPN, ESPN+, DAZN, NBA League Pass, MLB.TV, NFL+, F1 TV, Tennis TV, UEFA.tv, FIFA+, Olympics.com and FIBA: find the official broadcaster for a match, then check region and package scope.",
+      "forWho": "Viewers who want legal English-language sports streams",
+      "spec": "Sports live / rights and packages · Live sport, official platforms",
+      "readTime": "About 7 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Find the official platform by sport",
+        "columns": [
+          "Sport",
+          "Common official platforms",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Football",
+            "ESPN, DAZN, UEFA.tv, FIFA+",
+            "Competition rights differ by country and season"
+          ],
+          [
+            "Basketball",
+            "NBA League Pass, ESPN, FIBA",
+            "Local blackouts and national-team rights"
+          ],
+          [
+            "Baseball / American football",
+            "MLB.TV, NFL+, ESPN",
+            "US blackout rules; NFL+ is mainly US"
+          ],
+          [
+            "Motorsport",
+            "F1 TV Access / Pro",
+            "Region-specific live rights; Pro tier needed for live races"
+          ],
+          [
+            "Tennis",
+            "Tennis TV, ESPN",
+            "ATP tour rights vary by region"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Confirm the exact competition and round",
+          "desc": "Rights differ by league and region; check the official schedule first."
+        },
+        {
+          "title": "Find the league’s “where to watch”",
+          "desc": "The league or team site is more reliable than forum lists."
+        },
+        {
+          "title": "Check package scope and region",
+          "desc": "ESPN+ is not all of ESPN; NFL+ is mainly US; F1 TV Pro availability varies by country."
+        },
+        {
+          "title": "Re-check shortly before the match",
+          "desc": "Fixtures can move platform or require a TV-provider login at short notice."
+        }
+      ],
+      "avoid": [
+        "Buying “all-sports lifetime” offers from resellers",
+        "Using score sites as streams",
+        "Installing pirate plugins that ask you to disable security"
+      ],
+      "checklist": [
+        "Confirmed the exact competition",
+        "Found the league’s official broadcaster",
+        "Checked region and package scope",
+        "Logged in with an official account"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "English live directory",
+          "href": "https://watch.tvcn.org/en/live/"
+        },
+        {
+          "label": "ESPN platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/espn/"
+        }
+      ],
+      "related": [
+        "english-free-tv-guide",
+        "english-free-tv-guide",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/",
+          "note": "Official US sports news and Watch entries."
+        },
+        {
+          "label": "DAZN",
+          "url": "https://www.dazn.com/",
+          "note": "Official global sports streaming, sold by region."
+        },
+        {
+          "label": "F1 TV",
+          "url": "https://f1tv.formula1.com/",
+          "note": "Official Formula 1 plans and regional availability."
+        },
+        {
+          "label": "NBA League Pass",
+          "url": "https://www.nba.com/watch",
+          "note": "Official NBA streaming packages."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Why the same league moves platforms",
+          "paragraphs": [
+            "Sports rights are sold by season, region and media type. A league may be on one streaming service this season and another next season, and international rights are often split from US rights. Do not assume a team always lives on one service; check the official broadcaster for each competition.",
+            "Package names can mislead. ESPN+ does not include all ESPN TV channel programmes, NFL+ is mainly a US product, and F1 TV has an Access tier without live races and a Pro tier that depends on region. Read the official comparison page before buying."
+          ]
+        },
+        {
+          "title": "Before kickoff: schedules, blackouts and packages",
+          "paragraphs": [
+            "Check the competition organiser or rights holder for fixtures in your time zone. European leagues shift with daylight saving, and US games often fall late at night or early morning in Europe. Reopen the official stream shortly before kickoff; a “starting soon” or waiting screen is normal.",
+            "Blackout rules are real: MLB.TV, NBA League Pass and NFL+ restrict local or nationally televised games, F1 TV Pro is not sold in every country, and ESPN+ does not include ESPN TV channels. Official highlights and replays are often free. Avoid unofficial IPTV bundles and shared logins."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a sports pass that did not include the match",
+      "case": "A viewer buys a monthly sports pass for one football match and finds it is on another broadcaster. The fix is to check the league’s official “where to watch” page, then buy the smallest package that covers that match.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "public-broadcaster-guide",
+      "title": "Public broadcasters and archives: PBS, BBC, CBC, ABC and more",
+      "eyebrow": "VIEWING GUIDE · PUBLIC MEDIA",
+      "summary": "PBS, PBS KIDS, BBC iPlayer and BBC News, CBC, ABC Australia, NHK WORLD-JAPAN and DW: what is free, what is country-only, and how to use public archives for documentaries, news and learning.",
+      "forWho": "Viewers who want trusted news, documentaries and learning without commercial clutter",
+      "spec": "Public media / broadcasters and archives · Public broadcasting, free archives",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Public broadcasters and access",
+        "columns": [
+          "Broadcaster",
+          "Free to all",
+          "Home-market only"
+        ],
+        "rows": [
+          [
+            "PBS / PBS KIDS",
+            "Much of the news, documentary and kids site",
+            "Some PBS videos and Passport extras"
+          ],
+          [
+            "BBC",
+            "BBC News site and official YouTube channels",
+            "BBC iPlayer live and on-demand (UK TV licence)"
+          ],
+          [
+            "CBC",
+            "CBC News articles and some video",
+            "CBC Gem and CBC News Network streams in Canada"
+          ],
+          [
+            "ABC Australia",
+            "ABC News site and some official clips",
+            "ABC iview and some live streams in Australia"
+          ],
+          [
+            "NHK WORLD-JAPAN / DW",
+            "English news and programmes worldwide",
+            "Some TV-only programmes"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Start with the public news site",
+          "desc": "Public broadcasters keep news articles and many documentary pages open worldwide."
+        },
+        {
+          "title": "Check country-only video",
+          "desc": "iPlayer, CBC Gem and ABC iview are licensed for their home markets; use official clips elsewhere."
+        },
+        {
+          "title": "Use archives for learning",
+          "desc": "Documentary series pages often include transcripts, sources and further reading."
+        },
+        {
+          "title": "Support via official channels",
+          "desc": "Donate or subscribe through the broadcaster if you value the service; do not use unofficial mirrors."
+        }
+      ],
+      "avoid": [
+        "Assuming public media has no editorial perspective",
+        "Using VPNs to bypass licence requirements",
+        "Re-uploading full public-broadcast programmes"
+      ],
+      "checklist": [
+        "Used the official public broadcaster site",
+        "Checked whether the video is country-only",
+        "Read the programme page for sources",
+        "Did not use unofficial mirrors"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "PBS platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/pbs/"
+        },
+        {
+          "label": "BBC iPlayer platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/bbc-iplayer/"
+        }
+      ],
+      "related": [
+        "international-news-live-guide",
+        "documentary-youtube-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "PBS",
+          "url": "https://www.pbs.org/",
+          "note": "Official news, documentaries and PBS KIDS."
+        },
+        {
+          "label": "BBC iPlayer",
+          "url": "https://www.bbc.co.uk/iplayer",
+          "note": "Official UK on-demand and live platform."
+        },
+        {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/",
+          "note": "Official Canadian public broadcaster site."
+        },
+        {
+          "label": "ABC Australia",
+          "url": "https://www.abc.net.au/",
+          "note": "Official Australian public broadcaster site."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "What public broadcasters do differently",
+          "paragraphs": [
+            "Public broadcasters are funded by licence fees, public funding or both, and usually publish editorial guidelines and correction policies. Their websites often keep programme pages, transcripts and sources online long after broadcast, which makes them useful for research and learning.",
+            "Public status does not mean no point of view. Compare how PBS, BBC and Al Jazeera cover the same story and look at the sources they quote. Also respect licence rules: BBC iPlayer requires a UK TV licence and is not intended for overseas use."
+          ]
+        },
+        {
+          "title": "How to find a programme and use transcripts",
+          "paragraphs": [
+            "Search the broadcaster’s own catalogue: BBC Programmes, PBS Video and programme sites, CBC Gem and CBC News, ABC iview, NHK WORLD VOD, DW. Programme pages list the producer, year, duration, subtitles and how long a title stays available.",
+            "Many public broadcasters publish transcripts, audio versions or podcasts, which are easier to quote and search than video. Archives may be region-limited; check the official international channel or YouTube channel instead of reuploads, and respect licence rules such as the UK TV licence for BBC iPlayer."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a documentary missing outside the UK",
+      "case": "A viewer outside the UK wants a BBC documentary shown on iPlayer and finds it blocked. The official BBC News or BBC Earth YouTube channel may carry a clip or a related film, while the full programme remains UK-licensed. That is a rights boundary to respect.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "learning-video-guide-en",
+      "title": "Learning video platforms in English: courses, lectures and official channels",
+      "eyebrow": "VIEWING GUIDE · LEARNING",
+      "summary": "How to use YouTube official education channels, university open courses, TED, PBS learning resources and concise explainer channels for structured study, with checks for source quality and AI-generated misinformation.",
+      "forWho": "English-speaking learners who want free video courses and reliable explainers",
+      "spec": "Learning video / courses and explainers · Learning video, free courses",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Match the format to the goal",
+        "columns": [
+          "Goal",
+          "Format",
+          "Where to start"
+        ],
+        "rows": [
+          [
+            "Learn a subject from scratch",
+            "Structured course or lecture series",
+            "University open courses and official education channels"
+          ],
+          [
+            "Understand one concept",
+            "Short explainer or visual demo",
+            "Official channels and museum/educator accounts"
+          ],
+          [
+            "Practice and test",
+            "Exercises, quizzes or projects",
+            "Course platforms and open educational resources"
+          ],
+          [
+            "Keep up with research",
+            "Talks and lectures",
+            "University and conference official channels"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Write the outcome first",
+          "desc": "Do you need to pass a test, build a project or understand a concept? The format follows the outcome."
+        },
+        {
+          "title": "Check the creator and sources",
+          "desc": "Prefer universities, museums, public broadcasters and verified educators; check descriptions and references."
+        },
+        {
+          "title": "Follow a playlist in order",
+          "desc": "A numbered series beats scattered clips; take notes and do the exercises."
+        },
+        {
+          "title": "Verify suspicious claims",
+          "desc": "AI-generated lessons and fake experts are common; cross-check names, citations and official sites."
+        }
+      ],
+      "avoid": [
+        "Trusting a polished video without checking the creator",
+        "Collecting courses without starting any",
+        "Sharing AI-generated “facts” without verification"
+      ],
+      "checklist": [
+        "Outcome written down",
+        "Creator and sources verified",
+        "Playlist or syllabus followed in order",
+        "Completed a practice task or project"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "Learn Video",
+          "href": "https://learn.tvcn.org/en/"
+        },
+        {
+          "label": "YouTube platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/youtube/"
+        }
+      ],
+      "related": [
+        "documentary-youtube-guide-en",
+        "kids-video-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/",
+          "note": "Official channels, lectures and playlists."
+        },
+        {
+          "label": "PBS",
+          "url": "https://www.pbs.org/",
+          "note": "Public educational programmes and resources."
+        },
+        {
+          "label": "TED official site",
+          "url": "https://www.ted.com/",
+          "note": "Official talks and transcripts."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "A simple learning loop",
+          "paragraphs": [
+            "Use short video to build intuition, a structured course to fill gaps, and a small project to test transfer. Watching more videos feels productive but changes little without retrieval practice: pause, explain the idea aloud, and check what you cannot yet explain.",
+            "English learning channels vary widely in quality. Look for creators who cite sources, show their working and correct mistakes. For academic topics, university and public-broadcast channels are safer defaults than anonymous “facts” channels."
+          ]
+        },
+        {
+          "title": "How to judge whether a course or channel is worth your time",
+          "paragraphs": [
+            "Look for a syllabus, dates, prerequisites, references and a corrections habit. University open courses such as MIT OpenCourseWare, Open Yale Courses and CS50, and public-broadcast channels, are safer for academic subjects; independent creators should cite sources and show their credentials.",
+            "Watch for low-effort AI content: synthetic narration, generic stock footage, no named author and claims without sources. Cross-check with textbooks or official documentation, take notes and finish a small project rather than collecting playlists."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a “10-hour masterclass” with no sources",
+      "case": "A viewer watches a long “masterclass” with confident narration and no references. A quick check finds the channel is anonymous and several claims contradict the cited textbook. The fix is to prefer verified educators and cross-check with primary materials.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "kids-video-guide-en",
+      "title": "Kids video and English learning: safe official entries and age notes",
+      "eyebrow": "VIEWING GUIDE · KIDS & FAMILY",
+      "summary": "CoComelon, Super Simple Songs, Pinkfong, PBS KIDS, CBeebies and BabyBus: choose by age and language, use official sites and apps, and set parental controls before handing over a screen.",
+      "forWho": "Parents choosing English songs, cartoons and early-learning videos",
+      "spec": "Kids video / songs and early learning · Kids video, songs and early learning",
+      "readTime": "About 5 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Choose by age and language",
+        "columns": [
+          "Platform",
+          "Age",
+          "Focus"
+        ],
+        "rows": [
+          [
+            "CoComelon",
+            "1–4",
+            "English nursery rhymes, routines, colours and numbers"
+          ],
+          [
+            "Super Simple Songs",
+            "2–7",
+            "English songs, crafts and classroom activities"
+          ],
+          [
+            "Pinkfong",
+            "1–6",
+            "Multilingual songs and animation"
+          ],
+          [
+            "PBS KIDS",
+            "2–8",
+            "English stories, inquiry and learning games; some region limits"
+          ],
+          [
+            "CBeebies",
+            "2–8",
+            "BBC children’s animation, stories and activities; some video UK-only"
+          ],
+          [
+            "BabyBus",
+            "0–6",
+            "Chinese nursery rhymes and early-learning cartoons"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Match the age rating",
+          "desc": "Songs for toddlers, story cartoons for older preschoolers; do not choose by popularity alone."
+        },
+        {
+          "title": "Open official entries only",
+          "desc": "Use official sites, official apps or verified channels; avoid re-upload collections and pop-up download sites."
+        },
+        {
+          "title": "Set controls before watching",
+          "desc": "Turn on kids mode, set a time limit and disable one-tap purchases."
+        },
+        {
+          "title": "Co-view and recap",
+          "desc": "Ask the child to recall one word or action after each short session; it beats autoplay."
+        }
+      ],
+      "avoid": [
+        "Leaving a child alone with endless autoplay",
+        "Installing cracked “ad-free kids” apps",
+        "Entering payment details on unofficial pages"
+      ],
+      "checklist": [
+        "Platform matches the child’s age",
+        "Opened an official site or app store listing",
+        "Parental controls and time limit are on",
+        "Co-viewed and did a short recap"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "PBS KIDS platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/pbs/"
+        },
+        {
+          "label": "YouTube platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/youtube/"
+        }
+      ],
+      "related": [
+        "learning-video-guide-en",
+        "english-free-tv-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "CoComelon official site",
+          "url": "https://www.cocomelon.com/",
+          "note": "Official songs and animation."
+        },
+        {
+          "label": "Super Simple official site",
+          "url": "https://supersimple.com/",
+          "note": "Songs, crafts and classroom resources."
+        },
+        {
+          "label": "PBS KIDS",
+          "url": "https://pbskids.org/",
+          "note": "Free kids videos and games."
+        },
+        {
+          "label": "CBeebies",
+          "url": "https://www.bbc.co.uk/cbeebies",
+          "note": "BBC children’s programmes; some UK-only."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "What works for early language learning",
+          "paragraphs": [
+            "Young children benefit most from short, repeated and interactive input. A small set of songs watched again and again, with a parent pointing and acting along, beats a constantly changing playlist. Keep sessions short and end with a recap rather than autoplay.",
+            "Platform styles differ: CoComelon focuses on routines and numbers, Super Simple on songs and crafts, PBS KIDS on stories and inquiry, CBeebies on gentle British programming. Pick one or two lanes and check age ratings; avoid compilation channels that splice ads and fast cuts."
+          ]
+        },
+        {
+          "title": "Parental controls and healthy viewing routines",
+          "paragraphs": [
+            "Use official kids profiles: YouTube Kids with an age setting, PBS KIDS, CBeebies and a passcode on shared streaming accounts. Turn off autoplay, set a timer, co-view and talk about the story. Avoid unofficial compilation channels that mix long videos with ads and fast cuts, and check age ratings.",
+            "For bilingual children, separate Chinese and English sessions and repeat the same theme — colours, animals, numbers — across both. Short daily repetition beats long weekend sessions; keep screens away from bedtime and use a speaker rather than headphones for young children."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a “10-hour nursery rhyme compilation”",
+      "case": "A parent finds a ten-hour compilation with sped-up cuts and shopping ads. Moving to the official channel or app, playing three to five songs at a time and doing a recap turns screen time into interaction.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "documentary-youtube-guide-en",
+      "title": "Documentaries and official YouTube channels: how to verify sources",
+      "eyebrow": "VIEWING GUIDE · DOCUMENTARY & YOUTUBE",
+      "summary": "Use official YouTube channels from BBC Earth, DW Documentary, PBS, National Geographic and museums for free documentaries and clips, and verify uploader, sources and context before trusting a video.",
+      "forWho": "Viewers who want free documentaries and reliable explainers on YouTube",
+      "spec": "Documentary / official channels and verification · Documentary, official channels, verification",
+      "readTime": "About 6 minutes",
+      "level": "Beginner",
+      "table": {
+        "title": "Official channel types worth following",
+        "columns": [
+          "Type",
+          "Examples",
+          "What you get"
+        ],
+        "rows": [
+          [
+            "Public broadcaster channels",
+            "BBC Earth, DW Documentary, PBS",
+            "Clips, full documentaries and explainers"
+          ],
+          [
+            "Museum and archive channels",
+            "Smithsonian, national archives, libraries",
+            "Archive footage and short explainers"
+          ],
+          [
+            "Science and space agencies",
+            "NASA, ESA",
+            "Live events, mission footage and explainers"
+          ],
+          [
+            "Independent documentary channels",
+            "Named production studios",
+            "Full films; check producer and sources"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Check the channel identity",
+          "desc": "Look for the verification badge, official links in the channel description and a consistent upload history."
+        },
+        {
+          "title": "Read the video description",
+          "desc": "Official channels list producers, sources, licences and related links; missing credits are a warning sign."
+        },
+        {
+          "title": "Compare clips with the full film",
+          "desc": "A short clip can omit context; find the official full film or programme page when a claim matters."
+        },
+        {
+          "title": "Watch for AI narration and synthetic footage",
+          "desc": "Check whether the channel discloses AI-generated visuals or voice; cross-check factual claims with primary sources."
+        }
+      ],
+      "avoid": [
+        "Trusting a channel name that imitates a brand",
+        "Sharing clips without watching the full context",
+        "Accepting AI-narrated “documentaries” as verified fact"
+      ],
+      "checklist": [
+        "Channel identity verified",
+        "Description and sources checked",
+        "Full context seen for important claims",
+        "Any AI content disclosure noticed"
+      ],
+      "links": [
+        {
+          "label": "Platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "YouTube platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/youtube/"
+        },
+        {
+          "label": "PBS platform guide",
+          "href": "https://watch.tvcn.org/en/platforms/pbs/"
+        }
+      ],
+      "related": [
+        "public-broadcaster-guide",
+        "learning-video-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "BBC Earth official site",
+          "url": "https://www.bbcearth.com/",
+          "note": "Official nature documentaries and clips."
+        },
+        {
+          "label": "DW Documentary",
+          "url": "https://www.dw.com/en/tv/docfilm/s-3610",
+          "note": "Official documentary channel."
+        },
+        {
+          "label": "PBS",
+          "url": "https://www.pbs.org/",
+          "note": "Official documentaries and programme pages."
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/",
+          "note": "Official channel entries and verification badges."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Why the same documentary appears in many cuts",
+          "paragraphs": [
+            "A broadcaster may release a full film on its own site, a 10-minute excerpt on YouTube and a vertical clip on social media. Each cut serves a different platform, and the short version can drop caveats or counter-arguments. When a topic matters, find the programme page on the broadcaster’s site and check the producer, year and sources.",
+            "AI narration and synthetic footage are spreading on YouTube. Official broadcasters and agencies usually disclose synthetic content; anonymous channels may not. Check the uploader, description and primary sources before repeating a claim."
+          ]
+        },
+        {
+          "title": "Finding the full film, subtitles and primary sources",
+          "paragraphs": [
+            "Official channels — BBC Earth and BBC History, DW Documentary, PBS (Frontline, NOVA), National Geographic, and museums such as the Smithsonian — link full programme pages and sources in descriptions. Check the verified badge and the channel’s about page before trusting a clip.",
+            "Official captions are usually reliable; auto-translated captions can misquote names and numbers, so check the broadcaster’s transcript before quoting. If a full film is geo-blocked, look for an official podcast, article or screening instead of a reupload."
+          ]
+        }
+      ],
+      "caseTitle": "Case: a “BBC documentary” uploaded by an anonymous channel",
+      "case": "A viewer finds a full documentary with a BBC logo on an anonymous channel. Checking the official BBC Earth or BBC News channel shows the real upload; the anonymous copy has removed credits and inserted a sponsored segment. Use official channels and programme pages.",
+      "updated": "2026-12-31"
     }
   ]
 }
