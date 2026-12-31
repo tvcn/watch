@@ -4,7 +4,7 @@
     "updatedAt": "2026-12-27",
     "sourceName": "红果短剧官网公开榜单与分类页",
     "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
-    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检，全部可达。封面图链接自官方页面，版权归权利人所有；封面加载失败时显示自绘占位。",
+    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检。2026-12-31 复核发现 29 条官方图床封面已变为占位图，已从各自官方详情页重新获取并缓存为 640px 宽本地封面（其余 51 条仍外链官方图床）；封面版权归原平台及权利人所有，加载失败时显示自绘占位。",
     "license": "榜单事实与链接可自由引用；封面图与剧集内容版权归原平台及权利人。",
     "total": 80,
     "categoryCounts": {
@@ -34,7 +34,8 @@
       "coversOk": 80
     },
     "platformEntriesUpdatedAt": "2026-12-28",
-    "platformEntriesNote": "除红果 80 部榜单外，另收其他平台的官方入口（首页/官方频道，不抓取、不转存、不嵌入剧集）；具体短剧分区以各平台站内导航为准。"
+    "platformEntriesNote": "除红果 80 部榜单外，另收其他平台的官方入口（首页/官方频道，不抓取、不转存、不嵌入剧集）；具体短剧分区以各平台站内导航为准。",
+    "coverUpdatedAt": "2026-12-31"
   },
   "categories": [
     {
@@ -953,7 +954,7 @@
       "favorites": "",
       "likes": "",
       "rank": 21,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7719033944179493950.jpg",
       "synopsis": "苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安排给靠收废品为生的霍野。全村人都不看好这桩婚事，等着看她们的笑话。而苏晚禾清醒果敢，从容应对。她陪着霍野打理废品，钻研修理旧物件，凭本事踏实营生，把日子过得蒸蒸日上。原本只是被动相伴的霍野，也在朝夕相处中，渐渐被聪慧坚韧的她打动，心生爱慕。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -972,9 +973,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A modern woman wakes up in a 1980s mountain village married to a scrap collector and sets out to build a better life with her wits."
+      "synopsisEn": "A modern woman wakes up in a 1980s mountain village married to a scrap collector and sets out to build a better life with her wits.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 116089,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7709066952097926168",
@@ -1033,7 +1037,7 @@
       "favorites": "",
       "likes": "",
       "rank": 23,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7710503618658454553.jpg",
       "synopsis": "乖乖女温薏连婚姻都被长辈早早安排，却因一次乌龙意外，与闺蜜哥哥兼顶头上司韩沐宸产生交集。她想寻回遗落的婚约信物全身而退，他却借着同住、工作与对门邻居的身份，一次次强势闯入她的生活。她原以为这位毒舌老板只是一时兴起，可他在她受委屈时雷厉风行替她撑腰，在她受伤时放下身段细心照料。当温薏渐渐动心、却因身份差距不敢跨越雷池时，",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1052,9 +1056,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A dutiful young woman falls into an awkward bond with her best friend’s brother and boss, then tries to retrieve the keepsake of an old engagement."
+      "synopsisEn": "A dutiful young woman falls into an awkward bond with her best friend’s brother and boss, then tries to retrieve the keepsake of an old engagement.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 53481,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7715848793123458073",
@@ -1073,7 +1080,7 @@
       "favorites": "",
       "likes": "",
       "rank": 24,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7715848793123458073.jpg",
       "synopsis": "姜予眠在丈夫傅时越递来离婚协议那天，没有哭闹，平静签字。她卖掉学区房、转出工作室股份，一步步把自己的生活重新安排妥当。傅时越以为她仍会忍让，却不知她已看清这场离婚背后的算计，准备把房子、钱和体面都握回自己手里。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1092,9 +1099,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "When her husband hands her divorce papers, Jiang Yumian signs calmly and begins quietly rearranging her assets, work and future."
+      "synopsisEn": "When her husband hands her divorce papers, Jiang Yumian signs calmly and begins quietly rearranging her assets, work and future.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 80042,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7710529905368239166",
@@ -1113,7 +1123,7 @@
       "favorites": "",
       "likes": "",
       "rank": 25,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7710529905368239166.jpg",
       "synopsis": "四年前沈知意林间遇袭，孟奕辰挺身相救。她不顾父母反对，将父亲留下的总经理之位托付于他，退居幕后。婚后三年，终于有了孩子。庆祝宴上，素有洁癖的孟奕辰竟用了秘书夏若彤的酒杯，沈知意暗生疑窦。又听闻小叔子孟奕伟透露，大哥此举另有隐情，一场商业暗局正悄然浮出水面。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1132,9 +1142,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a celebrated marriage built on an old rescue, a wife spots a small betrayal at a family dinner and starts preparing her way out."
+      "synopsisEn": "After a celebrated marriage built on an old rescue, a wife spots a small betrayal at a family dinner and starts preparing her way out.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 99351,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7712731937495845913",
@@ -1153,7 +1166,7 @@
       "favorites": "",
       "likes": "",
       "rank": 26,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7712731937495845913.jpg",
       "synopsis": "现代特种战士意外穿越到大乾王朝，成为镇国将军府仅剩的病秧子少爷方云逸。方家满门忠烈战死北境，他身中奇毒命悬一线，意外携古墓得来的九层紫铜剑塔重生。剑塔自带时间流速，可炼化毒素、修炼绝世武学。人前他是弱不禁风的病少爷，人后已是少年武道宗师。遭遇退婚羞辱、朝堂构陷、各路刺客连环截杀，他步步隐忍。孤身奔赴危机四伏的北境，收拢",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1172,9 +1185,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A modern soldier wakes up as the sickly last heir of a fallen general’s house, carrying a mysterious pagoda that can buy him time."
+      "synopsisEn": "A modern soldier wakes up as the sickly last heir of a fallen general’s house, carrying a mysterious pagoda that can buy him time.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 156032,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7712876502823488536",
@@ -1193,7 +1209,7 @@
       "favorites": "",
       "likes": "",
       "rank": 27,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7712876502823488536.jpg",
       "synopsis": "大山小子林浮生从小就是狠人，村里孩子都称他活阎王！但女友却在结婚前夕，嫌弃他山里人没出息，卷走他的十万彩礼，投奔情夫！林浮生一怒之下，追到城里，怒揍奸夫，拿回彩礼。同时，他发誓要做人上人，不要再被瞧不起！在这城里，他凭借自己的勇敢，胆识，很快就逆袭成功，并且迎娶了首富的女儿宁若雪。正所谓，王侯将相，宁有种乎！我林浮生注",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1212,9 +1228,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A mountain boy follows a runaway fiancée to the city, takes back his bride price and vows to become someone no one can look down on."
+      "synopsisEn": "A mountain boy follows a runaway fiancée to the city, takes back his bride price and vows to become someone no one can look down on.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 90904,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714194373080009752",
@@ -1233,7 +1252,7 @@
       "favorites": "",
       "likes": "",
       "rank": 28,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714194373080009752.jpg",
       "synopsis": "许君聪再演刘海柱，孔二狗导演东北江湖，王道铁、孙艺燃、全员狠人，东北喜剧里的侠义江湖。1980年代的江城，刀枪炮横行。街头有江湖排行榜，排第一的叫东霸天，排第二的叫张浩然，“我最近不打架，只打刀枪炮。”近战法师刘海柱，他没想当大哥，却把排行榜上的打了一遍，全江城唯一一个不混江湖、却专治刀枪炮的人，他不做大哥，成了大侠。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1252,9 +1271,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In 1980s Jiangcheng, a street fighter known as Liu Haizhu gets pulled into a local code of loyalty when neighbourhood toughs clash."
+      "synopsisEn": "In 1980s Jiangcheng, a street fighter known as Liu Haizhu gets pulled into a local code of loyalty when neighbourhood toughs clash.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 131190,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7707978318166903833",
@@ -1273,7 +1295,7 @@
       "favorites": "",
       "likes": "",
       "rank": 29,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7707978318166903833.jpg",
       "synopsis": "苏默意外来到漂浮于黑海之上的废土巨构“沧墟方舟”底层游民区，身无分文险些被驱逐。他觉醒“专注到底”天赋，靠手工复装一级弹换取生存资本，修复旧冲压机大幅提升产能。借弹药需求暴涨的行情，他做空弹壳垄断原材料、抄底配套物料赚取第一桶金，又意外考取中级机械师认证，注册第五拾荒队，收留少女阿鱼，将小作坊逐步正规化，在危机四伏的底",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1292,9 +1314,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Stranded in the bottom of a floating wasteland ark, a poor newcomer discovers a talent for reloading ammo and starts a tiny workshop."
+      "synopsisEn": "Stranded in the bottom of a floating wasteland ark, a poor newcomer discovers a talent for reloading ammo and starts a tiny workshop.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 155278,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714002574868761624",
@@ -1313,7 +1338,7 @@
       "favorites": "",
       "likes": "",
       "rank": 30,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714002574868761624.jpg",
       "synopsis": "阮玉真一朝穿书，成了冒领男主救命之恩的恶毒女配，按原书结局，她迟早要被男主清算。为求活命，她决定洗心革面、装乖卖怂，伺机跑路。可表面温润、实则偏执的贺珣将她步步紧逼、宠到极致，让她每次跑路都功亏一篑。谎言终有败露的一天，究竟是困局，还是真心救赎？",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1332,9 +1357,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A woman who wakes up as a novel’s villainess tries to behave and escape, but her supposedly cold husband keeps pulling her closer."
+      "synopsisEn": "A woman who wakes up as a novel’s villainess tries to behave and escape, but her supposedly cold husband keeps pulling her closer.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 132461,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7713949814647426073",
@@ -1353,7 +1381,7 @@
       "favorites": "",
       "likes": "",
       "rank": 31,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7713949814647426073.jpg",
       "synopsis": "大炎太子王安表面看似随性洒脱，实则心怀家国、满腹才学。战功卓著的大皇子回京，心中对储位生出念想，联合朝臣步步紧逼。满朝等着看笑话，他却谈笑间化解危机，结识商户之女苏幕遮，两人患难相知。世人皆以为他要争夺储，可他只求游山玩水，不料父皇深知他才德足以担起江山，将天下托付于他！",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1372,9 +1400,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A relaxed crown prince faces a returning war hero and court scheming, while a merchant’s daughter becomes an unexpected ally."
+      "synopsisEn": "A relaxed crown prince faces a returning war hero and court scheming, while a merchant’s daughter becomes an unexpected ally.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 156087,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7716508242787978264",
@@ -1393,7 +1424,7 @@
       "favorites": "",
       "likes": "",
       "rank": 32,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7716508242787978264.jpg",
       "synopsis": "夫君战死，林玉娘独自养育孩子，撑起一个家，当被传战死五年的丈夫裴元骏携新妇归来时，公婆明辨是非，坚定地站在她身边，甚至不惜自请出族，于是林玉娘带公婆迁居县城，靠着双手经商，一家人彼此扶持，守住良心与亲情。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1412,9 +1443,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After her soldier husband is reported dead, a young mother supports her family; when he returns with another wife, her in-laws choose her side."
+      "synopsisEn": "After her soldier husband is reported dead, a young mother supports her family; when he returns with another wife, her in-laws choose her side.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 153425,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7715039361833634878",
@@ -1433,7 +1467,7 @@
       "favorites": "",
       "likes": "",
       "rank": 33,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7715039361833634878.jpg",
       "synopsis": "公司第一功臣，却被空降副总为难？面对领导打压，职场羞辱，女性歧视，作为资金总监的陆晚宁掀桌不干了！公司卸磨杀驴，她选择高调反击！而在她果断离场后，公司面对银行催账和风控系统暴雷，这才慌了！陆晚宁冷静收集证据，工作留痕，在公司给自己泼脏水时，选择拿起法律武器，让公司自食恶果！而她则选择自立门户，活出了自己最想要的大女主人",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1452,9 +1486,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A top finance director quits after being humiliated by a new executive, and the company quickly discovers how much it depended on her."
+      "synopsisEn": "A top finance director quits after being humiliated by a new executive, and the company quickly discovers how much it depended on her.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 81537,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714343577165253657",
@@ -1473,7 +1510,7 @@
       "favorites": "",
       "likes": "",
       "rank": 34,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714343577165253657.jpg",
       "synopsis": "一场车祸，她在手术室生死一线，他护着白月光离开医院。南初终于醒悟，今夜，爱他到此为止，辞职，离婚，科研天才Aro重回科研界！傅庭深依旧不在乎，“博取我关注的小手段罢了，她还怀着我的孩子”，直到他知道孩子流产，曾经高高在上的男人低下了头，但为时已晚，南初静静看着他，他们要怎么重新开始呢？那些过去，又该怎么抹去呢？",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1492,9 +1529,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a car crash and a painful betrayal, a brilliant researcher decides to sign divorce papers, resign and return to her own life."
+      "synopsisEn": "After a car crash and a painful betrayal, a brilliant researcher decides to sign divorce papers, resign and return to her own life.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 57439,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7709043707021904921",
@@ -1513,7 +1553,7 @@
       "favorites": "",
       "likes": "",
       "rank": 35,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7709043707021904921.jpg",
       "synopsis": "长河集团董事长宋长河在女儿宋暖大婚当天，穿旧工装、背亲手缝制的红棉被，以穷父亲身份赴宴，遭婆家羞辱。宋暖挺身护父，婚后与丈夫高屹面对刁难。宋长河隐去身份，深入高家与集团基层，考察女儿的选择，也见证女婿成长。高家为争夺集团合同，牵出回扣、劣质钢筋和检测造假。庆典上身份揭晓，父女却因隐瞒与考验产生裂痕。经历分离与坦诚沟通后",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1532,9 +1572,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A wealthy father arrives at his daughter’s wedding dressed as a poor worker and is mocked by the groom’s family—until the truth starts to surface."
+      "synopsisEn": "A wealthy father arrives at his daughter’s wedding dressed as a poor worker and is mocked by the groom’s family—until the truth starts to surface.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 119882,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7716845865192672318",
@@ -1553,7 +1596,7 @@
       "favorites": "",
       "likes": "",
       "rank": 36,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7716845865192672318.jpg",
       "synopsis": "苏婉婉带着空间灵泉。她嘴甜手巧，会修电器、画图纸、做香水，飞行基地的学员都叫她苏教授。本季她替三个孩子认回亲爹，把登门找事的一家一家顶回去；靠画图纸挣下装修钱，把两家院子一点点收拾出来。他生日那天她领了证，进门叫了爸妈，却始终没叫那声奶奶。可她心里还压着一件事——梦里的自己正躺在病床上，一天天瘦下去。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1572,9 +1615,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A hardworking young mother with a secret space and clever hands wins over a flight base while standing up to relatives who want to take advantage."
+      "synopsisEn": "A hardworking young mother with a secret space and clever hands wins over a flight base while standing up to relatives who want to take advantage.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 152025,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7704198280871152664",
@@ -1593,7 +1639,7 @@
       "favorites": "",
       "likes": "",
       "rank": 37,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7704198280871152664.jpg",
       "synopsis": "70年代农村，陆佳佳灵魂归位，决心改变前世为渣男知青惨死的命运。醒来后她断然拒婚，拿回工作，手撕重男轻女的二嫂、绿茶女知青与虚荣堂妹，全心守护极其护短的陆家人。在与全村最穷却最能打的糙汉薛彦的相处中，两人双向奔赴。薛彦为娶她拼命搞钱，陆佳佳也逐渐得知自己穿越与金手指的真相。最终，在一场“装瘸”的爆笑误会中，两人感情升温",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1612,9 +1658,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a 1970s village, Lu Jiajia refuses a bad match, protects her family and starts over with the poorest but most capable man around."
+      "synopsisEn": "In a 1970s village, Lu Jiajia refuses a bad match, protects her family and starts over with the poorest but most capable man around.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 136580,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7716492785905306686",
@@ -1633,7 +1682,7 @@
       "favorites": "",
       "likes": "",
       "rank": 38,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7716492785905306686.jpg",
       "synopsis": "农村女孩杨巧，为了受尽欺辱的家人不再受欺负，主动嫁给断了双腿的英雄周文辉。本以为是一场各取所需的婚姻，没想到，幸运的是从杨巧进门的第一天就被明事理的公婆当成了心尖宠，还处处替她家人撑腰。看在公婆的面子上，杨巧本想着跟无爱的丈夫相敬如宾，照顾他一辈子，可谁知那位原本冷漠的阴郁的英雄却突然性情大变，将她宠上了天。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1652,9 +1701,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A country girl marries a disabled veteran to protect her family and finds her new in-laws firmly in her corner."
+      "synopsisEn": "A country girl marries a disabled veteran to protect her family and finds her new in-laws firmly in her corner.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 125527,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7706077062456413209",
@@ -1673,7 +1725,7 @@
       "favorites": "",
       "likes": "",
       "rank": 39,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7706077062456413209.jpg",
       "synopsis": "清北大学历史系学生傅卿尘跌进宣和七年的汴京，成了人人唾弃的纨绔，又被一纸旧婚书逼进韩家；一本复式账救活亏空的天香阁，一瓶香水打进汴京贵女圈，一张香券积累初期资本，也把冷眼旁观的嫡女韩相宜熬成了同谋。他以金人南下与康王赵构立赌，赌赢了。宣和七年十一月，宋兵望风而溃，官家还在圜丘祭天，边报压在坛下；只有他知道，十三个月后城",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1692,9 +1744,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A history student in an ancient capital fights for his footing in a merchant household, using modern accounting and new ideas to turn a failing business around."
+      "synopsisEn": "A history student in an ancient capital fights for his footing in a merchant household, using modern accounting and new ideas to turn a failing business around.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 110533,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7711953701363010622",
@@ -1713,7 +1768,7 @@
       "favorites": "",
       "likes": "",
       "rank": 40,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7711953701363010622.jpg",
       "synopsis": "柳若云站台，包子铺一夜成了网红店，张龙却霸占着陈云东父亲留下的老宅，手下屡屡上门滋事。陈云东暗中摸清张龙的暗线产业，借李欣之手一举端掉。他护店出手，反被扣上“防卫过当”；面对张龙的拉拢，他分文不取，只要回父亲的房子。妹妹手术成功，多年前已故旧友，竟在街头撞见一张与他极其相似的脸。小店越做越大，却有人仗着背景处处刁难，查",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1732,9 +1787,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a security guard’s quiet life is disrupted by a gang eyeing an old family house, he uncovers their network and fights to protect the shop."
+      "synopsisEn": "After a security guard’s quiet life is disrupted by a gang eyeing an old family house, he uncovers their network and fights to protect the shop.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 128603,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714542672223947801",
@@ -1753,7 +1811,7 @@
       "favorites": "",
       "likes": "",
       "rank": 41,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714542672223947801.jpg",
       "synopsis": "十二岁的李小雨无依无靠，家族亲戚全都将她拒之门外，只有被所有人嫌弃的四叔张强站了出来，将她领回了家。他兜里只剩三十二块，面对生活艰辛与旁人冷眼，干脆卖了摩托供她念书。未婚妻王静也拿出了攒下的婚纱钱，全力托举李小雨。两个原本一无所有的人托着李小雨不断向上。六年后，小雨不负众望，考中全省状元，拿到了清北录取通知书，和四叔一",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1772,9 +1830,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "An uncle with only thirty-two yuan takes in his orphaned niece and sells his motorbike to help her chase an education against the odds."
+      "synopsisEn": "An uncle with only thirty-two yuan takes in his orphaned niece and sells his motorbike to help her chase an education against the odds.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 93997,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7709512254240066584",
@@ -1793,7 +1854,7 @@
       "favorites": "",
       "likes": "",
       "rank": 42,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7709512254240066584.jpg",
       "synopsis": "桑榆走投无路时，救了傅时律女儿，却问他要28万8的彩礼，脱离原生家庭。婚后，桑榆看到傅时律对自己的冷淡，欣然接受。她努力攒钱，想要还完钱后就离婚走人。当傅时律心动了，准备把自己所有的资产都送给桑榆时，桑榆也攒够了28万8送到傅时律面前。傅时律慌了，抓紧她的手红了眼。“我傅时律的字典里没有离异，只有丧偶！”",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1812,9 +1873,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young woman agrees to a flash marriage with a man ten years older to escape her family, planning to repay him and leave—until he falls for her."
+      "synopsisEn": "A young woman agrees to a flash marriage with a man ten years older to escape her family, planning to repay him and leave—until he falls for her.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 88798,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7711923910102502425",
@@ -1833,7 +1897,7 @@
       "favorites": "",
       "likes": "",
       "rank": 43,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7711923910102502425.jpg",
       "synopsis": "陈龙曾是龙组最强特工，代号“阿修罗”。退役多年后，他隐去身份，在菜市场做起普通屠夫，只想陪女儿陈珊珊平静生活。一次南洋旅行中，陈珊珊意外被卷入一场针对特殊血型的阴谋，失去音讯。为了救回女儿，沉寂多年的陈龙重新踏上战场，与昔日战友地狱熊一路追查线索，并结识调查员沈白鹭。随着金门会、地下医疗机构和天宫集团相继浮出水面，陈龙",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1852,9 +1916,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A former elite agent hides as a market butcher to raise his daughter; when she vanishes on a trip, he takes off the apron and goes to find her."
+      "synopsisEn": "A former elite agent hides as a market butcher to raise his daughter; when she vanishes on a trip, he takes off the apron and goes to find her.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 155284,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7713889777463856153",
@@ -1873,7 +1940,7 @@
       "favorites": "",
       "likes": "",
       "rank": 44,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7713889777463856153.jpg",
       "synopsis": "从业四十余年的货车女司机秦桂兰，临近退休时独生女病逝，当年女儿执意下嫁周大勇，她冒暴雨归家发现周大勇不仁不义，甚至苛待三个女儿，几个人都过的很困难。秦桂兰决心拯救孙辈，救助大孙女，帮二孙女返校，治愈小孙女。她暗中取证追回财产房产，揭穿骗局，让恶人自食恶果，最终释怀，带三个孙女安稳生活。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1892,9 +1959,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A retiring truck driver loses her daughter and steps in to rescue three granddaughters from a neglectful household, armed with old letters and stubborn love."
+      "synopsisEn": "A retiring truck driver loses her daughter and steps in to rescue three granddaughters from a neglectful household, armed with old letters and stubborn love.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 90865,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714941179023871038",
@@ -1913,7 +1983,7 @@
       "favorites": "",
       "likes": "",
       "rank": 45,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714941179023871038.jpg",
       "synopsis": "流落在东北农村的唐贺，被唐家找回认亲。他隐瞒自己的真实身份回到唐家，见识到骗子的算计、亲戚的势利，还遭遇未婚妻的当众退婚，历经重重风波，他考验出血缘家人的真心，当众揭开身份，惩治作恶对手。风波落定，他化解危机，兼顾生身亲情，最终成功返回东北，陪伴养育自己长大的养父。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1932,9 +2002,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young man raised in the countryside is brought back by a city family and watches their schemes and snobbery unravel as his real identity comes out."
+      "synopsisEn": "A young man raised in the countryside is brought back by a city family and watches their schemes and snobbery unravel as his real identity comes out.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 147747,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7715003027941248025",
@@ -1953,7 +2026,7 @@
       "favorites": "",
       "likes": "",
       "rank": 46,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7715003027941248025.jpg",
       "synopsis": "年轻耳鼻喉科医生许馥意外重逢昔日邻家弟弟、国际赛车手陈闻也。赛车场事故后，陈闻也听力严重受损，暂别赛道，并借机住进许馥家中。朝夕相处间，年下直球的陈闻也逐渐打破许馥对亲密关系的防备，两人感情升温。面对听力障碍、职业危机及暗中操控的情感纠葛，两人相互扶持、共同成长。最终，许馥放下顾虑，勇敢接受爱情，陈闻也也在困境中重新找",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1972,9 +2045,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young doctor reconnects with a childhood neighbour, now a racing driver recovering from an accident, who moves in and patiently breaks down her guard."
+      "synopsisEn": "A young doctor reconnects with a childhood neighbour, now a racing driver recovering from an accident, who moves in and patiently breaks down her guard.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 54289,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7706160633519033369",
@@ -1993,7 +2069,7 @@
       "favorites": "",
       "likes": "",
       "rank": 47,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7706160633519033369.jpg",
       "synopsis": "许向阳被医院误诊为癌症，时日无多，于是决定好好爱自己，面对要求苛刻的老板，她果断提出离职，殊不知老板暗恋她多年，却始终不敢开口，在她离开后追去新加坡，勇敢表白，许向阳自认为时日无多，决定痛痛快快的和老板谈了一场恋爱。最后，发现了误诊的事实，豁然明白，人要有向死而生的勇气，一切的困难都能迎刃而解。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2012,9 +2088,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a mistaken diagnosis convinces her life is short, an overworked employee quits to live for herself—and discovers her aloof boss has long loved her."
+      "synopsisEn": "After a mistaken diagnosis convinces her life is short, an overworked employee quits to live for herself—and discovers her aloof boss has long loved her.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 69578,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7714334117793369112",
@@ -2033,7 +2112,7 @@
       "favorites": "",
       "likes": "",
       "rank": 48,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7714334117793369112.jpg",
       "synopsis": "失业青年林澈路过一座旧庙，留下一个苹果，顺手擦净了两尊蒙尘的塑像。当晚，谢必安和范无咎一同入梦，问他有何心愿。林澈正愁找不到工作，两人竟真给了他一份往来两界的差事。回乡帮堂妹脱困后，林澈在县城开起了解厄轩。开张当天，一名男子登门喊冤，却对自己拿走的金钗只字不提。他以为无人知情，林澈却看得清楚，失主就站在他身后。后来，小",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2052,9 +2131,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "An unemployed young man leaves an apple at an old shrine, and two underworld officers reward him with a strange job that crosses between worlds."
+      "synopsisEn": "An unemployed young man leaves an apple at an old shrine, and two underworld officers reward him with a strange job that crosses between worlds.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 160722,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7712756416481610777",
@@ -2073,7 +2155,7 @@
       "favorites": "",
       "likes": "",
       "rank": 49,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7712756416481610777.jpg",
       "synopsis": "结婚五年，沈南乔倾尽娘家资源助丈夫公司上市，撞破丈夫已有一个四岁的儿子。她果断离婚，转身嫁给港城陆寒舟，本以为只是场各取所需的婚姻，不料冷面董事长对她日渐生情，两个萌娃更是将她视若亲母。当霍家费尽心思攀附陆寒舟时，才发现曾被他们嫌弃的女人，竟成了高攀不起的陆太太，而沈南乔意外怀上双胎，也揭开了前夫引以为傲的血脉谎言。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2092,9 +2174,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After five years of supporting her husband, a betrayed wife divorces him and enters a practical second marriage that slowly turns real."
+      "synopsisEn": "After five years of supporting her husband, a betrayed wife divorces him and enters a practical second marriage that slowly turns real.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 66393,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7717219491817475096",
@@ -2113,7 +2198,7 @@
       "favorites": "",
       "likes": "",
       "rank": 50,
-      "cover": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png",
+      "cover": "covers/7717219491817475096.jpg",
       "synopsis": "林昭在夜色里关上了那扇门，把十八岁的马小军留在了身后。她翻过山，搭上货车，口袋里只有两百块，和一张写着“马林氏”的户口页。省城的早餐摊上，高红霞递来一碗热粥；冯姐看着她，像看着从前的自己。可山里的影子追得比想象中快——马德彪的脚步声，正在某条巷子的尽头响起。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2132,9 +2217,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Leaving a painful home at eighteen, a young woman crosses the mountain with little money and builds a new life through breakfast stalls and unexpected kindness."
+      "synopsisEn": "Leaving a painful home at eighteen, a young woman crosses the mountain with little money and builds a new life through breakfast stalls and unexpected kindness.",
+      "coverCheckedAt": "2026-12-31",
+      "coverBytes": 92520,
+      "coverNote": "Cover fetched from the official detail page and cached locally at 640px width."
     },
     {
       "id": "7697459724635098174",
