@@ -394,7 +394,18 @@
       "verifiedAt": "2026-12-28",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "aliases": [
+        "NBA",
+        "篮球",
+        "CBA"
+      ],
+      "keywords": [
+        "NBA",
+        "篮球",
+        "CBA",
+        "体育赛事"
+      ]
     },
     {
       "id": "cctv5plus",

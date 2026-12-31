@@ -1,4 +1,4 @@
-const C='tvcn-v5-watch-v2';
+const C='tvcn-v5-watch-v3';
 const SHELL=["/offline.html","/en/offline.html","/en/404.html"];
 const CORE=['/','/offline.html','/en/offline.html','/assets/v5.css','/assets/tokens.css','/assets/v5.js'];
 self.addEventListener('install',e=>{

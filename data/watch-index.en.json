@@ -1,0 +1,1689 @@
+{
+  "version": 1,
+  "lang": "en",
+  "generatedFrom": "content/video-watch-guide/{live.en,shorts.en,picks}.json",
+  "counts": {
+    "live": 42,
+    "platform": 8,
+    "short": 0,
+    "pick": 8
+  },
+  "items": [
+    {
+      "id": "live-cgtn",
+      "type": "live",
+      "title": "CGTN English News",
+      "aliases": [
+        "China Media Group",
+        "English",
+        "news",
+        "CGTN English News"
+      ],
+      "keywords": [
+        "news",
+        "International",
+        "English",
+        "China Media Group",
+        "CGTN English News",
+        "Official CGTN English live page — international news, busin…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "International",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.cgtn.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 1,
+      "brief": "Official CGTN English live page — internati…"
+    },
+    {
+      "id": "live-aljazeera",
+      "type": "live",
+      "title": "Al Jazeera English",
+      "aliases": [
+        "Al Jazeera",
+        "English",
+        "news",
+        "Al Jazeera English"
+      ],
+      "keywords": [
+        "news",
+        "Global",
+        "English",
+        "Al Jazeera",
+        "Al Jazeera English",
+        "Official Al Jazeera English live page — Middle East and int…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.aljazeera.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 2,
+      "brief": "Official Al Jazeera English live page — Mid…"
+    },
+    {
+      "id": "live-nhkworld",
+      "type": "live",
+      "title": "NHK WORLD-JAPAN",
+      "aliases": [
+        "NHK",
+        "English",
+        "news",
+        "NHK WORLD-JAPAN"
+      ],
+      "keywords": [
+        "news",
+        "Asia / Global",
+        "English",
+        "NHK",
+        "NHK WORLD-JAPAN",
+        "Official NHK WORLD-JAPAN English live — Japan and Asia news…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Asia / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www3.nhk.or.jp/nhkworld/en/live/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 3,
+      "brief": "Official NHK WORLD-JAPAN English live — Jap…"
+    },
+    {
+      "id": "live-skynews",
+      "type": "live",
+      "title": "Sky News",
+      "aliases": [
+        "Sky",
+        "English",
+        "news",
+        "Sky News"
+      ],
+      "keywords": [
+        "news",
+        "United Kingdom",
+        "English",
+        "Sky",
+        "Sky News",
+        "Official Sky News live page — breaking news from the UK, Eu…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "United Kingdom",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://news.sky.com/watch-live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 4,
+      "brief": "Official Sky News live page — breaking news…"
+    },
+    {
+      "id": "live-euronews",
+      "type": "live",
+      "title": "Euronews Live",
+      "aliases": [
+        "Euronews",
+        "English",
+        "news"
+      ],
+      "keywords": [
+        "news",
+        "Europe / Global",
+        "English",
+        "Euronews",
+        "Official Euronews live stream — European and international …"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Europe / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.euronews.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 5,
+      "brief": "Official Euronews live stream — European an…"
+    },
+    {
+      "id": "live-cbsnews",
+      "type": "live",
+      "title": "CBS News Live",
+      "aliases": [
+        "CBS News",
+        "English",
+        "news"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "English",
+        "CBS News",
+        "Official CBS News live channel — US and global news, plus 2…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.cbsnews.com/live/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 6,
+      "brief": "Official CBS News live channel — US and glo…"
+    },
+    {
+      "id": "live-nbcnews",
+      "type": "live",
+      "title": "NBC News NOW",
+      "aliases": [
+        "NBC News",
+        "English",
+        "news",
+        "NBC News NOW"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "English",
+        "NBC News",
+        "NBC News NOW",
+        "Official NBC News NOW streaming channel — rolling news, liv…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "United States",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.nbcnews.com/now",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 7,
+      "brief": "Official NBC News NOW streaming channel — r…"
+    },
+    {
+      "id": "live-cna",
+      "type": "live",
+      "title": "CNA Live",
+      "aliases": [
+        "Mediacorp",
+        "English",
+        "news",
+        "CNA"
+      ],
+      "keywords": [
+        "news",
+        "Asia / Global",
+        "English",
+        "Mediacorp",
+        "CNA",
+        "Official CNA live — Southeast Asian perspective on Asia and…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Asia / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.channelnewsasia.com/watch",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 8,
+      "brief": "Official CNA live — Southeast Asian perspec…"
+    },
+    {
+      "id": "live-cbc",
+      "type": "live",
+      "title": "CBC News Live",
+      "aliases": [
+        "CBC",
+        "English",
+        "news",
+        "CBC News"
+      ],
+      "keywords": [
+        "news",
+        "Canada / Global",
+        "English",
+        "CBC",
+        "CBC News",
+        "Official CBC News live player — Canada and world news."
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Canada / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.cbc.ca/player/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 9,
+      "brief": "Official CBC News live player — Canada and …"
+    },
+    {
+      "id": "live-globalnews",
+      "type": "live",
+      "title": "Global News Live",
+      "aliases": [
+        "Global News",
+        "English",
+        "news"
+      ],
+      "keywords": [
+        "news",
+        "Canada / Global",
+        "English",
+        "Global News",
+        "Official Global News live page — news and public affairs fr…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Canada / Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://globalnews.ca/live/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 10,
+      "brief": "Official Global News live page — news and p…"
+    },
+    {
+      "id": "live-abcaus",
+      "type": "live",
+      "title": "ABC News Australia",
+      "aliases": [
+        "ABC Australia",
+        "English",
+        "news",
+        "ABC News Australia"
+      ],
+      "keywords": [
+        "news",
+        "Australia / Global",
+        "English",
+        "ABC Australia",
+        "ABC News Australia",
+        "Official ABC News Australia live — Australia and Asia-Pacif…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Australia / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.abc.net.au/news/newschannel/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 11,
+      "brief": "Official ABC News Australia live — Australi…"
+    },
+    {
+      "id": "live-france24",
+      "type": "live",
+      "title": "France 24 English",
+      "aliases": [
+        "France Médias Monde",
+        "English",
+        "news",
+        "France 24 English"
+      ],
+      "keywords": [
+        "news",
+        "Global",
+        "English",
+        "France Médias Monde",
+        "France 24 English",
+        "Official France 24 English live page — 24-hour internationa…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.france24.com/en/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 12,
+      "brief": "Official France 24 English live page — 24-h…"
+    },
+    {
+      "id": "live-dwnews",
+      "type": "live",
+      "title": "DW News",
+      "aliases": [
+        "Deutsche Welle",
+        "English",
+        "news",
+        "DW News"
+      ],
+      "keywords": [
+        "news",
+        "Europe / Global",
+        "English",
+        "Deutsche Welle",
+        "DW News",
+        "Official Deutsche Welle English news live stream — Europe a…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Europe / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.dw.com/en/live-tv/channel-english",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 13,
+      "brief": "Official Deutsche Welle English news live s…"
+    },
+    {
+      "id": "live-abclive",
+      "type": "live",
+      "title": "ABC News Live",
+      "aliases": [
+        "ABC News",
+        "English",
+        "news"
+      ],
+      "keywords": [
+        "news",
+        "United States",
+        "English",
+        "ABC News",
+        "Official ABC News live stream page — US and global news, pl…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://abcnews.go.com/Live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 14,
+      "brief": "Official ABC News live stream page — US and…"
+    },
+    {
+      "id": "live-wion",
+      "type": "live",
+      "title": "WION Live",
+      "aliases": [
+        "WION",
+        "English",
+        "news"
+      ],
+      "keywords": [
+        "news",
+        "India",
+        "English",
+        "WION",
+        "Official WION English international news live page from Ind…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "India",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.wionews.com/live-tv",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 15,
+      "brief": "Official WION English international news li…"
+    },
+    {
+      "id": "live-trtworld",
+      "type": "live",
+      "title": "TRT World Live",
+      "aliases": [
+        "TRT",
+        "English",
+        "news",
+        "TRT World"
+      ],
+      "keywords": [
+        "news",
+        "Türkiye",
+        "English",
+        "TRT",
+        "TRT World",
+        "Official TRT World English international news live stream."
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "Türkiye",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.trtworld.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 16,
+      "brief": "Official TRT World English international ne…"
+    },
+    {
+      "id": "live-arirang",
+      "type": "live",
+      "title": "Arirang TV",
+      "aliases": [
+        "Arirang",
+        "English",
+        "news",
+        "Arirang TV"
+      ],
+      "keywords": [
+        "news",
+        "South Korea",
+        "English",
+        "Arirang",
+        "Arirang TV",
+        "Official Arirang TV live page — Korea and international cul…"
+      ],
+      "category": "news",
+      "categoryLabel": "news",
+      "region": "South Korea",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.arirang.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 17,
+      "brief": "Official Arirang TV live page — Korea and i…"
+    },
+    {
+      "id": "live-fifaplus",
+      "type": "live",
+      "title": "FIFA+",
+      "aliases": [
+        "FIFA",
+        "English",
+        "sports",
+        "FIFA+"
+      ],
+      "keywords": [
+        "sports",
+        "Global",
+        "English",
+        "FIFA",
+        "FIFA+",
+        "FIFA’s official free platform — match highlights, documenta…"
+      ],
+      "category": "sports",
+      "categoryLabel": "sports",
+      "region": "Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.fifa.com/en/fifa-plus",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 18,
+      "brief": "FIFA’s official free platform — match highl…"
+    },
+    {
+      "id": "live-redbulltv",
+      "type": "live",
+      "title": "Red Bull TV",
+      "aliases": [
+        "Red Bull",
+        "English",
+        "sports",
+        "Red Bull TV"
+      ],
+      "keywords": [
+        "sports",
+        "Global",
+        "English",
+        "Red Bull",
+        "Red Bull TV",
+        "Official Red Bull TV live channel — action sports, music an…"
+      ],
+      "category": "sports",
+      "categoryLabel": "sports",
+      "region": "Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.redbull.com/int-en/tv/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 19,
+      "brief": "Official Red Bull TV live channel — action …"
+    },
+    {
+      "id": "live-twitch-esl",
+      "type": "live",
+      "title": "ESL on Twitch",
+      "aliases": [
+        "ESL",
+        "English",
+        "sports",
+        "ESL on Twitch"
+      ],
+      "keywords": [
+        "sports",
+        "Global",
+        "English",
+        "ESL",
+        "ESL on Twitch",
+        "Official ESL Twitch channel — Counter-Strike and other espo…"
+      ],
+      "category": "sports",
+      "categoryLabel": "sports",
+      "region": "Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.twitch.tv/esl_csgo",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 20,
+      "brief": "Official ESL Twitch channel — Counter-Strik…"
+    },
+    {
+      "id": "live-twitch-blast",
+      "type": "live",
+      "title": "BLAST on Twitch",
+      "aliases": [
+        "BLAST",
+        "English",
+        "sports",
+        "BLAST on Twitch"
+      ],
+      "keywords": [
+        "sports",
+        "Global",
+        "English",
+        "BLAST",
+        "BLAST on Twitch",
+        "Official BLAST Twitch channel — CS2, Dota 2 and other espor…"
+      ],
+      "category": "sports",
+      "categoryLabel": "sports",
+      "region": "Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.twitch.tv/blast",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 21,
+      "brief": "Official BLAST Twitch channel — CS2, Dota 2…"
+    },
+    {
+      "id": "live-cnbc",
+      "type": "live",
+      "title": "CNBC Live",
+      "aliases": [
+        "CNBC",
+        "English",
+        "finance"
+      ],
+      "keywords": [
+        "finance",
+        "United States / Global",
+        "English",
+        "CNBC",
+        "Official CNBC live — US stocks, global markets and business…"
+      ],
+      "category": "finance",
+      "categoryLabel": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.cnbc.com/live-tv/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 22,
+      "brief": "Official CNBC live — US stocks, global mark…"
+    },
+    {
+      "id": "live-bloomberglive",
+      "type": "live",
+      "title": "Bloomberg Television Live",
+      "aliases": [
+        "Bloomberg",
+        "English",
+        "finance",
+        "Bloomberg Television"
+      ],
+      "keywords": [
+        "finance",
+        "United States / Global",
+        "English",
+        "Bloomberg",
+        "Bloomberg Television",
+        "Official Bloomberg Television live page — markets, business…"
+      ],
+      "category": "finance",
+      "categoryLabel": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.bloomberg.com/live",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 23,
+      "brief": "Official Bloomberg Television live page — m…"
+    },
+    {
+      "id": "live-yahoofinance",
+      "type": "live",
+      "title": "Yahoo Finance Live",
+      "aliases": [
+        "Yahoo Finance",
+        "English",
+        "finance"
+      ],
+      "keywords": [
+        "finance",
+        "United States / Global",
+        "English",
+        "Yahoo Finance",
+        "Official Yahoo Finance live shows and market coverage."
+      ],
+      "category": "finance",
+      "categoryLabel": "finance",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://finance.yahoo.com/live/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 24,
+      "brief": "Official Yahoo Finance live shows and marke…"
+    },
+    {
+      "id": "live-nasa",
+      "type": "live",
+      "title": "NASA Live",
+      "aliases": [
+        "NASA",
+        "English",
+        "tech"
+      ],
+      "keywords": [
+        "tech",
+        "United States / Global",
+        "English",
+        "NASA",
+        "Official NASA live — launches, spacewalks, press briefings …"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.nasa.gov/live/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 25,
+      "brief": "Official NASA live — launches, spacewalks, …"
+    },
+    {
+      "id": "live-nasaplus",
+      "type": "live",
+      "title": "NASA+",
+      "aliases": [
+        "NASA",
+        "English",
+        "tech",
+        "NASA+"
+      ],
+      "keywords": [
+        "tech",
+        "United States / Global",
+        "English",
+        "NASA",
+        "NASA+",
+        "NASA+ official streaming platform — live events and on-dema…"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://plus.nasa.gov/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 26,
+      "brief": "NASA+ official streaming platform — live ev…"
+    },
+    {
+      "id": "live-esa",
+      "type": "live",
+      "title": "ESA Web TV",
+      "aliases": [
+        "European Space Agency",
+        "English",
+        "tech",
+        "ESA Web TV"
+      ],
+      "keywords": [
+        "tech",
+        "Europe / Global",
+        "English",
+        "European Space Agency",
+        "ESA Web TV",
+        "Official ESA Web TV — launches, science missions and space-…"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "Europe / Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 27,
+      "brief": "Official ESA Web TV — launches, science mis…"
+    },
+    {
+      "id": "live-spacex",
+      "type": "live",
+      "title": "SpaceX Launch Webcast",
+      "aliases": [
+        "SpaceX",
+        "English",
+        "tech",
+        "SpaceX Launch Webcast"
+      ],
+      "keywords": [
+        "tech",
+        "United States / Global",
+        "English",
+        "SpaceX",
+        "SpaceX Launch Webcast",
+        "Official SpaceX launch page — webcast links appear when a m…"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://www.spacex.com/launches/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 28,
+      "brief": "Official SpaceX launch page — webcast links…"
+    },
+    {
+      "id": "live-blueorigin",
+      "type": "live",
+      "title": "Blue Origin Live",
+      "aliases": [
+        "Blue Origin",
+        "English",
+        "tech"
+      ],
+      "keywords": [
+        "tech",
+        "United States / Global",
+        "English",
+        "Blue Origin",
+        "Official Blue Origin mission and webcast page — launches an…"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://www.blueorigin.com/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 29,
+      "brief": "Official Blue Origin mission and webcast pa…"
+    },
+    {
+      "id": "live-rocketlab",
+      "type": "live",
+      "title": "Rocket Lab Live",
+      "aliases": [
+        "Rocket Lab",
+        "English",
+        "tech"
+      ],
+      "keywords": [
+        "tech",
+        "United States / Global",
+        "English",
+        "Rocket Lab",
+        "Official Rocket Lab launch webcast page — launches and miss…"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "United States / Global",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://www.rocketlabusa.com/live-stream/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 30,
+      "brief": "Official Rocket Lab launch webcast page — l…"
+    },
+    {
+      "id": "live-isro-live",
+      "type": "live",
+      "title": "ISRO Live",
+      "aliases": [
+        "ISRO",
+        "English",
+        "tech"
+      ],
+      "keywords": [
+        "tech",
+        "India",
+        "English",
+        "ISRO",
+        "Official ISRO live channel — launches and mission updates."
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "India",
+      "language": "English",
+      "access": "script-blocked",
+      "officialUrl": "https://www.isro.gov.in/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 31,
+      "brief": "Official ISRO live channel — launches and m…"
+    },
+    {
+      "id": "live-arianespace-live",
+      "type": "live",
+      "title": "Arianespace Live",
+      "aliases": [
+        "Arianespace",
+        "English",
+        "tech"
+      ],
+      "keywords": [
+        "tech",
+        "Europe / Global",
+        "English",
+        "Arianespace",
+        "Official Arianespace live channel — Ariane rocket launches …"
+      ],
+      "category": "tech",
+      "categoryLabel": "tech",
+      "region": "Europe / Global",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.youtube.com/@arianespace/streams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 32,
+      "brief": "Official Arianespace live channel — Ariane …"
+    },
+    {
+      "id": "live-explore",
+      "type": "live",
+      "title": "explore.org Live Cams",
+      "aliases": [
+        "Explore.org",
+        "English",
+        "nature",
+        "explore.org Live"
+      ],
+      "keywords": [
+        "nature",
+        "Global",
+        "English",
+        "Explore.org",
+        "explore.org Live",
+        "Live nature and wildlife cams from Explore.org — bears, wha…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://explore.org/livecams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 33,
+      "brief": "Live nature and wildlife cams from Explore.…"
+    },
+    {
+      "id": "live-mbari",
+      "type": "live",
+      "title": "Monterey Bay Aquarium Live Cams",
+      "aliases": [
+        "Monterey Bay Aquarium",
+        "English",
+        "nature",
+        "Monterey Bay Aquarium Live"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "Monterey Bay Aquarium",
+        "Monterey Bay Aquarium Live",
+        "Official Monterey Bay Aquarium cams — sea otters, jellyfish…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.montereybayaquarium.org/animals/live-cams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 34,
+      "brief": "Official Monterey Bay Aquarium cams — sea o…"
+    },
+    {
+      "id": "live-si-zoo",
+      "type": "live",
+      "title": "Smithsonian National Zoo Webcams",
+      "aliases": [
+        "Smithsonian’s National Zoo",
+        "English",
+        "nature",
+        "Smithsonian National Zoo"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "Smithsonian’s National Zoo",
+        "Smithsonian National Zoo",
+        "Official Smithsonian’s National Zoo webcams — elephants, li…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://nationalzoo.si.edu/webcams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 35,
+      "brief": "Official Smithsonian’s National Zoo webcams…"
+    },
+    {
+      "id": "live-sdzoocams",
+      "type": "live",
+      "title": "San Diego Zoo Live Cams",
+      "aliases": [
+        "San Diego Zoo",
+        "English",
+        "nature",
+        "San Diego Zoo Live"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "San Diego Zoo",
+        "San Diego Zoo Live",
+        "Official San Diego Zoo webcams — penguins, giraffes, elepha…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://zoo.sandiegozoo.org/live-cams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 36,
+      "brief": "Official San Diego Zoo webcams — penguins, …"
+    },
+    {
+      "id": "live-houstonzoo",
+      "type": "live",
+      "title": "Houston Zoo Webcams",
+      "aliases": [
+        "Houston Zoo",
+        "English",
+        "nature"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "Houston Zoo",
+        "Official Houston Zoo webcams — elephants, giraffes and habi…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.houstonzoo.org/explore/webcams/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 37,
+      "brief": "Official Houston Zoo webcams — elephants, g…"
+    },
+    {
+      "id": "live-katmai",
+      "type": "live",
+      "title": "Katmai Brown Bear Cams",
+      "aliases": [
+        "Explore.org",
+        "English",
+        "nature",
+        "Katmai Brown Bear"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "Explore.org",
+        "Katmai Brown Bear",
+        "Explore.org live brown bear and salmon cams at Katmai Natio…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 38,
+      "brief": "Explore.org live brown bear and salmon cams…"
+    },
+    {
+      "id": "live-nps-yellowstone",
+      "type": "live",
+      "title": "Yellowstone National Park Webcams",
+      "aliases": [
+        "US National Park Service",
+        "English",
+        "nature",
+        "Yellowstone National Park"
+      ],
+      "keywords": [
+        "nature",
+        "United States",
+        "English",
+        "US National Park Service",
+        "Yellowstone National Park",
+        "Official US National Park Service webcams — geysers, landsc…"
+      ],
+      "category": "nature",
+      "categoryLabel": "nature",
+      "region": "United States",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 39,
+      "brief": "Official US National Park Service webcams —…"
+    },
+    {
+      "id": "live-boilerroom",
+      "type": "live",
+      "title": "Boiler Room",
+      "aliases": [
+        "Boiler Room",
+        "English",
+        "culture"
+      ],
+      "keywords": [
+        "culture",
+        "Global",
+        "English",
+        "Boiler Room",
+        "Official Boiler Room live music and DJ performance platform…"
+      ],
+      "category": "culture",
+      "categoryLabel": "culture",
+      "region": "Global",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://boilerroom.tv/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 40,
+      "brief": "Official Boiler Room live music and DJ perf…"
+    },
+    {
+      "id": "live-arte-concert",
+      "type": "live",
+      "title": "ARTE Concert",
+      "aliases": [
+        "ARTE",
+        "English",
+        "culture",
+        "ARTE Concert"
+      ],
+      "keywords": [
+        "culture",
+        "Europe",
+        "English",
+        "ARTE",
+        "ARTE Concert",
+        "Official ARTE concerts channel — classical, jazz, rock and …"
+      ],
+      "category": "culture",
+      "categoryLabel": "culture",
+      "region": "Europe",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.arte.tv/en/arte-concert/",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 41,
+      "brief": "Official ARTE concerts channel — classical,…"
+    },
+    {
+      "id": "live-cbeebies",
+      "type": "live",
+      "title": "CBeebies Live",
+      "aliases": [
+        "BBC",
+        "English",
+        "kids",
+        "CBeebies"
+      ],
+      "keywords": [
+        "kids",
+        "United Kingdom",
+        "English",
+        "BBC",
+        "CBeebies",
+        "Official BBC CBeebies live page — preschool shows; UK regio…"
+      ],
+      "category": "kids",
+      "categoryLabel": "kids",
+      "region": "United Kingdom",
+      "language": "English",
+      "access": "region",
+      "officialUrl": "https://www.bbc.co.uk/iplayer/live/cbeebies",
+      "detailPath": null,
+      "verifiedAt": "2026-12-28",
+      "rank": 42,
+      "brief": "Official BBC CBeebies live page — preschool…"
+    },
+    {
+      "id": "platform-dramabox",
+      "type": "platform",
+      "title": "DramaBox",
+      "aliases": [
+        "STORYMATRIX",
+        "dramabox.com",
+        "English"
+      ],
+      "keywords": [
+        "Vertical short-drama service with a broad English web catalogue",
+        "A vertical-drama platform with an English website and apps. The official catalogue spans romance, fantasy, revenge and suspense, with standalone series and mini-series.",
+        "STORYMATRIX",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.dramabox.com/",
+      "detailPath": "/en/shorts/platform/dramabox/",
+      "verifiedAt": "2026-12-28",
+      "rank": 1,
+      "brief": "Vertical short-drama service with a broad E…"
+    },
+    {
+      "id": "platform-dramawave",
+      "type": "platform",
+      "title": "DramaWave",
+      "aliases": [
+        "DramaWave",
+        "mydramawave.com",
+        "English"
+      ],
+      "keywords": [
+        "Exclusive vertical TV series and mini-movies",
+        "An English-language vertical-drama platform whose official homepage describes exclusive HD vertical TV videos, series and movies. The public site is light on detail, so verify titles and billing inside the platform.",
+        "DramaWave",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://mydramawave.com/",
+      "detailPath": "/en/shorts/platform/dramawave/",
+      "verifiedAt": "2026-12-28",
+      "rank": 2,
+      "brief": "Exclusive vertical TV series and mini-movies"
+    },
+    {
+      "id": "platform-flareflow",
+      "type": "platform",
+      "title": "FlareFlow",
+      "aliases": [
+        "FlareFlow Pte. Ltd.",
+        "flareflow.tv",
+        "English"
+      ],
+      "keywords": [
+        "One-minute vertical dramas across romance, revenge, suspense and fantasy",
+        "An English short-drama service built around one-minute episodes. Official app listings and its English website describe romance, revenge, suspense and fantasy titles, with a membership tier advertising ad-free 1080p viewing.",
+        "FlareFlow Pte. Ltd.",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://flareflow.tv/",
+      "detailPath": "/en/shorts/platform/flareflow/",
+      "verifiedAt": "2026-12-28",
+      "rank": 3,
+      "brief": "One-minute vertical dramas across romance, …"
+    },
+    {
+      "id": "platform-goodshort",
+      "type": "platform",
+      "title": "GoodShort",
+      "aliases": [
+        "GoodNovel / Singapore New Reading Technology",
+        "goodshort.com",
+        "English"
+      ],
+      "keywords": [
+        "Short dramas adapted from web novels, with fantasy, historical and contemporary romance",
+        "An English short-drama service linked to the GoodNovel reading ecosystem. Its official site and apps emphasise original playlets and novel adaptations across myth, historical fantasy, romance and revenge.",
+        "GoodNovel / Singapore New Reading Technology",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.goodshort.com/",
+      "detailPath": "/en/shorts/platform/goodshort/",
+      "verifiedAt": "2026-12-28",
+      "rank": 4,
+      "brief": "Short dramas adapted from web novels, with …"
+    },
+    {
+      "id": "platform-kalostv",
+      "type": "platform",
+      "title": "Kalos TV",
+      "aliases": [
+        "Storyverse Co., Limited",
+        "kalostv.com",
+        "English"
+      ],
+      "keywords": [
+        "Original short dramas and reels with multi-language options",
+        "A short-drama and reels app with an English website. Official app listings describe exclusive original dramas across urban romance, historical fantasy and werewolf stories, with playback speeds up to 2x.",
+        "Storyverse Co., Limited",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.kalostv.com/",
+      "detailPath": "/en/shorts/platform/kalostv/",
+      "verifiedAt": "2026-12-28",
+      "rank": 5,
+      "brief": "Original short dramas and reels with multi-…"
+    },
+    {
+      "id": "platform-netshort",
+      "type": "platform",
+      "title": "NetShort",
+      "aliases": [
+        "NetShort",
+        "netshort.com",
+        "English"
+      ],
+      "keywords": [
+        "Large, frequently updated catalogue of vertical microdramas",
+        "A vertical microdrama site with an English homepage and a very large, daily-updated catalogue. The official site emphasises free online viewing, full series and short episodes.",
+        "NetShort",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://netshort.com/",
+      "detailPath": "/en/shorts/platform/netshort/",
+      "verifiedAt": "2026-12-28",
+      "rank": 6,
+      "brief": "Large, frequently updated catalogue of vert…"
+    },
+    {
+      "id": "platform-reelshort",
+      "type": "platform",
+      "title": "ReelShort",
+      "aliases": [
+        "NewLeaf Publishing",
+        "reelshort.com",
+        "English"
+      ],
+      "keywords": [
+        "Vertical live-action drama with one-minute episodes",
+        "One of the best-known English vertical-drama services, with a web catalogue and apps. Its official homepage highlights werewolf and billionaire romances, mafia tales and campus romance.",
+        "NewLeaf Publishing",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "official",
+      "officialUrl": "https://www.reelshort.com/",
+      "detailPath": "/en/shorts/platform/reelshort/",
+      "verifiedAt": "2026-12-28",
+      "rank": 7,
+      "brief": "Vertical live-action drama with one-minute …"
+    },
+    {
+      "id": "platform-shortmax",
+      "type": "platform",
+      "title": "ShortMax",
+      "aliases": [
+        "SHORTTV LIMITED",
+        "shorttv.live",
+        "English"
+      ],
+      "keywords": [
+        "Large multi-genre short-drama catalogue with multilingual options",
+        "A high-volume global short-drama platform with an English website and app. Official listings advertise multilingual subtitles and dubbing across genres such as revenge romance, werewolf romance and fantasy thrillers.",
+        "SHORTTV LIMITED",
+        "English"
+      ],
+      "category": "short-drama",
+      "categoryLabel": "Short-drama platform",
+      "region": "",
+      "language": "English",
+      "access": "login",
+      "officialUrl": "https://www.shorttv.live/",
+      "detailPath": "/en/shorts/platform/shortmax/",
+      "verifiedAt": "2026-12-28",
+      "rank": 8,
+      "brief": "Large multi-genre short-drama catalogue wit…"
+    },
+    {
+      "id": "pick-tonight",
+      "type": "pick",
+      "title": "What to watch tonight",
+      "aliases": [
+        "今晚看什么",
+        "tonight"
+      ],
+      "keywords": [
+        "No chart scrolling needed: one long-form destination or one vertical short-drama platform, chosen in ten minutes.",
+        "Hongguo Short Drama",
+        "The densest official short-drama platform; open the hot chart directly.",
+        "Mango TV",
+        "Fast variety and drama updates, open in the browser.",
+        "Bilibili",
+        "For a documentary or Chinese animation pick, start here.",
+        "Tencent Video",
+        "Large drama and film library with public charts.",
+        "Netflix",
+        "If you have a subscription, pick an original film or documentary.",
+        "How to pick trending short dramas",
+        "Read the choosing method first, then pick a title."
+      ],
+      "category": "tonight",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-tonight",
+      "verifiedAt": "2026-12-28",
+      "rank": 1,
+      "brief": "No chart scrolling needed: one long-form de…"
+    },
+    {
+      "id": "pick-documentary-intro",
+      "type": "pick",
+      "title": "Documentary starter",
+      "aliases": [
+        "纪录片入门",
+        "documentary-intro"
+      ],
+      "keywords": [
+        "Start with official documentary platforms and channels that update continuously; watch structure first, then learn how real footage becomes a story.",
+        "China Documentary Network",
+        "A national documentary library for the Chinese documentary context.",
+        "CCTV-9 Documentary",
+        "Official documentary channel live; watch the narration-to-image ratio.",
+        "Curiosity Stream",
+        "Subscription documentary service across science, nature and history.",
+        "Bilibili Documentary",
+        "Bilibili’s documentary hub with originals and licensed titles.",
+        "National Geographic Channel",
+        "Schedules and clips for nature and science documentary craft.",
+        "Documentary & Archive format guide",
+        "Origin, method, AI pipeline and checklist on one page."
+      ],
+      "category": "documentary-intro",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-documentary-intro",
+      "verifiedAt": "2026-12-28",
+      "rank": 2,
+      "brief": "Start with official documentary platforms a…"
+    },
+    {
+      "id": "pick-learn-shots",
+      "type": "pick",
+      "title": "Learn from the shots",
+      "aliases": [
+        "学镜头",
+        "learn-shots"
+      ],
+      "keywords": [
+        "Watching is shot study: ask why this shot is framed this way, and it beats ten editing tutorials.",
+        "Vimeo",
+        "Independent shorts and experimental work — pause and study shot by shot.",
+        "Bilibili",
+        "Shot breakdowns and behind-the-scenes tutorials are concentrated here.",
+        "TED",
+        "See how camera and slide rhythm carry an 18-minute talk.",
+        "Internet Archive · Movies",
+        "Public-domain classics and historical footage for studying staging (check each item).",
+        "OperaVision",
+        "Free opera recordings: stage blocking and multi-camera switching.",
+        "Storyboard lessons",
+        "Turn what you see into each cell of a storyboard."
+      ],
+      "category": "learn-shots",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-learn-shots",
+      "verifiedAt": "2026-12-28",
+      "rank": 3,
+      "brief": "Watching is shot study: ask why this shot i…"
+    },
+    {
+      "id": "pick-short-drama-rhythm",
+      "type": "pick",
+      "title": "Short-drama rhythm",
+      "aliases": [
+        "看短剧节奏",
+        "short-drama-rhythm"
+      ],
+      "keywords": [
+        "The hook and twist economy of vertical drama lives in the first three seconds and the end of every episode. Watch on official platforms, then read two breakdowns.",
+        "Hongguo Short Drama",
+        "Source of our 80-title snapshot; pick a genre and study the rhythm.",
+        "Douyin",
+        "A major distribution channel for vertical drama — study native ad-cut clips.",
+        "Mango TV",
+        "A traditional streamer’s short-drama entry point.",
+        "Tencent Video",
+        "Short-drama and micro-theatre entries on a major streamer.",
+        "How to pick trending short dramas",
+        "Chart rules, ten genres and a choosing method.",
+        "Vertical short-drama glossary",
+        "Hook, twist, ad spend, HE/BE in one page.",
+        "Ten short-drama genres",
+        "Tropes, appeal and what to skip."
+      ],
+      "category": "short-drama-rhythm",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-short-drama-rhythm",
+      "verifiedAt": "2026-12-28",
+      "rank": 4,
+      "brief": "The hook and twist economy of vertical dram…"
+    },
+    {
+      "id": "pick-ai-shorts",
+      "type": "pick",
+      "title": "AI short films",
+      "aliases": [
+        "看 AI 短片",
+        "ai-shorts"
+      ],
+      "keywords": [
+        "Watch real samples from the local AI pipelines first, then see how others make AI shorts on public platforms — tell demos from finished films.",
+        "23 local AI pipeline samples",
+        "Every pipeline has samples and primary/fallback choices — real output first.",
+        "Narrative short format guide",
+        "AI sample, origin, method and checklist on one page.",
+        "Vimeo",
+        "Search “AI film / AI short” on the official platform for finished indie shorts.",
+        "Bilibili",
+        "Chinese AI shorts and breakdowns — separate demos from finished films.",
+        "TED · AI topic",
+        "Hear practitioners and researchers discuss the boundaries of AI."
+      ],
+      "category": "ai-shorts",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-ai-shorts",
+      "verifiedAt": "2026-12-28",
+      "rank": 5,
+      "brief": "Watch real samples from the local AI pipeli…"
+    },
+    {
+      "id": "pick-live-music",
+      "type": "pick",
+      "title": "Live music & stage",
+      "aliases": [
+        "看现场与音乐",
+        "live-music"
+      ],
+      "keywords": [
+        "Concerts, opera and stage streams: watch how multi-camera switches follow stage rhythm, and train your ear.",
+        "NCPA Classical Music Channel",
+        "Chinese classical concerts and guides with steady production quality.",
+        "Boiler Room",
+        "Electronic and club live sets — handheld and fixed cameras in sync.",
+        "ARTE Concert",
+        "Free European festivals and concerts on demand.",
+        "medici.tv",
+        "Classical and jazz concerts live and on demand.",
+        "Berlin Philharmonic Digital Concert Hall",
+        "Berlin Phil’s official streams and archive — single tickets or subscription.",
+        "CCTV-15 Music",
+        "Official music channel live, free.",
+        "How to watch concerts and museum streams",
+        "Official schedules, ticketing and free boundaries."
+      ],
+      "category": "live-music",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-live-music",
+      "verifiedAt": "2026-12-28",
+      "rank": 6,
+      "brief": "Concerts, opera and stage streams: watch ho…"
+    },
+    {
+      "id": "pick-kids-family",
+      "type": "pick",
+      "title": "Watch with kids",
+      "aliases": [
+        "亲子一起看",
+        "kids-family"
+      ],
+      "keywords": [
+        "Official first, screen time second: these official entries have dedicated kids products or parental controls, good for co-viewing.",
+        "CCTV-14 Kids",
+        "Official children’s channel live, free.",
+        "CBeebies",
+        "BBC children’s channel, available in the UK.",
+        "YouTube Kids",
+        "Separate kids app with parental content and time controls.",
+        "Sesame Street",
+        "Sesame Street’s official learning videos and activities.",
+        "Disney Junior",
+        "Official preschool animation destination.",
+        "National Geographic Kids",
+        "Animal and science shorts for family English co-viewing.",
+        "iPanda",
+        "CCTV’s panda cams — calm and ad-free."
+      ],
+      "category": "kids-family",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-kids-family",
+      "verifiedAt": "2026-12-28",
+      "rank": 7,
+      "brief": "Official first, screen time second: these o…"
+    },
+    {
+      "id": "pick-how-to-pick-platform",
+      "type": "pick",
+      "title": "How to choose a platform",
+      "aliases": [
+        "平台怎么选",
+        "how-to-pick-platform"
+      ],
+      "keywords": [
+        "The same title has different entries, sign-in and membership rules per platform. Read two guides, then choose by region and language.",
+        "All platforms",
+        "Filter official platforms by type, region, language and access.",
+        "How to choose official short-drama platforms",
+        "Apps, web and viewing limits explained.",
+        "How to watch global live TV",
+        "Entries, time zones and schedules.",
+        "Bilibili",
+        "The deepest Chinese creator and tutorial library, much of it free.",
+        "YouTube",
+        "The widest coverage of official and creator live streams worldwide.",
+        "Hongguo Short Drama",
+        "If you only want vertical short drama, start here.",
+        "Internet Archive · Movies",
+        "Public-domain classics and archival footage to borrow and cite."
+      ],
+      "category": "how-to-pick-platform",
+      "categoryLabel": "Curated picks",
+      "region": "",
+      "language": "English",
+      "access": "detail",
+      "officialUrl": "",
+      "detailPath": "/en/picks/#pick-how-to-pick-platform",
+      "verifiedAt": "2026-12-28",
+      "rank": 8,
+      "brief": "The same title has different entries, sign-…"
+    }
+  ]
+}

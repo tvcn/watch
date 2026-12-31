@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6F3EB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1014" media="(prefers-color-scheme: dark)">
-<title>看视频 · 全球直播导航与热播短剧推荐 · TVCN 看视频</title>
-<meta name="description" content="全球官方直播入口导航 + 热播短剧分类推荐，按分类找到你想看的直播与短剧，直达官方来源观看。">
+<title>看视频 · 直播、平台、短剧官方直达 · TVCN 看视频</title>
+<meta name="description" content="搜直播、平台、短剧和片单，点一下直达官方页面；TVCN 看视频不托管、不转播视频。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./assets/favicon.ico" sizes="any">
 <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
@@ -16,14 +16,19 @@
 <link rel="canonical" href="https://watch.tvcn.org/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="website">
-<meta property="og:title" content="看视频 · 全球直播导航与热播短剧推荐 · TVCN 看视频">
-<meta property="og:description" content="全球官方直播入口导航 + 热播短剧分类推荐，按分类找到你想看的直播与短剧，直达官方来源观看。">
+<meta property="og:title" content="看视频 · 直播、平台、短剧官方直达 · TVCN 看视频">
+<meta property="og:description" content="搜直播、平台、短剧和片单，点一下直达官方页面；TVCN 看视频不托管、不转播视频。">
 <meta property="og:url" content="https://watch.tvcn.org/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://watch.tvcn.org/assets/og-cover-watch.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://watch.tvcn.org/assets/og-cover-watch.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN 看视频","url":"https://watch.tvcn.org/","inLanguage":"zh-CN"}</script>
 <link rel="stylesheet" href="./assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="./assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="./assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 </head>
@@ -54,285 +59,296 @@
   </div>
 </header>
 <main id="main" tabindex="-1">
-<style>.v5-short-placeholder{position:absolute;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;pointer-events:none;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.22) 0 13%,transparent 14%),repeating-linear-gradient(45deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px)}.v5-short-placeholder b{font-size:72px;font-weight:800;color:#fff;opacity:.9;line-height:1;font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif}.v5-short-cover-title{position:relative;z-index:0}</style><div class="v5-wrap">
-<section class="v5-hero v5-watch-hero">
-  <div class="v5-hero-grid">
-    <div>
-      <p class="v5-eyebrow">看视频 · WATCH</p>
-      <h1>想看点什么？<br>从<em>直播</em>到<em>短剧</em>，直达官方入口。</h1>
-      <p class="v5-hero-deck">官方直播与热播短剧按类整理，点开即到官方来源。</p>
-      <div class="v5-hero-actions">
-        <a class="v5-btn v5-btn-primary" href="live/">正在直播</a>
-        <a class="v5-btn" href="platforms/">平台直达</a>
-        <a class="v5-btn" href="shorts/">热播短剧</a>
-        <a class="v5-btn v5-btn-ghost" href="picks/">精选片单</a>
-        <a class="v5-btn v5-btn-ghost" href="guides/">观看指南</a>
-      </div>
-      <div class="v5-stats">
-        <div class="v5-stat"><b>86</b><span>个官方直播入口</span></div>
-        <div class="v5-stat"><b>40</b><span>个平台直达入口</span></div>
-        <div class="v5-stat"><b>88</b><span>部短剧 + 其他官方平台</span></div>
-        <div class="v5-stat"><b>8 · 8</b><span>个主题片单 · 篇观看指南</span></div>
-      </div>
-    </div>
+<style>.v5-short-placeholder{position:absolute;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;pointer-events:none;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.22) 0 13%,transparent 14%),repeating-linear-gradient(45deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px)}.v5-short-placeholder b{font-size:72px;font-weight:800;color:#fff;opacity:.9;line-height:1;font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif}.v5-short-cover-title{position:relative;z-index:0}.v5-short-cover{background:linear-gradient(135deg,#8B6CFF,#FF8FB8)}.v5-short-body h3 a{color:inherit;text-decoration:none}.v5-short-card[data-cat="fantasy"] .v5-short-cover{background:linear-gradient(135deg,#8B6CFF,#FF8FB8)}.v5-short-card[data-cat="xuanhuan"] .v5-short-cover{background:linear-gradient(135deg,#FF6B4A,#FF8FB8)}.v5-short-card[data-cat="guzhuang"] .v5-short-cover{background:linear-gradient(135deg,#D89B3C,#FF8FB8)}.v5-short-card[data-cat="romance"] .v5-short-cover{background:linear-gradient(135deg,#FF8FB8,#FF8FB8)}.v5-short-card[data-cat="growth"] .v5-short-cover{background:linear-gradient(135deg,#36C98E,#FF8FB8)}.v5-short-card[data-cat="family"] .v5-short-cover{background:linear-gradient(135deg,#4FA8FF,#FF8FB8)}.v5-short-card[data-cat="era"] .v5-short-cover{background:linear-gradient(135deg,#F2A93B,#FF8FB8)}.v5-short-card[data-cat="career"] .v5-short-cover{background:linear-gradient(135deg,#258B82,#FF8FB8)}.v5-short-card[data-cat="action"] .v5-short-cover{background:linear-gradient(135deg,#5B6CFF,#FF8FB8)}.v5-short-card[data-cat="sweet"] .v5-short-cover{background:linear-gradient(135deg,#FF9F43,#FF8FB8)}</style><div class="v5-wrap v5-watch-home">
+<section class="v5-watch-top">
+  <p class="v5-eyebrow">看视频 · 官方直达</p>
+  <h1>想看什么，直接点开看</h1>
+  <p class="v5-hero-deck">直播、平台、短剧与片单，点一下去官方页面。</p>
+  <nav class="v5-watch-remote" aria-label="看视频快捷入口">
+    <a href="#live"><b>01</b>看直播</a>
+    <a href="#platforms"><b>02</b>找平台</a>
+    <a href="#shorts"><b>03</b>追短剧</a>
+    <a href="#picks"><b>04</b>今晚看什么</a>
+  </nav>
+  <div class="v5-watch-search" id="watch-search" data-lang="zh">
+  <form class="v5-watch-search-form" role="search" action="#" data-watch-search-form>
+    <label class="v5-sr-only" for="watch-search-input">搜索直播、平台、短剧或片单</label>
+    <input id="watch-search-input" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="搜 CCTV、体育、纪录片、红果、Netflix…" data-watch-search-input aria-controls="watch-search-results" aria-expanded="false">
+    <button class="v5-btn v5-btn-primary" type="submit">搜索</button>
+  </form>
+  <div class="v5-watch-recents" data-watch-recents hidden></div>
+  <div class="v5-watch-search-panel" data-watch-search-panel hidden>
+    <div class="v5-watch-search-status"><span data-watch-search-status role="status" aria-live="polite"></span><button type="button" data-watch-search-clear>清除</button></div>
+    <div class="v5-watch-search-results" id="watch-search-results" data-watch-search-results></div>
   </div>
+</div>
 </section>
 
-<section class="v5-section" id="direct">
-  <div class="v5-section-head">
-    <div><p class="v5-eyebrow">先选入口 · START HERE</p><h2>五个入口，按你现在想看的选</h2><p>每个入口标注官方域名与核验日期。</p></div>
-  </div>
-  <div class="v5-grid v5-grid-2">
-    <div class="v5-card"><span class="v5-sticker">01 · 正在直播 · 86 个入口</span><h3 style="margin:10px 0 6px;font-size:20px"><a href="live/" style="color:inherit">按分类直达官方直播</a></h3><p style="margin:0 0 10px;color:var(--v5-ink-2);line-height:1.65">新闻、体育、财经、科技太空、自然、文化演出、纪录科教与少儿亲子。</p><div class="v5-filter-bar" style="gap:6px"><a class="v5-chip" href="live/category/news/">新闻综合 27</a><a class="v5-chip" href="live/category/sports/">体育 6</a><a class="v5-chip" href="live/category/finance/">财经 6</a><a class="v5-chip" href="live/category/tech/">科技太空 11</a><a class="v5-chip" href="live/category/nature/">自然探索 11</a><a class="v5-chip" href="live/category/culture/">文化演出 10</a><a class="v5-chip" href="live/category/documentary/">纪录与科教 8</a><a class="v5-chip" href="live/category/kids/">少儿与亲子 7</a></div></div>
-    <a class="v5-card v5-card-hover" href="platforms/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">02 · 平台直达 · 40 个平台</span><h3 style="margin:10px 0 6px;font-size:20px">按官方域名直接过去看</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">国内与全球流媒体、纪录片、自然、文化与少儿平台，标明地区、语言与访问门槛。</p><p style="margin:12px 0 0;font-weight:700;color:var(--site-ink)">打开平台直达 →</p></a>
-    <a class="v5-card v5-card-hover" href="shorts/" style="text-decoration:none;color:inherit;display:block"><span class="v5-sticker">03 · 热播短剧</span><h3 style="margin:10px 0 6px;font-size:20px">红果 80 部 + 其他 8 个官方平台</h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">红果 80 部逐部详情（10 类题材），另收哔哩哔哩、芒果TV、腾讯视频、爱奇艺、优酷、抖音、快手、西瓜视频官方入口。</p><p style="margin:12px 0 0;font-weight:700;color:var(--site-ink)">打开热播短剧 →</p></a>
-    <div class="v5-card"><span class="v5-sticker">04 · 精选片单 · 8 个主题</span><h3 style="margin:10px 0 6px;font-size:20px"><a href="picks/" style="color:inherit">今晚看什么、纪录片入门、学镜头……</a></h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65"><a href="picks/#pick-tonight">今晚看什么</a> · <a href="picks/#pick-documentary-intro">纪录片入门</a> · <a href="picks/#pick-learn-shots">学镜头</a> · <a href="picks/#pick-short-drama-rhythm">看短剧节奏</a> · <a href="picks/#pick-ai-shorts">看 AI 短片</a> · <a href="picks/#pick-live-music">看现场与音乐</a> · <a href="picks/#pick-kids-family">亲子一起看</a> · <a href="picks/#pick-how-to-pick-platform">平台怎么选</a>。每个片单含导语与 3–8 个官方入口。</p><a class="v5-btn v5-btn-sm" href="picks/" style="margin-top:12px">打开精选片单 →</a></div>
-    <div class="v5-card"><span class="v5-sticker">05 · 怎么看 · 8 篇指南</span><h3 style="margin:10px 0 6px;font-size:20px"><a href="guides/" style="color:inherit">平台规则、地区登录与找片方法</a></h3><p style="margin:0;color:var(--v5-ink-2);line-height:1.65">直播入口、时区换算、短剧榜单口径与平台选择；另附 <a href="shorts/method/">短剧观看与巡检方法</a> 与 <a href="method/">使用与版权说明</a>。</p><a class="v5-btn v5-btn-sm" href="guides/" style="margin-top:12px">打开观看指南 →</a></div>
-  </div>
-</section>
-
-<section class="v5-section" id="live">
-  <div class="v5-section-head">
-    <div><p class="v5-eyebrow">01 · 全球直播</p><h2>全球直播导航</h2><p>新闻、体育、财经、科技太空、自然慢直播、文化演出、纪录科教与少儿亲子，全部直达官方页面。</p></div>
-    <a class="v5-btn v5-btn-sm" href="live/">查看全部 86 个 →</a>
-  </div>
-  <div class="v5-filter-bar">
-    <a class="v5-chip" href="live/category/news/">新闻综合</a><a class="v5-chip" href="live/category/sports/">体育</a><a class="v5-chip" href="live/category/finance/">财经</a><a class="v5-chip" href="live/category/tech/">科技太空</a><a class="v5-chip" href="live/category/nature/">自然探索</a><a class="v5-chip" href="live/category/culture/">文化演出</a><a class="v5-chip" href="live/category/documentary/">纪录与科教</a><a class="v5-chip" href="live/category/kids/">少儿与亲子</a>
+<section class="v5-watch-sec" id="live">
+  <div class="v5-watch-sec-head"><h2>现在能看 · 官方直播</h2><a href="live/">全部 86 个 →</a></div>
+  <div class="v5-watch-chips" aria-label="直播分类">
+    <a class="v5-chip" href="live/category/news/">新闻综合 27</a><a class="v5-chip" href="live/category/sports/">体育 6</a><a class="v5-chip" href="live/category/finance/">财经 6</a><a class="v5-chip" href="live/category/tech/">科技太空 11</a><a class="v5-chip" href="live/category/nature/">自然探索 11</a><a class="v5-chip" href="live/category/culture/">文化演出 10</a><a class="v5-chip" href="live/category/documentary/">纪录与科教 8</a><a class="v5-chip" href="live/category/kids/">少儿与亲子 7</a>
   </div>
   <div class="v5-grid v5-grid-3">
     <a class="v5-live-card v5-live-card-static" id="live-cctv13" data-status="ok" href="https://tv.cctv.com/live/cctv13/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-13 新闻 cctv-13 新闻 中央广播电视总台 央视新闻频道官方直播页，24 小时新闻与突发事件直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 新闻综合">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">新闻综合</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">新闻综合</span></div>
   <h3>CCTV-13 新闻</h3>
-  <p>央视新闻频道官方直播页，24 小时新闻与突发事件直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。</p>
+  <p>央视新闻频道官方直播页，24 小时新闻与突发事件直播</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-cctv5" data-status="ok" href="https://tv.cctv.com/live/cctv5/" target="_blank" rel="noopener noreferrer nofollow" data-cat="sports" data-q="cctv-5 体育 cctv-5 体育 中央广播电视总台 央视体育频道官方直播页，重点赛事与体育新闻。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 体育">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FFC94D22;color:var(--v5-ink)">体育</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#FFC94D22;color:var(--v5-ink)">体育</span></div>
   <h3>CCTV-5 体育</h3>
-  <p>央视体育频道官方直播页，重点赛事与体育新闻。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。</p>
+  <p>央视体育频道官方直播页，重点赛事与体育新闻</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-cctv2" data-status="ok" href="https://tv.cctv.com/live/cctv2/" target="_blank" rel="noopener noreferrer nofollow" data-cat="finance" data-q="cctv-2 财经 cctv-2 财经 中央广播电视总台 央视财经频道官方直播页，财经新闻与市场观察。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 财经">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">财经</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#36C98E22;color:var(--v5-ink)">财经</span></div>
   <h3>CCTV-2 财经</h3>
-  <p>央视财经频道官方直播页，财经新闻与市场观察。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。</p>
+  <p>央视财经频道官方直播页，财经新闻与市场观察</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-nasa" data-status="ok" href="https://www.nasa.gov/live/" target="_blank" rel="noopener noreferrer nofollow" data-cat="tech" data-q="nasa live nasa live nasa nasa 官方直播入口，发射任务、太空行走与新闻发布会。 所属机构：nasa；语言：english；覆盖：全球。脚本巡检被站点拦截，请以浏览器打开官方页为准。 全球 english 科技太空">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">科技太空</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#8B6CFF22;color:var(--v5-ink)">科技太空</span></div>
   <h3>NASA Live</h3>
-  <p>NASA 官方直播入口，发射任务、太空行走与新闻发布会。 所属机构：NASA；语言：English；覆盖：全球。脚本巡检被站点拦截，请以浏览器打开官方页为准。</p>
+  <p>NASA 官方直播入口，发射任务、太空行走与新闻发布会</p>
   <div class="v5-live-meta"><span>NASA</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-explore" data-status="ok" href="https://explore.org/livecams" target="_blank" rel="noopener noreferrer nofollow" data-cat="nature" data-q="explore.org live cams explore.org live cams explore.org 自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。 所属机构：explore.org；语言：english；覆盖：全球。 全球 english 自然探索">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">自然探索</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#258B8222;color:var(--v5-ink)">自然探索</span></div>
   <h3>explore.org Live Cams</h3>
-  <p>自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。 所属机构：Explore.org；语言：English；覆盖：全球。</p>
+  <p>自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头</p>
   <div class="v5-live-meta"><span>Explore.org</span><span>·</span><span>全球</span><span>·</span><span>English</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-cctv11" data-status="ok" href="https://tv.cctv.com/live/cctv11/" target="_blank" rel="noopener noreferrer nofollow" data-cat="culture" data-q="cctv-11 戏曲 cctv-11 戏曲 中央广播电视总台 央视戏曲频道官方直播页，京剧、越剧等戏曲节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 文化演出">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF8FB822;color:var(--v5-ink)">文化演出</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#FF8FB822;color:var(--v5-ink)">文化演出</span></div>
   <h3>CCTV-11 戏曲</h3>
-  <p>央视戏曲频道官方直播页，京剧、越剧等戏曲节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。</p>
+  <p>央视戏曲频道官方直播页，京剧、越剧等戏曲节目</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
-<a class="v5-live-card v5-live-card-static" id="live-cctv9" data-status="blocked" href="https://tv.cctv.com/live/cctv9/" target="_blank" rel="noopener noreferrer nofollow" data-cat="documentary" data-q="cctv-9 纪录 cctv-9 纪录 中央广播电视总台 央视纪录频道官方直播页，自然、历史与社会纪录片。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。脚本巡检被站点拦截，请以浏览器打开官方页为准。 中国大陆 中文 纪录与科教">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#5B6CFF22;color:var(--v5-ink)">纪录与科教</span></div>
-  <h3>CCTV-9 纪录</h3>
-  <p>央视纪录频道官方直播页，自然、历史与社会纪录片。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。脚本巡检被站点拦截，请以浏览器打开官方页为准。</p>
+<a class="v5-live-card v5-live-card-static" id="live-cctv10" data-status="ok" href="https://tv.cctv.com/live/cctv10/" target="_blank" rel="noopener noreferrer nofollow" data-cat="documentary" data-q="cctv-10 科教 cctv-10 科教 中央广播电视总台 央视科教频道官方直播页，科普、探索与文化节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 纪录与科教">
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#5B6CFF22;color:var(--v5-ink)">纪录与科教</span></div>
+  <h3>CCTV-10 科教</h3>
+  <p>央视科教频道官方直播页，科普、探索与文化节目</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
 <a class="v5-live-card v5-live-card-static" id="live-cctv14" data-status="ok" href="https://tv.cctv.com/live/cctvchild/" target="_blank" rel="noopener noreferrer nofollow" data-cat="kids" data-q="cctv-14 少儿 cctv-14 少儿 中央广播电视总台 央视少儿频道官方直播页，动画、益智与亲子节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 少儿与亲子">
-  <div class="v5-live-top"><span class="v5-live-dot">官方直播入口</span><span class="v5-tag" style="background:#FF8FB822;color:var(--v5-ink)">少儿与亲子</span></div>
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#FF8FB822;color:var(--v5-ink)">少儿与亲子</span></div>
   <h3>CCTV-14 少儿</h3>
-  <p>央视少儿频道官方直播页，动画、益智与亲子节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。</p>
+  <p>央视少儿频道官方直播页，动画、益智与亲子节目</p>
   <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
-  <span class="v5-live-go">去官方页面看直播 →</span>
+  <span class="v5-live-go">打开官方直播 →</span>
+</a>
+<a class="v5-live-card v5-live-card-static" id="live-cctv1" data-status="ok" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener noreferrer nofollow" data-cat="news" data-q="cctv-1 综合 cctv-1 综合 中央广播电视总台 央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。 中国大陆 中文 新闻综合">
+  <div class="v5-live-top"><span class="v5-live-dot">官方直达</span><span class="v5-tag" style="background:#FF6B4A22;color:var(--v5-ink)">新闻综合</span></div>
+  <h3>CCTV-1 综合</h3>
+  <p>央视综合频道官方直播页，新闻联播、晚间新闻与重点节目</p>
+  <div class="v5-live-meta"><span>中央广播电视总台</span><span>·</span><span>中国大陆</span><span>·</span><span>中文</span></div>
+  <span class="v5-live-go">打开官方直播 →</span>
 </a>
   </div>
-  <p class="v5-small v5-muted" style="margin-top:12px">上面是每个分类各挑 1 个代表入口，共 8 个；全部 86 个官方直播入口见 <a href="live/">全球直播导航</a>。</p>
 </section>
 
-<section class="v5-section" id="shorts">
-  <div class="v5-section-head">
-    <div><p class="v5-eyebrow">02 · 热播短剧</p><h2>热播短剧分类推荐</h2><p>数据整理自红果短剧官网 2026-12-18 公开热播榜与分类页；2026-12-27 已逐条复核全部官方详情页与封面。不存储剧集，只提供官方详情链接。</p></div>
-    <a class="v5-btn v5-btn-sm" href="shorts/">查看全部 80 部 →</a>
-  </div>
-  <div class="v5-filter-bar">
+<section class="v5-watch-sec" id="shorts">
+  <div class="v5-watch-sec-head"><h2>热播短剧 · 点封面去红果</h2><a href="shorts/">全部 80 部 + 8 平台 →</a></div>
+  <div class="v5-watch-chips" aria-label="短剧题材">
     <a class="v5-chip" href="shorts/category/fantasy/">奇幻脑洞</a><a class="v5-chip" href="shorts/category/xuanhuan/">玄幻仙侠</a><a class="v5-chip" href="shorts/category/guzhuang/">古装权谋</a><a class="v5-chip" href="shorts/category/romance/">情感恋爱</a><a class="v5-chip" href="shorts/category/growth/">女性成长</a><a class="v5-chip" href="shorts/category/family/">家庭温情</a><a class="v5-chip" href="shorts/category/era/">年代奋斗</a><a class="v5-chip" href="shorts/category/career/">职场逆袭</a><a class="v5-chip" href="shorts/category/action/">悬疑动作</a><a class="v5-chip" href="shorts/category/sweet/">甜宠萌宝</a>
   </div>
-  <div class="v5-grid v5-grid-3">
+  <div class="v5-grid v5-grid-4">
     <article class="v5-short-card" id="short-7717682679008742424" data-cat="fantasy" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7717682679008742424" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《公路求生榜一第四季》">
     <span class="v5-short-placeholder" aria-hidden="true"><b>公</b></span>
     <span class="v5-short-rank">热播 #1</span>
     <span class="v5-short-type">漫剧</span>
     <img src="https://p3-novel.byteimg.com/novel-pic/0104dcebb96f21b4ad5ab3596d70c9c1~tplv-shrink:640:0.image" alt="公路求生榜一第四季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">公路求生榜一第四季</span>
-  </div>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7717682679008742424/" style="color:inherit;text-decoration:none">公路求生榜一第四季</a></h3>
+    <h3><a href="shorts/detail/7717682679008742424/">公路求生榜一第四季</a></h3>
     
     <div class="v5-short-metrics"><span><b>7436万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 191 集</span></div>
-    <p>独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜…</p>
+    <p>独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S…</p>
     <div class="v5-short-foot">
       <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">奇幻</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7717682679008742424" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
-    </div>
-  </div>
-</article>
-<article class="v5-short-card" id="short-7717656028162051134" data-cat="fantasy" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
-    <span class="v5-short-placeholder" aria-hidden="true"><b>觉</b></span>
-    <span class="v5-short-rank">热播 #2</span>
-    <span class="v5-short-type">漫剧</span>
-    <img src="https://p6-novel.byteimg.com/novel-pic/2e17e520701cf03d813a5e98cb7621af~tplv-shrink:640:0.image" alt="觉醒伪神：神明弃我我自为神10 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">觉醒伪神：神明弃我我自为神10</span>
-  </div>
-  <div class="v5-short-body">
-    <h3><a href="shorts/detail/7717656028162051134/" style="color:inherit;text-decoration:none">觉醒伪神：神明弃我我自为神10</a></h3>
-    
-    <div class="v5-short-metrics"><span><b>7118万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 200 集</span></div>
-    <p>龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人…</p>
-    <div class="v5-short-foot">
-      <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">奇幻</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7717656028162051134" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
-    </div>
-  </div>
-</article>
-<article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #4FA8FF, #FF8FB8)">
-    <span class="v5-short-placeholder" aria-hidden="true"><b>五</b></span>
-    <span class="v5-short-rank">热播 #3</span>
-    <span class="v5-short-type">漫剧</span>
-    <img src="https://p3-novel.byteimg.com/novel-pic/b26153bc5fab33c8a5f8c8f646f8343e~tplv-shrink:640:0.image" alt="五零崽崽：我真是一颗好蛋第6季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">五零崽崽：我真是一颗好蛋第6季</span>
-  </div>
-  <div class="v5-short-body">
-    <h3><a href="shorts/detail/7718390600701070398/" style="color:inherit;text-decoration:none">五零崽崽：我真是一颗好蛋第6季</a></h3>
-    
-    <div class="v5-short-metrics"><span><b>6891万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 162 集</span></div>
-    <p>顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。…</p>
-    <div class="v5-short-foot">
-      <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">家庭</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7718390600701070398" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
     </div>
   </div>
 </article>
 <article class="v5-short-card" id="short-7711686067681758270" data-cat="xuanhuan" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF6B4A, #FF8FB8)">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7711686067681758270" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《贴地武夫，谁教他练剑起飞的！第一季》">
     <span class="v5-short-placeholder" aria-hidden="true"><b>贴</b></span>
     <span class="v5-short-rank">热播 #4</span>
     <span class="v5-short-type">漫剧</span>
     <img src="https://p6-novel.byteimg.com/novel-pic/d317065735fdf8c89fa43e5766d515a4~tplv-shrink:640:0.image" alt="贴地武夫，谁教他练剑起飞的！第一季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">贴地武夫，谁教他练剑起飞的！第一季</span>
-  </div>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7711686067681758270/" style="color:inherit;text-decoration:none">贴地武夫，谁教他练剑起飞的！第一季</a></h3>
+    <h3><a href="shorts/detail/7711686067681758270/">贴地武夫，谁教他练剑起飞的！第一季</a></h3>
     
     <div class="v5-short-metrics"><span><b>6701万</b> 热度</span><span>·</span><span>9 分</span><span>·</span><span>全 655 集</span></div>
-    <p>武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实…</p>
+    <p>武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无…</p>
     <div class="v5-short-foot">
       <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">玄幻</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7711686067681758270" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
     </div>
   </div>
 </article>
 <article class="v5-short-card" id="short-7715133848593386521" data-cat="guzhuang" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #D89B3C, #FF8FB8)">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7715133848593386521" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《十年藏锋，一朝天下》">
     <span class="v5-short-placeholder" aria-hidden="true"><b>十</b></span>
     <span class="v5-short-rank">热播 #5</span>
     <span class="v5-short-type">AI剧</span>
     <img src="https://p3-novel.byteimg.com/novel-pic/76d7dceb97792b3129941b2015e8bccd~tplv-shrink:640:0.image" alt="十年藏锋，一朝天下 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">十年藏锋，一朝天下</span>
-  </div>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7715133848593386521/" style="color:inherit;text-decoration:none">十年藏锋，一朝天下</a></h3>
+    <h3><a href="shorts/detail/7715133848593386521/">十年藏锋，一朝天下</a></h3>
     
     <div class="v5-short-metrics"><span><b>6670万</b> 热度</span><span>·</span><span>8.1 分</span></div>
-    <p>大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，…</p>
+    <p>大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满…</p>
     <div class="v5-short-foot">
       <span class="v5-res-meta"><span class="v5-tag">AI剧</span><span class="v5-tag">古装</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7715133848593386521" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
     </div>
   </div>
 </article>
 <article class="v5-short-card" id="short-7716027118269778969" data-cat="romance" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF8FB8, #FF8FB8)">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7716027118269778969" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《闪婚老公动了心》">
     <span class="v5-short-placeholder" aria-hidden="true"><b>闪</b></span>
     <span class="v5-short-rank">热播 #6</span>
     <span class="v5-short-type">真人剧</span>
     <img src="https://p6-novel.byteimg.com/novel-pic/ac13f1a45d039114876a1ea0710b9752~tplv-shrink:640:0.image" alt="闪婚老公动了心 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">闪婚老公动了心</span>
-  </div>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7716027118269778969/" style="color:inherit;text-decoration:none">闪婚老公动了心</a></h3>
+    <h3><a href="shorts/detail/7716027118269778969/">闪婚老公动了心</a></h3>
     
     <div class="v5-short-metrics"><span><b>6636万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 84 集</span></div>
-    <p>为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择…</p>
+    <p>为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个…</p>
     <div class="v5-short-foot">
       <span class="v5-res-meta"><span class="v5-tag">真人剧</span><span class="v5-tag">爱情</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7716027118269778969" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7714345386122431512" data-cat="romance" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #FF8FB8, #FF8FB8)">
-    <span class="v5-short-placeholder" aria-hidden="true"><b>与</b></span>
-    <span class="v5-short-rank">热播 #7</span>
-    <span class="v5-short-type">真人剧</span>
-    <img src="https://p3-novel.byteimg.com/novel-pic/c3f120e14120d3b7aaeac460e4b8a022~tplv-shrink:640:0.image" alt="与君朝朝赴明月 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">与君朝朝赴明月</span>
-  </div>
+<article class="v5-short-card" id="short-7714901876327599128" data-cat="growth" data-origin="hongguo">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7714901876327599128" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《七零漂亮小媳妇不追了》">
+    <span class="v5-short-placeholder" aria-hidden="true"><b>七</b></span>
+    <span class="v5-short-rank">热播 #16</span>
+    <span class="v5-short-type">AI剧</span>
+    <img src="https://p6-novel.byteimg.com/novel-pic/b48f37ec8ccff503cce6db448d43fb87~tplv-shrink:640:0.image" alt="七零漂亮小媳妇不追了 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">七零漂亮小媳妇不追了</span>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7714345386122431512/" style="color:inherit;text-decoration:none">与君朝朝赴明月</a></h3>
+    <h3><a href="shorts/detail/7714901876327599128/">七零漂亮小媳妇不追了</a></h3>
     
-    <div class="v5-short-metrics"><span><b>6559万</b> 热度</span><span>·</span><span>9.4 分</span><span>·</span><span>全 79 集</span></div>
-    <p>乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边…</p>
+    <div class="v5-short-metrics"><span><b>6015万</b> 热度</span><span>·</span><span>5.9 分</span><span>·</span><span>全 128 集</span></div>
+    <p>七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他…</p>
     <div class="v5-short-foot">
-      <span class="v5-res-meta"><span class="v5-tag">真人剧</span><span class="v5-tag">爱情</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7714345386122431512" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
+      <span class="v5-res-meta"><span class="v5-tag">AI剧</span><span class="v5-tag">成长</span></span>
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7717114600717569048" data-cat="fantasy" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
-    <span class="v5-short-placeholder" aria-hidden="true"><b>异</b></span>
-    <span class="v5-short-rank">热播 #8</span>
+<article class="v5-short-card" id="short-7718390600701070398" data-cat="family" data-origin="hongguo">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7718390600701070398" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《五零崽崽：我真是一颗好蛋第6季》">
+    <span class="v5-short-placeholder" aria-hidden="true"><b>五</b></span>
+    <span class="v5-short-rank">热播 #3</span>
     <span class="v5-short-type">漫剧</span>
-    <img src="https://p3-novel.byteimg.com/novel-pic/238167dcb406b9cfbe5bbc3970a6ee8d~tplv-shrink:640:0.image" alt="异域新序第二季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">异域新序第二季</span>
-  </div>
+    <img src="https://p3-novel.byteimg.com/novel-pic/b26153bc5fab33c8a5f8c8f646f8343e~tplv-shrink:640:0.image" alt="五零崽崽：我真是一颗好蛋第6季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">五零崽崽：我真是一颗好蛋第6季</span>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7717114600717569048/" style="color:inherit;text-decoration:none">异域新序第二季</a></h3>
+    <h3><a href="shorts/detail/7718390600701070398/">五零崽崽：我真是一颗好蛋第6季</a></h3>
     
-    <div class="v5-short-metrics"><span><b>6502万</b> 热度</span><span>·</span><span>9.2 分</span><span>·</span><span>全 106 集</span></div>
-    <p>在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥…</p>
+    <div class="v5-short-metrics"><span><b>6891万</b> 热度</span><span>·</span><span>9.3 分</span><span>·</span><span>全 162 集</span></div>
+    <p>顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了…</p>
     <div class="v5-short-foot">
-      <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">奇幻</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7717114600717569048" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
+      <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">家庭</span></span>
     </div>
   </div>
 </article>
-<article class="v5-short-card" id="short-7718297401026432062" data-cat="fantasy" data-origin="hongguo">
-  <div class="v5-short-cover" style="background:linear-gradient(135deg, #8B6CFF, #FF8FB8)">
-    <span class="v5-short-placeholder" aria-hidden="true"><b>根</b></span>
-    <span class="v5-short-rank">热播 #9</span>
-    <span class="v5-short-type">漫剧</span>
-    <img src="https://p6-novel.byteimg.com/novel-pic/d8c2a81a797fb5bb2cd99abd582af666~tplv-shrink:640:0.image" alt="根本没有这种副本第四季 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">根本没有这种副本第四季</span>
-  </div>
+<article class="v5-short-card" id="short-7719033944179493950" data-cat="era" data-origin="hongguo">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7719033944179493950" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《八零小媳妇，我靠破烂发家致富》">
+    <span class="v5-short-placeholder" aria-hidden="true"><b>八</b></span>
+    <span class="v5-short-rank">热播 #21</span>
+    <span class="v5-short-type">年代</span>
+    <img src="https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/311124/static/online/742/empty_play_v3.0fd69bf57ee24dc9fd38a59820508410.png" alt="八零小媳妇，我靠破烂发家致富 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">八零小媳妇，我靠破烂发家致富</span>
+  </a>
   <div class="v5-short-body">
-    <h3><a href="shorts/detail/7718297401026432062/" style="color:inherit;text-decoration:none">根本没有这种副本第四季</a></h3>
+    <h3><a href="shorts/detail/7719033944179493950/">八零小媳妇，我靠破烂发家致富</a></h3>
     
-    <div class="v5-short-metrics"><span><b>6256万</b> 热度</span><span>·</span><span>8.8 分</span><span>·</span><span>全 112 集</span></div>
-    <p>诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此…</p>
+    <div class="v5-short-metrics"><span>全 86 集</span></div>
+    <p>苏晚禾意外来到八十年代，成了山村苏家木讷的姑娘。娘家盘算着拿她换取好处，将她安…</p>
     <div class="v5-short-foot">
-      <span class="v5-res-meta"><span class="v5-tag">漫剧</span><span class="v5-tag">奇幻</span></span>
-      <a href="https://hongguoduanju.com/detail?series_id=7718297401026432062" target="_blank" rel="noopener noreferrer nofollow">去红果看正片 →</a>
+      <span class="v5-res-meta"><span class="v5-tag">年代</span><span class="v5-tag">人生转折</span></span>
+    </div>
+  </div>
+</article>
+<article class="v5-short-card" id="short-7714261511379618840" data-cat="career" data-origin="hongguo">
+  <a class="v5-short-cover v5-short-cover-link" href="https://hongguoduanju.com/detail?series_id=7714261511379618840" target="_blank" rel="noopener noreferrer nofollow" aria-label="打开官方页面看《自掏腰包，修整空地办车场》">
+    <span class="v5-short-placeholder" aria-hidden="true"><b>自</b></span>
+    <span class="v5-short-rank">热播 #15</span>
+    <span class="v5-short-type">AI剧</span>
+    <img src="https://p6-novel.byteimg.com/novel-pic/f4e1b712126e94c9d9b37175d2810ce6~tplv-shrink:640:0.image" alt="自掏腰包，修整空地办车场 官方封面" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" width="320" height="480"><span class="v5-short-cover-title">自掏腰包，修整空地办车场</span>
+  </a>
+  <div class="v5-short-body">
+    <h3><a href="shorts/detail/7714261511379618840/">自掏腰包，修整空地办车场</a></h3>
+    
+    <div class="v5-short-metrics"><span><b>6017万</b> 热度</span><span>·</span><span>7.4 分</span><span>·</span><span>全 59 集</span></div>
+    <p>徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的…</p>
+    <div class="v5-short-foot">
+      <span class="v5-res-meta"><span class="v5-tag">AI剧</span><span class="v5-tag">都市</span></span>
     </div>
   </div>
 </article>
   </div>
-  <p class="v5-note" style="margin-top:16px">版权提示：短剧封面与剧集内容版权归原平台及权利人所有；本站仅展示官方公开榜单信息并链接至官方详情页。若你是权利人并希望调整条目，请联系我们。</p>
+</section>
+
+<section class="v5-watch-sec" id="platforms">
+  <div class="v5-watch-sec-head"><h2>平台直达 · 按地区找</h2><a href="platforms/">全部 40 个 →</a></div>
+  <div class="v5-watch-chips" role="group" aria-label="平台地区">
+    <button type="button" class="v5-chip is-active" data-plat-region="all" aria-pressed="true">全部</button>
+    <button type="button" class="v5-chip" data-plat-region="cn" aria-pressed="false">中国大陆</button><button type="button" class="v5-chip" data-plat-region="global" aria-pressed="false">全球/多地区</button><button type="button" class="v5-chip" data-plat-region="us" aria-pressed="false">美国</button><button type="button" class="v5-chip" data-plat-region="uk" aria-pressed="false">英国</button><button type="button" class="v5-chip" data-plat-region="europe" aria-pressed="false">欧洲</button>
+  </div>
+  <div class="v5-watch-plat-grid" data-plat-grid>
+    <a class="v5-watch-plat" href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>哔哩哔哩</b><small>长短视频 · 直播 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.mgtv.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>芒果TV</b><small>长短视频 · 直播 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://v.qq.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>腾讯视频</b><small>长短视频 · 剧集 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.iqiyi.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>爱奇艺</b><small>长短视频 · 剧集 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>抖音</b><small>长短视频 · 直播 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.youku.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="cn"><b>优酷</b><small>长短视频 · 剧集 · 中国大陆</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="global"><b>YouTube</b><small>长短视频 · 直播 · 全球/多地区</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer nofollow" data-region="global"><b>Netflix</b><small>长短视频 · 电影 · 全球/多地区</small><span>需登录/会员 ↗</span></a>
+<a class="v5-watch-plat" href="https://pluto.tv/" target="_blank" rel="noopener noreferrer nofollow" data-region="us europe"><b>Pluto TV</b><small>直播 · 长短视频 · 美国 / 欧洲</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener noreferrer nofollow" data-region="uk"><b>BBC iPlayer</b><small>直播 · 长短视频 · 英国</small><span>需登录/会员 ↗</span></a>
+<a class="v5-watch-plat" href="https://operavision.eu/" target="_blank" rel="noopener noreferrer nofollow" data-region="europe"><b>OperaVision</b><small>文化演出 · 音乐 · 欧洲</small><span>官方直达 ↗</span></a>
+<a class="v5-watch-plat" href="https://archive.org/details/movies" target="_blank" rel="noopener noreferrer nofollow" data-region="global"><b>互联网档案馆影视库</b><small>长短视频 · 档案 · 全球/多地区</small><span>官方直达 ↗</span></a>
+  </div>
+  <p class="v5-watch-plat-empty" data-plat-empty hidden>这个地区暂时没有首页推荐，<a href="platforms/">去全部平台里看 →</a></p>
+</section>
+
+<section class="v5-watch-sec" id="picks">
+  <div class="v5-watch-sec-head"><h2>今晚看什么 · 编辑片单</h2><a href="picks/">全部 8 个片单 →</a></div>
+  <div class="v5-watch-picks">
+    <article class="v5-watch-pick" id="pick-tonight">
+      <h3><a href="picks/#pick-tonight">今晚看什么</a></h3>
+      <p>不想翻榜单，只想在 10 分钟内找到一个能看的入口：先开一部长片，或者去红果刷一部竖屏短剧。</p>
+      <div class="v5-pick-links"><a href="https://hongguoduanju.com/" target="_blank" rel="noopener noreferrer nofollow">红果短剧 ↗</a><a href="https://www.mgtv.com/" target="_blank" rel="noopener noreferrer nofollow">芒果TV ↗</a><a href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer nofollow">哔哩哔哩 ↗</a></div>
+    </article>
+<article class="v5-watch-pick" id="pick-documentary-intro">
+      <h3><a href="picks/#pick-documentary-intro">纪录片入门</a></h3>
+      <p>从官方纪录片平台和长期更新的频道开始，先看结构，再学怎么把真实素材剪成故事。</p>
+      <div class="v5-pick-links"><a href="https://www.docuchina.cn/" target="_blank" rel="noopener noreferrer nofollow">中国纪录片网 ↗</a><a href="https://tv.cctv.com/live/cctv9/" target="_blank" rel="noopener noreferrer nofollow">CCTV-9 纪录 ↗</a><a href="https://curiositystream.com/" target="_blank" rel="noopener noreferrer nofollow">Curiosity Stream ↗</a></div>
+    </article>
+<article class="v5-watch-pick" id="pick-learn-shots">
+      <h3><a href="picks/#pick-learn-shots">学镜头</a></h3>
+      <p>看片也是学镜头：带着“这一镜为什么这样拍”去看，比刷十条剪辑教程更有效。</p>
+      <div class="v5-pick-links"><a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer nofollow">Vimeo ↗</a><a href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer nofollow">哔哩哔哩 ↗</a><a href="https://www.ted.com/" target="_blank" rel="noopener noreferrer nofollow">TED ↗</a></div>
+    </article>
+<article class="v5-watch-pick" id="pick-short-drama-rhythm">
+      <h3><a href="picks/#pick-short-drama-rhythm">看短剧节奏</a></h3>
+      <p>竖屏短剧的钩子、反转与投流节奏都在前 3 秒和每集结尾。去官方平台看正片，再配两篇拆解。</p>
+      <div class="v5-pick-links"><a href="https://hongguoduanju.com/" target="_blank" rel="noopener noreferrer nofollow">红果短剧 ↗</a><a href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer nofollow">抖音 ↗</a><a href="https://www.mgtv.com/" target="_blank" rel="noopener noreferrer nofollow">芒果TV ↗</a></div>
+    </article>
+  </div>
+  <p class="v5-watch-foot-line"><a href="picks/">全部片单</a> · <a href="guides/">观看指南</a> · <a href="method/">使用与版权说明</a></p>
 </section>
 </div>
 </main>
@@ -380,6 +396,134 @@
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab is-active" href="https://watch.tvcn.org/" aria-current="page" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
 <script src="./assets/v5.js?v=9ceaef15" defer></script>
-
+<script src="data/watch-index.js?v=9134c1349b"></script><script>(function(){
+  var root=document.getElementById('watch-search');
+  if(!root) return;
+  var en=root.getAttribute('data-lang')==='en';
+  var L=en?{groups:{live:'Live TV · official',platform:'Platforms · official',short:'Short dramas · official',pick:'Curated picks'},open:'Open ↗',view:'Open list →',direct:'Official',blocked:'Script-blocked · open in browser',login:'Sign-in / membership',region:'Region-limited',list:'Curated list',found:'{n} matches · Enter opens the first',none:'No match. Try another word or pick an entry below:',more:'Show all {n} ↓',clear:'Clear',recent:'Recent:',chips:{live:'Live TV',platform:'Platforms',short:'Short dramas',pick:'Picks'},empty:'No matches for “{q}”. Try CCTV, NBA, documentary or Netflix.'}:{groups:{live:'直播 · 官方直达',platform:'平台 · 官方直达',short:'短剧 · 红果官方',pick:'片单 · 编辑精选'},open:'打开 ↗',view:'看片单 →',direct:'官方直达',blocked:'脚本受限 · 用浏览器打开',login:'需登录/会员',region:'仅特定地区',list:'主题片单',found:'找到 {n} 条 · 回车打开第一条',none:'没有匹配，换个词试试，或直接点下面的入口：',more:'查看全部 {n} 条 ↓',clear:'清除',recent:'最近搜过：',chips:{live:'看直播',platform:'找平台',short:'追短剧',pick:'今晚看什么'},empty:'没有找到“{q}”相关结果。试试 CCTV、NBA、纪录片、红果或 Netflix。'};
+  var input=root.querySelector('[data-watch-search-input]');
+  var form=root.querySelector('[data-watch-search-form]');
+  var panel=root.querySelector('[data-watch-search-panel]');
+  var results=root.querySelector('[data-watch-search-results]');
+  var status=root.querySelector('[data-watch-search-status]');
+  var recentsBox=root.querySelector('[data-watch-recents]');
+  var clearBtn=root.querySelector('[data-watch-search-clear]');
+  if(!input||!panel||!results) return;
+  var raw=(window.WATCH_INDEX&&window.WATCH_INDEX.items)||[];
+  var order=['live','platform','short','pick'];
+  var expanded={};
+  var norm=function(s){return String(s||'').toLowerCase().replace(/[\s\u3000·\-_,，。、\/|:：;；()（）\[\]【】"'“”‘’!?！？]/g,'');};
+  var items=raw.map(function(x){
+    return {x:x,t:norm(x.title),a:norm((x.aliases||[]).join(' ')),k:norm((x.keywords||[]).join(' ')),c:norm(x.categoryLabel)};
+  });
+  function score(it,q){
+    if(!q) return 0;
+    if(it.t===q) return 100;
+    if(it.t.indexOf(q)!==-1) return 70;
+    if(it.a.indexOf(q)!==-1) return 45;
+    if(it.k.indexOf(q)!==-1) return 25;
+    if(it.c.indexOf(q)!==-1) return 12;
+    return 0;
+  }
+  function search(q){
+    var nq=norm(q); var out=[];
+    if(!nq) return out;
+    items.forEach(function(it){var s=score(it,nq); if(s) out.push({x:it.x,s:s});});
+    out.sort(function(a,b){return b.s-a.s||((a.x.rank||999)-(b.x.rank||999));});
+    return out;
+  }
+  function accessText(x){
+    if(x.type==='pick') return L.list;
+    if(x.access==='login') return L.login;
+    if(x.access==='region') return L.region;
+    if(x.access==='script-blocked') return L.blocked;
+    return L.direct;
+  }
+  function metaText(x){
+    var parts=[];
+    if(x.categoryLabel) parts.push(x.categoryLabel);
+    if(x.brief) parts.push(x.brief);
+    if(x.region) parts.push(x.region);
+    parts.push(accessText(x));
+    return parts.join(' · ');
+  }
+  function el(tag,cls,text){var n=document.createElement(tag); if(cls) n.className=cls; if(text!==undefined) n.textContent=text; return n;}
+  function row(x){
+    var a=el('a','v5-watch-result'); a.href=x.officialUrl||x.detailPath||'#';
+    if(x.officialUrl){a.target='_blank'; a.rel='noopener noreferrer nofollow';}
+    var main=el('span','v5-watch-result-main');
+    main.appendChild(el('span','v5-watch-result-title',x.title));
+    main.appendChild(el('span','v5-watch-result-meta',metaText(x)));
+    a.appendChild(main);
+    a.appendChild(el('span','v5-watch-result-go',x.officialUrl?L.open:L.view));
+    return a;
+  }
+  function emptyState(q){
+    results.innerHTML='';
+    var p=el('p','v5-watch-empty',L.empty.replace('{q}',q));
+    results.appendChild(p);
+    var chips=el('div','v5-watch-empty-chips');
+    order.forEach(function(t){var a=el('a','v5-chip',L.chips[t]); a.href='#'+t; chips.appendChild(a);});
+    results.appendChild(chips);
+    status.textContent=L.none;
+  }
+  function render(keep){
+    var q=input.value.trim();
+    recentsBox.hidden=true;
+    if(!q){panel.hidden=true; results.innerHTML=''; input.setAttribute('aria-expanded','false'); showRecents(); return;}
+    if(!keep) expanded={};
+    var matched=search(q);
+    panel.hidden=false; input.setAttribute('aria-expanded','true');
+    if(!matched.length){emptyState(q); return;}
+    status.textContent=L.found.replace('{n}',matched.length);
+    results.innerHTML='';
+    var groups={};
+    matched.forEach(function(m){(groups[m.x.type]||(groups[m.x.type]=[])).push(m.x);});
+    var first=true;
+    order.forEach(function(type){
+      var list=groups[type]; if(!list||!list.length) return;
+      results.appendChild(el('p','v5-watch-result-group',L.groups[type]));
+      var cap=expanded[type]?list.length:Math.min(list.length,4);
+      for(var i=0;i<cap;i++){var a=row(list[i]); if(first){a.classList.add('is-first'); first=false;} results.appendChild(a);}
+      if(list.length>4&&!expanded[type]){
+        var more=el('button','v5-watch-more',L.more.replace('{n}',list.length));
+        more.type='button'; more.setAttribute('data-more',type); results.appendChild(more);
+      }
+    });
+  }
+  var RKEY='tvcn-watch-recents-v1';
+  function readRecents(){try{var a=JSON.parse(localStorage.getItem(RKEY)||'[]'); return Array.isArray(a)?a.filter(function(x){return typeof x==='string'&&x;}).slice(0,5):[];}catch(e){return [];}}
+  function addRecent(q){q=String(q||'').trim(); if(!q) return; var a=readRecents().filter(function(x){return x!==q;}); a.unshift(q); a=a.slice(0,5); try{localStorage.setItem(RKEY,JSON.stringify(a));}catch(e){}}
+  function showRecents(){
+    var a=readRecents(); recentsBox.innerHTML=''; recentsBox.hidden=!a.length;
+    if(!a.length) return;
+    recentsBox.appendChild(el('span','',L.recent));
+    a.forEach(function(q){var b=el('button','v5-watch-recent',q); b.type='button'; b.addEventListener('click',function(){input.value=q; expanded={}; render(false); input.focus();}); recentsBox.appendChild(b);});
+  }
+  function closePanel(){panel.hidden=true; results.innerHTML=''; input.setAttribute('aria-expanded','false');}
+  input.addEventListener('input',function(){expanded={}; render(false);});
+  input.addEventListener('focus',function(){if(!input.value.trim()) showRecents();});
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault(); var first=results.querySelector('a.v5-watch-result'); if(first){first.click();} else if(input.value.trim()){expanded={}; render(false);}}
+    else if(e.key==='Escape'){e.preventDefault(); if(input.value){input.value=''; expanded={}; closePanel(); showRecents();} else {input.blur(); recentsBox.hidden=true;}}
+  });
+  if(form) form.addEventListener('submit',function(e){e.preventDefault(); var first=results.querySelector('a.v5-watch-result'); if(first){first.click();} else {expanded={}; render(false);}});
+  if(clearBtn) clearBtn.addEventListener('click',function(){input.value=''; expanded={}; closePanel(); showRecents(); input.focus();});
+  results.addEventListener('click',function(e){
+    var t=e.target; if(!t||!t.closest) return;
+    var more=t.closest('[data-more]');
+    if(more){expanded[more.getAttribute('data-more')]=true; render(true); return;}
+    var a=t.closest('a.v5-watch-result');
+    if(a){addRecent(input.value); return;}
+    if(t.closest('.v5-watch-empty-chips a')){closePanel(); recentsBox.hidden=true; input.blur();}
+  });
+  document.addEventListener('click',function(e){if(!root.contains(e.target)) recentsBox.hidden=true;});
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey) return;
+    var t=e.target; var tag=t&&t.tagName?t.tagName.toLowerCase():'';
+    if(tag==='input'||tag==='textarea'||tag==='select'||(t&&t.isContentEditable)) return;
+    e.preventDefault(); input.focus(); input.select&&input.select();
+  });
+})();</script><script>(function(){var root=document.getElementById('platforms');if(!root)return;var btns=[].slice.call(root.querySelectorAll('[data-plat-region]'));var cards=[].slice.call(root.querySelectorAll('.v5-watch-plat'));var empty=root.querySelector('[data-plat-empty]');btns.forEach(function(b){b.addEventListener('click',function(){var r=b.getAttribute('data-plat-region');var n=0;btns.forEach(function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});cards.forEach(function(c){var on=r==='all'||(' '+c.getAttribute('data-region')+' ').indexOf(' '+r+' ')!==-1;c.hidden=!on;if(on)n++;});if(empty)empty.hidden=n!==0;});});})();</script>
 </body>
 </html>
