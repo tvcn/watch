@@ -1,164 +1,1424 @@
 {
   "meta": {
-    "title": "全球直播导航",
-    "updatedAt": "2026-12-28",
-    "note": "本站只导航各机构官方公开直播页，不托管、不盗链直播流；入口可能因机构排期或地区限制变化，失效时请以官方页面为准。2026-12-28 在保留全部原入口的基础上，为纪录、少儿、文化、科技与自然类补充了官方入口。",
-    "verifiedAt": "2026-12-28",
-    "verificationMethod": "对 64 个官方入口做 HTTP 实测（curl 跟随跳转，200–399 视为可达；401/403/429 记为“站点可达但拦截脚本”），并逐条记录 verifiedAt 与 lastStatus；失效入口改用官方新地址。",
-    "total": 86,
+    "title": "官方直播导航 · 央视、卫视与看电视",
+    "updatedAt": "2026-12-31",
+    "note": "中文版官方直播导航：央视 20 个频道、全国 33 个卫视与教育台、10 个看电视聚合入口，以及新闻、体育、财经、科技、自然、文化、纪录、少儿分类。本站只导航官方公开页面，不托管、不转播直播流；节目与地区限制以官方页为准。",
+    "verifiedAt": "2026-12-31",
+    "verificationMethod": "2026-12-31 对全部入口做 HTTP 实测（curl 跟随跳转，2xx/3xx 记为 ok，401/403/429 记为 blocked，连接失败记为 unreachable）；央视频卫视 pid 通过无头浏览器逐台点击当前频道列表核实，陕西、甘肃、青海、宁夏等补用各省广电官方直播页。",
+    "total": 136,
     "lastCheck": {
-      "checkedAt": "2026-12-27T06:26:53.141Z",
-      "total": 64,
-      "ok": 56,
-      "blocked": 8,
+      "checkedAt": "2026-12-31T07:44:29.384Z",
+      "total": 136,
+      "ok": 124,
+      "blocked": 7,
       "notfound": 0,
-      "unreachable": 0
+      "unreachable": 5
     }
   },
   "categories": [
     {
+      "id": "cctv",
+      "name": "央视直播",
+      "symbol": "📺",
+      "color": "#E8442E",
+      "desc": "中央广播电视总台 CCTV 公开频道：CCTV-1 到 CCTV-17、CCTV-5+ 与 CCTV-4 欧洲/美洲版，按常用度排序，点开即看。",
+      "count": 20
+    },
+    {
+      "id": "satellite",
+      "name": "地方卫视",
+      "symbol": "🛰️",
+      "color": "#FF7A45",
+      "desc": "全国 31 个省级卫视、深圳卫视与 CETV-1：湖南、浙江、东方、江苏、北京等热门台排最前；25 个走央视频官方源，7 个走各省广电官网。",
+      "count": 33
+    },
+    {
+      "id": "tvhub",
+      "name": "看电视",
+      "symbol": "📡",
+      "color": "#F5A623",
+      "desc": "央视频、央视网直播大厅、芒果TV、咪咕、百视TV 与各省广电官方「看电视」入口，一个页面切遍全国频道。",
+      "count": 10
+    },
+    {
       "id": "news",
-      "name": "新闻综合",
+      "name": "新闻资讯",
       "symbol": "📰",
       "color": "#FF6B4A",
-      "desc": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。",
-      "count": 27
+      "desc": "央视新闻以外的主流新闻与国际台多语种直播，跟踪国内外热点。",
+      "count": 28
     },
     {
       "id": "sports",
       "name": "体育",
-      "symbol": "🏅",
-      "color": "#FFC94D",
-      "desc": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。",
-      "count": 6
+      "symbol": "⚽",
+      "color": "#22A06B",
+      "desc": "CCTV-5、CCTV-5+、CCTV-16 与 FIFA+、Red Bull TV、ESL 等体育和电竞赛事直播入口，赛程以官方节目单为准。",
+      "count": 7
     },
     {
       "id": "finance",
       "name": "财经",
       "symbol": "📈",
-      "color": "#36C98E",
-      "desc": "财经资讯与市场直播，关注宏观经济与全球市场。",
+      "color": "#3B82F6",
+      "desc": "CCTV-2、CNBC、Bloomberg、第一财经与东方财富等财经直播，覆盖 A 股、美股与全球市场。",
       "count": 6
     },
     {
       "id": "tech",
       "name": "科技太空",
       "symbol": "🚀",
-      "color": "#8B6CFF",
-      "desc": "航天机构官方直播与发布会入口，适合看发射与太空行走。",
+      "color": "#6366F1",
+      "desc": "NASA、ESA、SpaceX、中国载人航天等官方直播与任务页面，发射窗口以官方通知为准。",
       "count": 11
     },
     {
       "id": "nature",
       "name": "自然探索",
       "symbol": "🌿",
-      "color": "#258B82",
-      "desc": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。",
+      "color": "#16A34A",
+      "desc": "iPanda、explore.org、Monterey Bay、San Diego Zoo 等官方慢直播，适合当桌面背景。",
       "count": 11
     },
     {
       "id": "culture",
       "name": "文化演出",
       "symbol": "🎭",
-      "color": "#FF8FB8",
-      "desc": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。",
-      "count": 10
+      "color": "#C084FC",
+      "desc": "CCTV-3/6/8/11/15、国家大剧院、medici.tv、OperaVision 与 ARTE Concert 等戏曲、影视、音乐与演出入口。",
+      "count": 12
     },
     {
       "id": "documentary",
-      "name": "纪录与科教",
-      "symbol": "🎞️",
-      "color": "#5B6CFF",
-      "desc": "官方纪录片、科教与文化专题频道，适合系统了解一个主题或当作学习背景。",
+      "name": "纪录科教",
+      "symbol": "🎬",
+      "color": "#0EA5E9",
+      "desc": "CCTV-9、CCTV-10、中国纪录片网、哔哩哔哩纪录片与 Curiosity Stream、国家地理等纪录与科教内容。",
       "count": 8
     },
     {
       "id": "kids",
-      "name": "少儿与亲子",
+      "name": "少儿亲子",
       "symbol": "🧸",
-      "color": "#FF8FB8",
-      "desc": "官方少儿频道与亲子节目入口，内容按官方节目单播出，家长可按年龄选择。",
+      "color": "#FB7185",
+      "desc": "CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等少儿频道与亲子专区。",
       "count": 7
     }
   ],
   "items": [
     {
-      "id": "cctv13",
-      "name": "CCTV-13 新闻",
-      "org": "中央广播电视总台",
-      "category": "news",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv13/",
-      "desc": "央视新闻频道官方直播页，24 小时新闻与突发事件直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "新闻",
-        "24小时"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
       "id": "cctv1",
       "name": "CCTV-1 综合",
       "org": "中央广播电视总台",
-      "category": "news",
+      "category": "cctv",
       "region": "中国大陆",
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv1/",
-      "desc": "央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "desc": "央视综合频道官方直播页，新闻联播、晚间新闻与黄金档电视剧、综艺。",
       "tags": [
         "央视",
-        "综合"
+        "综合",
+        "新闻联播"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "news"
+      ]
+    },
+    {
+      "id": "cctv13",
+      "name": "CCTV-13 新闻",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv13/",
+      "desc": "央视新闻频道官方直播页，24 小时新闻与突发事件直播。",
+      "tags": [
+        "央视",
+        "新闻",
+        "24小时",
+        "央视新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "news"
+      ]
+    },
+    {
+      "id": "cctv5",
+      "name": "CCTV-5 体育",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv5/",
+      "desc": "央视体育频道官方直播页，NBA、足球、乒乓球与国内外重大赛事。",
+      "tags": [
+        "央视",
+        "体育",
+        "NBA"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "sports"
+      ]
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2 财经",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv2/",
+      "desc": "央视财经频道官方直播页，第一时间、经济半小时与全球市场行情。",
+      "tags": [
+        "央视",
+        "财经",
+        "市场"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "finance"
+      ]
+    },
+    {
+      "id": "cctv6",
+      "name": "CCTV-6 电影",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv6/",
+      "desc": "央视电影频道官方直播页，全天电影、佳片有约与电影资讯节目。",
+      "tags": [
+        "央视",
+        "电影",
+        "影视"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "culture"
+      ]
+    },
+    {
+      "id": "cctv3",
+      "name": "CCTV-3 综艺",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv3/",
+      "desc": "央视综艺频道官方直播页，黄金档综艺、晚会与音乐歌舞节目。",
+      "tags": [
+        "央视",
+        "综艺",
+        "晚会"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "culture"
+      ]
+    },
+    {
+      "id": "cctv8",
+      "name": "CCTV-8 电视剧",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv8/",
+      "desc": "央视电视剧频道官方直播页，黄金档热播剧与经典电视剧连播。",
+      "tags": [
+        "央视",
+        "电视剧",
+        "剧场"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "culture"
+      ]
     },
     {
       "id": "cctv4",
-      "name": "CCTV-4 中文国际",
+      "name": "CCTV-4 中文国际（亚洲）",
       "org": "中央广播电视总台",
-      "category": "news",
-      "region": "全球",
+      "category": "cctv",
+      "region": "中国大陆",
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv4/",
-      "desc": "央视中文国际频道官方直播页，面向全球华人的新闻与专题。 所属机构：中央广播电视总台；语言：中文；覆盖：全球。",
+      "desc": "央视中文国际频道亚洲版官方直播页，面向全球华人的新闻与文化节目。",
       "tags": [
         "央视",
-        "国际",
-        "中文"
+        "中文国际",
+        "亚洲"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "news"
+      ]
+    },
+    {
+      "id": "cctv17",
+      "name": "CCTV-17 农业农村",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv17/",
+      "desc": "央视农业农村频道官方直播页，三农新闻、农业技术与乡村生活节目。",
+      "tags": [
+        "央视",
+        "农业农村",
+        "三农"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cctv12",
+      "name": "CCTV-12 社会与法",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv12/",
+      "desc": "央视社会与法频道官方直播页，法治在线、天网与普法节目。",
+      "tags": [
+        "央视",
+        "法治",
+        "社会"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cctv10",
+      "name": "CCTV-10 科教",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv10/",
+      "desc": "央视科教频道官方直播页，探索发现、百家讲坛与科学文化节目。",
+      "tags": [
+        "央视",
+        "科教",
+        "探索发现"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "documentary"
+      ]
+    },
+    {
+      "id": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv11/",
+      "desc": "央视戏曲频道官方直播页，京剧、越剧、豫剧等戏曲演出与栏目。",
+      "tags": [
+        "央视",
+        "戏曲",
+        "京剧"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "culture"
+      ]
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15 音乐",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv15/",
+      "desc": "央视音乐频道官方直播页，音乐现场、民歌与经典金曲节目。",
+      "tags": [
+        "央视",
+        "音乐",
+        "现场"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "culture"
+      ]
+    },
+    {
+      "id": "cctv7",
+      "name": "CCTV-7 国防军事",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv7/",
+      "desc": "央视国防军事频道官方直播页，军事新闻、国防科普与军事纪录片。",
+      "tags": [
+        "央视",
+        "国防",
+        "军事"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cctv14",
+      "name": "CCTV-14 少儿",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctvchild/",
+      "desc": "央视少儿频道官方直播页，动画、益智与亲子节目全天播出。",
+      "tags": [
+        "央视",
+        "少儿",
+        "动画"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "kids"
+      ]
+    },
+    {
+      "id": "cctv9",
+      "name": "CCTV-9 纪录",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv9/",
+      "desc": "央视纪录频道官方直播页，自然、历史、人文与科学纪录片。",
+      "tags": [
+        "央视",
+        "纪录",
+        "纪录片"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开",
+      "alsoCats": [
+        "documentary"
+      ]
+    },
+    {
+      "id": "cctv16",
+      "name": "CCTV-16 奥林匹克",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv16/",
+      "desc": "央视奥林匹克频道官方直播页，奥运赛事、体育专题与奥林匹克文化节目。",
+      "tags": [
+        "央视",
+        "奥运",
+        "体育"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "sports"
+      ]
+    },
+    {
+      "id": "cctv5plus",
+      "name": "CCTV-5+ 体育赛事",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctv5plus/",
+      "desc": "央视体育赛事频道官方直播页，网球、篮球、足球等赛事直播与集锦。",
+      "tags": [
+        "央视",
+        "体育",
+        "赛事"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "sports"
+      ]
+    },
+    {
+      "id": "cctveurope",
+      "name": "CCTV-4 欧洲版",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctveurope/",
+      "desc": "CCTV-4 欧洲版官方直播页，面向欧洲华人及观众的新闻与文化节目。",
+      "tags": [
+        "央视",
+        "中文国际",
+        "欧洲"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "news"
+      ]
+    },
+    {
+      "id": "cctvamerica",
+      "name": "CCTV-4 美洲版",
+      "org": "中央广播电视总台",
+      "category": "cctv",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://tv.cctv.com/live/cctvamerica/",
+      "desc": "CCTV-4 美洲版官方直播页，面向美洲华人及观众的新闻与文化节目。",
+      "tags": [
+        "央视",
+        "中文国际",
+        "美洲"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "alsoCats": [
+        "news"
+      ]
+    },
+    {
+      "id": "hunan",
+      "name": "湖南卫视",
+      "org": "湖南广播电视台",
+      "category": "satellite",
+      "region": "湖南",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002475",
+      "desc": "湖南卫视官方直播入口（央视频），综艺、金鹰独播剧场与芒果台节目。",
+      "tags": [
+        "湖南卫视",
+        "卫视",
+        "芒果台"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "zhejiang",
+      "name": "浙江卫视",
+      "org": "浙江广播电视集团",
+      "category": "satellite",
+      "region": "浙江",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002520",
+      "desc": "浙江卫视官方直播入口（央视频），中国蓝综艺、奔跑吧与黄金档剧场。",
+      "tags": [
+        "浙江卫视",
+        "卫视",
+        "中国蓝"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "dongfang",
+      "name": "东方卫视",
+      "org": "上海广播电视台",
+      "category": "satellite",
+      "region": "上海",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002483",
+      "desc": "东方卫视官方直播入口（央视频），新闻、综艺与东方剧场黄金档。",
+      "tags": [
+        "东方卫视",
+        "卫视",
+        "上海"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "jiangsu",
+      "name": "江苏卫视",
+      "org": "江苏省广播电视总台",
+      "category": "satellite",
+      "region": "江苏",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002521",
+      "desc": "江苏卫视官方直播入口（央视频），非诚勿扰、荔枝剧场与跨年晚会。",
+      "tags": [
+        "江苏卫视",
+        "卫视",
+        "荔枝台"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "beijing",
+      "name": "北京卫视",
+      "org": "北京广播电视台",
+      "category": "satellite",
+      "region": "北京",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002309",
+      "desc": "北京卫视官方直播入口（央视频），北京新闻、养生堂与品质剧场。",
+      "tags": [
+        "北京卫视",
+        "卫视",
+        "北京"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "guangdong",
+      "name": "广东卫视",
+      "org": "广东广播电视台",
+      "category": "satellite",
+      "region": "广东",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002485",
+      "desc": "广东卫视官方直播入口（央视频），广东新闻联播、财经与岭南文化节目。",
+      "tags": [
+        "广东卫视",
+        "卫视",
+        "广东"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "anhui",
+      "name": "安徽卫视",
+      "org": "安徽广播电视台",
+      "category": "satellite",
+      "region": "安徽",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002532",
+      "desc": "安徽卫视官方直播入口（央视频），海豚剧场、综艺与安徽新闻联播。",
+      "tags": [
+        "安徽卫视",
+        "卫视",
+        "海豚台"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "shandong",
+      "name": "山东卫视",
+      "org": "山东广播电视台",
+      "category": "satellite",
+      "region": "山东",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002513",
+      "desc": "山东卫视官方直播入口（央视频），山东新闻联播、综艺与黄金档剧场。",
+      "tags": [
+        "山东卫视",
+        "卫视",
+        "山东"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "shenzhen",
+      "name": "深圳卫视",
+      "org": "深圳广播电影电视集团",
+      "category": "satellite",
+      "region": "深圳",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002481",
+      "desc": "深圳卫视官方直播入口（央视频），直播港澳台、热点新闻与都市剧场。",
+      "tags": [
+        "深圳卫视",
+        "卫视",
+        "深圳"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "henan",
+      "name": "河南卫视",
+      "org": "河南广播电视台",
+      "category": "satellite",
+      "region": "河南",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002525",
+      "desc": "河南卫视官方直播入口（央视频），唐宫夜宴、武林风与大象剧场。",
+      "tags": [
+        "河南卫视",
+        "卫视",
+        "河南"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "hubei",
+      "name": "湖北卫视",
+      "org": "湖北广播电视台",
+      "category": "satellite",
+      "region": "湖北",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002508",
+      "desc": "湖北卫视官方直播入口（央视频），湖北新闻、长江新闻号与综艺剧场。",
+      "tags": [
+        "湖北卫视",
+        "卫视",
+        "湖北"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "sichuan",
+      "name": "四川卫视",
+      "org": "四川广播电视台",
+      "category": "satellite",
+      "region": "四川",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002516",
+      "desc": "四川卫视官方直播入口（央视频），四川新闻、天府综艺与黄金档剧场。",
+      "tags": [
+        "四川卫视",
+        "卫视",
+        "四川"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "chongqing",
+      "name": "重庆卫视",
+      "org": "重庆广播电视集团",
+      "category": "satellite",
+      "region": "重庆",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002531",
+      "desc": "重庆卫视官方直播入口（央视频），重庆新闻联播、生活服务与影视剧场。",
+      "tags": [
+        "重庆卫视",
+        "卫视",
+        "重庆"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "tianjin",
+      "name": "天津卫视",
+      "org": "天津海河传媒中心",
+      "category": "satellite",
+      "region": "天津",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600152137",
+      "desc": "天津卫视官方直播入口（央视频），天津新闻、非你莫属与相声综艺。",
+      "tags": [
+        "天津卫视",
+        "卫视",
+        "天津"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "hebei",
+      "name": "河北卫视",
+      "org": "河北广播电视台",
+      "category": "satellite",
+      "region": "河北",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002493",
+      "desc": "河北卫视官方直播入口（央视频），河北新闻联播、家政女皇与黄金剧场。",
+      "tags": [
+        "河北卫视",
+        "卫视",
+        "河北"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "dongnan",
+      "name": "福建东南卫视",
+      "org": "福建省广播影视集团",
+      "category": "satellite",
+      "region": "福建",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002484",
+      "desc": "东南卫视官方直播入口（央视频），海峡新闻、综艺与东南剧场。",
+      "tags": [
+        "东南卫视",
+        "卫视",
+        "福建"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "heilongjiang",
+      "name": "黑龙江卫视",
+      "org": "黑龙江广播电视台",
+      "category": "satellite",
+      "region": "黑龙江",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002498",
+      "desc": "黑龙江卫视官方直播入口（央视频），黑龙江新闻联播、龙视综艺与剧场。",
+      "tags": [
+        "黑龙江卫视",
+        "卫视",
+        "黑龙江"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "liaoning",
+      "name": "辽宁卫视",
+      "org": "辽宁广播电视集团",
+      "category": "satellite",
+      "region": "辽宁",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002505",
+      "desc": "辽宁卫视官方直播入口（央视频），辽宁新闻、春晚小品与黄金档剧场。",
+      "tags": [
+        "辽宁卫视",
+        "卫视",
+        "辽宁"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "jiangxi",
+      "name": "江西卫视",
+      "org": "江西广播电视台",
+      "category": "satellite",
+      "region": "江西",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002503",
+      "desc": "江西卫视官方直播入口（央视频），江西新闻联播、金牌调解与剧场。",
+      "tags": [
+        "江西卫视",
+        "卫视",
+        "江西"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "guangxi",
+      "name": "广西卫视",
+      "org": "广西广播电视台",
+      "category": "satellite",
+      "region": "广西",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002509",
+      "desc": "广西卫视官方直播入口（央视频），广西新闻、壮族文化节目与剧场。",
+      "tags": [
+        "广西卫视",
+        "卫视",
+        "广西"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "yunnan",
+      "name": "云南卫视",
+      "org": "云南广播电视台",
+      "category": "satellite",
+      "region": "云南",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190402",
+      "desc": "云南卫视官方直播入口（央视频），云南新闻、民族风情节目与黄金剧场。",
+      "tags": [
+        "云南卫视",
+        "卫视",
+        "云南"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "guizhou",
+      "name": "贵州卫视",
+      "org": "贵州广播电视台",
+      "category": "satellite",
+      "region": "贵州",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002490",
+      "desc": "贵州卫视官方直播入口（央视频），贵州新闻联播、百姓关注与剧场。",
+      "tags": [
+        "贵州卫视",
+        "卫视",
+        "贵州"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "jilin",
+      "name": "吉林卫视",
+      "org": "吉林广播电视台",
+      "category": "satellite",
+      "region": "吉林",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=610007058",
+      "desc": "吉林卫视官方直播入口（央视频），吉林新闻联播、欢乐送与黄金档剧场。",
+      "tags": [
+        "吉林卫视",
+        "卫视",
+        "吉林"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "hainan",
+      "name": "海南卫视",
+      "org": "海南广播电视总台",
+      "category": "satellite",
+      "region": "海南",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002506",
+      "desc": "海南卫视官方直播入口（央视频），海南新闻、自贸港资讯与旅游综艺。",
+      "tags": [
+        "海南卫视",
+        "卫视",
+        "海南"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "xinjiang",
+      "name": "新疆卫视",
+      "org": "新疆广播电视台",
+      "category": "satellite",
+      "region": "新疆",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600152138",
+      "desc": "新疆卫视官方直播入口（央视频），新疆新闻、天山南北与民族歌舞节目。",
+      "tags": [
+        "新疆卫视",
+        "卫视",
+        "新疆"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cetv1",
+      "name": "中国教育电视台1频道",
+      "org": "中国教育电视台",
+      "category": "satellite",
+      "region": "全国",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600171827",
+      "desc": "中国教育电视台1频道官方直播入口（央视频），教育新闻、课程与校园节目。",
+      "tags": [
+        "CETV-1",
+        "教育台",
+        "卫视"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "shanxi",
+      "name": "山西卫视",
+      "org": "山西广播电视台",
+      "category": "satellite",
+      "region": "山西",
+      "language": "中文",
+      "url": "https://www.sxrtv.com/tv/index.shtml",
+      "desc": "山西卫视官方「看电视」页面，山西新闻联播、黄河新闻与晋韵剧场。",
+      "tags": [
+        "山西卫视",
+        "卫视",
+        "山西"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "neimenggu",
+      "name": "内蒙古卫视",
+      "org": "内蒙古广播电视台",
+      "category": "satellite",
+      "region": "内蒙古",
+      "language": "中文",
+      "url": "https://www.nmtv.cn/liveTv",
+      "desc": "内蒙古卫视官方直播入口（奔腾融媒），内蒙古新闻联播、蒙语节目与草原文化。",
+      "tags": [
+        "内蒙古卫视",
+        "卫视",
+        "内蒙古"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "shaanxi",
+      "name": "陕西卫视",
+      "org": "陕西广电融媒体集团",
+      "category": "satellite",
+      "region": "陕西",
+      "language": "中文",
+      "url": "http://live.snrtv.com/star",
+      "desc": "陕西卫视官方直播页（陕西网络广播电视台），陕西新闻联播、丝路长安剧场。",
+      "tags": [
+        "陕西卫视",
+        "卫视",
+        "陕西"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200：陕西网络广播电视台官方直播页（官网仅提供 HTTP）"
+    },
+    {
+      "id": "qinghai",
+      "name": "青海卫视",
+      "org": "青海广播电视台",
+      "category": "satellite",
+      "region": "青海",
+      "language": "中文",
+      "url": "https://www.qhbtv.com.cn/new_index/kds/",
+      "desc": "青海卫视官方「看电视」页面（长云网），青海新闻联播、高原纪录片与剧场。",
+      "tags": [
+        "青海卫视",
+        "卫视",
+        "青海"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "ningxia",
+      "name": "宁夏卫视",
+      "org": "宁夏广播电视台",
+      "category": "satellite",
+      "region": "宁夏",
+      "language": "中文",
+      "url": "https://www.nxtv.com.cn/19/19kds/dsp/",
+      "desc": "宁夏卫视官方直播页（宁夏网络广播电视台），宁夏新闻联播与黄金档节目。",
+      "tags": [
+        "宁夏卫视",
+        "卫视",
+        "宁夏"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "gansu",
+      "name": "甘肃卫视",
+      "org": "甘肃省广播电视总台",
+      "category": "satellite",
+      "region": "甘肃",
+      "language": "中文",
+      "url": "https://www.gstv.com.cn/#/tv",
+      "desc": "甘肃卫视官方「看电视」入口（丝路明珠网），甘肃新闻、丝路栏目与剧场。",
+      "tags": [
+        "甘肃卫视",
+        "卫视",
+        "甘肃"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "xizang",
+      "name": "西藏卫视",
+      "org": "西藏广播电视台",
+      "category": "satellite",
+      "region": "西藏",
+      "language": "中文",
+      "url": "https://www.vtibet.cn/",
+      "desc": "西藏卫视官方入口（中国西藏之声网），进入「视听」看西藏新闻联播与高原节目。",
+      "tags": [
+        "西藏卫视",
+        "卫视",
+        "西藏"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "http://www.zhufengyunxz.cn/"
+    },
+    {
+      "id": "ysp-tv",
+      "name": "央视频·看电视",
+      "org": "中央广播电视总台",
+      "category": "tvhub",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.yangshipin.cn/tv/home",
+      "desc": "总台官方电视聚合页，可切换央视各频道与全国各地卫视直播，手机端也顺手。",
+      "tags": [
+        "央视频",
+        "看电视",
+        "总台"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "cctv-live",
       "name": "央视网直播大厅",
       "org": "中央广播电视总台",
-      "category": "news",
+      "category": "tvhub",
       "region": "中国大陆",
       "language": "中文",
       "url": "https://tv.cctv.com/live/",
-      "desc": "央视网官方直播总入口，可切换全部央视频道与央视频直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
+      "desc": "央视网官方直播大全，CCTV 全部频道与重点节目直播一页直达。",
       "tags": [
         "央视",
-        "总入口"
+        "直播大厅",
+        "看电视"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "mgtv-live",
+      "name": "芒果TV直播",
+      "org": "湖南广播电视台",
+      "category": "tvhub",
+      "region": "湖南",
+      "language": "中文",
+      "url": "https://www.mgtv.com/live/",
+      "desc": "芒果TV官方直播频道，湖南卫视与芒果系频道节目同步直播与回看。",
+      "tags": [
+        "芒果TV",
+        "湖南卫视",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "migu-live",
+      "name": "咪咕视频",
+      "org": "咪咕文化",
+      "category": "tvhub",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.miguvideo.com/",
+      "desc": "中国移动咪咕视频官方直播，体育赛事、央视与卫视频道聚合观看。",
+      "tags": [
+        "咪咕",
+        "体育",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "bestv",
+      "name": "百视TV",
+      "org": "上海广播电视台",
+      "category": "tvhub",
+      "region": "上海",
+      "language": "中文",
+      "url": "https://www.bestv.com.cn/",
+      "desc": "上海广播电视台百视TV官方平台，东方卫视等频道与沪上节目直播点播。",
+      "tags": [
+        "百视TV",
+        "东方卫视",
+        "上海"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "kankan",
+      "name": "看看新闻直播",
+      "org": "上海广播电视台",
+      "category": "tvhub",
+      "region": "上海",
+      "language": "中文",
+      "url": "https://live.kankanews.com/",
+      "desc": "上海广播电视台看看新闻官方直播，上海本地新闻、东方卫视节目与突发事件。",
+      "tags": [
+        "看看新闻",
+        "上海",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "jstv-live",
+      "name": "荔枝网直播",
+      "org": "江苏省广播电视总台",
+      "category": "tvhub",
+      "region": "江苏",
+      "language": "中文",
+      "url": "https://live.jstv.com/",
+      "desc": "江苏广电总台官方直播频道，江苏卫视、城市频道与荔枝新闻节目在线看。",
+      "tags": [
+        "荔枝网",
+        "江苏卫视",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cztv-live",
+      "name": "新蓝网直播",
+      "org": "浙江广播电视集团",
+      "category": "tvhub",
+      "region": "浙江",
+      "language": "中文",
+      "url": "https://www.cztv.com/live",
+      "desc": "浙江广电新蓝网官方直播页，浙江卫视、钱江都市与教科影视频道在线看。",
+      "tags": [
+        "新蓝网",
+        "浙江卫视",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "btime-live",
+      "name": "北京时间直播",
+      "org": "北京广播电视台",
+      "category": "tvhub",
+      "region": "北京",
+      "language": "中文",
+      "url": "https://www.btime.com/live",
+      "desc": "北京广播电视台北京时间官方直播，北京卫视、BTV 新闻与城市频道聚合。",
+      "tags": [
+        "北京时间",
+        "北京卫视",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "hbtv-live",
+      "name": "长江云电视直播",
+      "org": "湖北广播电视台",
+      "category": "tvhub",
+      "region": "湖北",
+      "language": "中文",
+      "url": "https://news.hbtv.com.cn/app/tv",
+      "desc": "湖北广电长江云官方电视直播，湖北卫视与全省频道在线直播回看。",
+      "tags": [
+        "长江云",
+        "湖北卫视",
+        "直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://news.hbtv.com.cn/app/tv"
     },
     {
       "id": "cgtn",
@@ -168,17 +1428,17 @@
       "region": "全球",
       "language": "English",
       "url": "https://www.cgtn.com/live",
-      "desc": "CGTN 官方英文直播页，国际新闻与专题节目。 所属机构：中央广播电视总台；语言：English；覆盖：全球。",
+      "desc": "CGTN 官方英文直播页，国际新闻与专题节目。",
       "tags": [
         "央视",
         "English",
         "国际"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "aljazeera",
@@ -188,18 +1448,18 @@
       "region": "全球",
       "language": "English",
       "url": "https://www.aljazeera.com/live",
-      "desc": "半岛电视台英文频道官方直播页，中东与国际新闻见长。 所属机构：Al Jazeera；语言：English；覆盖：全球。",
+      "desc": "半岛电视台英文频道官方直播页，中东与国际新闻见长。",
       "tags": [
         "English",
         "国际",
         "中东"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "redirectedTo": "https://www.aljazeera.com/video/live",
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.aljazeera.com/video/live"
     },
     {
       "id": "nhkworld",
@@ -209,17 +1469,17 @@
       "region": "全球",
       "language": "English",
       "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
-      "desc": "日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。 所属机构：NHK；语言：English；覆盖：全球。",
+      "desc": "日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。",
       "tags": [
         "English",
         "日本",
         "亚洲"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "skynews",
@@ -229,17 +1489,17 @@
       "region": "全球",
       "language": "English",
       "url": "https://news.sky.com/watch-live",
-      "desc": "英国 Sky News 官方直播页，突发新闻与英欧资讯。 所属机构：Sky；语言：English；覆盖：全球。",
+      "desc": "英国 Sky News 官方直播页，突发新闻与英欧资讯。",
       "tags": [
         "English",
         "英国",
         "突发"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "euronews",
@@ -249,16 +1509,16 @@
       "region": "欧洲/全球",
       "language": "English",
       "url": "https://www.euronews.com/live",
-      "desc": "欧洲新闻台官方直播，多语种欧洲与国际新闻。 所属机构：Euronews；语言：English；覆盖：欧洲/全球。",
+      "desc": "欧洲新闻台官方直播，多语种欧洲与国际新闻。",
       "tags": [
         "English",
         "欧洲"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "cbsnews",
@@ -268,16 +1528,16 @@
       "region": "美国/全球",
       "language": "English",
       "url": "https://www.cbsnews.com/live/",
-      "desc": "CBS News 官方直播频道，美国与全球新闻直播。 所属机构：CBS News；语言：English；覆盖：美国/全球。",
+      "desc": "CBS News 官方直播频道，美国与全球新闻直播。",
       "tags": [
         "English",
         "美国"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "nbcnews",
@@ -287,17 +1547,17 @@
       "region": "美国/全球",
       "language": "English",
       "url": "https://www.nbcnews.com/now",
-      "desc": "NBC News 官方流媒体直播，滚动新闻与深度报道。 所属机构：NBC News；语言：English；覆盖：美国/全球。",
+      "desc": "NBC News 官方流媒体直播，滚动新闻与深度报道。",
       "tags": [
         "English",
         "美国"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "redirectedTo": "https://www.nbcnews.com/watch",
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.nbcnews.com/watch"
     },
     {
       "id": "cna",
@@ -307,16 +1567,16 @@
       "region": "亚洲/全球",
       "language": "English",
       "url": "https://www.channelnewsasia.com/watch",
-      "desc": "新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。 所属机构：Channel NewsAsia；语言：English；覆盖：亚洲/全球。",
+      "desc": "新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。",
       "tags": [
         "English",
         "东南亚"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "cbc",
@@ -326,16 +1586,16 @@
       "region": "加拿大/全球",
       "language": "English",
       "url": "https://www.cbc.ca/player/live",
-      "desc": "加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。 所属机构：CBC；语言：English；覆盖：加拿大/全球。",
+      "desc": "加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。",
       "tags": [
         "English",
         "加拿大"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "globalnews",
@@ -345,17 +1605,17 @@
       "region": "加拿大/全球",
       "language": "English",
       "url": "https://globalnews.ca/live/",
-      "desc": "加拿大 Global News 官方直播页，新闻与公共事务。 所属机构：Global News；语言：English；覆盖：加拿大/全球。",
+      "desc": "加拿大 Global News 官方直播页，新闻与公共事务。",
       "tags": [
         "English",
         "加拿大"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "redirectedTo": "https://globalnews.ca//live/national/",
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://globalnews.ca//live/national/"
     },
     {
       "id": "abcaus",
@@ -365,268 +1625,17 @@
       "region": "澳大利亚/全球",
       "language": "English",
       "url": "https://www.abc.net.au/news/newschannel/",
-      "desc": "澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。 所属机构：Australian Broadcasting Corporation；语言：English；覆盖：澳大利亚/全球。",
+      "desc": "澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。",
       "tags": [
         "English",
         "澳大利亚"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "redirectedTo": "https://www.abc.net.au/news/newschannel",
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "cctv5",
-      "name": "CCTV-5 体育",
-      "org": "中央广播电视总台",
-      "category": "sports",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv5/",
-      "desc": "央视体育频道官方直播页，重点赛事与体育新闻。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "体育"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "aliases": [
-        "NBA",
-        "篮球",
-        "CBA"
-      ],
-      "keywords": [
-        "NBA",
-        "篮球",
-        "CBA",
-        "体育赛事"
-      ]
-    },
-    {
-      "id": "cctv5plus",
-      "name": "CCTV-5+ 体育赛事",
-      "org": "中央广播电视总台",
-      "category": "sports",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv5plus/",
-      "desc": "央视体育赛事频道官方直播页，补充赛事直播。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "体育",
-        "赛事"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cctv2",
-      "name": "CCTV-2 财经",
-      "org": "中央广播电视总台",
-      "category": "finance",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv2/",
-      "desc": "央视财经频道官方直播页，财经新闻与市场观察。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "财经"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cnbc",
-      "name": "CNBC Live",
-      "org": "CNBC",
-      "category": "finance",
-      "region": "美国/全球",
-      "language": "English",
-      "url": "https://www.cnbc.com/live-tv/",
-      "desc": "CNBC 官方财经直播，美股与全球市场实时评论。 所属机构：CNBC；语言：English；覆盖：美国/全球。",
-      "tags": [
-        "English",
-        "财经",
-        "美股"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "nasa",
-      "name": "NASA Live",
-      "org": "NASA",
-      "category": "tech",
-      "region": "全球",
-      "language": "English",
-      "url": "https://www.nasa.gov/live/",
-      "desc": "NASA 官方直播入口，发射任务、太空行走与新闻发布会。 所属机构：NASA；语言：English；覆盖：全球。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
-      "tags": [
-        "English",
-        "航天",
-        "NASA"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "nasaplus",
-      "name": "NASA+",
-      "org": "NASA",
-      "category": "tech",
-      "region": "全球",
-      "language": "English",
-      "url": "https://plus.nasa.gov/",
-      "desc": "NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。 所属机构：NASA；语言：English；覆盖：全球。",
-      "tags": [
-        "English",
-        "航天",
-        "点播"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "esa",
-      "name": "ESA Web TV",
-      "org": "European Space Agency",
-      "category": "tech",
-      "region": "全球",
-      "language": "English",
-      "url": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
-      "desc": "欧洲空间局官方网络电视，发射任务与科学节目。 所属机构：European Space Agency；语言：English；覆盖：全球。",
-      "tags": [
-        "English",
-        "航天",
-        "欧洲"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "redirectedTo": "https://watch.esa.int/",
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "explore",
-      "name": "explore.org Live Cams",
-      "org": "Explore.org",
-      "category": "nature",
-      "region": "全球",
-      "language": "English",
-      "url": "https://explore.org/livecams",
-      "desc": "自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。 所属机构：Explore.org；语言：English；覆盖：全球。",
-      "tags": [
-        "English",
-        "慢直播",
-        "动物"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "mbari",
-      "name": "Monterey Bay Aquarium Live Cams",
-      "org": "Monterey Bay Aquarium",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://www.montereybayaquarium.org/animals/live-cams",
-      "desc": "蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。 所属机构：Monterey Bay Aquarium；语言：English；覆盖：美国。",
-      "tags": [
-        "English",
-        "海洋",
-        "慢直播"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "redirectedTo": "https://www.montereybayaquarium.org/cams-videos/live-cams",
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "si-zoo",
-      "name": "Smithsonian National Zoo Webcams",
-      "org": "Smithsonian's National Zoo",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://nationalzoo.si.edu/webcams",
-      "desc": "美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。 所属机构：Smithsonian's National Zoo；语言：English；覆盖：美国。",
-      "tags": [
-        "English",
-        "动物",
-        "慢直播"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cctv11",
-      "name": "CCTV-11 戏曲",
-      "org": "中央广播电视总台",
-      "category": "culture",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv11/",
-      "desc": "央视戏曲频道官方直播页，京剧、越剧等戏曲节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "戏曲",
-        "文化"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cctv15",
-      "name": "CCTV-15 音乐",
-      "org": "中央广播电视总台",
-      "category": "culture",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv15/",
-      "desc": "央视音乐频道官方直播页，音乐节目与演出。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "音乐",
-        "文化"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.abc.net.au/news/newschannel"
     },
     {
       "id": "france24",
@@ -636,17 +1645,17 @@
       "region": "法国",
       "language": "English",
       "url": "https://www.france24.com/en/live",
-      "desc": "法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。 所属机构：France Médias Monde；语言：English；覆盖：法国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "desc": "法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。",
       "tags": [
         "国际",
         "新闻",
         "英语"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开"
     },
     {
       "id": "dwnews",
@@ -663,10 +1672,10 @@
         "欧洲"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "abclive",
@@ -676,18 +1685,18 @@
       "region": "美国",
       "language": "English",
       "url": "https://abcnews.go.com/Live",
-      "desc": "美国 ABC News 官方 24 小时直播流页面。 所属机构：ABC News；语言：English；覆盖：美国。",
+      "desc": "美国 ABC News 官方 24 小时直播流页面。",
       "tags": [
         "美国",
         "新闻",
         "英语"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "redirectedTo": "https://abcnews.com/Live",
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://abcnews.com/Live"
     },
     {
       "id": "wion",
@@ -697,17 +1706,17 @@
       "region": "印度",
       "language": "English",
       "url": "https://www.wionews.com/live-tv",
-      "desc": "印度 WION 英语国际新闻官方直播页。 所属机构：WION；语言：English；覆盖：印度。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "desc": "印度 WION 英语国际新闻官方直播页。",
       "tags": [
         "印度",
         "国际",
         "新闻"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开"
     },
     {
       "id": "trtworld",
@@ -717,18 +1726,18 @@
       "region": "土耳其",
       "language": "English",
       "url": "https://www.trtworld.com/live",
-      "desc": "土耳其 TRT World 英语国际新闻官方直播入口。 所属机构：TRT；语言：English；覆盖：土耳其。",
+      "desc": "土耳其 TRT World 英语国际新闻官方直播入口。",
       "tags": [
         "国际",
         "新闻",
         "中东"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "redirectedTo": "https://www.trtworld.com/",
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.trtworld.com/"
     },
     {
       "id": "arirang",
@@ -745,10 +1754,135 @@
         "文化"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cgtn-fr",
+      "name": "CGTN Français",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "全球",
+      "language": "Français",
+      "url": "https://francais.cgtn.com/live",
+      "desc": "CGTN 法语新闻官方直播页，24 小时国际新闻与专题。",
+      "tags": [
+        "CGTN",
+        "法语",
+        "国际新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cgtn-es",
+      "name": "CGTN Español",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "全球",
+      "language": "Español",
+      "url": "https://espanol.cgtn.com/live",
+      "desc": "CGTN 西班牙语新闻官方直播页，覆盖拉美与国际新闻。",
+      "tags": [
+        "CGTN",
+        "西语",
+        "国际新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://espanol.cgtn.com/404.html"
+    },
+    {
+      "id": "cgtn-ar",
+      "name": "CGTN العربية",
+      "org": "中央广播电视总台",
+      "category": "news",
+      "region": "全球",
+      "language": "العربية",
+      "url": "https://arabic.cgtn.com/live",
+      "desc": "CGTN 阿拉伯语新闻官方直播页，面向中东与全球阿语观众。",
+      "tags": [
+        "CGTN",
+        "阿语",
+        "国际新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://arabic.cgtn.com/404.html"
+    },
+    {
+      "id": "nhk-jp",
+      "name": "NHK ニュースライブ",
+      "org": "NHK",
+      "category": "news",
+      "region": "日本",
+      "language": "日本語",
+      "url": "https://www3.nhk.or.jp/news/live/",
+      "desc": "NHK 日语新闻官方直播页，日本国内新闻与突发事件。",
+      "tags": [
+        "NHK",
+        "日语",
+        "日本新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://news.web.nhk/newsweb"
+    },
+    {
+      "id": "dw-es",
+      "name": "DW Español",
+      "org": "Deutsche Welle",
+      "category": "news",
+      "region": "德国",
+      "language": "Español",
+      "url": "https://www.dw.com/es/",
+      "desc": "德国之声西班牙语频道官方入口，新闻直播与专题按官方页面排期。",
+      "tags": [
+        "DW",
+        "西语",
+        "欧洲新闻"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.dw.com/es/actualidad/s-30684"
+    },
+    {
+      "id": "aljazeera-ar",
+      "name": "الجزيرة مباشر",
+      "org": "Al Jazeera",
+      "category": "news",
+      "region": "全球",
+      "language": "العربية",
+      "url": "https://www.aljazeera.net/live",
+      "desc": "半岛电视台阿拉伯语新闻官方直播页，中东与国际新闻。",
+      "tags": [
+        "半岛",
+        "阿语",
+        "中东"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.aljazeera.net/video/live"
     },
     {
       "id": "fifaplus",
@@ -758,17 +1892,17 @@
       "region": "国际",
       "language": "多语言",
       "url": "https://www.fifa.com/en/fifa-plus",
-      "desc": "国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。 所属机构：FIFA；语言：多语言；覆盖：国际。",
+      "desc": "国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。",
       "tags": [
         "足球",
         "赛事",
         "集锦"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "redbulltv",
@@ -778,17 +1912,78 @@
       "region": "国际",
       "language": "English",
       "url": "https://www.redbull.com/int-en/tv/",
-      "desc": "Red Bull TV 官方免费极限运动与音乐直播入口。 所属机构：Red Bull；语言：English；覆盖：国际。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "desc": "Red Bull TV 官方免费极限运动与音乐直播入口。",
       "tags": [
         "极限运动",
         "音乐",
         "直播"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开"
+    },
+    {
+      "id": "twitch-esl",
+      "name": "ESL on Twitch",
+      "org": "ESL",
+      "category": "sports",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.twitch.tv/esl_csgo",
+      "desc": "ESL 官方 Twitch 频道，CS 等电竞赛事直播与回放。",
+      "tags": [
+        "电竞",
+        "CS",
+        "Twitch"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.twitch.tv/eslcs"
+    },
+    {
+      "id": "twitch-blast",
+      "name": "BLAST on Twitch",
+      "org": "BLAST",
+      "category": "sports",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.twitch.tv/blast",
+      "desc": "BLAST 官方 Twitch 频道，CS2、Dota 2 等赛事直播。",
+      "tags": [
+        "电竞",
+        "BLAST",
+        "Twitch"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC Live",
+      "org": "CNBC",
+      "category": "finance",
+      "region": "美国/全球",
+      "language": "English",
+      "url": "https://www.cnbc.com/live-tv/",
+      "desc": "CNBC 官方财经直播，美股与全球市场实时评论。",
+      "tags": [
+        "English",
+        "财经",
+        "美股"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "bloomberglive",
@@ -805,10 +2000,10 @@
         "英语"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "blocked",
+      "lastStatusCode": 403,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开"
     },
     {
       "id": "yahoofinance",
@@ -818,18 +2013,120 @@
       "region": "美国",
       "language": "English",
       "url": "https://finance.yahoo.com/live/",
-      "desc": "Yahoo Finance 官方市场直播与节目入口。 所属机构：Yahoo Finance；语言：English；覆盖：美国。",
+      "desc": "Yahoo Finance 官方市场直播与节目入口。",
       "tags": [
         "财经",
         "美股",
         "直播"
       ],
+      "verified": false,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "2026-12-31 脚本连接失败：可能受本地网络或地区限制，请用浏览器打开官方页"
+    },
+    {
+      "id": "yicai-live",
+      "name": "第一财经直播",
+      "org": "第一财经",
+      "category": "finance",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.yicai.com/live/",
+      "desc": "第一财经官方直播频道，A 股、宏观与商业新闻直播。",
+      "tags": [
+        "第一财经",
+        "A股",
+        "中文"
+      ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "redirectedTo": "https://finance.yahoo.com/videos/",
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://yicai.smgbb.cn/live/"
+    },
+    {
+      "id": "eastmoney-live",
+      "name": "东方财富直播",
+      "org": "东方财富",
+      "category": "finance",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://live.eastmoney.com/",
+      "desc": "东方财富官方直播大厅，盘前盘后解读与财经访谈。",
+      "tags": [
+        "东方财富",
+        "股市",
+        "中文"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://roadshow.eastmoney.com/"
+    },
+    {
+      "id": "nasa",
+      "name": "NASA Live",
+      "org": "NASA",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.nasa.gov/live/",
+      "desc": "NASA 官方直播入口，发射任务、太空行走与新闻发布会。",
+      "tags": [
+        "English",
+        "航天",
+        "NASA"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "nasaplus",
+      "name": "NASA+",
+      "org": "NASA",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://plus.nasa.gov/",
+      "desc": "NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。",
+      "tags": [
+        "English",
+        "航天",
+        "点播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "esa",
+      "name": "ESA Web TV",
+      "org": "European Space Agency",
+      "category": "tech",
+      "region": "全球",
+      "language": "English",
+      "url": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
+      "desc": "欧洲空间局官方网络电视，发射任务与科学节目。",
+      "tags": [
+        "English",
+        "航天",
+        "欧洲"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://watch.esa.int/"
     },
     {
       "id": "spacex",
@@ -839,17 +2136,17 @@
       "region": "美国",
       "language": "English",
       "url": "https://www.spacex.com/launches/",
-      "desc": "SpaceX 官方发射任务页面，直播入口以任务页为准。 所属机构：SpaceX；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "desc": "SpaceX 官方发射任务页面，直播入口以任务页为准。",
       "tags": [
         "航天",
         "火箭",
         "发射"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "blocked",
       "lastStatusCode": 403,
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 403：站点在线但拦截脚本，请用浏览器打开"
     },
     {
       "id": "blueorigin",
@@ -859,17 +2156,17 @@
       "region": "美国",
       "language": "English",
       "url": "https://www.blueorigin.com/",
-      "desc": "Blue Origin 官方任务与直播入口，含发射与试飞。 所属机构：Blue Origin；语言：English；覆盖：美国。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
+      "desc": "Blue Origin 官方任务与直播入口，含发射与试飞。",
       "tags": [
         "航天",
         "火箭",
         "直播"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "blocked",
       "lastStatusCode": 429,
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 429），请以浏览器实际打开为准（2026-12-28）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 429：站点在线但拦截脚本，请用浏览器打开"
     },
     {
       "id": "rocketlab",
@@ -886,340 +2183,11 @@
         "新西兰"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "redirectedTo": "https://rocketlabcorp.com/live-stream/",
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "sdzoocams",
-      "name": "San Diego Zoo Live Cams",
-      "org": "San Diego Zoo",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://zoo.sandiegozoo.org/live-cams",
-      "desc": "圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。 所属机构：San Diego Zoo；语言：English；覆盖：美国。",
-      "tags": [
-        "动物",
-        "摄像头",
-        "自然"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "redirectedTo": "https://zoo.sandiegozoo.org/live-cameras",
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "houstonzoo",
-      "name": "Houston Zoo Webcams",
-      "org": "Houston Zoo",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://www.houstonzoo.org/explore/webcams/",
-      "desc": "休斯敦动物园官方摄像头，含长颈鹿与大象展区。 所属机构：Houston Zoo；语言：English；覆盖：美国。",
-      "tags": [
-        "动物",
-        "摄像头",
-        "自然"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "katmai",
-      "name": "Katmai Brown Bear Cams",
-      "org": "explore.org",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
-      "desc": "explore.org 卡特迈棕熊吃鲑鱼慢直播入口。 所属机构：explore.org；语言：English；覆盖：美国。",
-      "tags": [
-        "棕熊",
-        "慢直播",
-        "自然"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "boilerroom",
-      "name": "Boiler Room",
-      "org": "Boiler Room",
-      "category": "culture",
-      "region": "英国",
-      "language": "English",
-      "url": "https://boilerroom.tv/",
-      "desc": "Boiler Room 官方音乐现场与 DJ 演出平台。 所属机构：Boiler Room；语言：English；覆盖：英国。",
-      "tags": [
-        "音乐",
-        "现场",
-        "DJ"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "radiofrance",
-      "name": "Radio France Live",
-      "org": "Radio France",
-      "category": "culture",
-      "region": "法国",
-      "language": "Français",
-      "url": "https://www.radiofrance.fr/",
-      "desc": "法国广播电台官方直播与点播入口，含音乐与文化频道。 所属机构：Radio France；语言：Français；覆盖：法国。",
-      "tags": [
-        "广播",
-        "音乐",
-        "法国"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "cgtn-fr",
-      "name": "CGTN Français",
-      "org": "中央广播电视总台",
-      "category": "news",
-      "region": "全球",
-      "language": "Français",
-      "url": "https://francais.cgtn.com/live",
-      "desc": "CGTN 法语新闻官方直播页，24 小时国际新闻与专题。 所属机构：中央广播电视总台；语言：Français；覆盖：全球。",
-      "tags": [
-        "CGTN",
-        "法语",
-        "国际新闻"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cgtn-es",
-      "name": "CGTN Español",
-      "org": "中央广播电视总台",
-      "category": "news",
-      "region": "全球",
-      "language": "Español",
-      "url": "https://espanol.cgtn.com/live",
-      "desc": "CGTN 西班牙语新闻官方直播页，覆盖拉美与国际新闻。 所属机构：中央广播电视总台；语言：Español；覆盖：全球。",
-      "tags": [
-        "CGTN",
-        "西语",
-        "国际新闻"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "redirectedTo": "https://espanol.cgtn.com/404.html"
-    },
-    {
-      "id": "cgtn-ar",
-      "name": "CGTN العربية",
-      "org": "中央广播电视总台",
-      "category": "news",
-      "region": "全球",
-      "language": "العربية",
-      "url": "https://arabic.cgtn.com/live",
-      "desc": "CGTN 阿拉伯语新闻官方直播页，面向中东与全球阿语观众。 所属机构：中央广播电视总台；语言：العربية；覆盖：全球。",
-      "tags": [
-        "CGTN",
-        "阿语",
-        "国际新闻"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "redirectedTo": "https://arabic.cgtn.com/404.html"
-    },
-    {
-      "id": "nhk-jp",
-      "name": "NHK ニュースライブ",
-      "org": "NHK",
-      "category": "news",
-      "region": "日本",
-      "language": "日本語",
-      "url": "https://www3.nhk.or.jp/news/live/",
-      "desc": "NHK 日语新闻官方直播页，日本国内新闻与突发事件。 所属机构：NHK；语言：日本語；覆盖：日本。",
-      "tags": [
-        "NHK",
-        "日语",
-        "日本新闻"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
-      "redirectedTo": "https://news.web.nhk/newsweb"
-    },
-    {
-      "id": "dw-es",
-      "name": "DW Español",
-      "org": "Deutsche Welle",
-      "category": "news",
-      "region": "德国",
-      "language": "Español",
-      "url": "https://www.dw.com/es/",
-      "desc": "德国之声西班牙语频道官方入口，新闻直播与专题按官方页面排期。 所属机构：Deutsche Welle；语言：Español；覆盖：德国。",
-      "tags": [
-        "DW",
-        "西语",
-        "欧洲新闻"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
-      "redirectedTo": "https://www.dw.com/es/actualidad/s-30684"
-    },
-    {
-      "id": "aljazeera-ar",
-      "name": "الجزيرة مباشر",
-      "org": "Al Jazeera",
-      "category": "news",
-      "region": "全球",
-      "language": "العربية",
-      "url": "https://www.aljazeera.net/live",
-      "desc": "半岛电视台阿拉伯语新闻官方直播页，中东与国际新闻。 所属机构：Al Jazeera；语言：العربية；覆盖：全球。",
-      "tags": [
-        "半岛",
-        "阿语",
-        "中东"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
-      "redirectedTo": "https://www.aljazeera.net/video/live"
-    },
-    {
-      "id": "twitch-esl",
-      "name": "ESL on Twitch",
-      "org": "ESL",
-      "category": "sports",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.twitch.tv/esl_csgo",
-      "desc": "ESL 官方 Twitch 频道，CS 等电竞赛事直播与回放。 所属机构：ESL；语言：English；覆盖：国际。",
-      "tags": [
-        "电竞",
-        "CS",
-        "Twitch"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
-      "redirectedTo": "https://www.twitch.tv/eslcs"
-    },
-    {
-      "id": "twitch-blast",
-      "name": "BLAST on Twitch",
-      "org": "BLAST",
-      "category": "sports",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.twitch.tv/blast",
-      "desc": "BLAST 官方 Twitch 频道，CS2、Dota 2 等赛事直播。 所属机构：BLAST；语言：English；覆盖：国际。",
-      "tags": [
-        "电竞",
-        "BLAST",
-        "Twitch"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "yicai-live",
-      "name": "第一财经直播",
-      "org": "第一财经",
-      "category": "finance",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://www.yicai.com/live/",
-      "desc": "第一财经官方直播频道，A 股、宏观与商业新闻直播。 所属机构：第一财经；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "第一财经",
-        "A股",
-        "中文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "redirectedTo": "https://yicai.smgbb.cn/live/"
-    },
-    {
-      "id": "eastmoney-live",
-      "name": "东方财富直播",
-      "org": "东方财富",
-      "category": "finance",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://live.eastmoney.com/",
-      "desc": "东方财富官方直播大厅，盘前盘后解读与财经访谈。 所属机构：东方财富；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "东方财富",
-        "股市",
-        "中文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "redirectedTo": "https://roadshow.eastmoney.com/"
-    },
-    {
-      "id": "arte-concert",
-      "name": "ARTE Concert",
-      "org": "ARTE",
-      "category": "culture",
-      "region": "欧洲/全球",
-      "language": "Français",
-      "url": "https://www.arte.tv/en/arte-concert/",
-      "desc": "ARTE 官方音乐会与演出频道，古典、爵士与流行现场按官方排期直播/回放。 所属机构：ARTE；语言：Français；覆盖：欧洲/全球。",
-      "tags": [
-        "ARTE",
-        "音乐会",
-        "欧洲"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://rocketlabcorp.com/live-stream/"
     },
     {
       "id": "jaxa-live",
@@ -1229,17 +2197,17 @@
       "region": "日本",
       "language": "日本語",
       "url": "https://global.jaxa.jp/",
-      "desc": "日本宇宙航空研究开发机构 JAXA 官方入口，发射与任务直播见官方专题页。 所属机构：JAXA；语言：日本語；覆盖：日本。",
+      "desc": "日本宇宙航空研究开发机构 JAXA 官方入口，发射与任务直播见官方专题页。",
       "tags": [
         "JAXA",
         "日本航天",
         "官方"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "isro-live",
@@ -1249,17 +2217,17 @@
       "region": "印度",
       "language": "English",
       "url": "https://www.isro.gov.in/",
-      "desc": "印度空间研究组织 ISRO 官方入口，发射与任务直播见官方公告页。 所属机构：ISRO；语言：English；覆盖：印度。",
+      "desc": "印度空间研究组织 ISRO 官方入口，发射与任务直播见官方公告页。",
       "tags": [
         "ISRO",
         "印度航天",
         "官方"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "arianespace-live",
@@ -1269,485 +2237,17 @@
       "region": "欧洲",
       "language": "English",
       "url": "https://www.youtube.com/@arianespace/streams",
-      "desc": "Arianespace 官方直播频道，阿丽亚娜火箭发射直播。 所属机构：Arianespace；语言：English；覆盖：欧洲。",
+      "desc": "Arianespace 官方直播频道，阿丽亚娜火箭发射直播。",
       "tags": [
         "Arianespace",
         "欧洲航天",
         "发射"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "nps-yellowstone",
-      "name": "Yellowstone National Park Webcams",
-      "org": "US National Park Service",
-      "category": "nature",
-      "region": "美国",
-      "language": "English",
-      "url": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm",
-      "desc": "美国国家公园管理局黄石公园官方网络摄像头，间歇泉与野生动物实时画面。 所属机构：US National Park Service；语言：English；覆盖：美国。",
-      "tags": [
-        "国家公园",
-        "黄石",
-        "慢直播"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cctv9",
-      "name": "CCTV-9 纪录",
-      "org": "中央广播电视总台",
-      "category": "documentary",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv9/",
-      "desc": "央视纪录频道官方直播页，自然、历史与社会纪录片。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。脚本巡检被站点拦截，请以浏览器打开官方页为准。",
-      "tags": [
-        "央视",
-        "纪录片",
-        "中文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "blocked",
-      "lastStatusCode": 403,
-      "lastCheckNote": "站点可达但拦截脚本（HTTP 403），请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "cctv10",
-      "name": "CCTV-10 科教",
-      "org": "中央广播电视总台",
-      "category": "documentary",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv10/",
-      "desc": "央视科教频道官方直播页，科普、探索与文化节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "科教",
-        "中文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cctv14",
-      "name": "CCTV-14 少儿",
-      "org": "中央广播电视总台",
-      "category": "kids",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctvchild/",
-      "desc": "央视少儿频道官方直播页，动画、益智与亲子节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "少儿",
-        "动画"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）"
-    },
-    {
-      "id": "cbeebies",
-      "name": "CBeebies Live",
-      "org": "BBC",
-      "category": "kids",
-      "region": "英国",
-      "language": "English",
-      "url": "https://www.bbc.co.uk/iplayer/live/cbeebies",
-      "desc": "BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。 所属机构：BBC；语言：English；覆盖：英国。",
-      "tags": [
-        "BBC",
-        "少儿",
-        "英语"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）"
-    },
-    {
-      "id": "cgtn-tv",
-      "name": "CGTN TV（综合与纪录）",
-      "org": "CGTN",
-      "category": "documentary",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.cgtn.com/tv",
-      "desc": "CGTN 官方电视频道页：新闻、专题与纪录片节目，可与 CGTN 新闻直播对照。 所属机构：CGTN；语言：English；覆盖：国际。",
-      "tags": [
-        "CGTN",
-        "纪录片",
-        "英文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "bili-doc",
-      "name": "哔哩哔哩纪录片频道",
-      "org": "哔哩哔哩",
-      "category": "documentary",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://www.bilibili.com/documentary/",
-      "desc": "哔哩哔哩官方纪录片频道：版权纪录片、自制纪录片与片单集中入口。 所属机构：哔哩哔哩；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "哔哩哔哩",
-        "纪录片",
-        "片单"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "docuchina",
-      "name": "中国纪录片网",
-      "org": "中国纪录片网",
-      "category": "documentary",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://www.docuchina.cn/",
-      "desc": "国家级纪录片新媒体平台：纪录片片库、展播与行业资讯。 所属机构：中国纪录片网；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "纪录片",
-        "片库",
-        "中文"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "unreachable",
-      "lastStatusCode": 0,
-      "lastCheckNote": "本机网络无法连通，自动检测受限，请以浏览器实际打开为准（2026-12-28）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "curiosity-stream",
-      "name": "Curiosity Stream",
-      "org": "Curiosity Stream",
-      "category": "documentary",
-      "region": "国际",
-      "language": "English",
-      "url": "https://curiositystream.com/",
-      "desc": "纪录片与知识类订阅平台：科学、自然、历史与技术专题，部分内容需登录或会员。 所属机构：Curiosity Stream；语言：English；覆盖：国际。",
-      "tags": [
-        "纪录片",
-        "订阅",
-        "科普"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "natgeo-tv",
-      "name": "国家地理频道",
-      "org": "National Geographic",
-      "category": "documentary",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.natgeotv.com/",
-      "desc": "国家地理电视频道官网：节目表与片段，部分直播需电视服务商账号。 所属机构：National Geographic；语言：English；覆盖：国际。",
-      "tags": [
-        "国家地理",
-        "自然",
-        "科普"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "smithsonian-channel",
-      "name": "史密森尼频道",
-      "org": "Smithsonian Networks",
-      "category": "documentary",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.smithsonianchannel.com/",
-      "desc": "史密森尼学会相关纪录片频道：历史、科学、自然与航空纪实。 所属机构：Smithsonian Networks；语言：English；覆盖：国际。",
-      "tags": [
-        "史密森尼",
-        "历史",
-        "纪录片"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "youtubekids",
-      "name": "YouTube Kids",
-      "org": "YouTube",
-      "category": "kids",
-      "region": "国际",
-      "language": "多语言",
-      "url": "https://www.youtubekids.com/",
-      "desc": "面向儿童的独立 YouTube 应用与网页，家长可设置内容与观看时长。 所属机构：YouTube；语言：多语言；覆盖：国际。",
-      "tags": [
-        "少儿",
-        "动画",
-        "家长控制"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "disneyjr",
-      "name": "Disney Junior",
-      "org": "Disney",
-      "category": "kids",
-      "region": "美国",
-      "language": "English",
-      "url": "https://www.disneyjunior.com/",
-      "desc": "Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。 所属机构：Disney；语言：English；覆盖：美国。",
-      "tags": [
-        "少儿",
-        "学龄前",
-        "动画"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "nick",
-      "name": "Nickelodeon",
-      "org": "Nickelodeon",
-      "category": "kids",
-      "region": "美国/全球",
-      "language": "English",
-      "url": "https://www.nick.com/",
-      "desc": "Nickelodeon 官方站点：动画剧集片段、游戏与短片。 所属机构：Nickelodeon；语言：English；覆盖：美国/全球。",
-      "tags": [
-        "少儿",
-        "动画",
-        "Nickelodeon"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "sesame-street",
-      "name": "芝麻街 Sesame Street",
-      "org": "Sesame Workshop",
-      "category": "kids",
-      "region": "国际",
-      "language": "English",
-      "url": "https://www.sesamestreet.org/",
-      "desc": "芝麻街官方儿童学习站：动画、儿歌与亲子活动。 所属机构：Sesame Workshop；语言：English；覆盖：国际。",
-      "tags": [
-        "少儿",
-        "启蒙",
-        "芝麻街"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "natgeo-kids",
-      "name": "国家地理儿童版",
-      "org": "National Geographic",
-      "category": "kids",
-      "region": "国际",
-      "language": "English",
-      "url": "https://kids.nationalgeographic.com/",
-      "desc": "国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。 所属机构：National Geographic；语言：English；覆盖：国际。",
-      "tags": [
-        "少儿",
-        "科普",
-        "动物"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "cctv3",
-      "name": "CCTV-3 综艺",
-      "org": "中央广播电视总台",
-      "category": "culture",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://tv.cctv.com/live/cctv3/",
-      "desc": "央视综艺频道官方直播：晚会、音乐与文艺节目。 所属机构：中央广播电视总台；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "央视",
-        "综艺",
-        "文艺"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "ncpa-classic",
-      "name": "国家大剧院古典音乐频道",
-      "org": "国家大剧院",
-      "category": "culture",
-      "region": "中国大陆",
-      "language": "中文",
-      "url": "https://www.ncpa-classic.com/",
-      "desc": "国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。 所属机构：国家大剧院；语言：中文；覆盖：中国大陆。",
-      "tags": [
-        "古典音乐",
-        "音乐会",
-        "大剧院"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "medici-tv",
-      "name": "medici.tv",
-      "org": "medici.tv",
-      "category": "culture",
-      "region": "国际",
-      "language": "多语言",
-      "url": "https://www.medici.tv/",
-      "desc": "古典音乐与爵士直播与点播平台：音乐节、大师班与音乐会实况，部分内容需会员。 所属机构：medici.tv；语言：多语言；覆盖：国际。",
-      "tags": [
-        "古典音乐",
-        "爵士",
-        "音乐节"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
-    },
-    {
-      "id": "operavision",
-      "name": "OperaVision",
-      "org": "Opera Europa",
-      "category": "culture",
-      "region": "欧洲",
-      "language": "多语言",
-      "url": "https://operavision.eu/",
-      "desc": "Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。 所属机构：Opera Europa；语言：多语言；覆盖：欧洲。",
-      "tags": [
-        "歌剧",
-        "免费",
-        "欧洲"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
-    },
-    {
-      "id": "digital-concert-hall",
-      "name": "柏林爱乐数字音乐厅",
-      "org": "Berlin Phil Media",
-      "category": "culture",
-      "region": "德国",
-      "language": "多语言",
-      "url": "https://www.digitalconcerthall.com/",
-      "desc": "柏林爱乐官方音乐会直播与档案：单场票或订阅，部分内容需登录。 所属机构：Berlin Phil Media；语言：多语言；覆盖：德国。",
-      "tags": [
-        "柏林爱乐",
-        "音乐会",
-        "订阅"
-      ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
-      "accountRequired": false,
-      "access": "free",
-      "regionNote": ""
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "cmse",
@@ -1757,17 +2257,17 @@
       "region": "中国大陆",
       "language": "中文",
       "url": "https://www.cmse.gov.cn/",
-      "desc": "中国载人航天工程官方网站：任务进展、发射与在轨视频。 所属机构：中国载人航天工程办公室；语言：中文；覆盖：中国大陆。",
+      "desc": "中国载人航天工程官方网站：任务进展、发射与在轨视频。",
       "tags": [
         "航天",
         "中国",
         "任务"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "accountRequired": false,
       "access": "free",
       "regionNote": ""
@@ -1780,20 +2280,162 @@
       "region": "中国大陆",
       "language": "中文",
       "url": "https://www.cnsa.gov.cn/",
-      "desc": "国家航天局官方网站：探月、深空探测与发射任务权威发布。 所属机构：国家航天局；语言：中文；覆盖：中国大陆。",
+      "desc": "国家航天局官方网站：探月、深空探测与发射任务权威发布。",
       "tags": [
         "航天",
         "探月",
         "中国"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-28",
-      "lastStatus": "ok",
-      "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "verified": false,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "2026-12-31 脚本连接失败：可能受本地网络或地区限制，请用浏览器打开官方页",
       "accountRequired": false,
       "access": "free",
       "regionNote": ""
+    },
+    {
+      "id": "explore",
+      "name": "explore.org Live Cams",
+      "org": "Explore.org",
+      "category": "nature",
+      "region": "全球",
+      "language": "English",
+      "url": "https://explore.org/livecams",
+      "desc": "自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。",
+      "tags": [
+        "English",
+        "慢直播",
+        "动物"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "mbari",
+      "name": "Monterey Bay Aquarium Live Cams",
+      "org": "Monterey Bay Aquarium",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.montereybayaquarium.org/animals/live-cams",
+      "desc": "蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。",
+      "tags": [
+        "English",
+        "海洋",
+        "慢直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://www.montereybayaquarium.org/cams-videos/live-cams"
+    },
+    {
+      "id": "si-zoo",
+      "name": "Smithsonian National Zoo Webcams",
+      "org": "Smithsonian's National Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://nationalzoo.si.edu/webcams",
+      "desc": "美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。",
+      "tags": [
+        "English",
+        "动物",
+        "慢直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "sdzoocams",
+      "name": "San Diego Zoo Live Cams",
+      "org": "San Diego Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://zoo.sandiegozoo.org/live-cams",
+      "desc": "圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "redirectedTo": "https://zoo.sandiegozoo.org/live-cameras"
+    },
+    {
+      "id": "houstonzoo",
+      "name": "Houston Zoo Webcams",
+      "org": "Houston Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.houstonzoo.org/explore/webcams/",
+      "desc": "休斯敦动物园官方摄像头，含长颈鹿与大象展区。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "katmai",
+      "name": "Katmai Brown Bear Cams",
+      "org": "explore.org",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
+      "desc": "explore.org 卡特迈棕熊吃鲑鱼慢直播入口。",
+      "tags": [
+        "棕熊",
+        "慢直播",
+        "自然"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "nps-yellowstone",
+      "name": "Yellowstone National Park Webcams",
+      "org": "US National Park Service",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm",
+      "desc": "美国国家公园管理局黄石公园官方网络摄像头，间歇泉与野生动物实时画面。",
+      "tags": [
+        "国家公园",
+        "黄石",
+        "慢直播"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
     },
     {
       "id": "ipanda",
@@ -1803,17 +2445,17 @@
       "region": "中国大陆",
       "language": "中文",
       "url": "https://www.ipanda.com/",
-      "desc": "央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。 所属机构：央视网；语言：中文；覆盖：中国大陆。",
+      "desc": "央视网熊猫频道：大熊猫直播与自然短视频，适合亲子一起看。",
       "tags": [
         "熊猫",
         "自然",
         "央视网"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "accountRequired": false,
       "access": "free",
       "regionNote": ""
@@ -1833,10 +2475,10 @@
         "慢直播"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "accountRequired": false,
       "access": "free",
       "regionNote": ""
@@ -1849,20 +2491,21 @@
       "region": "国际",
       "language": "English",
       "url": "https://www.africam.com/",
-      "desc": "非洲多地野生动物园与水坑的 24 小时直播摄像头。 所属机构：Africam；语言：English；覆盖：国际。",
+      "desc": "非洲多地野生动物园与水坑的 24 小时直播摄像头。",
       "tags": [
         "野生动物",
         "慢直播",
         "非洲"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "accountRequired": false,
       "access": "free",
-      "regionNote": "各地区可用性以官方页面为准"
+      "regionNote": "各地区可用性以官方页面为准",
+      "redirectedTo": "https://africam.com/"
     },
     {
       "id": "georgia-aquarium",
@@ -1872,21 +2515,449 @@
       "region": "美国",
       "language": "English",
       "url": "https://www.georgiaaquarium.org/webcam/",
-      "desc": "水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。 所属机构：Georgia Aquarium；语言：English；覆盖：美国。",
+      "desc": "水族馆官方多机位直播：鲸鲨、白鲸、企鹅与水母缸。",
       "tags": [
         "海洋",
         "水族馆",
         "直播"
       ],
       "verified": true,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "lastStatus": "ok",
       "lastStatusCode": 200,
-      "lastCheckNote": "官方入口直达（2026-12-28 脚本实测 HTTP 200）",
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
       "accountRequired": false,
       "access": "free",
       "regionNote": ""
+    },
+    {
+      "id": "boilerroom",
+      "name": "Boiler Room",
+      "org": "Boiler Room",
+      "category": "culture",
+      "region": "英国",
+      "language": "English",
+      "url": "https://boilerroom.tv/",
+      "desc": "Boiler Room 官方音乐现场与 DJ 演出平台。",
+      "tags": [
+        "音乐",
+        "现场",
+        "DJ"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "radiofrance",
+      "name": "Radio France Live",
+      "org": "Radio France",
+      "category": "culture",
+      "region": "法国",
+      "language": "Français",
+      "url": "https://www.radiofrance.fr/",
+      "desc": "法国广播电台官方直播与点播入口，含音乐与文化频道。",
+      "tags": [
+        "广播",
+        "音乐",
+        "法国"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "arte-concert",
+      "name": "ARTE Concert",
+      "org": "ARTE",
+      "category": "culture",
+      "region": "欧洲/全球",
+      "language": "Français",
+      "url": "https://www.arte.tv/en/arte-concert/",
+      "desc": "ARTE 官方音乐会与演出频道，古典、爵士与流行现场按官方排期直播/回放。",
+      "tags": [
+        "ARTE",
+        "音乐会",
+        "欧洲"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "ncpa-classic",
+      "name": "国家大剧院古典音乐频道",
+      "org": "国家大剧院",
+      "category": "culture",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.ncpa-classic.com/",
+      "desc": "国家大剧院官方古典音乐频道：音乐会实况、歌剧与导赏。",
+      "tags": [
+        "古典音乐",
+        "音乐会",
+        "大剧院"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "2026-12-31 脚本连接失败：可能受本地网络或地区限制，请用浏览器打开官方页",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": ""
+    },
+    {
+      "id": "medici-tv",
+      "name": "medici.tv",
+      "org": "medici.tv",
+      "category": "culture",
+      "region": "国际",
+      "language": "多语言",
+      "url": "https://www.medici.tv/",
+      "desc": "古典音乐与爵士直播与点播平台：音乐节、大师班与音乐会实况，部分内容需会员。",
+      "tags": [
+        "古典音乐",
+        "爵士",
+        "音乐节"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准",
+      "redirectedTo": "https://www.medici.tv/en"
+    },
+    {
+      "id": "operavision",
+      "name": "OperaVision",
+      "org": "Opera Europa",
+      "category": "culture",
+      "region": "欧洲",
+      "language": "多语言",
+      "url": "https://operavision.eu/",
+      "desc": "Opera Europa 合作的免费歌剧流媒体：欧洲剧院制作与幕后。",
+      "tags": [
+        "歌剧",
+        "免费",
+        "欧洲"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": ""
+    },
+    {
+      "id": "digital-concert-hall",
+      "name": "柏林爱乐数字音乐厅",
+      "org": "Berlin Phil Media",
+      "category": "culture",
+      "region": "德国",
+      "language": "多语言",
+      "url": "https://www.digitalconcerthall.com/",
+      "desc": "柏林爱乐官方音乐会直播与档案：单场票或订阅，部分内容需登录。",
+      "tags": [
+        "柏林爱乐",
+        "音乐会",
+        "订阅"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "",
+      "redirectedTo": "https://www.digitalconcerthall.com/en"
+    },
+    {
+      "id": "cgtn-tv",
+      "name": "CGTN TV（综合与纪录）",
+      "org": "CGTN",
+      "category": "documentary",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.cgtn.com/tv",
+      "desc": "CGTN 官方电视频道页：新闻、专题与纪录片节目，可与 CGTN 新闻直播对照。",
+      "tags": [
+        "CGTN",
+        "纪录片",
+        "英文"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "bili-doc",
+      "name": "哔哩哔哩纪录片频道",
+      "org": "哔哩哔哩",
+      "category": "documentary",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.bilibili.com/documentary/",
+      "desc": "哔哩哔哩官方纪录片频道：版权纪录片、自制纪录片与片单集中入口。",
+      "tags": [
+        "哔哩哔哩",
+        "纪录片",
+        "片单"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": ""
+    },
+    {
+      "id": "docuchina",
+      "name": "中国纪录片网",
+      "org": "中国纪录片网",
+      "category": "documentary",
+      "region": "中国大陆",
+      "language": "中文",
+      "url": "https://www.docuchina.cn/",
+      "desc": "国家级纪录片新媒体平台：纪录片片库、展播与行业资讯。",
+      "tags": [
+        "纪录片",
+        "片库",
+        "中文"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "2026-12-31 脚本连接失败：可能受本地网络或地区限制，请用浏览器打开官方页",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": ""
+    },
+    {
+      "id": "curiosity-stream",
+      "name": "Curiosity Stream",
+      "org": "Curiosity Stream",
+      "category": "documentary",
+      "region": "国际",
+      "language": "English",
+      "url": "https://curiositystream.com/",
+      "desc": "纪录片与知识类订阅平台：科学、自然、历史与技术专题，部分内容需登录或会员。",
+      "tags": [
+        "纪录片",
+        "订阅",
+        "科普"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "natgeo-tv",
+      "name": "国家地理频道",
+      "org": "National Geographic",
+      "category": "documentary",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.natgeotv.com/",
+      "desc": "国家地理电视频道官网：节目表与片段，部分直播需电视服务商账号。",
+      "tags": [
+        "国家地理",
+        "自然",
+        "科普"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "smithsonian-channel",
+      "name": "史密森尼频道",
+      "org": "Smithsonian Networks",
+      "category": "documentary",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.smithsonianchannel.com/",
+      "desc": "史密森尼学会相关纪录片频道：历史、科学、自然与航空纪实。",
+      "tags": [
+        "史密森尼",
+        "历史",
+        "纪录片"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "cbeebies",
+      "name": "CBeebies Live",
+      "org": "BBC",
+      "category": "kids",
+      "region": "英国",
+      "language": "English",
+      "url": "https://www.bbc.co.uk/iplayer/live/cbeebies",
+      "desc": "BBC CBeebies 官方直播页，学龄前动画与亲子节目；需英国地区与免费账号。",
+      "tags": [
+        "BBC",
+        "少儿",
+        "英语"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达"
+    },
+    {
+      "id": "youtubekids",
+      "name": "YouTube Kids",
+      "org": "YouTube",
+      "category": "kids",
+      "region": "国际",
+      "language": "多语言",
+      "url": "https://www.youtubekids.com/",
+      "desc": "面向儿童的独立 YouTube 应用与网页，家长可设置内容与观看时长。",
+      "tags": [
+        "少儿",
+        "动画",
+        "家长控制"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "disneyjr",
+      "name": "Disney Junior",
+      "org": "Disney",
+      "category": "kids",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.disneyjunior.com/",
+      "desc": "Disney Junior 官方站点：学龄前动画剧集与短片，部分地区重定向至 DisneyNOW。",
+      "tags": [
+        "少儿",
+        "学龄前",
+        "动画"
+      ],
+      "verified": false,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "unreachable",
+      "lastStatusCode": 0,
+      "lastCheckNote": "2026-12-31 脚本连接失败：可能受本地网络或地区限制，请用浏览器打开官方页",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": ""
+    },
+    {
+      "id": "nick",
+      "name": "Nickelodeon",
+      "org": "Nickelodeon",
+      "category": "kids",
+      "region": "美国/全球",
+      "language": "English",
+      "url": "https://www.nick.com/",
+      "desc": "Nickelodeon 官方站点：动画剧集片段、游戏与短片。",
+      "tags": [
+        "少儿",
+        "动画",
+        "Nickelodeon"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "",
+      "redirectedTo": "https://www.nick.com/global"
+    },
+    {
+      "id": "sesame-street",
+      "name": "芝麻街 Sesame Street",
+      "org": "Sesame Workshop",
+      "category": "kids",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.sesamestreet.org/",
+      "desc": "芝麻街官方儿童学习站：动画、儿歌与亲子活动。",
+      "tags": [
+        "少儿",
+        "启蒙",
+        "芝麻街"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
+    },
+    {
+      "id": "natgeo-kids",
+      "name": "国家地理儿童版",
+      "org": "National Geographic",
+      "category": "kids",
+      "region": "国际",
+      "language": "English",
+      "url": "https://kids.nationalgeographic.com/",
+      "desc": "国家地理儿童版：动物与科学短视频、趣味知识，适合亲子共看。",
+      "tags": [
+        "少儿",
+        "科普",
+        "动物"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-31",
+      "lastStatus": "ok",
+      "lastStatusCode": 200,
+      "lastCheckNote": "2026-12-31 脚本实测 HTTP 200，官方入口直达",
+      "accountRequired": false,
+      "access": "free",
+      "regionNote": "各地区可用性以官方页面为准"
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-31"
 }
