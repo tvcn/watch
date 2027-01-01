@@ -3758,6 +3758,571 @@
       "caseTitleZh": "案例：为一部剧开了三个连续包月",
       "caseZh": "一位观众为了找一部剧，先后在三个“免费看剧”站注册，结果被连续扣费。正确做法是先查平台百科确认版权平台，只在该平台买一个月会员，并在支付后立刻关闭自动续费提醒。",
       "updated": "2026-12-31"
+    },
+    {
+      "slug": "family-big-screen-official-guide",
+      "kind": "guide",
+      "title": "家庭大屏怎么看免费正版：三步找到官方入口",
+      "titleEn": "Free official TV for the family set: three steps to the right source",
+      "eyebrow": "观看指南 · 家庭大屏",
+      "eyebrowEn": "VIEWING GUIDE · FAMILY TV",
+      "summary": "电视应用商店里搜到同名 App，不等于官方正版。先认遥控器上的应用来源，再找央视、卫视或持牌平台的官方直播页；三步把免费频道、点播内容与少儿专区分开找。",
+      "summaryEn": "Finding an app with the same name in a TV store does not make it official. Check who publishes the app, then go to the official live pages of CCTV, regional stations or licensed platforms. Three steps separate free channels, on-demand titles and kids sections.",
+      "forZh": "想给家里电视找免费正版内容的观众",
+      "forEn": "Viewers looking for free legal TV content for the family screen",
+      "spec": "3 步 · 电视端与投屏",
+      "durationZh": "阅读约 4 分钟",
+      "durationEn": "About 4 minutes",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "table": {
+        "titleZh": "家庭大屏的三类入口",
+        "titleEn": "Three entries on the family TV",
+        "columnsZh": [
+          "想看什么",
+          "优先入口",
+          "要核对什么"
+        ],
+        "columnsEn": [
+          "What you want",
+          "Go here first",
+          "Check"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "央视与卫视直播",
+              "央视频、央视网直播页、各卫视官网",
+              "频道名、是否直播中、是否要求登录"
+            ],
+            "en": [
+              "CCTV and regional live TV",
+              "Yangshipin, CCTV.com live pages, broadcaster sites",
+              "Channel name, live now or replay, sign-in required"
+            ]
+          },
+          {
+            "zh": [
+              "免费点播",
+              "持牌长视频平台的免费专区",
+              "片名旁的“免费”标识与清晰度说明"
+            ],
+            "en": [
+              "Free on-demand",
+              "Free sections of licensed platforms",
+              "The “free” label and what resolution it covers"
+            ]
+          },
+          {
+            "zh": [
+              "少儿内容",
+              "少儿频道官方页、平台少儿免费专区",
+              "适龄标识、单集时长、家长密码"
+            ],
+            "en": [
+              "Kids programmes",
+              "Official children’s channels and free kids sections",
+              "Age rating, episode length, parental PIN"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先确认应用是谁家的",
+          "descZh": "在电视应用详情页看开发者和运营主体，别只认图标和名字。名字相近的“电视直播”“央视频极速版”不一定是官方；拿不准就用电视自带浏览器打开官网，再按官网提示投屏。",
+          "titleEn": "Check who publishes the app",
+          "descEn": "Open the app details on the TV and read the developer and operator names; do not trust the icon. Apps with near-identical names may not be official. If unsure, open the official site in the TV browser and follow its cast instructions."
+        },
+        {
+          "titleZh": "搜“直播”而不是搜节目名",
+          "descZh": "新闻联播、春晚或体育比赛在点播区常是旧片段或付费专辑。直接进官方直播页，按频道而不是按节目找，能少踩“点进去是付费回顾”的坑。",
+          "titleEn": "Search for “live”, not the programme title",
+          "descEn": "Newscasts, galas and matches in on-demand search are often old clips or paid albums. Go to the official live page and pick the channel rather than the show, so a paid replay does not pose as the live stream."
+        },
+        {
+          "titleZh": "把免费和付费分开看",
+          "descZh": "先看频道角标和页面上的“免费”说明；标着“试看”的，退出试看后回到直播分类。少儿专区开家长密码，关闭自动续费与免密支付，遥控器只装经过核对的几个应用。",
+          "titleEn": "Keep free and paid apart",
+          "descEn": "Read the channel bug and the page’s free/fee labels. If it says “preview”, leave it and return to the live category. Set a parental PIN in kids sections, turn off auto-renewal and one-click payment, and install only the few apps you have checked."
+        }
+      ],
+      "avoidZh": [
+        "在第三方聚合 App 里看标着“央视/卫视”却要跳转网页的信号",
+        "把电视端“免费试看 5 分钟”当成免费直播",
+        "让陌生人远程扫码登录电视端账号"
+      ],
+      "avoidEn": [
+        "Third-party aggregator apps whose “CCTV” link bounces through odd web pages",
+        "Treating “5-minute free preview” as a free live channel",
+        "Letting a stranger scan a QR code to sign in to the TV account"
+      ],
+      "checklistZh": [
+        "应用开发者与官网能对上",
+        "直播页显示“直播中”而不是回放",
+        "收费项目有明确价格与退订入口",
+        "少儿模式已设家长密码"
+      ],
+      "checklistEn": [
+        "App publisher matches the official site",
+        "The page says “live now”, not replay",
+        "Paid items show price and an easy cancel",
+        "Parental PIN is on in kids mode"
+      ],
+      "links": [
+        {
+          "labelZh": "央视与卫视官方直播分类",
+          "hrefZh": "https://watch.tvcn.org/live/category/cctv/",
+          "labelEn": "CCTV official live category",
+          "hrefEn": "https://watch.tvcn.org/en/live/category/cctv/"
+        },
+        {
+          "labelZh": "央视与卫视官网怎么看",
+          "hrefZh": "https://watch.tvcn.org/guides/cctv-satellite-live-guide/",
+          "labelEn": "CCTV and regional stations guide",
+          "hrefEn": "https://watch.tvcn.org/en/guides/cctv-satellite-live-guide/"
+        },
+        {
+          "labelZh": "少儿与亲子直播怎么选",
+          "hrefZh": "https://watch.tvcn.org/guides/kids-video-guide/",
+          "labelEn": "Kids and family viewing guide",
+          "hrefEn": "https://watch.tvcn.org/en/guides/kids-video-guide/"
+        }
+      ],
+      "related": [
+        "cctv-satellite-live-guide",
+        "kids-video-guide",
+        "free-fast-tv-guide"
+      ],
+      "updated": "2027-01-01",
+      "sources": [
+        {
+          "labelZh": "央视网",
+          "labelEn": "CCTV.com",
+          "url": "https://www.cctv.com/",
+          "noteZh": "核对央视各频道的官方节目与品牌信息。",
+          "noteEn": "Official programme and brand information for CCTV channels."
+        },
+        {
+          "labelZh": "央视网直播页",
+          "labelEn": "CCTV.com live pages",
+          "url": "https://tv.cctv.com/",
+          "noteZh": "核对央视频道是否正在直播及当日节目单。",
+          "noteEn": "Check which CCTV channels are live and the daily schedule."
+        },
+        {
+          "labelZh": "央视频",
+          "labelEn": "Yangshipin",
+          "url": "https://www.yangshipin.cn/",
+          "noteZh": "核对央视与卫视的官方直播和回看入口。",
+          "noteEn": "Official live and replay entries for CCTV and regional stations."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "先认应用背后的运营主体",
+          "titleEn": "Identify who actually runs the app",
+          "paragraphsZh": [
+            "智能电视和电视盒子的应用商店里，同一个频道名称可能出现好几个应用：有的由 broadcaster 自己运营，有的由拿到了有限授权的服务商提供，还有的只是把网页直播地址包了一层壳。判断方法不复杂：在应用详情页看开发者、运营主体和隐私政策链接，再打开同一机构官网，看官网上给出的客户端名称和下载方式是否对得上。对不上，就退出来用电视浏览器直接打开官网。",
+            "电视端还有两个常被忽略的细节。第一，应用可能需要登录才能看回看或高清，但这不等于要购买会员；先把“登录”和“付费”分开看。第二，投屏只是把手机上的官方内容送到大屏，并不会改变内容的来源，手机端用的如果不是官方应用，投屏过去同样不是官方信号。"
+          ],
+          "paragraphsEn": [
+            "On smart TVs and TV boxes, one channel name often appears in several apps: some run by the broadcaster itself, some by a partner with limited rights, and some that merely wrap a web stream. Check the developer, operator and privacy-policy links on the app page, then open the broadcaster’s official site and compare the client name and download route. If they do not match, back out and use the TV browser on the official site instead.",
+            "Two details are easy to miss. First, an app may ask you to sign in for replay or HD, which is not the same as paying for membership: keep “sign in” and “pay” separate. Second, casting only sends official content from your phone to the big screen; it does not change where the content comes from. If the phone app is not official, the cast is not either."
+          ]
+        },
+        {
+          "titleZh": "免费区、试看与会员的分界线",
+          "titleEn": "Where free, previews and membership divide",
+          "paragraphsZh": [
+            "免费点播和免费直播是两套不同的页面。免费直播通常出现在频道直播页或带“直播中”标识的入口；免费点播则在片库里带“免费”角标，清晰度可能是标清或 720p。最需要提防的是“试看”——它本质上是付费专辑的片段，不是免费频道。看页面是否写明“试看 5 分钟”“开通会员”，就不容易误判。",
+            "家里有孩子的，建议把儿童内容单独放进一个官方少儿频道或设置的“少儿模式”，而不是让孩子自己在搜索框里点。设好家长密码与观看时长，关闭免密支付和自动续费；电视应用只留经过核对的几个。这样做不是麻烦，而是把“能看什么”和“能花什么钱”分开管住。"
+          ],
+          "paragraphsEn": [
+            "Free on-demand and free live TV are different surfaces. Free live sits on channel live pages or entries marked “live now”; free on-demand carries a “free” label in the catalogue and may be SD or 720p. The trap is a “preview”, which is really a clip from a paid album, not a free channel. If the page says “5-minute preview” or “become a member”, it is not free live.",
+            "If children use the TV, put kids content in an official children’s channel or a proper kids mode rather than letting them click through search. Set a parental PIN and viewing limits, turn off one-click payment and auto-renewal, and keep only the few apps you have checked. The point is to manage what they can watch and what they can spend separately."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "overseas-chinese-live-guide",
+      "kind": "guide",
+      "title": "海外华人怎么看中文直播：先选官方，再查时区",
+      "titleEn": "Watching Chinese-language live TV from abroad: official first, then time zones",
+      "eyebrow": "观看指南 · 海外中文直播",
+      "eyebrowEn": "VIEWING GUIDE · CHINESE LIVE TV ABROAD",
+      "summary": "海外看中文直播，先分清央视国际频道、卫视官网和持牌平台三种入口，再按所在时区换算节目时间；地区受限时换官方频道或等官方回放，不用来路不明的转播源。",
+      "summaryEn": "To watch Chinese-language live TV from abroad, separate international CCTV channels, regional station sites and licensed platforms, then convert programme times to your own zone. When a stream is region-blocked, switch to another official channel or official replay rather than an unknown relay.",
+      "forZh": "在海外想看中文新闻与晚会的观众",
+      "forEn": "Overseas viewers looking for Chinese-language news and galas",
+      "spec": "3 步 · 时区与地区限制",
+      "durationZh": "阅读约 5 分钟",
+      "durationEn": "About 5 minutes",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "table": {
+        "titleZh": "海外中文直播的三类官方入口",
+        "titleEn": "Three official entry types from abroad",
+        "columnsZh": [
+          "入口",
+          "适合看什么",
+          "常见限制"
+        ],
+        "columnsEn": [
+          "Entry",
+          "Best for",
+          "Typical limit"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "央视国际频道（CCTV-4、CGTN 等）",
+              "新闻、专题与中文国际节目",
+              "部分节目受地区版权限制"
+            ],
+            "en": [
+              "International CCTV channels (CCTV-4, CGTN)",
+              "News, features and Chinese-language international shows",
+              "Some programmes are rights-restricted by region"
+            ]
+          },
+          {
+            "zh": [
+              "卫视与城市台官网",
+              "本地新闻、晚会与地方节目",
+              "官网直播入口可能只对境内开放"
+            ],
+            "en": [
+              "Regional station official sites",
+              "Local news, galas and regional shows",
+              "Some live pages are domestic-only"
+            ]
+          },
+          {
+            "zh": [
+              "持牌视频平台国际版",
+              "综艺、剧集与官方回放",
+              "版权内容可能需要会员或地区解锁"
+            ],
+            "en": [
+              "Licensed platforms’ international editions",
+              "Variety, drama and official replays",
+              "Rights content may need membership or regional access"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "先确认你现在能打开哪个官方入口",
+          "descZh": "从央视网、CCTV-4 或 CGTN 的官方直播页试起；打不开时不要反复刷新，换同一机构的另一个官方频道或看官网是否提供回放。",
+          "titleEn": "Check which official entry opens from your location",
+          "descEn": "Start from the official live pages of CCTV.com, CCTV-4 or CGTN. If one does not open, do not keep refreshing; try another official channel from the same broadcaster or an official replay."
+        },
+        {
+          "titleZh": "把节目时间换成你所在时区",
+          "descZh": "节目单通常写北京时间。用手机世界时钟对照，别凭感觉减小时数；欧美夏令时切换那几周最容易记错。设提前 10 分钟提醒，开场前再确认一次。",
+          "titleEn": "Convert schedule times to your zone",
+          "descEn": "Schedules usually use Beijing time. Use a world clock instead of doing the maths in your head; the weeks around daylight-saving changes are where most people slip. Set a reminder 10 minutes early and check the schedule again."
+        },
+        {
+          "titleZh": "地区受限时走官方替代路线",
+          "descZh": "优先找同一机构的官方新闻频道、官方回放或官方客户端；不要安装“解锁直播源”插件，也不要把账号交给代登录服务。看不了直播时，读官方发布的文字稿或完整回放往往更稳。",
+          "titleEn": "Use an official alternative when blocked",
+          "descEn": "Look for the same broadcaster’s official news channel, official replay or official app. Do not install “unblock” browser extensions or hand your account to a login service. When live is unavailable, official transcripts or full replays are usually the safer route."
+        }
+      ],
+      "avoidZh": [
+        "搜索“央视直播破解源”并安装来历不明的播放器",
+        "把北京时间直接当成本地时间设提醒",
+        "把海外华人自媒体转播当成官方直播信号"
+      ],
+      "avoidEn": [
+        "Searching for “unblocked CCTV” players from unknown sites",
+        "Treating Beijing time as local time when setting reminders",
+        "Mistaking a creator’s relay for the official broadcaster stream"
+      ],
+      "checklistZh": [
+        "入口域名是官方机构或持牌平台",
+        "已按本地时区核对节目时间",
+        "地区受限时只走官方替代入口",
+        "没有向第三方提供账号或验证码"
+      ],
+      "checklistEn": [
+        "The domain belongs to the broadcaster or a licensed platform",
+        "Programme time is checked in your local zone",
+        "Geo-blocks are met with official alternatives only",
+        "No account or verification code is shared with a third party"
+      ],
+      "links": [
+        {
+          "labelZh": "全球新闻直播怎么按地区与语言找",
+          "hrefZh": "https://watch.tvcn.org/guides/world-news-live-guide/",
+          "labelEn": "World news live by region and language",
+          "hrefEn": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        },
+        {
+          "labelZh": "央视与卫视官方直播入口",
+          "hrefZh": "https://watch.tvcn.org/guides/cctv-satellite-live-guide/",
+          "labelEn": "CCTV and regional stations guide",
+          "hrefEn": "https://watch.tvcn.org/en/guides/cctv-satellite-live-guide/"
+        },
+        {
+          "labelZh": "直播入口、时区与排期总览",
+          "hrefZh": "https://watch.tvcn.org/guides/live-guide/",
+          "labelEn": "Official live entries, time zones and schedules",
+          "hrefEn": "https://watch.tvcn.org/en/guides/live-guide/"
+        }
+      ],
+      "related": [
+        "world-news-live-guide",
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "updated": "2027-01-01",
+      "sources": [
+        {
+          "labelZh": "央视网",
+          "labelEn": "CCTV.com",
+          "url": "https://www.cctv.com/",
+          "noteZh": "核对中文国际频道与新闻节目的官方入口。",
+          "noteEn": "Official entries for Chinese-language international channels and news."
+        },
+        {
+          "labelZh": "CGTN",
+          "labelEn": "CGTN",
+          "url": "https://www.cgtn.com/",
+          "noteZh": "核对面向海外的英语新闻直播与回看。",
+          "noteEn": "English-language international news live and replay."
+        },
+        {
+          "labelZh": "央视频",
+          "labelEn": "Yangshipin",
+          "url": "https://www.yangshipin.cn/",
+          "noteZh": "核对总台官方视频平台的节目与直播说明。",
+          "noteEn": "Programme and live notes from the national broadcaster’s video platform."
+        },
+        {
+          "labelZh": "NHK WORLD-JAPAN Live",
+          "labelEn": "NHK WORLD-JAPAN Live",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "noteZh": "对照其他国家公共广播机构的官方国际直播页。",
+          "noteEn": "Comparison point: another public broadcaster’s official international live page."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "用世界时钟换算节目时间",
+          "titleEn": "Convert schedules with a world clock, not memory",
+          "paragraphsZh": [
+            "中文节目单几乎都按北京时间标注，海外观众要换成自己的当地时间。稳妥做法是在手机世界时钟里同时放北京和所在城市，直接看时钟上的数字；北美、欧洲在夏令时开始和结束时各有一周左右最容易算错，尤其是节目单还写着“北京时间 20:00”而当地已经切换。开播前十分钟再打开官方节目单核对一次，比提前一天设好提醒就关掉页面可靠。",
+            "跨天也要留意。北京时间晚上的黄金档，对美东可能是清晨，对欧洲可能是下午，对澳洲可能是深夜或次日凌晨。节日晚会、体育比赛和发布会往往还有“预热”“正式开场”“重播”三个时间，选择想看的那个，不要只看标题下的第一行时间。"
+          ],
+          "paragraphsEn": [
+            "Chinese schedules almost always use Beijing time, so viewers abroad need to convert. Put Beijing and your city side by side in a phone world clock and read the numbers; the weeks when North America and Europe change clocks are where arithmetic goes wrong. Reopen the official schedule ten minutes before start instead of setting a reminder the night before and closing the page.",
+            "Watch the date line too. A Beijing evening prime-time show can be early morning on the US east coast, afternoon in Europe, or late night or the next day in Australia. Galas, matches and press events often list a warm-up, a start and a replay: pick the one you want rather than reading only the first time under the title."
+          ]
+        },
+        {
+          "titleZh": "地区受限时，走官方替代入口",
+          "titleEn": "When geo-blocked, use official alternatives",
+          "paragraphsZh": [
+            "海外看中文直播最常见的提示是“该节目仅限中国大陆地区播放”或“版权原因不可观看”。这属于播出机构的版权安排，不是浏览器坏了。此时不要反复刷新，也不要安装来路不明的“解锁插件”或把账号交给代登录服务；优先换同一机构的另一个官方频道，例如新闻频道、国际频道或官方短视频账号发布的完整片段。",
+            "如果整场直播都看不了，官方回看、节目文字稿或官方客户端通常会在直播结束后上线。体育、影视和综艺的版权限制最严格，新闻和专题相对宽松；把“看新闻直播”和“追版权综艺”当成两件事来安排，就不容易在关键时刻卡住。"
+          ],
+          "paragraphsEn": [
+            "The most common message from abroad is that a programme is available only in mainland China, or unavailable for rights reasons. That is a broadcaster’s rights decision, not a broken browser. Do not refresh in a loop, install unknown “unblock” extensions or hand your account to a login service. Switch to another official channel from the same organisation, such as its news channel, international channel or official account clips.",
+            "If the whole stream is unavailable, official replay, transcripts or the broadcaster’s app usually appear after the event. Rights are tightest for sport, films and variety shows and looser for news and features. Treat “watching news live” and “following licensed entertainment” as two separate tasks and you are less likely to get stuck at the key moment."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "news-live-verify-guide",
+      "kind": "guide",
+      "title": "新闻直播怎么核对来源：三步认出官方信号与剪辑",
+      "titleEn": "How to verify a news live stream: spot the official signal and the edited clip",
+      "eyebrow": "观看指南 · 新闻核对",
+      "eyebrowEn": "VIEWING GUIDE · VERIFYING NEWS VIDEO",
+      "summary": "同一件突发事件会出现大量“直播切片”。先找最早发布的官方账号或通讯社页面，再比对画面台标、时间戳与记者署名，最后看多家独立来源是否互相印证；没有信源的截图不转。",
+      "summaryEn": "Big news events bring a flood of “live clips”. Find the earliest official account or wire-service page, compare channel bugs, timestamps and reporter credits, then see whether independent outlets corroborate it. Do not share a screenshot with no source.",
+      "forZh": "在社交平台刷新闻直播切片的普通观众",
+      "forEn": "General viewers who encounter news clips on social platforms",
+      "spec": "3 步 · 影音核对",
+      "durationZh": "阅读约 5 分钟",
+      "durationEn": "About 5 minutes",
+      "levelZh": "通用",
+      "levelEn": "All levels",
+      "table": {
+        "titleZh": "三种常见“新闻直播”画面",
+        "titleEn": "Three things that look like news live",
+        "columnsZh": [
+          "画面类型",
+          "怎么认",
+          "怎么处理"
+        ],
+        "columnsEn": [
+          "Type",
+          "How to tell",
+          "What to do"
+        ],
+        "rows": [
+          {
+            "zh": [
+              "官方直播信号",
+              "机构台标、固定直播页、可追溯的官方账号",
+              "以官方页面为准，记录发布时间"
+            ],
+            "en": [
+              "Official live signal",
+              "Broadcaster bug, stable live page, traceable official account",
+              "Use the official page and note the publication time"
+            ]
+          },
+          {
+            "zh": [
+              "官方直播的二次剪辑",
+              "去掉了台标或上下文，字幕与画面不是同一时间",
+              "回到原直播页核对完整段落"
+            ],
+            "en": [
+              "Clip cut from an official stream",
+              "Bug removed or context missing; captions and frames do not match time",
+              "Go back to the full stream and check the passage"
+            ]
+          },
+          {
+            "zh": [
+              "旧画面/演习/影视剧被当成直播",
+              "天气、街景、服装与当前事件对不上",
+              "查时间、地点与官方是否辟谣"
+            ],
+            "en": [
+              "Old footage, drill or drama passed as live",
+              "Weather, street, clothing do not match the event",
+              "Check date, location and official denials"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "titleZh": "找最早出处，不转截图",
+          "descZh": "截图里的“突发”两个字最容易被改。用画面中的台标、记者署名或地标去搜原始页面；找到官方账号或通讯社的原始视频，看发布时间与配文是否和当前事件一致。",
+          "titleEn": "Find the earliest source, not a screenshot",
+          "descEn": "Text such as “breaking” is easy to edit. Use the channel bug, reporter credit or landmark to find the original post. Look for an official account or wire-service video and compare its timestamp and caption with the event you are seeing now."
+        },
+        {
+          "titleZh": "至少找两家独立来源互证",
+          "descZh": "同一段视频被十个账号转发，仍只算一个来源。看不同机构的记者是否分别在场、是否给出不同角度的画面或可核细节；只有互相转载、没有现场信源的，先存疑。",
+          "titleEn": "Corroborate with two independent outlets",
+          "descEn": "One video reposted by ten accounts is still one source. Check whether reporters from different organisations are on the ground with their own pictures or checkable details. If every post only reposts the same clip, hold off."
+        },
+        {
+          "titleZh": "用时间和地理细节做最后核对",
+          "descZh": "看画面中的天气、光线、建筑招牌、车辆方向和季节衣着是否与当地当下相符；直播页是否还在连续更新，还是循环播放一段旧画面。涉及伤亡、灾难和身份信息时，只引用官方通报或当事机构确认。",
+          "titleEn": "Check time and place last",
+          "descEn": "Compare weather, light, signage, traffic direction and clothing with the place right now. Does the live page keep updating, or loop an old segment? For casualties, disasters and identities, use only official statements or confirmation from the organisation involved."
+        }
+      ],
+      "avoidZh": [
+        "因为画面有台标就认定是当前发生的直播",
+        "把同一段视频的多个转发当成“多家外媒报道”",
+        "在伤亡或嫌疑人身份未确认前转发姓名与照片"
+      ],
+      "avoidEn": [
+        "Assuming a channel bug proves the footage is live and current",
+        "Counting reposts of one clip as “multiple outlets reporting”",
+        "Sharing names or photos before casualties or suspects are confirmed"
+      ],
+      "checklistZh": [
+        "找到了原始发布页或官方直播页",
+        "至少两个独立来源互证",
+        "时间、地点、天气与事件对得上",
+        "伤亡与身份信息来自官方通报"
+      ],
+      "checklistEn": [
+        "Original post or official live page found",
+        "At least two independent sources corroborate",
+        "Time, place and weather match the event",
+        "Casualty and identity details come from official statements"
+      ],
+      "links": [
+        {
+          "labelZh": "全球新闻直播怎么按地区与语言找",
+          "hrefZh": "https://watch.tvcn.org/guides/world-news-live-guide/",
+          "labelEn": "World news live by region and language",
+          "hrefEn": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        },
+        {
+          "labelZh": "直播入口、时区与排期总览",
+          "hrefZh": "https://watch.tvcn.org/guides/live-guide/",
+          "labelEn": "Official live entries, time zones and schedules",
+          "hrefEn": "https://watch.tvcn.org/en/guides/live-guide/"
+        },
+        {
+          "labelZh": "新闻综合直播分类",
+          "hrefZh": "https://watch.tvcn.org/live/category/news/",
+          "labelEn": "News & current affairs live category",
+          "hrefEn": "https://watch.tvcn.org/en/live/category/news/"
+        }
+      ],
+      "related": [
+        "world-news-live-guide",
+        "live-guide",
+        "short-drama-glossary"
+      ],
+      "updated": "2027-01-01",
+      "sources": [
+        {
+          "labelZh": "新华网",
+          "labelEn": "Xinhua",
+          "url": "https://www.news.cn/",
+          "noteZh": "核对官方通讯社的原始报道与通报。",
+          "noteEn": "Original reporting and official statements from the state news agency."
+        },
+        {
+          "labelZh": "央视网",
+          "labelEn": "CCTV.com",
+          "url": "https://www.cctv.com/",
+          "noteZh": "核对新闻频道直播与官方视频。",
+          "noteEn": "News channel live streams and official video."
+        },
+        {
+          "labelZh": "中国互联网联合辟谣平台",
+          "labelEn": "China Joint Fact-checking Platform",
+          "url": "https://www.piyao.org.cn/",
+          "noteZh": "核对已被辟谣或旧画面冒充的传言。",
+          "noteEn": "Check whether a rumour or recycled footage has already been debunked."
+        }
+      ],
+      "deepSections": [
+        {
+          "titleZh": "台标、时间戳与画面细节要对得上",
+          "titleEn": "Match the bug, timestamp and visual clues",
+          "paragraphsZh": [
+            "一段画面声称是“正在直播”，先看三个位置：屏幕角落的台标是否属于所声称的机构、画面内或页面上的时间戳是否连续、记者署名与出镜地点是否能对应。台标可以伪造，但连续的直播页、当天节目单和机构的官方账号通常能互相印证。若能找到原始直播页，倍速或拖动进度条看前后几十秒，比只看一张截图可靠得多。",
+            "再看环境细节：窗外是白天还是夜晚、街道招牌与车牌、行人穿的是夏装还是冬装、路面是否积水。旧闻或电影片段被当成“突发直播”，往往就是在这些地方露馅。涉及伤亡、灾难和嫌疑人身份时，只引用官方通报或当事机构的确认，不用“网传”二字代替来源。"
+          ],
+          "paragraphsEn": [
+            "When a clip claims to be live, check three places: whether the corner bug belongs to the organisation it names, whether on-screen or page timestamps advance, and whether the reporter credit matches the location. A bug can be faked, but a persistent live page, the day’s schedule and the organisation’s official account usually corroborate each other. If you can find the original live page, scrub a few dozen seconds around the moment rather than trusting a still.",
+            "Then read the environment: day or night outside, street signs and plates, summer or winter clothing, whether the road is wet. Recycled news footage or drama scenes passed off as “live” tends to fail here. For casualties, disasters and identities, rely only on official statements or confirmation from the organisation involved; “people say” is not a source."
+          ]
+        },
+        {
+          "titleZh": "截图和二传怎样让来源失真",
+          "titleEn": "How screenshots and reposts break the chain",
+          "paragraphsZh": [
+            "截图会同时删掉台标、发布时间和上下文，最容易被改字后重新传播。看到群里或社交平台上的一张“突发”截图，先找原视频或原帖：用画面里的地标、人物姓名或机构名搜索，看看最早发布的是媒体账号、官方机构还是个人。找不到原始出处的截图，不转。",
+            "“多家外媒报道”也常是假象：同一段视频被几个账号转发，不等于几个独立来源。判断独立来源，要看是否有不同机构的记者分别在场、是否给出各自拍摄的画面或可核对的细节。只有同一段画面反复出现时，最多算一个来源，先存疑、等通报。"
+          ],
+          "paragraphsEn": [
+            "A screenshot removes the bug, the publication time and the context all at once, and is easy to relabel. When one appears in a group or feed, look for the original video or post: search by landmark, name or organisation and see who published it first — a newsroom, an official body or an individual. If no original can be found, do not share it.",
+            "“Multiple outlets report” is often an illusion: one clip reposted by several accounts is not several independent sources. To judge independence, ask whether reporters from different organisations are separately on the ground with their own footage or checkable details. When only the same pictures recur, that is one source at most: hold off and wait for an official statement."
+          ]
+        }
+      ]
     }
   ]
 }

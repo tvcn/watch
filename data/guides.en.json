@@ -2529,6 +2529,374 @@
       "caseTitle": "Case: a “BBC documentary” uploaded by an anonymous channel",
       "case": "A viewer finds a full documentary with a BBC logo on an anonymous channel. Checking the official BBC Earth or BBC News channel shows the real upload; the anonymous copy has removed credits and inserted a sponsored segment. Use official channels and programme pages.",
       "updated": "2026-12-31"
+    },
+    {
+      "slug": "family-big-screen-official-guide",
+      "title": "Free official TV for the family set: three steps to the right source",
+      "eyebrow": "VIEWING GUIDE · FAMILY TV",
+      "summary": "Finding an app with the same name in a TV store does not make it official. Check who publishes the app, then go to the official live pages of CCTV, regional stations or licensed platforms. Three steps separate free channels, on-demand titles and kids sections.",
+      "forWho": "Viewers looking for free legal TV content for the family screen",
+      "spec": "3 steps · TV and casting",
+      "readTime": "About 4 minutes to read",
+      "level": "All levels",
+      "table": {
+        "title": "Three entries on the family TV",
+        "columns": [
+          "What you want",
+          "Go here first",
+          "Check"
+        ],
+        "rows": [
+          [
+            "CCTV and regional live TV",
+            "Yangshipin, CCTV.com live pages, broadcaster sites",
+            "Channel name, live now or replay, sign-in required"
+          ],
+          [
+            "Free on-demand",
+            "Free sections of licensed platforms",
+            "The “free” label and what resolution it covers"
+          ],
+          [
+            "Kids programmes",
+            "Official children’s channels and free kids sections",
+            "Age rating, episode length, parental PIN"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Check who publishes the app",
+          "desc": "Open the app details on the TV and read the developer and operator names; do not trust the icon. Apps with near-identical names may not be official. If unsure, open the official site in the TV browser and follow its cast instructions."
+        },
+        {
+          "title": "Search for “live”, not the programme title",
+          "desc": "Newscasts, galas and matches in on-demand search are often old clips or paid albums. Go to the official live page and pick the channel rather than the show, so a paid replay does not pose as the live stream."
+        },
+        {
+          "title": "Keep free and paid apart",
+          "desc": "Read the channel bug and the page’s free/fee labels. If it says “preview”, leave it and return to the live category. Set a parental PIN in kids sections, turn off auto-renewal and one-click payment, and install only the few apps you have checked."
+        },
+        {
+          "title": "Stop at the card prompt",
+          "desc": "If a free tile asks for card details or a subscription before playing, back out and use the platform’s free section or a public broadcaster’s kids page. A public library card can unlock some services, but enter it only on the library or service’s own site."
+        }
+      ],
+      "avoid": [
+        "Third-party aggregator apps whose “CCTV” link bounces through odd web pages",
+        "Treating “5-minute free preview” as a free live channel",
+        "Letting a stranger scan a QR code to sign in to the TV account"
+      ],
+      "checklist": [
+        "App publisher matches the official site",
+        "The page says “live now”, not replay",
+        "Paid items show price and an easy cancel",
+        "Parental PIN is on in kids mode"
+      ],
+      "links": [
+        {
+          "label": "Free TV platform directory",
+          "href": "https://watch.tvcn.org/en/platforms/"
+        },
+        {
+          "label": "How to watch free English-language TV",
+          "href": "https://watch.tvcn.org/en/guides/english-free-tv-guide/"
+        },
+        {
+          "label": "Kids and family viewing guide",
+          "href": "https://watch.tvcn.org/en/guides/kids-video-guide-en/"
+        }
+      ],
+      "related": [
+        "english-free-tv-guide",
+        "kids-video-guide-en",
+        "learning-video-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "PBS KIDS official site",
+          "url": "https://pbskids.org/",
+          "note": "Free children’s videos and games; US-focused."
+        },
+        {
+          "label": "CBeebies official site",
+          "url": "https://www.bbc.co.uk/cbeebies",
+          "note": "BBC children’s programmes; some videos are UK-only."
+        },
+        {
+          "label": "Samsung TV Plus official site",
+          "url": "https://www.samsungtvplus.com/",
+          "note": "Free ad-supported channels; availability varies by region and device."
+        },
+        {
+          "label": "The Roku Channel official site",
+          "url": "https://therokuchannel.roku.com/",
+          "note": "Free ad-supported catalogue; regional availability varies."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Identify who actually runs the app",
+          "paragraphs": [
+            "On smart TVs and TV boxes, one channel name often appears in several apps: some run by the broadcaster itself, some by a partner with limited rights, and some that merely wrap a web stream. Check the developer, operator and privacy-policy links on the app page, then open the broadcaster’s official site and compare the client name and download route. If they do not match, back out and use the TV browser on the official site instead.",
+            "Two details are easy to miss. First, an app may ask you to sign in for replay or HD, which is not the same as paying for membership: keep “sign in” and “pay” separate. Second, casting only sends official content from your phone to the big screen; it does not change where the content comes from. If the phone app is not official, the cast is not either."
+          ]
+        },
+        {
+          "title": "Where free, previews and membership divide",
+          "paragraphs": [
+            "Free on-demand and free live TV are different surfaces. Free live sits on channel live pages or entries marked “live now”; free on-demand carries a “free” label in the catalogue and may be SD or 720p. The trap is a “preview”, which is really a clip from a paid album, not a free channel. If the page says “5-minute preview” or “become a member”, it is not free live.",
+            "If children use the TV, put kids content in an official children’s channel or a proper kids mode rather than letting them click through search. Set a parental PIN and viewing limits, turn off one-click payment and auto-renewal, and keep only the few apps you have checked. The point is to manage what they can watch and what they can spend separately."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "overseas-chinese-live-guide",
+      "title": "Watching Chinese-language live TV from abroad: official first, then time zones",
+      "eyebrow": "VIEWING GUIDE · CHINESE LIVE TV ABROAD",
+      "summary": "To watch Chinese-language live TV from abroad, separate international CCTV channels, regional station sites and licensed platforms, then convert programme times to your own zone. When a stream is region-blocked, switch to another official channel or official replay rather than an unknown relay.",
+      "forWho": "Overseas viewers looking for Chinese-language news and galas",
+      "spec": "3 steps · Time zones and geo-blocks",
+      "readTime": "About 5 minutes to read",
+      "level": "All levels",
+      "table": {
+        "title": "Three official entry types from abroad",
+        "columns": [
+          "Entry",
+          "Best for",
+          "Typical limit"
+        ],
+        "rows": [
+          [
+            "International CCTV channels (CCTV-4, CGTN)",
+            "News, features and Chinese-language international shows",
+            "Some programmes are rights-restricted by region"
+          ],
+          [
+            "Regional station official sites",
+            "Local news, galas and regional shows",
+            "Some live pages are domestic-only"
+          ],
+          [
+            "Licensed platforms’ international editions",
+            "Variety, drama and official replays",
+            "Rights content may need membership or regional access"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Check which official entry opens from your location",
+          "desc": "Start from the official live pages of CCTV.com, CCTV-4 or CGTN. If one does not open, do not keep refreshing; try another official channel from the same broadcaster or an official replay."
+        },
+        {
+          "title": "Convert schedule times to your zone",
+          "desc": "Schedules usually use Beijing time. Use a world clock instead of doing the maths in your head; the weeks around daylight-saving changes are where most people slip. Set a reminder 10 minutes early and check the schedule again."
+        },
+        {
+          "title": "Use an official alternative when blocked",
+          "desc": "Look for the same broadcaster’s official news channel, official replay or official app. Do not install “unblock” browser extensions or hand your account to a login service. When live is unavailable, official transcripts or full replays are usually the safer route."
+        },
+        {
+          "title": "Plan for a delayed or blocked stream",
+          "desc": "If a live page says the programme is unavailable in your region, check whether the broadcaster offers an official international channel, a same-day replay or a written summary. Do not switch to mirrors or relay accounts that re-stream the channel without permission."
+        }
+      ],
+      "avoid": [
+        "Searching for “unblocked CCTV” players from unknown sites",
+        "Treating Beijing time as local time when setting reminders",
+        "Mistaking a creator’s relay for the official broadcaster stream"
+      ],
+      "checklist": [
+        "The domain belongs to the broadcaster or a licensed platform",
+        "Programme time is checked in your local zone",
+        "Geo-blocks are met with official alternatives only",
+        "No account or verification code is shared with a third party"
+      ],
+      "links": [
+        {
+          "label": "World news live by region and language",
+          "href": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        },
+        {
+          "label": "Public broadcaster guide",
+          "href": "https://watch.tvcn.org/en/guides/public-broadcaster-guide/"
+        },
+        {
+          "label": "Official live entries, time zones and schedules",
+          "href": "https://watch.tvcn.org/en/guides/live-guide/"
+        }
+      ],
+      "related": [
+        "world-news-live-guide",
+        "public-broadcaster-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV official site",
+          "url": "https://www.cctv.com/",
+          "note": "Parent site for CCTV channels and programmes; check regional availability."
+        },
+        {
+          "label": "CGTN official site",
+          "url": "https://www.cgtn.com/",
+          "note": "English-language international news; live availability varies by region."
+        },
+        {
+          "label": "Yangshipin official site",
+          "url": "https://www.yangshipin.cn/",
+          "note": "CCTV’s video platform; some content is domestic-only."
+        },
+        {
+          "label": "NHK WORLD-JAPAN Live",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "note": "Comparison example of an official international live page."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Convert schedules with a world clock, not memory",
+          "paragraphs": [
+            "Chinese schedules almost always use Beijing time, so viewers abroad need to convert. Put Beijing and your city side by side in a phone world clock and read the numbers; the weeks when North America and Europe change clocks are where arithmetic goes wrong. Reopen the official schedule ten minutes before start instead of setting a reminder the night before and closing the page.",
+            "Watch the date line too. A Beijing evening prime-time show can be early morning on the US east coast, afternoon in Europe, or late night or the next day in Australia. Galas, matches and press events often list a warm-up, a start and a replay: pick the one you want rather than reading only the first time under the title."
+          ]
+        },
+        {
+          "title": "When geo-blocked, use official alternatives",
+          "paragraphs": [
+            "The most common message from abroad is that a programme is available only in mainland China, or unavailable for rights reasons. That is a broadcaster’s rights decision, not a broken browser. Do not refresh in a loop, install unknown “unblock” extensions or hand your account to a login service. Switch to another official channel from the same organisation, such as its news channel, international channel or official account clips.",
+            "If the whole stream is unavailable, official replay, transcripts or the broadcaster’s app usually appear after the event. Rights are tightest for sport, films and variety shows and looser for news and features. Treat “watching news live” and “following licensed entertainment” as two separate tasks and you are less likely to get stuck at the key moment."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "news-live-verify-guide",
+      "title": "How to verify a news live stream: spot the official signal and the edited clip",
+      "eyebrow": "VIEWING GUIDE · VERIFYING NEWS VIDEO",
+      "summary": "Big news events bring a flood of “live clips”. Find the earliest official account or wire-service page, compare channel bugs, timestamps and reporter credits, then see whether independent outlets corroborate it. Do not share a screenshot with no source.",
+      "forWho": "General viewers who encounter news clips on social platforms",
+      "spec": "3 steps · Video verification",
+      "readTime": "About 5 minutes to read",
+      "level": "All levels",
+      "table": {
+        "title": "Three things that look like news live",
+        "columns": [
+          "Type",
+          "How to tell",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Official live signal",
+            "Broadcaster bug, stable live page, traceable official account",
+            "Use the official page and note the publication time"
+          ],
+          [
+            "Clip cut from an official stream",
+            "Bug removed or context missing; captions and frames do not match time",
+            "Go back to the full stream and check the passage"
+          ],
+          [
+            "Old footage, drill or drama passed as live",
+            "Weather, street, clothing do not match the event",
+            "Check date, location and official denials"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "Find the earliest source, not a screenshot",
+          "desc": "Text such as “breaking” is easy to edit. Use the channel bug, reporter credit or landmark to find the original post. Look for an official account or wire-service video and compare its timestamp and caption with the event you are seeing now."
+        },
+        {
+          "title": "Corroborate with two independent outlets",
+          "desc": "One video reposted by ten accounts is still one source. Check whether reporters from different organisations are on the ground with their own pictures or checkable details. If every post only reposts the same clip, hold off."
+        },
+        {
+          "title": "Check time and place last",
+          "desc": "Compare weather, light, signage, traffic direction and clothing with the place right now. Does the live page keep updating, or loop an old segment? For casualties, disasters and identities, use only official statements or confirmation from the organisation involved."
+        },
+        {
+          "title": "Save the evidence trail",
+          "desc": "Screenshot the original post with its URL and time visible, keep a link to the official live page, and note which version you watched. If the clip is later corrected or deleted, that record lets you update your own post instead of quietly repeating the claim."
+        }
+      ],
+      "avoid": [
+        "Assuming a channel bug proves the footage is live and current",
+        "Counting reposts of one clip as “multiple outlets reporting”",
+        "Sharing names or photos before casualties or suspects are confirmed"
+      ],
+      "checklist": [
+        "Original post or official live page found",
+        "At least two independent sources corroborate",
+        "Time, place and weather match the event",
+        "Casualty and identity details come from official statements"
+      ],
+      "links": [
+        {
+          "label": "World news live by region and language",
+          "href": "https://watch.tvcn.org/en/guides/world-news-live-guide/"
+        },
+        {
+          "label": "Official live entries, time zones and schedules",
+          "href": "https://watch.tvcn.org/en/guides/live-guide/"
+        },
+        {
+          "label": "News & current affairs live category",
+          "href": "https://watch.tvcn.org/en/live/category/news/"
+        }
+      ],
+      "related": [
+        "world-news-live-guide",
+        "live-guide",
+        "short-drama-glossary"
+      ],
+      "sources": [
+        {
+          "label": "Al Jazeera English live page",
+          "url": "https://www.aljazeera.com/live",
+          "note": "Example official live page with timestamped updates."
+        },
+        {
+          "label": "CBC News Live",
+          "url": "https://www.cbc.ca/player/live",
+          "note": "Canadian public broadcaster live player."
+        },
+        {
+          "label": "ABC News Australia live channel",
+          "url": "https://www.abc.net.au/news/newschannel/",
+          "note": "Australia and Asia-Pacific news channel."
+        },
+        {
+          "label": "DW English live TV",
+          "url": "https://www.dw.com/en/live-tv/channel-english",
+          "note": "Germany’s international broadcaster in English."
+        },
+        {
+          "label": "NHK WORLD-JAPAN Live",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
+          "note": "Japan and Asia-Pacific news in English."
+        }
+      ],
+      "deepSections": [
+        {
+          "title": "Match the bug, timestamp and visual clues",
+          "paragraphs": [
+            "When a clip claims to be live, check three places: whether the corner bug belongs to the organisation it names, whether on-screen or page timestamps advance, and whether the reporter credit matches the location. A bug can be faked, but a persistent live page, the day’s schedule and the organisation’s official account usually corroborate each other. If you can find the original live page, scrub a few dozen seconds around the moment rather than trusting a still.",
+            "Then read the environment: day or night outside, street signs and plates, summer or winter clothing, whether the road is wet. Recycled news footage or drama scenes passed off as “live” tends to fail here. For casualties, disasters and identities, rely only on official statements or confirmation from the organisation involved; “people say” is not a source."
+          ]
+        },
+        {
+          "title": "How screenshots and reposts break the chain",
+          "paragraphs": [
+            "A screenshot removes the bug, the publication time and the context all at once, and is easy to relabel. When one appears in a group or feed, look for the original video or post: search by landmark, name or organisation and see who published it first — a newsroom, an official body or an individual. If no original can be found, do not share it.",
+            "“Multiple outlets report” is often an illusion: one clip reposted by several accounts is not several independent sources. To judge independence, ask whether reporters from different organisations are separately on the ground with their own footage or checkable details. When only the same pictures recur, that is one source at most: hold off and wait for an official statement."
+          ]
+        }
+      ]
     }
   ]
 }
