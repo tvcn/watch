@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "热播短剧推荐",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "sourceName": "红果短剧官网公开榜单与分类页",
     "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
-    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检。2026-12-31 复核发现 29 条官方图床封面已变为占位图，已从各自官方详情页重新获取并缓存为 640px 宽本地封面（其余 51 条仍外链官方图床）；封面版权归原平台及权利人所有，加载失败时显示自绘占位。",
+    "note": "本站不托管、不播放任何短剧，只整理红果短剧官方公开榜单与分类页信息，所有观看均跳转至官方来源。榜单与分类页为 2026-12-18 复核快照；2026-12-27 对 80 条官方详情页与封面图逐条巡检。2026-12-31 复核发现 29 条官方图床封面已变为占位图，已从各自官方详情页重新获取并缓存为 640px 宽本地封面；2027-01-01 将其余 51 条封面也缓存到本站静态目录（640px 宽），页面不再外链官方图床。封面版权归原平台及权利人所有，仅用于识别与导流，加载失败时显示自绘占位。",
     "license": "榜单事实与链接可自由引用；封面图与剧集内容版权归原平台及权利人。",
     "total": 80,
     "categoryCounts": {
@@ -138,7 +138,7 @@
       "favorites": "137.3万",
       "likes": "390.4万",
       "rank": 1,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/0104dcebb96f21b4ad5ab3596d70c9c1~tplv-shrink:640:0.image",
+      "cover": "covers/7717682679008742424.jpg",
       "synopsis": "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -157,9 +157,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A survivalist accepts a strange bail mission inside a deadly S-rank night market, where shifting rules and a sleeping boss turn every step into a trap."
+      "synopsisEn": "A survivalist accepts a strange bail mission inside a deadly S-rank night market, where shifting rules and a sleeping boss turn every step into a trap.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 112757,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717656028162051134",
@@ -179,7 +182,7 @@
       "favorites": "69.8万",
       "likes": "246.6万",
       "rank": 2,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/2e17e520701cf03d813a5e98cb7621af~tplv-shrink:640:0.image",
+      "cover": "covers/7717656028162051134.jpg",
       "synopsis": "龙目城一役，少年陈昊宇以半神之躯越级阵斩七印剑主，名震夏国。他携神血欲复活亲友，却惊闻故人魂魄被神堂扣押；神狱战争机器火力四圣奉命追杀，反被他收服。为夺阴海黑印、救回同伴，陈昊宇率特殊系群雄闯入千渊海秘境，与神堂、联邦天才明牌厮杀神女暗中倒戈，远古妖奴俯首，夜修罗觉醒巫族传承、向天借刀，一刀斩碎空间法则。一群伪神以凡人",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -198,9 +201,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a stunning win, young demigod Chen Haoyu bargains with gods and storms a prison to recover the souls of fallen friends."
+      "synopsisEn": "After a stunning win, young demigod Chen Haoyu bargains with gods and storms a prison to recover the souls of fallen friends.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 160371,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7718390600701070398",
@@ -218,7 +224,7 @@
       "favorites": "41万",
       "likes": "105.4万",
       "rank": 3,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/b26153bc5fab33c8a5f8c8f646f8343e~tplv-shrink:640:0.image",
+      "cover": "covers/7718390600701070398.jpg",
       "synopsis": "顾家有个小闺女丫蛋，人小嘴甜、心眼透亮；奶奶王春花说话办事干脆利落，是村里出了名的热心人。哥哥毛蛋爱读书、肯用功，妹妹跟着学，也成了个机灵懂事的小帮手。一家人勤勤恳恳过日子，得空就带着村里的小伙伴一起认字、算数、上山认野菜，谁家有事都愿意搭把手。日子过得简单，却被他们过得热热闹闹、有滋有味。这个冬天，丫蛋又冒出个新主意",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -237,9 +243,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a 1950s village, sharp little Yadan and her warm grandmother keep the family going with wit, schoolwork and everyday kindness."
+      "synopsisEn": "In a 1950s village, sharp little Yadan and her warm grandmother keep the family going with wit, schoolwork and everyday kindness.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 116726,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7711686067681758270",
@@ -259,7 +268,7 @@
       "favorites": "417.5万",
       "likes": "1012.7万",
       "rank": 4,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/d317065735fdf8c89fa43e5766d515a4~tplv-shrink:640:0.image",
+      "cover": "covers/7711686067681758270.jpg",
       "synopsis": "武夫秦关奉师父之命下山入赘南家，机缘救下身中寒毒的南柔，两人互生情愫。他看似无灵力，实则实力强横，凭一身硬武闯万妖谷秘境，夺得失传剑诀，觉醒混沌体，南柔也觉醒太阴圣体。秦关接连硬撼各大宗门强敌，挫败灵剑学院、云岚宗的刁难，意外卷入魏国皇室叛乱，搅动多方势力博弈。伴随黑塔、幽冥犬两大助力登场，秦关的身世与师父留下的秘密逐",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -278,9 +287,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A seemingly powerless son-in-law turns out to be a formidable martial artist, winning secret sword arts and protecting the woman he loves."
+      "synopsisEn": "A seemingly powerless son-in-law turns out to be a formidable martial artist, winning secret sword arts and protecting the woman he loves.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 170907,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7715133848593386521",
@@ -300,7 +312,7 @@
       "favorites": "69.5万",
       "likes": "130.9万",
       "rank": 5,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/76d7dceb97792b3129941b2015e8bccd~tplv-shrink:640:0.image",
+      "cover": "covers/7715133848593386521.jpg",
       "synopsis": "大靖七皇子萧景珩十岁丧母，“落水痴傻”被弃冷宫，人前啃鸡腿、学狗叫，任太子和满朝文武取笑，一装就是十年。一道赐婚圣旨，把镇北将军之女苏清鸢嫁给了这个“傻子”；洞房夜她拿刀抵住他的喉咙，他却清清醒醒地说三个月内，有人要在你爹书房放一封通敌信。两人结盟演戏，他以疯为盾，收谋士谢无咎、聚母妃旧部，戴上银面在雁门关大破北狄，",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -319,10 +331,13 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
       "synopsisEn": "A prince plays the fool for ten years to survive palace intrigue, until a forced marriage puts a sharp-eyed bride in his path.",
-      "episodesNote": "官方列表页未展示集数，具体集数以官方详情页为准。"
+      "episodesNote": "官方列表页未展示集数，具体集数以官方详情页为准。",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 104617,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7716027118269778969",
@@ -342,7 +357,7 @@
       "favorites": "83万",
       "likes": "172.3万",
       "rank": 6,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/ac13f1a45d039114876a1ea0710b9752~tplv-shrink:640:0.image",
+      "cover": "covers/7716027118269778969.jpg",
       "synopsis": "为让病中的爷爷安心，外科医生唐君瑶与季翰诚走入婚姻。性格迥异的两人起初约定三个月后各自选择，却在朝夕相处中逐渐读懂彼此。面对家庭变故与生活考验，唐君瑶始终坚守医者初心，认真工作、独立生活，勇敢维护自己的合法权益。季翰诚也逐渐放下偏见，学会尊重、理解与担当。从陌生疏离到真诚相伴，两人在磨合中共同成长，明白婚姻需要平等沟通",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -361,9 +376,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Two doctors agree to a three-month marriage for family peace, then slowly learn to understand each other through work and crisis."
+      "synopsisEn": "Two doctors agree to a three-month marriage for family peace, then slowly learn to understand each other through work and crisis.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 74426,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714345386122431512",
@@ -383,7 +401,7 @@
       "favorites": "148.2万",
       "likes": "346.8万",
       "rank": 7,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/c3f120e14120d3b7aaeac460e4b8a022~tplv-shrink:640:0.image",
+      "cover": "covers/7714345386122431512.jpg",
       "synopsis": "乔韫在幼时摔坏了脑袋，后来被继妹抢了与太子的婚约，而她代嫁到了祁王府。都说祁王快要死，身边绝不久留活人。祁王也早知有人借大婚之际，往他身边安插奸细。所有人都以为，乔韫嫁给祁王的结果，不是被他折磨死，就是守寡一生。可是乔韫不仅和祁王相爱，最终成了摄政王妃。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -402,9 +420,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young woman is married off to a dying prince in place of her sister, only to find that both bride and groom are hiding dangerous secrets."
+      "synopsisEn": "A young woman is married off to a dying prince in place of her sister, only to find that both bride and groom are hiding dangerous secrets.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 83719,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717114600717569048",
@@ -424,7 +445,7 @@
       "favorites": "124.5万",
       "likes": "212.3万",
       "rank": 8,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/238167dcb406b9cfbe5bbc3970a6ee8d~tplv-shrink:640:0.image",
+      "cover": "covers/7717114600717569048.jpg",
       "synopsis": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -443,9 +464,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a world of evolved powers, Su Xiu loses everything and steps into a conflict that exposes who truly protects ordinary people."
+      "synopsisEn": "In a world of evolved powers, Su Xiu loses everything and steps into a conflict that exposes who truly protects ordinary people.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 161073,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7718297401026432062",
@@ -463,7 +487,7 @@
       "favorites": "58.4万",
       "likes": "102.5万",
       "rank": 9,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/d8c2a81a797fb5bb2cd99abd582af666~tplv-shrink:640:0.image",
+      "cover": "covers/7718297401026432062.jpg",
       "synopsis": "诡异游戏降临蓝星，传统怪谈被各国研究透了，设计师也已经枯竭，上亿人的产粮区危在旦夕。就在此时，林夜被随机抽中，成了大夏国最后的设计师。他放弃被用烂的老套路，反手搬出一套更狠的中式诡异，把外国玩家吓得不轻，也让濒临绝境的大夏部落一路翻盘。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -482,9 +506,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "When a horror game runs out of monsters, the last designer on Earth invents fresh Chinese-style scares to keep a nation alive."
+      "synopsisEn": "When a horror game runs out of monsters, the last designer on Earth invents fresh Chinese-style scares to keep a nation alive.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 136103,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7703596559572667454",
@@ -504,7 +531,7 @@
       "favorites": "328.7万",
       "likes": "883.9万",
       "rank": 10,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/db7268a8e4f5fa63152334ae651b373b~tplv-shrink:640:0.image",
+      "cover": "covers/7703596559572667454.jpg",
       "synopsis": "二狗子原地修仙——还是被老骗子忽悠的那种。一个连猪食都要偷吃的苦命庄稼汉，意外捡到神葫芦，水能种地、能疗伤，还能随心变大变小。他不想争霸，不想长生，只想当地主娶媳妇。可仙道一入深似海，山贼追他，骗子坑他，人人都当他好欺负。直到有一天，整个修仙界才发现，这个只想种地的凡人，手里的葫芦比谁都硬。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -523,9 +550,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A poor farmhand finds a magic gourd that heals, waters crops and changes size, and tries to stay out of the immortal world’s way."
+      "synopsisEn": "A poor farmhand finds a magic gourd that heals, waters crops and changes size, and tries to stay out of the immortal world’s way.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 157963,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7716780478744759358",
@@ -545,7 +575,7 @@
       "favorites": "63.1万",
       "likes": "294.4万",
       "rank": 11,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/7e4276c47598aa4e63f7bbe0dc6e5ff5~tplv-shrink:640:0.image",
+      "cover": "covers/7716780478744759358.jpg",
       "synopsis": "下界奇才叶秋于白鹿书院诗会俘获搅局的华光圣殿长老，更悟出至高儒道，集儒佛魔三力。恰逢琅琊洞天天门开启、不死神木现世，天下天骄齐聚试炼。他凭八荒斩龙阵与红莲业火鏖战不死不灭的魔吼族群，又遭华惊羽偷袭，死战后卷入无尽魔域。仙域中明月挺身抗衡华光圣主布下的截杀之局；魔域里叶秋收服魔灵、炼制神魔丹，于上古遗迹中走向魔神巅峰。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -564,9 +594,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Scholar Ye Qiu blends Confucian, Buddhist and demonic arts as rival heirs and ancient beasts gather for a dangerous trial."
+      "synopsisEn": "Scholar Ye Qiu blends Confucian, Buddhist and demonic arts as rival heirs and ancient beasts gather for a dangerous trial.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 144800,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7716102616635149374",
@@ -586,7 +619,7 @@
       "favorites": "67.3万",
       "likes": "155.5万",
       "rank": 12,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/a7045a87ad4e50149fb7eb8264d83f4c~tplv-shrink:640:0.image",
+      "cover": "covers/7716102616635149374.jpg",
       "synopsis": "省城南锣鼓巷五进别院聚居一众上古精怪。胡小凤抓住商机开办制衣坊，瞄准外宾招待会，想靠凤凰、孔雀灵羽织就高定礼服赚取外汇。另一边境外势力开出巨额悬赏，派遣毒寡妇、黑蝎、蛇王三名潜入省城，妄图抓捕混血妖幼崽。他们放出毒虫夜袭，不料毒虫反倒沦为幼崽的夜宵。他们受挫后改换伪装，借港商捐赠医疗设备混入官方体系，计划借着体检暗中下",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -605,9 +638,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A courtyard of ancient spirits runs a fashion workshop for foreign guests while hidden enemies close in on their magical trade."
+      "synopsisEn": "A courtyard of ancient spirits runs a fashion workshop for foreign guests while hidden enemies close in on their magical trade.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 121630,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7706374619741047832",
@@ -627,7 +663,7 @@
       "favorites": "227.8万",
       "likes": "989.6万",
       "rank": 13,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/77d92f5332146d6c4bc9833cacc23ea0~tplv-shrink:640:0.image",
+      "cover": "covers/7706374619741047832.jpg",
       "synopsis": "她被亲姐姐夺去天赋！可万万没想到她没死成，还成了魔涧怪物们宠在掌心的小妖女！魔涧怪物们“谁动念念，就是和我们整个魔族宣战！”她重出五洲，剑斩仇人，碾压所有天才，收萌宠，习医制毒震天下！萌兽们“世上所有想要靠近主人的兽都是绿茶兽！虽萌必诛！”五洲天才们“求你们别喊我天才了，不知道妖女专挑天才揍吗？我不是天才我不配！",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -646,9 +682,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Betrayed by her sister, a girl is rescued by the monsters of the demon valley and returns to the five continents to settle scores."
+      "synopsisEn": "Betrayed by her sister, a girl is rescued by the monsters of the demon valley and returns to the five continents to settle scores.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 179363,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717144511784176702",
@@ -668,7 +707,7 @@
       "favorites": "58万",
       "likes": "126.7万",
       "rank": 14,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/1fe2e471bd6592c31d4c00f80de9e3dc~tplv-shrink:640:0.image",
+      "cover": "covers/7717144511784176702.jpg",
       "synopsis": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方神念。第七辅神随即隔离虚空索要神蝶，贺平生被迫交换混天果、九品木剑与传送符；不料老曹竟留下与神帝密谈，神蝶原样归还，神帝还亲手打通回贺家的空间通道。老曹究竟是谁？",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -687,9 +726,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A humble disciple with a treasure basin climbs from the mortal world to the divine realm, where one insult starts a very public duel."
+      "synopsisEn": "A humble disciple with a treasure basin climbs from the mortal world to the divine realm, where one insult starts a very public duel.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 70326,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714261511379618840",
@@ -709,7 +751,7 @@
       "favorites": "28.9万",
       "likes": "76.7万",
       "rank": 15,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/f4e1b712126e94c9d9b37175d2810ce6~tplv-shrink:640:0.image",
+      "cover": "covers/7714261511379618840.jpg",
       "synopsis": "徐晓莉自掏二十万修整自家空地做停车场，每月仅收五十元维护费，解决小区车位紧张的难题。新住户小林求来车位后，反倒举报她无证经营，致使徐晓莉被罚六千元。徐晓莉依规整改，焊死围栏封停场地。失去车位的邻居叫苦不迭，王彪又锯开围栏，伙同小林私自收费敛财，到处惹出事端。之后徐晓莉将场地合法租给专业停车公司。王彪、小林因寻衅犯法得到",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -728,9 +770,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A resident spends her savings to turn an empty lot into a low-cost car park, then faces a neighbour’s complaint and an official fine."
+      "synopsisEn": "A resident spends her savings to turn an empty lot into a low-cost car park, then faces a neighbour’s complaint and an official fine.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 110985,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714901876327599128",
@@ -750,7 +795,7 @@
       "favorites": "52.9万",
       "likes": "164万",
       "rank": 16,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/b48f37ec8ccff503cce6db448d43fb87~tplv-shrink:640:0.image",
+      "cover": "covers/7714901876327599128.jpg",
       "synopsis": "七十年代末的家属大院，人人喊沈知意一声小媳妇。她追了陆峥十年，送汤、补衣、替他挡闲话，只当那门娃娃亲迟早要成。直到一个早春上午，她端着热汤站在陆家门外，听见门里那人说我不认这门亲。汤还烫手，她把手收了回来。大院还是那个大院，她只是不再往那扇门里走了。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -769,9 +814,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In the late 1970s, a young woman stops chasing the man she has loved for ten years and starts building a life on her own terms."
+      "synopsisEn": "In the late 1970s, a young woman stops chasing the man she has loved for ten years and starts building a life on her own terms.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 108573,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7691182205371960345",
@@ -791,7 +839,7 @@
       "favorites": "376.8万",
       "likes": "323.3万",
       "rank": 17,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/784df858eabd00e0315f13ec08fdfe96~tplv-shrink:640:0.image",
+      "cover": "covers/7691182205371960345.jpg",
       "synopsis": "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道——一年后，靖康之耻将至，北宋将亡。从受尽白眼的赘婿起步，他凭千年历史记忆，算人心、破迷局、聚势力，在朝堂权谋的刀锋上游走，于暗处铸就抗金根基。身后是将士，身旁是从“不相宜”到生死相托的妻子相",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -810,9 +858,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A modern history student wakes up as a mocked son-in-law in a fading capital and must use what he knows about the coming crisis."
+      "synopsisEn": "A modern history student wakes up as a mocked son-in-law in a fading capital and must use what he knows about the coming crisis.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 102098,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712033187060255768",
@@ -832,7 +883,7 @@
       "favorites": "374.4万",
       "likes": "517.8万",
       "rank": 18,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/9c791086cf1af70148bcbe9019a25e6a~tplv-shrink:640:0.image",
+      "cover": "covers/7712033187060255768.jpg",
       "synopsis": "在一个架空的异能世界，进化者曾抵御界外危机，守护人类文明。然而，随着时间推移，部分人逐渐滥用力量，打破了普通人的平静生活。苏休本想与妹妹相依为命，却因一场突如其来的冲突失去至亲。为查明悲剧背后的真相，他开始探索自身隐藏的特殊能力，并被卷入接连发生的离奇事件。面对强者的压迫与各方势力的试探，他能否在悲痛中守住底线，阻止悲",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -851,9 +902,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a world of evolved powers, a young man tries to protect his sister after a sudden conflict tears their quiet life apart."
+      "synopsisEn": "In a world of evolved powers, a young man tries to protect his sister after a sudden conflict tears their quiet life apart.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 177444,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7713964856067492926",
@@ -873,7 +927,7 @@
       "favorites": "173.5万",
       "likes": "328.1万",
       "rank": 19,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/8e76268cd9f26a20dbaf0f76202b0520~tplv-shrink:640:0.image",
+      "cover": "covers/7713964856067492926.jpg",
       "synopsis": "自幼跟着长辈修习古法的南栀，意外得知自己与一户人家有着血缘渊源。本想安稳度日，却察觉宅院之中气息有异。旁人起初难以理解她的见解，直到她引导妹妹感知到特殊异动。南栀得知堂嫂身体抱恙、妹妹满心愧疚，便随同兄妹赶往医院，一路理顺状况。她出手相助帮堂嫂渡过难关，众人方才知晓她身怀本事，她也由此察觉两家之间的福运纠葛暗藏隐情。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -892,9 +946,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Nanzhi, trained in old family arts, senses something wrong in a relative’s house and uses her skills to protect the family she is just getting to know."
+      "synopsisEn": "Nanzhi, trained in old family arts, senses something wrong in a relative’s house and uses her skills to protect the family she is just getting to know.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 135184,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714661157558045720",
@@ -914,7 +971,7 @@
       "favorites": "58.2万",
       "likes": "227.1万",
       "rank": 20,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/f70487345352dd7b175a4319a173bf0a~tplv-shrink:640:0.image",
+      "cover": "covers/7714661157558045720.jpg",
       "synopsis": "现代小伙周易，一觉睡醒发现自己在贞观七年的含章殿，然后被李世民盘问了半天，盘问中他发现自己可以回到现代。他跑回现代后，揣上手机、蹬着自行车跑回大唐，当面解释了为什么在含章殿以及自己的身世。长孙皇后听说周易是孤儿，就认他当了外甥，还把自己老爹留下的玉佩送给了他，周易便开始大唐皇外甥的生活。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -933,9 +990,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young man wakes up in the Tang court, discovers he can travel back to the present, and returns with a phone and a bicycle to explain himself."
+      "synopsisEn": "A young man wakes up in the Tang court, discovers he can travel back to the present, and returns with a phone and a bicycle to explain himself.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 143719,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7719033944179493950",
@@ -997,7 +1057,7 @@
       "favorites": "",
       "likes": "",
       "rank": 22,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/9455cac16ae918eb1a2cf24509fb5818~tplv-shrink:640:0.image",
+      "cover": "covers/7709066952097926168.jpg",
       "synopsis": "江浩在经历人生挫败后，意外重回1985年，并绑定购物返现系统的故事。重来一世，他决心改过自新，从一无所有开始，凭借系统助力和自身努力不断积累财富，改善生活。与此同时，他把更多心思放回家庭，努力弥补亲情、守护孩子、重建家庭关系。在时代机遇下，江浩一步步实现事业与人生的双重翻盘，也在柴米油盐的人间烟火里，走出一条属于自己的",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -1016,9 +1076,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a career setback, Jiang Hao returns to 1985 with a cashback system and a second chance to rebuild his family’s livelihood."
+      "synopsisEn": "After a career setback, Jiang Hao returns to 1985 with a cashback system and a second chance to rebuild his family’s livelihood.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 190206,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7710503618658454553",
@@ -2241,7 +2304,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 51,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/dbbf3f5c335c38617bc15929b3c36e7f~tplv-shrink:640:0.image",
+      "cover": "covers/7697459724635098174.jpg",
       "synopsis": "神秘考试突然降临，夜林与伙伴们被卷入一场前所未有的冒险。探索未知基地、破解城市异变、揭开古老仙门之谜，他们在一次次考验中突破自身极限。然而，看似独立的考试背后，却隐藏着千丝万缕的联系。随着系统全面升级，地球正式接入银河考试网络，一段属于全人类的未知篇章就此开启。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2264,9 +2327,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A mysterious exam drops a group of friends into strange bases and ancient gates, where every test hides a larger pattern."
+      "synopsisEn": "A mysterious exam drops a group of friends into strange bases and ancient gates, where every test hides a larger pattern.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 122579,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7715335778825423896",
@@ -2285,7 +2351,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 52,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/5b9a49856bb7535111021f25878e5497~tplv-shrink:640:0.image",
+      "cover": "covers/7715335778825423896.jpg",
       "synopsis": "天道倾颓，凡村少年余羡踏上仙途，在郑成王传承试炼中悟得风火山林字诀，与华元都并肩破局。遭同门设局坏去完美金丹机缘后，他重创仇敌、离宗远走，又为岳平峰寻得伪丹重凝之法。尚德秘境中，他连闯八关拜入逍遥仙宗，远赴中州磨炼丹、器、阵、傀儡诸道，最终补成完美金丹。再归东洲，他救下同门、击退李春风，并助十八名伪丹弟子重凝金丹；修至",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2308,9 +2374,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A village boy enters the immortal path, survives a sabotaged breakthrough and leaves his sect to find a way to rebuild his foundation."
+      "synopsisEn": "A village boy enters the immortal path, survives a sabotaged breakthrough and leaves his sect to find a way to rebuild his foundation.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 89804,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7715750212689480728",
@@ -2329,7 +2398,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 53,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/14f83be75960609611693f1fd7ed209e~tplv-shrink:640:0.image",
+      "cover": "covers/7715750212689480728.jpg",
       "synopsis": "大乾毒士，千古第三阳谋！第十二季，高阳辞官归隐平安庄，本想远离朝堂纷争，却不料燕、楚、齐三国联手设下毒计，以倾国代价重金邀他出仕，当众羞辱武曌与大乾，匈奴也趁机犯边挑衅。王骁赴庄传信，高阳震怒，当即定下连环毒计，借王骁之手回长安献策。御书房内王骁当众献计惊艳满朝，武曌一眼看穿计策出自高阳，心底波澜翻涌。后高阳创造蜂窝煤",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2352,9 +2421,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A cunning strategist retires to a quiet village, only to be courted and provoked by rival kingdoms, an empress and a border crisis."
+      "synopsisEn": "A cunning strategist retires to a quiet village, only to be courted and provoked by rival kingdoms, an empress and a border crisis.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 159763,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7698294694886788121",
@@ -2373,7 +2445,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 54,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/c37eb63db868db08eb95e0d8bacd0129~tplv-shrink:640:0.image",
+      "cover": "covers/7698294694886788121.jpg",
       "synopsis": "陆清安曾是威震诸天的永夜魔帝，功成名就后，他选择回归烟火生活，与家人共度温暖岁月。一次人生转折，让他带着两个女儿重返魔域，也由此开启一段轻松热闹的新旅程。表面低调随和的他，实际拥有深不可测的实力与丰厚底蕴。面对女儿修行、亲友来访和各方奇遇，他总能从容化解难题，把珍贵功法、神兵与机缘送到家人身边。一路上，父女温情、亲友笑",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2396,9 +2468,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A retired demon emperor returns to the demon realm with his two daughters for a loud, warm and unconventional new adventure."
+      "synopsisEn": "A retired demon emperor returns to the demon realm with his two daughters for a loud, warm and unconventional new adventure.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 158889,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7715787143934643262",
@@ -2417,7 +2492,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 55,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/4a6d0d1e1198df2d813978382cd29361~tplv-shrink:640:0.image",
+      "cover": "covers/7715787143934643262.jpg",
       "synopsis": "上一次，林峰因轻信合伙人，倾尽家财、一败涂地。重来一次，他从东岗村废品站起步，凭借精湛的清洗本领，让被水泡、被尘封、被遗弃的旧物重焕光彩。从旧鞋旧包到家电、汽车，他不断拓展生意，结识伙伴，打造自己的事业。面对昔日仇人的算计，林峰以诚信、实力和智慧守住成果，把平凡日子过成蒸蒸日上的新人生。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2440,9 +2515,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After losing everything to a partner’s betrayal, Lin Feng restarts from a recycling yard and discovers a gift for restoring abandoned things."
+      "synopsisEn": "After losing everything to a partner’s betrayal, Lin Feng restarts from a recycling yard and discovers a gift for restoring abandoned things.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 158369,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717711678774709310",
@@ -2461,7 +2539,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 56,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/7c52d1329908eca3cc76730a380e0fe9~tplv-shrink:640:0.image",
+      "cover": "covers/7717711678774709310.jpg",
       "synopsis": "在人人觉醒本命天赋的奇幻世界，少年尽飞尘觉醒罕见的高阶天赋，自此备受各方关注。他进入顶尖书院求学，结识一众同辈天骄，在历练竞赛与秘境探索中磨砺自我。面对潜藏的危机与多方博弈，少年坚守本心，和伙伴并肩前行，在一次次考验中收获成长与珍贵情谊。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2484,9 +2562,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A boy with a rare talent enters a top academy, where rivals, secret realms and hidden powers test what he is willing to protect."
+      "synopsisEn": "A boy with a rare talent enters a top academy, where rivals, secret realms and hidden powers test what he is willing to protect.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 148759,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7716492726895660094",
@@ -2505,7 +2586,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 57,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/31ae1e65a257c1b164d9e2816e18e469~tplv-shrink:640:0.image",
+      "cover": "covers/7716492726895660094.jpg",
       "synopsis": "无cp；前导演予初因为一场阴谋身败名裂，再无执导机会。将死之际，她主动进入无限流世界，靠着看30秒广告原地复活的天赋，硬生生莽穿了整个玩家界。可这一次，她玩脱了，跟四星副本BOSS大战后，再睁眼，她成了BOSS。没有系统面板，没有队友，只有一艘破败的帆船和一部不断弹出消息的手机。租赁副本、匹配玩家、设计规则，从被轻视的",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2528,9 +2609,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A disgraced director enters a survival game world and relies on a ridiculous ad-watching revival gift to keep pushing through player challenges."
+      "synopsisEn": "A disgraced director enters a survival game world and relies on a ridiculous ad-watching revival gift to keep pushing through player challenges.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 93696,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7711747072818416665",
@@ -2549,7 +2633,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 58,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/ffa8ac31261de899f02ca171a34d8ed4~tplv-shrink:640:0.image",
+      "cover": "covers/7711747072818416665.jpg",
       "synopsis": "苏默在D区遭遇畸变污染体，一级弹完全失效，死里逃生后决心研制二级弹。方舟重启动力系统征召全体机械师，苏默临危处置高压管路泄漏事故立功，带回耐腐蚀合金板、海水过滤芯等珍稀零件。返程后工坊遭铁脊兽突袭、方舟全面断水，他自制海水过滤器渡过危机。解封后苏默修复打捞器拓展生意工坊生意火爆。陈老四送来一条大头鲵作为谢礼，苏默剖鱼时",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2572,9 +2656,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After his basic rounds fail against mutated creatures, an ark workshop mechanic scrambles to build better ammunition and fix a dangerous leak."
+      "synopsisEn": "After his basic rounds fail against mutated creatures, an ark workshop mechanic scrambles to build better ammunition and fix a dangerous leak.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 130259,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7718287829192690750",
@@ -2593,7 +2680,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 59,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/46d93ccac17609439c35653940659480~tplv-shrink:640:0.image",
+      "cover": "covers/7718287829192690750.jpg",
       "synopsis": "灾害发生后的第三年，夏言在受创的城市里经营一家避难旅店，提供食宿与饮水，却连续两年少有来客。直到冯贝为躲避作乱的暴徒，狼狈地来到门前，用一块稀有物资换取了旅店里的热饭。随后她的同伴也赶来，众人发现，暴徒始终徘徊在旅店门外。旅店迎来第一批客人，而夏言守护这片小小家园的秘密，也随之逐渐揭开。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2616,9 +2703,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a damaged city, a woman runs a small refuge hotel that finally finds guests when a desperate traveller trades a rare supply for a hot meal."
+      "synopsisEn": "In a damaged city, a woman runs a small refuge hotel that finally finds guests when a desperate traveller trades a rare supply for a hot meal.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 107160,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714630826830351422",
@@ -2637,7 +2727,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 60,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/4f30e33cbabf2bd849329f589aaede7a~tplv-shrink:640:0.image",
+      "cover": "covers/7714630826830351422.jpg",
       "synopsis": "踏入猛诡市，诡异世界的考验正式开启！苏辰现身诡市拍卖会，凭胆识与谋略在多方交锋中步步筹谋。他化解危机，结识诡王红阎，理顺各方势力，在险地站稳脚跟。现世异变降临，无数入局者困于秘境，依循规则艰难求生。苏辰另寻出路，以智谋破局，一边积攒力量，一边寻找失踪的妹妹。异象四起、险境不断，他迎难而上，逐步揭开诡市背后深藏的秘密。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2660,9 +2750,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In a strange city of ghosts and auctions, Su Chen bargains with dangerous powers, gathers allies and prepares for a rising crisis in the real world."
+      "synopsisEn": "In a strange city of ghosts and auctions, Su Chen bargains with dangerous powers, gathers allies and prepares for a rising crisis in the real world.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 148104,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714355432025754648",
@@ -2681,7 +2774,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 61,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/9e1e402c2cacf73bc408a34f1a325402~tplv-shrink:640:0.image",
+      "cover": "covers/7714355432025754648.jpg",
       "synopsis": "苏桐婚礼当天警察突至，记恨多年的姐姐车祸离世，留下年幼的乐乐。擦干眼泪后，一家人决定陪孩子慢慢长大。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2704,9 +2797,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A wedding day is shattered by police and a sister’s death, leaving a family to dry their tears and raise a child together."
+      "synopsisEn": "A wedding day is shattered by police and a sister’s death, leaving a family to dry their tears and raise a child together.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 105200,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7706535329108347929",
@@ -2725,7 +2821,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 62,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/1a825e339024daf6597d64baa694f614~tplv-shrink:640:0.image",
+      "cover": "covers/7706535329108347929.jpg",
       "synopsis": "昭华公主林昭月治病归京，意外看见只有自己能见的弹幕，得知自己将被驸马陆沉算计，决定改写命运。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2748,9 +2844,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A princess returns home and begins seeing comments only she can see, warning her that her perfect fiancé is not what he seems."
+      "synopsisEn": "A princess returns home and begins seeing comments only she can see, warning her that her perfect fiancé is not what he seems.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 89353,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717145787175554072",
@@ -2769,7 +2868,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 63,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/76a5afa3adf37781c3e763ed97e3ad09~tplv-shrink:640:0.image",
+      "cover": "covers/7717145787175554072.jpg",
       "synopsis": "侯府嫡女陆笙笙遭未婚夫背叛，不愿委身为妾，主动放弃婚约，借机嫁入王府并整顿侯府。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2792,9 +2891,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "After a betrayal, a marquis’s daughter abandons her engagement and takes charge of a troubled household with a sleeping prince at its centre."
+      "synopsisEn": "After a betrayal, a marquis’s daughter abandons her engagement and takes charge of a troubled household with a sleeping prince at its centre.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 142248,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7704577081954274328",
@@ -2813,7 +2915,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 64,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/afa1446f05417de6a09324988a56dd2a~tplv-shrink:640:0.image",
+      "cover": "covers/7704577081954274328.jpg",
       "synopsis": "黛蜜梨被未婚夫退婚，还被逼做妾，走投无路之下参加镇北王选妃，命运由此转向。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2836,9 +2938,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "Cast aside by her fiancé, a determined young woman enters a prince’s selection and finds a new path and an unexpected partner."
+      "synopsisEn": "Cast aside by her fiancé, a determined young woman enters a prince’s selection and finds a new path and an unexpected partner.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 96774,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717169493528562750",
@@ -2857,7 +2962,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 65,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/164c1a4b8790012b98ce88f97fd4b2ff~tplv-shrink:640:0.image",
+      "cover": "covers/7717169493528562750.jpg",
       "synopsis": "方余五岁时父母分开，跟着父亲生活；后妈张秀梅把他当亲生孩子疼爱，一路供他读书，最终养出个省状元。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2880,9 +2985,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A boy raised by a kind stepmother faces school and family pressures as she pushes him toward a future neither expected."
+      "synopsisEn": "A boy raised by a kind stepmother faces school and family pressures as she pushes him toward a future neither expected.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 114852,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7704504409945803801",
@@ -2901,7 +3009,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 66,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/c33785f82f84b0cd29ccd2049788b7cb~tplv-shrink:640:0.image",
+      "cover": "covers/7704504409945803801.jpg",
       "synopsis": "乡下姑娘沈禾好心帮亲姐带娃，却反遭姐夫索要伙食费，亲姐的沉默让她决定为自己争一口气。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2924,9 +3032,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A country girl helps her sister with childcare, then pushes back when her brother-in-law starts charging her for meals—and her sister stays silent."
+      "synopsisEn": "A country girl helps her sister with childcare, then pushes back when her brother-in-law starts charging her for meals—and her sister stays silent.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 103675,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7716397252754820158",
@@ -2945,7 +3056,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 67,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/fedece07e0595bf0a88c53e03c586ecc~tplv-shrink:640:0.image",
+      "cover": "covers/7716397252754820158.jpg",
       "synopsis": "上世纪八十年代初，马家、郑家两家人的故事缓缓铺开。郑小霞怀了二胎，婆婆苏静兰理解她的牵挂；大姐郑大霞在京市打拼，克服难题开起包子铺。马小满的太奶奶田桂兰进山求平安时被困深山，马小满瞒着待产的妻子，带着能感知山林的碗碗，冒险进山寻人，也收获了岳父的认可。历经波折，田桂兰平安获救。最后郑小霞顺利生下儿子槐槐，阖家齐聚四合院",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -2968,9 +3079,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In an early-1980s village and city, two families juggle births, small businesses and a missing grandmother during a harsh winter."
+      "synopsisEn": "In an early-1980s village and city, two families juggle births, small businesses and a missing grandmother during a harsh winter.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 142082,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7717175195319929918",
@@ -2989,7 +3103,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 68,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/a22034fff9a0c17b4b718b6f71e8d0c5~tplv-shrink:640:0.image",
+      "cover": "covers/7717175195319929918.jpg",
       "synopsis": "大一报到，胖胖的李航饱受异样眼光，直接地狱开局！“叮！减肥震惊系统绑定成功！每减一斤，解锁惊喜！”李航咬着牙迈开脚管住嘴，一点点蜕变。和室友徐浩东、石晓、乔川，四个年轻人凑在一起，完成航天生物的创立，但追梦不停，热血故事还在继续。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3012,9 +3126,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A university freshman is teased for his weight, then receives a system that unlocks rewards for every pound he loses and starts a campus transformation."
+      "synopsisEn": "A university freshman is teased for his weight, then receives a system that unlocks rewards for every pound he loses and starts a campus transformation.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 116274,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712784076955978777",
@@ -3033,7 +3150,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 69,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/1adad0f6b60ee8eee9c3dec260187669~tplv-shrink:640:0.image",
+      "cover": "covers/7712784076955978777.jpg",
       "synopsis": "重生七十年代靠山屯的猎户陈山，自带狩猎系统，熟稔山林生存法则。暴风雪中救下知青赵红梅，两人渐生情愫。陈山不仅张罗自己和红梅的婚事，还撮合父亲陈大根与赵桂兰，父子同日领证，成屯里一段佳话。他进山猎飞龙、抓獾子、捕野猪，用獾子油疗伤，靠猎物换物资；狼群报复袭扰屯里羊圈，他带队下狼夹、对抗狼群。之后陈山成为林场护林员，一边巡",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3056,9 +3173,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A hunter in 1970s northeast China saves a young sent-down student in a blizzard, and the two families slowly build a life together."
+      "synopsisEn": "A hunter in 1970s northeast China saves a young sent-down student in a blizzard, and the two families slowly build a life together.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 106008,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7713551972216884286",
@@ -3077,7 +3197,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 70,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/5ec012c700d6d3446812644aef8fb3c4~tplv-shrink:640:0.image",
+      "cover": "covers/7713551972216884286.jpg",
       "synopsis": "林晚带着满级物资空间，穿成了七十年代北大荒林场里的女知青。开局就是零下四十度，大雪封山。别人眼里的林场，狂风刮骨，啃冷硬窝头，冻得像鹌鹑，天天哭着喊着想回城。林晚眼里的林场，满山山珍，遍地野味，简直是个不用插电的天然大冰箱，赚工分，争先进，林晚摆摆手，不了不了，我只想关起门来苟着过冬。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3100,9 +3220,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A modern woman wakes up in a freezing 1970s forest farm with a stockpile space, determined to eat well and keep her new friends warm."
+      "synopsisEn": "A modern woman wakes up in a freezing 1970s forest farm with a stockpile space, determined to eat well and keep her new friends warm.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 99550,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712060374287125566",
@@ -3121,7 +3244,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 71,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/955f40136562c2a60eb4ccbeb71467a9~tplv-shrink:640:0.image",
+      "cover": "covers/7712060374287125566.jpg",
       "synopsis": "为助姐姐脱离家暴泥潭，独立自强的海彤与“普通职员”战胤闪婚搭伙。面对极品亲戚的吸血网暴，姐妹俩绝不妥协，凭智慧硬核反杀，活出女性独立锋芒！冷酷丈夫一路暗中护航，掐灭所有风雨。当真相层层剥开，海彤惊觉，这个同甘共苦的枕边人，竟是只手遮天的他！这场始于契约的闪婚，究竟是蓄谋已久的盛宠，还是终将错过的平行线？",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3144,9 +3267,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "To help her sister escape an abusive marriage, a strong-willed woman marries a “plain office worker” who turns out to be far more than he seems."
+      "synopsisEn": "To help her sister escape an abusive marriage, a strong-willed woman marries a “plain office worker” who turns out to be far more than he seems.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 76927,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7714722959281114136",
@@ -3165,7 +3291,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 72,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/0cb367598e0d43a251e9597d808a2946~tplv-shrink:640:0.image",
+      "cover": "covers/7714722959281114136.jpg",
       "synopsis": "高速公路上，苏晴（反派）为借阴凉，长时间与大车并排行驶。司机李军主动减速让行，后车的陈实和张猛也出声提醒，苏晴却始终觉得，自己开得慢一点，后面的人等一等也无妨。直到驶入弯道，红车偏离车道，李军紧急避让，才避免了碰撞。交警处理室里，一段行车录像还原了这次险情，也给每一位驾驶者敲响警钟，方向盘握在自己手中，一念之间的选择，",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3188,9 +3314,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A highway driver refuses to make room for a reckless car, setting off a tense chain of driving choices that ends in a sharp lesson."
+      "synopsisEn": "A highway driver refuses to make room for a reckless car, setting off a tense chain of driving choices that ends in a sharp lesson.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 98423,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712747464637287448",
@@ -3209,7 +3338,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 73,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/babd33169d51a90a9411beb9b5276ee8~tplv-shrink:640:0.image",
+      "cover": "covers/7712747464637287448.jpg",
       "synopsis": "一九七四年冬天，一辆用她的嫁妆买的新自行车，把薛彦推到了全村议论的风口。他当着所有人的面说“这是我媳妇儿的陪嫁。”陆佳佳怀了孕，他卖掉铁饭碗回村守妻。儿子白团出生的那年，田金花死在关过儿子的黑屋里，陆母一句“明天分家”，把那一家推出了门。三年半后高考恢复，她考成全县第一，他留在村里带孩子——“两个人不能同时走”。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3232,9 +3361,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "In 1974, a new bicycle bought with a bride’s savings sets a village talking as a young couple faces gossip and a growing family."
+      "synopsisEn": "In 1974, a new bicycle bought with a bride’s savings sets a village talking as a young couple faces gossip and a growing family.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 106517,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7705824595416190014",
@@ -3253,7 +3385,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 74,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/11b7b90155d9931815a395489bf2d3d4~tplv-shrink:640:0.image",
+      "cover": "covers/7705824595416190014.jpg",
       "synopsis": "现代社会的生意人赵乾志因车祸意外来到八十年代，成为同名的乡村无赖丈夫。面对长期遭受家暴、贫困和欺凌的陈芸母女，他决心改变原身的生活方式，承担家庭责任，并凭借现代见识从古董、药材等生意起步，逐渐走上经商致富之路。陈芸从恐惧防备到逐渐信任，两人在共同生活和创业中建立感情，最终带着女儿改善生活、在城市站稳脚跟。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3276,9 +3408,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A modern businessman wakes up in the 1980s as a village scoundrel and sets out to protect his wife and daughter and build a real livelihood."
+      "synopsisEn": "A modern businessman wakes up in the 1980s as a village scoundrel and sets out to protect his wife and daughter and build a real livelihood.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 79714,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712851756568284185",
@@ -3297,7 +3432,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 75,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/1819c4ac12edcfad78c504fe92a427e1~tplv-shrink:640:0.image",
+      "cover": "covers/7712851756568284185.jpg",
       "synopsis": "青年江渡在水里救起陆承海，慌乱间露出的半块白玉，恰好与陆家珍藏二十年的那半块合成一对。五年前被陆家接回家的陆舟，身上也有半块玉。为了把事情弄明白，江渡带着一根缆绳、一碗面走进陆家。首航那天，“归舟号”缓缓离岸，他当众捧出白玉，一家人终于团聚。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3320,9 +3455,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A young man rescues a stranger and notices a piece of white jade that matches a pendant in a wealthy household—alongside another son who carries its twin."
+      "synopsisEn": "A young man rescues a stranger and notices a piece of white jade that matches a pendant in a wealthy household—alongside another son who carries its twin.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 113941,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7699513062054710296",
@@ -3341,7 +3479,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 76,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/4ae231499a5e151b91e93be0a7e95c46~tplv-shrink:640:0.image",
+      "cover": "covers/7699513062054710296.jpg",
       "synopsis": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。周念一晃化身为少女沈栀，之后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追真相，同时还要应付娱乐圈的明枪暗箭。随着真相一步步揭开，她才发现要做的事情还有更多。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3364,9 +3502,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A star producer is betrayed by her best friend and returns in a new identity to form a girl group and take back the stage."
+      "synopsisEn": "A star producer is betrayed by her best friend and returns in a new identity to form a girl group and take back the stage.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 64261,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7704199196974255128",
@@ -3385,7 +3526,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 77,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/04034f5b8345fa794710b9774a3b0d5f~tplv-shrink:640:0.image",
+      "cover": "covers/7704199196974255128.jpg",
       "synopsis": "林清言心疼隐忍半生的婆婆周慧兰，遇事挺身而出，整顿赵家歪风。赵明宇在女友影响下逐步摆脱原生家庭的软弱，学会拒绝不合理索取。双方家长见面风波不断，大姑儿子孟浩嫉妒赵明宇，暗中挑拨离间，经历彩礼纠纷、老家亲戚搅局等重重矛盾，周慧兰逐步觉醒，不再一味忍气吞声；赵明宇扛起小家责任，夫妻二人同心守护小家庭的幸福，坚守做人的底线。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3408,9 +3549,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A woman stands up for her long-suffering mother-in-law and helps her husband learn to set boundaries with his relatives."
+      "synopsisEn": "A woman stands up for her long-suffering mother-in-law and helps her husband learn to set boundaries with his relatives.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 104279,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7711301764292561944",
@@ -3429,7 +3573,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 78,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/a9a723ac78880c3035e4fb169e3d3c43~tplv-shrink:640:0.image",
+      "cover": "covers/7711301764292561944.jpg",
       "synopsis": "第4季里林御等人借助远古笔记回到八年前，逐步还原科尔曼事件与特殊研究的来龙去脉，并凭借智慧化解真理公司的重重阻碍。返回后，林御获得新能力，与施蒂勒达成合作，也帮助付洛摆脱困境。随后，他以不同身份接触心理学会和秩序，继续探寻江城与论坛背后的秘密。新副本开启后，他在医院场景中结识“野猪”，又遇见熟人“知更”，新的探索就此展",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3452,9 +3596,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A team uses an old notebook to return eight years into the past and untangle a mysterious research incident while dodging a powerful company."
+      "synopsisEn": "A team uses an old notebook to return eight years into the past and untangle a mysterious research incident while dodging a powerful company.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 95888,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7704681967198948414",
@@ -3473,7 +3620,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 79,
-      "cover": "https://p6-novel.byteimg.com/novel-pic/2a9496db8c8111cfb93776774a1eeea1~tplv-shrink:640:0.image",
+      "cover": "covers/7704681967198948414.jpg",
       "synopsis": "2028年8月8日，职员苏铭被诬陷谋杀，凶器指纹、水杯证物、监控全都指向他，唯一不在场人证女总裁魏冰岚拒绝出面作证，死者卢月更是几个月前就开始散播苏铭骚扰的谣言，苏铭辩解明明是对方纠缠自己，却被警方反问，她用自己的命来陷害你不成？！深夜，苏铭在牢房中辗转反侧渐渐睡去，再次醒来时，苏铭震惊的发现自己竟然回到了8月8日清晨",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3496,9 +3643,12 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "A clerk framed for murder relives the same day, searching for the one witness who can clear him and the truth behind a spreading rumour."
+      "synopsisEn": "A clerk framed for murder relives the same day, searching for the one witness who can clear him and the truth behind a spreading rumour.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 101255,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     },
     {
       "id": "7712873662495329304",
@@ -3517,7 +3667,7 @@
       "favorites": "—",
       "likes": "—",
       "rank": 80,
-      "cover": "https://p3-novel.byteimg.com/novel-pic/f9e34a388fb4bdd9ba76ae455e1868a4~tplv-shrink:640:0.image",
+      "cover": "covers/7712873662495329304.jpg",
       "synopsis": "十八岁的墨十三拜师老墨，踏入替人看事的偏门。入行不久，他与师兄钟辰私接鱼塘怪事，一场意外让他背上不属于自己的天命。从乡村到市井，师兄弟二人辗转各处，遭遇一桩桩离奇事件，也见识了难测的人心。十三年捞偏门，有些事远比传闻背后更凶险。",
       "source": "hongguo",
       "sourceName": "红果短剧",
@@ -3540,12 +3690,15 @@
       "lastStatus": "ok",
       "lastStatusCode": 200,
       "coverStatus": "ok",
-      "coverStatusCode": 206,
+      "coverStatusCode": 200,
       "chartSnapshotAt": "2026-12-18",
-      "synopsisEn": "At eighteen, Mo Shisan enters a folk trade of settling strange cases with his teacher, then finds himself carrying a destiny he never asked for."
+      "synopsisEn": "At eighteen, Mo Shisan enters a folk trade of settling strange cases with his teacher, then finds himself carrying a destiny he never asked for.",
+      "coverCheckedAt": "2027-01-01",
+      "coverBytes": 160213,
+      "coverNote": "Cover fetched from the official image CDN and cached locally at 640px width."
     }
   ],
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2027-01-01",
   "platformEntries": [
     {
       "id": "bilibili",
